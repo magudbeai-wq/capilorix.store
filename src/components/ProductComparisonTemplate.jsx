@@ -3,6 +3,7 @@ import {
   Check, X, ExternalLink, ArrowRight, ShieldCheck, 
   Sparkles, Award, Scale, HelpCircle, Layers 
 } from 'lucide-react';
+import BuyButton from './BuyButton';
 
 export default function ProductComparisonTemplate({ productA, productB, allProducts = [], onSelectA, onSelectB, navigateTo }) {
   if (!productA || !productB) {
@@ -94,7 +95,7 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
           <div className="bg-[#FFFFFF] rounded-3xl border border-[#EFE8DA] p-6 shadow-sm space-y-4 flex flex-col justify-between">
             <div className="space-y-4">
               <div className="relative h-64 rounded-2xl overflow-hidden bg-[#FAF8F5]">
-                <img
+                <img loading="lazy" decoding="async" width="800" height="800"
                   src={productA.frontImage || productA.image}
                   alt={productA.name}
                   className="w-full h-full object-cover"
@@ -131,15 +132,7 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
                 <span className="text-xs text-[#5A5552]">At <strong>{productA.merchant}</strong></span>
               </div>
 
-              <a
-                href={productA.affiliateUrl || productA.buyUrl}
-                target="_blank"
-                rel="sponsored nofollow noopener"
-                className="w-full py-3 rounded-xl bg-[#1A1A1A] text-white text-xs font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all flex items-center justify-center gap-2 shadow-xs"
-              >
-                <span>Check {productA.brand} Price</span>
-                <ExternalLink className="w-3.5 h-3.5 text-[#D4C3A3]" />
-              </a>
+              <BuyButton product={productA} label={`Check ${productA.brand} Price`} className="w-full py-3 rounded-xl bg-[#1A1A1A] text-white text-xs font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all flex items-center justify-center gap-2 shadow-xs" />
             </div>
           </div>
 
@@ -147,7 +140,7 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
           <div className="bg-[#FFFFFF] rounded-3xl border border-[#EFE8DA] p-6 shadow-sm space-y-4 flex flex-col justify-between">
             <div className="space-y-4">
               <div className="relative h-64 rounded-2xl overflow-hidden bg-[#FAF8F5]">
-                <img
+                <img loading="lazy" decoding="async" width="800" height="800"
                   src={productB.frontImage || productB.image}
                   alt={productB.name}
                   className="w-full h-full object-cover"
@@ -184,15 +177,7 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
                 <span className="text-xs text-[#5A5552]">At <strong>{productB.merchant}</strong></span>
               </div>
 
-              <a
-                href={productB.affiliateUrl || productB.buyUrl}
-                target="_blank"
-                rel="sponsored nofollow noopener"
-                className="w-full py-3 rounded-xl bg-[#1A1A1A] text-white text-xs font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all flex items-center justify-center gap-2 shadow-xs"
-              >
-                <span>Check {productB.brand} Price</span>
-                <ExternalLink className="w-3.5 h-3.5 text-[#D4C3A3]" />
-              </a>
+              <BuyButton product={productB} label={`Check ${productB.brand} Price`} className="w-full py-3 rounded-xl bg-[#1A1A1A] text-white text-xs font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all flex items-center justify-center gap-2 shadow-xs" />
             </div>
           </div>
 
@@ -366,22 +351,8 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
               All partner links tested with rel="sponsored" attribution.
             </span>
             <div className="flex items-center gap-3">
-              <a
-                href={productA.affiliateUrl || productA.buyUrl}
-                target="_blank"
-                rel="sponsored nofollow noopener"
-                className="px-4 py-2 rounded-xl bg-[#FFFFFF] text-[#1A1A1A] font-semibold hover:bg-[#F2ECE4] transition-all"
-              >
-                View {productA.brand}
-              </a>
-              <a
-                href={productB.affiliateUrl || productB.buyUrl}
-                target="_blank"
-                rel="sponsored nofollow noopener"
-                className="px-4 py-2 rounded-xl bg-white/10 text-white font-semibold hover:bg-white/20 transition-all"
-              >
-                View {productB.brand}
-              </a>
+              <BuyButton product={productA} label={`View ${productA.brand}`} className="px-4 py-2 rounded-xl bg-[#FFFFFF] text-[#1A1A1A] font-semibold hover:bg-[#F2ECE4] transition-all" />
+              <BuyButton product={productB} label={`View ${productB.brand}`} className="px-4 py-2 rounded-xl bg-white/10 text-white font-semibold hover:bg-white/20 transition-all" />
             </div>
           </div>
         </section>

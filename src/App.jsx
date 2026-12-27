@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, Suspense, lazy } from 'react';
 import Navbar from './components/Navbar';
 import HeroEditorial from './components/HeroEditorial';
 import SearchAndFilterBar from './components/SearchAndFilterBar';
@@ -13,28 +13,30 @@ import Footer from './components/Footer';
 import QuizModal from './components/QuizModal';
 
 // Dedicated Full Pages
-import ProductsPage from './pages/ProductsPage';
-import BlogPage from './pages/BlogPage';
-import BlogPostPage from './pages/BlogPostPage';
-import CategoryPage from './pages/CategoryPage';
-import ComparisonsPage from './pages/ComparisonsPage';
-import GuidesPage from './pages/GuidesPage';
-import EditorialPolicyPage from './pages/EditorialPolicyPage';
-import HowWeReviewPage from './pages/HowWeReviewPage';
-import AboutPage from './pages/AboutPage';
-import DisclosurePage from './pages/DisclosurePage';
-import PrivacyPage from './pages/PrivacyPage';
-import TermsPage from './pages/TermsPage';
-import ContactPage from './pages/ContactPage';
+const ProductsPage = lazy(() => import('./pages/ProductsPage'));
+const BlogPage = lazy(() => import('./pages/BlogPage'));
+const BlogPostPage = lazy(() => import('./pages/BlogPostPage'));
+const CategoryPage = lazy(() => import('./pages/CategoryPage'));
+const ComparisonsPage = lazy(() => import('./pages/ComparisonsPage'));
+const GuidesPage = lazy(() => import('./pages/GuidesPage'));
+const EditorialPolicyPage = lazy(() => import('./pages/EditorialPolicyPage'));
+const HowWeReviewPage = lazy(() => import('./pages/HowWeReviewPage'));
+const AboutPage = lazy(() => import('./pages/AboutPage'));
+const DisclosurePage = lazy(() => import('./pages/DisclosurePage'));
+const PrivacyPage = lazy(() => import('./pages/PrivacyPage'));
+const TermsPage = lazy(() => import('./pages/TermsPage'));
+const ContactPage = lazy(() => import('./pages/ContactPage'));
 
 // Step 4 & 5: Admin & Outbound Tracking Pages
-import AdminLoginPage from './pages/admin/AdminLoginPage';
-import AdminLayout from './pages/admin/AdminLayout';
-import AffiliateRedirectPage from './pages/AffiliateRedirectPage';
+const AdminLoginPage = lazy(() => import('./pages/admin/AdminLoginPage'));
+const AdminLayout = lazy(() => import('./pages/admin/AdminLayout'));
+const AffiliateRedirectPage = lazy(() => import('./pages/AffiliateRedirectPage'));
 import { authService } from './services/authService';
 import SEOHead from './components/SEOHead';
 
 import { products } from './data/products';
+import { sortByEarningPotential } from './data/merchantStatus';
+import HomeFaq from './components/HomeFaq';
 import { mainCategories } from './data/categories';
 import { Sparkles, ArrowRight, Award, PlusCircle, ShieldCheck } from 'lucide-react';
 
@@ -71,7 +73,7 @@ export default function App() {
   };
 
   // Filter products for homepage trending section
-  const filteredProducts = products.filter((p) => {
+  const filteredProducts = sortByEarningPotential(products).filter((p) => {
     const matchesCat = selectedCategory === 'All' || p.category === selectedCategory || p.mainCategory === selectedCategory.toLowerCase();
     const matchesSearch = !searchTerm || 
       p.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
@@ -153,7 +155,27 @@ export default function App() {
     if (normPath === '/terms') return <TermsPage />;
     if (normPath === '/contact') return <ContactPage />;
 
-    // 8. Default: Redesigned Luxury Homepage
+    // 8. Unknown route: honest 404 with internal links (noindex via SEOHead)
+    if (normPath !== '/' && normPath !== '') {
+      return (
+        <section className="py-20 max-w-3xl mx-auto px-4 text-center">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#8A7147] mb-3">404</p>
+          <h1 className="text-3xl sm:text-4xl font-serif font-bold text-[#1A1A1A] mb-4">Page not found</h1>
+          <p className="text-sm text-[#5A5552] font-light mb-8">
+            That page does not exist or has moved. Browse our hair care, skincare and beauty-device guides instead.
+          </p>
+          <div className="flex flex-wrap justify-center gap-3 text-xs font-bold">
+            <button onClick={() => navigateTo('/')} className="px-5 py-2.5 rounded-full bg-[#1A1A1A] text-white">Home</button>
+            <button onClick={() => navigateTo('/products')} className="px-5 py-2.5 rounded-full bg-white border border-[#D4C3A3]">Products</button>
+            <button onClick={() => navigateTo('/haircare')} className="px-5 py-2.5 rounded-full bg-white border border-[#D4C3A3]">Haircare</button>
+            <button onClick={() => navigateTo('/skincare')} className="px-5 py-2.5 rounded-full bg-white border border-[#D4C3A3]">Skincare</button>
+            <button onClick={() => navigateTo('/guides')} className="px-5 py-2.5 rounded-full bg-white border border-[#D4C3A3]">Guides</button>
+          </div>
+        </section>
+      );
+    }
+
+    // 9. Homepage
     return (
       <>
         {/* Section 2: Large Editorial Hero Section */}
@@ -214,7 +236,7 @@ export default function App() {
           {/* Product Cards Stack */}
           {filteredProducts.length > 0 ? (
             <div className="space-y-8">
-              {filteredProducts.map((product, idx) => (
+              {filteredProducts.slice(0, 12).map((product, idx) => (
                 <ProductCard
                   key={product.id}
                   product={product}
@@ -270,6 +292,8 @@ export default function App() {
         {/* Section 9: Editor's Picks */}
         <EditorsPicks navigateTo={navigateTo} />
 
+        <HomeFaq navigateTo={navigateTo} />
+
         {/* Section 10: Newsletter Subscription */}
         <NewsletterSection />
       </>
@@ -285,7 +309,7 @@ export default function App() {
     return (
       <div className="min-h-screen bg-[#FAF8F5] text-[#1A1A1A]">
         <SEOHead currentPath={currentPath} />
-        {renderCurrentView()}
+        <Suspense fallback={<div className="p-10 text-center text-sm text-[#8A847F]">Loading…</div>}>{renderCurrentView()}</Suspense>
       </div>
     );
   }
@@ -308,7 +332,7 @@ export default function App() {
 
       {/* Dynamic Content Region */}
       <main className="flex-grow">
-        {renderCurrentView()}
+        <Suspense fallback={<div className="p-10 text-center text-sm text-[#8A847F]">Loading…</div>}>{renderCurrentView()}</Suspense>
       </main>
 
       {/* Section 11: Editorial Footer with Legal & Trust Links */}

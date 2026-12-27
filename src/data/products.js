@@ -17,7 +17,7 @@ export const products = [
     "originalPrice": 32,
     "discountPercent": 28,
     "currency": "$",
-    "badge": "Viral Micro-Spicule Sensation • Editor's pick",
+    "badge": "Micro-Spicule Serum • Editor's pick",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-13237228?url=http%3A%2F%2Fwww.revolve.com%2Fcontent%2Fdeeplink%2Fwomens%2Fproduct%2FRUHL-WU33&sid=capilorix_rael-microcrystal-activated-pm-serum-2000-review",
@@ -69,7 +69,7 @@ export const products = [
       "howToUse": "Dispense 1-2 pumps onto thoroughly cleansed, bone-dry skin in the evening. Gently press and pat across the forehead, cheeks, and chin. Do not aggressively rub. Expect a distinctive, active tingling sensation that signals active spicule entry. Seal immediately with a gentle ceramide barrier cream.",
       "whoShouldBuy": "Ideal for anyone struggling with congested pores, dull textured skin, or hormonal bumps who finds traditional glycolic or salicylic acids too sensitizing. Avoid if you have active weeping eczema or open cystic lesions."
     },
-    "imageAlt": "Rael Beauty Rael Microcrystal Activated PM Serum 2000 (Micro-Spicule Night Resurfacing 1 oz) product packaging"
+    "imageAlt": "Rael Beauty Rael Microcrystal Activated PM Serum 2000 (Micro-Spicule Night Resurfacing 1 oz) (illustrative image)"
   },
   {
     "id": "notino-beauty-formulas-ceramides-restorative-serum",
@@ -85,7 +85,7 @@ export const products = [
     "originalPrice": 9.99,
     "discountPercent": 53,
     "currency": "€",
-    "badge": "Notino Europe Top Pick • 53% OFF",
+    "badge": "Ceramide Serum",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-15116413?url=https%3A%2F%2Fwww.notino.lv%2Fbeauty-formulas%2Fceramides-atjaunojoss-serums%2Fp-16355753%2F&sid=capilorix_beauty-formulas-ceramides-restorative-serum-review",
@@ -137,7 +137,7 @@ export const products = [
       "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Beauty Formulas Beauty Formulas Ceramide Lipid Barrier Restorative Serum (30ml) product packaging"
+    "imageAlt": "Beauty Formulas Beauty Formulas Ceramide Lipid Barrier Restorative Serum (30ml) (illustrative image)"
   },
   {
     "id": "onbuy-meaningful-beauty-youth-activating-melon-serum-duo",
@@ -205,7 +205,7 @@ export const products = [
       "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Meaningful Beauty Meaningful Beauty Youth Activating French Melon Stem Cell Serums Duo (2x Set) product packaging"
+    "imageAlt": "Meaningful Beauty Meaningful Beauty Youth Activating French Melon Stem Cell Serums Duo (2x Set) (illustrative image)"
   },
   {
     "id": "onbuy-skin-care-cleansing-repair-mousse",
@@ -273,7 +273,7 @@ export const products = [
       "https://images.unsplash.com/photo-1556228852-80b6e5eeff06?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "DermaMousse Clinical Lab Targeted Epidermal Cleansing & Barrier Repairing Skin Care Mousse (50ml Press Bottle) product packaging"
+    "imageAlt": "DermaMousse Clinical Lab Targeted Epidermal Cleansing & Barrier Repairing Skin Care Mousse (50ml Press Bottle) (illustrative image)"
   },
   {
     "id": "onbuy-chronus-anti-aging-skincare-kit",
@@ -289,7 +289,7 @@ export const products = [
     "originalPrice": 82.82,
     "discountPercent": 45,
     "currency": "£",
-    "badge": "Complete Anti-Aging Kit • 45% OFF",
+    "badge": "Complete Anti-Aging Kit",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17045584?url=https%3A%2F%2Fwww.onbuy.com%2Fgb%2Fp%2Fchronus-health-and-beauty-personal-care-cosmetics-skin-care-anti-aging-skin-care-kitshealth-and-beauty-personal-care-cosmetics-skin-care~p109862431%2F%3Fexta%3Dcjunct&sid=capilorix_chronus-complete-anti-aging-skincare-kit-review",
@@ -340,7 +340,7 @@ export const products = [
       "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Chronus Clinical Lab Chronus Complete Anti-Aging & Cellular Dermal Repair Treatment Kit product packaging"
+    "imageAlt": "Chronus Clinical Lab Chronus Complete Anti-Aging & Cellular Dermal Repair Treatment Kit (illustrative image)"
   },
   {
     "id": "onbuy-body-cleansing-smoothing-rejuvenation-cream",
@@ -408,7 +408,7 @@ export const products = [
       "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "DermaPure Labs Universal Dermal Cleansing, Smoothing & Rejuvenation Topical Care Cream product packaging"
+    "imageAlt": "DermaPure Labs Universal Dermal Cleansing, Smoothing & Rejuvenation Topical Care Cream (illustrative image)"
   },
   {
     "id": "onbuy-fr-luxury-firming-anti-aging-gift-box-duo",
@@ -476,7 +476,7 @@ export const products = [
       "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Lumière Paris Lab French Luxury Firming & Anti-Aging Skin Care Gift Box Set (2x Complete Sets) product packaging"
+    "imageAlt": "Lumière Paris Lab French Luxury Firming & Anti-Aging Skin Care Gift Box Set (2x Complete Sets) (illustrative image)"
   },
   {
     "id": "onbuy-vorvita-facial-acne-blemish-patches",
@@ -544,7 +544,7 @@ export const products = [
       "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1532413992378-f169ac26fff0?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "VORVITA Medical VORVITA Ultra-Thin Hydrocolloid Facial & Scalp Blemish Healing Patches product packaging"
+    "imageAlt": "VORVITA Medical VORVITA Ultra-Thin Hydrocolloid Facial & Scalp Blemish Healing Patches (illustrative image)"
   },
   {
     "id": "onbuy-intensive-urea-anti-itch-barrier-cream",
@@ -611,7 +611,7 @@ export const products = [
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "DermaCalm Clinical Targeted Intensive Urea Moisturizing & Anti-Itch Dermal Barrier Cream (20g) product packaging"
+    "imageAlt": "DermaCalm Clinical Targeted Intensive Urea Moisturizing & Anti-Itch Dermal Barrier Cream (20g) (illustrative image)"
   },
   {
     "id": "onbuy-external-soothing-barrier-rescue-cream",
@@ -678,7 +678,7 @@ export const products = [
       "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "DermaRescue Clinical Targeted External Skin Care & Barrier Rescue Cream (20g Boxed) product packaging"
+    "imageAlt": "DermaRescue Clinical Targeted External Skin Care & Barrier Rescue Cream (20g Boxed) (illustrative image)"
   },
   {
     "id": "onbuy-skin-purifying-herbal-health-cream",
@@ -746,7 +746,7 @@ export const products = [
       "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "HerbaPure Clinical Targeted Skin Purifying & Dermal Health Herbal Cream (20g Boxed) product packaging"
+    "imageAlt": "HerbaPure Clinical Targeted Skin Purifying & Dermal Health Herbal Cream (20g Boxed) (illustrative image)"
   },
   {
     "id": "onbuy-thermal-anti-cellulite-hot-cream",
@@ -813,7 +813,7 @@ export const products = [
       "https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1556228852-80b6e5eeff06?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "ThermaFit Organics Organic Thermal Anti-Cellulite & Firming Hot Cream (250g Jar) product packaging"
+    "imageAlt": "ThermaFit Organics Organic Thermal Anti-Cellulite & Firming Hot Cream (250g Jar) (illustrative image)"
   },
   {
     "id": "onbuy-intensive-soothing-herbal-relief-ointment",
@@ -880,7 +880,7 @@ export const products = [
       "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "DermaSoothe Lab Targeted Intensive Soothing & Discomfort Relief Herbal Ointment (20g) product packaging"
+    "imageAlt": "DermaSoothe Lab Targeted Intensive Soothing & Discomfort Relief Herbal Ointment (20g) (illustrative image)"
   },
   {
     "id": "onbuy-facial-herbal-acne-care-cream",
@@ -947,7 +947,7 @@ export const products = [
       "https://images.unsplash.com/photo-1532413992378-f169ac26fff0?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "HerbaClear Skin Universal Facial Herbal Acne & Clarifying Care Cream (30g) product packaging"
+    "imageAlt": "HerbaClear Skin Universal Facial Herbal Acne & Clarifying Care Cream (30g) (illustrative image)"
   },
   {
     "id": "onbuy-acne-scar-dermal-repair-cream",
@@ -1014,7 +1014,7 @@ export const products = [
       "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Cicatrix Clinical Targeted Acne & Scar Tissue Repair Dermal Care Cream (30g) product packaging"
+    "imageAlt": "Cicatrix Clinical Targeted Acne & Scar Tissue Repair Dermal Care Cream (30g) (illustrative image)"
   },
   {
     "id": "onbuy-herbal-antifungal-ringworm-barrier-cream",
@@ -1081,7 +1081,7 @@ export const products = [
       "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "MycoShield Lab Targeted Herbal Anti-Fungal & Ringworm Dermal Barrier Cream (20g) product packaging"
+    "imageAlt": "MycoShield Lab Targeted Herbal Anti-Fungal & Ringworm Dermal Barrier Cream (20g) (illustrative image)"
   },
   {
     "id": "maison-francis-kurkdjian-baccarat-rouge-540",
@@ -1216,7 +1216,7 @@ export const products = [
       "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Jiekang Herbal Lab Jiekang Fast-Acting Herbal Soothing Care Cream (20g) product packaging"
+    "imageAlt": "Jiekang Herbal Lab Jiekang Fast-Acting Herbal Soothing Care Cream (20g) (illustrative image)"
   },
   {
     "id": "onbuy-back-cream-massage-applicator",
@@ -1285,7 +1285,7 @@ export const products = [
       "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1590439471364-192aa70c0b53?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "ErgoWellness Spa Ergonomic Long-Reach Back Cream & Lotion Roller Applicator (Self-Care Wand) product packaging"
+    "imageAlt": "ErgoWellness Spa Ergonomic Long-Reach Back Cream & Lotion Roller Applicator (Self-Care Wand) (illustrative image)"
   },
   {
     "id": "woot-abreva-docosanol-cream",
@@ -1301,7 +1301,7 @@ export const products = [
     "originalPrice": 24.99,
     "discountPercent": 60,
     "currency": "$",
-    "badge": "FDA-Approved Docosanol • 60% OFF Woot Deal",
+    "badge": "FDA-Approved Docosanol Woot Deal",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1585232351009-aa87416fca90?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-12845920?url=https%3A%2F%2Fwww.woot.com%2Foffers%2Fabreva-cold-sore-treatment-docosanol-10-cream-tube&sid=capilorix_abreva-docosanol-10-percent-rapid-healing-cold-sore-cream-review",
@@ -1352,7 +1352,7 @@ export const products = [
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Abreva / Haleon Abreva Docosanol 10% Rapid Healing Cold Sore & Fever Blister Cream (2g Pump) product packaging"
+    "imageAlt": "Abreva / Haleon Abreva Docosanol 10% Rapid Healing Cold Sore & Fever Blister Cream (2g Pump) (illustrative image)"
   },
   {
     "id": "onbuy-solid-tallow-honey-cream",
@@ -1420,7 +1420,7 @@ export const products = [
       "https://images.unsplash.com/photo-1556228852-80b6e5eeff06?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Ancestral Dermal Lab Pure Grass-Fed Beef Tallow & Raw Honey Solid Moisturizing Dermal Balm (120g) product packaging"
+    "imageAlt": "Ancestral Dermal Lab Pure Grass-Fed Beef Tallow & Raw Honey Solid Moisturizing Dermal Balm (120g) (illustrative image)"
   },
   {
     "id": "diptyque-paris-eau-rose-hair-mist",
@@ -1557,7 +1557,7 @@ export const products = [
       "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1590439471364-192aa70c0b53?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Longtake / Amorepacific Longtake Blacktea & Fig Softening Botanical Scalp & Hair Shampoo (300ml) product packaging"
+    "imageAlt": "Longtake / Amorepacific Longtake Blacktea & Fig Softening Botanical Scalp & Hair Shampoo (300ml) (illustrative image)"
   },
   {
     "id": "anion-constant-temp-high-speed-hair-dryer",
@@ -1573,7 +1573,7 @@ export const products = [
     "originalPrice": 149,
     "discountPercent": 40,
     "currency": "$",
-    "badge": "110,000 RPM Brushless Motor • 40% OFF",
+    "badge": "110,000 RPM Brushless Motor",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "Professional high speed negative anion constant temperature ionic hair dryer with styling nozzles",
@@ -1693,7 +1693,7 @@ export const products = [
       "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "HERA / Amorepacific HERA Black Cushion Foundation SPF34 PA++ Duo Set (Full Case + Refill 15g x 2) product packaging"
+    "imageAlt": "HERA / Amorepacific HERA Black Cushion Foundation SPF34 PA++ Duo Set (Full Case + Refill 15g x 2) (illustrative image)"
   },
   {
     "id": "alternativestereo-soap-nude-base",
@@ -1761,7 +1761,7 @@ export const products = [
       "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Alternativestereo Alternativestereo Soap Nude Milky Tone-Up Primer Base (Glass Skin Glow 30ml) product packaging"
+    "imageAlt": "Alternativestereo Alternativestereo Soap Nude Milky Tone-Up Primer Base (Glass Skin Glow 30ml) (illustrative image)"
   },
   {
     "id": "etude-glow-fixing-tint-pure-coral",
@@ -1830,7 +1830,7 @@ export const products = [
       "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "ETUDE / Amorepacific ETUDE Glow Fixing Tint (Shade #01 Pure Coral • Non-Sticky Glossy Lip Stain 3.8g) product packaging"
+    "imageAlt": "ETUDE / Amorepacific ETUDE Glow Fixing Tint (Shade #01 Pure Coral • Non-Sticky Glossy Lip Stain 3.8g) (illustrative image)"
   },
   {
     "id": "tonework-vegan-cushion-airy-matte",
@@ -1898,7 +1898,7 @@ export const products = [
       "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "TONEWORK / Amorepacific TONEWORK Vegan 200+ Foundation To-Go Cushion (Airy Matte Custom Shade 15g) product packaging"
+    "imageAlt": "TONEWORK / Amorepacific TONEWORK Vegan 200+ Foundation To-Go Cushion (Airy Matte Custom Shade 15g) (illustrative image)"
   },
   {
     "id": "iope-uv-shield-tone-up",
@@ -1966,7 +1966,7 @@ export const products = [
       "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "IOPE / Amorepacific IOPE UV Shield Tone Up Sun SPF50+ PA++++ (Anti-Pollution Dermal Protector 50ml) product packaging"
+    "imageAlt": "IOPE / Amorepacific IOPE UV Shield Tone Up Sun SPF50+ PA++++ (Anti-Pollution Dermal Protector 50ml) (illustrative image)"
   },
   {
     "id": "isee-hair-wear-go-3-in-1-glueless-half-wig",
@@ -2050,7 +2050,7 @@ export const products = [
     "originalPrice": 260,
     "discountPercent": 70,
     "currency": "$",
-    "badge": "Viral Burmese Curls • 70% OFF",
+    "badge": "Viral Burmese Curls",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "BGMgirl Burmese Curly 3-in-1 glueless human hair half wig with high-definition bouncy curls",
@@ -2252,7 +2252,7 @@ export const products = [
     "originalPrice": 98,
     "discountPercent": 50,
     "currency": "$",
-    "badge": "#1 Best-Selling Bundles • 50% OFF",
+    "badge": "#1 Best-Selling Bundles",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "ISEE Hair virgin human hair weave bundles deal in silky body wave texture",
@@ -2319,7 +2319,7 @@ export const products = [
     "originalPrice": 270,
     "discountPercent": 65,
     "currency": "$",
-    "badge": "Flash Sale • 65% OFF",
+    "badge": "Flash Sale",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "BGMgirl glueless wear and go pre-plucked HD lace human hair wig front view",
@@ -2521,7 +2521,7 @@ export const products = [
     "originalPrice": 230,
     "discountPercent": 50,
     "currency": "$",
-    "badge": "Melted HD Swiss Lace • 50% OFF",
+    "badge": "Melted HD Swiss Lace",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1516914943479-89db7d9ae7f2?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "WigFever salon-grade melted HD Swiss lace front glueless virgin human hair wig",
@@ -3016,7 +3016,7 @@ export const products = [
     "blogTitle": "Stylevana K-Beauty Clearance Review: How to Score Authentic Korean Glass Skin for 70% OFF",
     "blogSummary": "Navigating Stylevana's massive clearance and vegan skincare promotion. We audit top brands like Beauty of Joseon, Round Lab, and COSRX for real savings.",
     "features": [
-      "Access the largest catalog of 100% authentic Korean and Japanese skincare brands at wholesale-direct pricing",
+      "Stylevana lists a large catalog of Korean and Japanese skincare brands; check authenticity and shipping terms on the merchant page",
       "Exclusive vegan and clean beauty promotions featuring non-toxic, reef-safe, and cruelty-free formulas",
       "Clearance markdowns save up to 70% on viral sunscreens, tone-up primers, and barrier essences",
       "Global direct shipping with temperature-controlled batch verification"
@@ -3084,7 +3084,7 @@ export const products = [
     "blogTitle": "ContactsDirect Annual Supply Review: Why This Vision Hub Delivers Massive Savings",
     "blogSummary": "Reviewing ContactsDirect's annual supply program. How combining vision insurance, FSA/HSA benefits, and instant discounts saves up to $150 on top lens brands.",
     "features": [
-      "Carries 100% authentic top brands: Acuvue Oasys, 1-Day Dailies Total 1, Biofinity, and Air Optix",
+      "Lists contact-lens brands including Acuvue Oasys, 1-Day Dailies Total 1, Biofinity, and Air Optix",
       "Seamlessly integrates with major vision insurance plans (EyeMed, VSP, MetLife, Davis Vision)",
       "FSA (Flexible Spending Account) and HSA (Health Savings Account) approved for pre-tax savings",
       "Free direct-to-door express shipping on all annual supply orders"
@@ -3197,7 +3197,7 @@ export const products = [
     "originalPrice": 139,
     "discountPercent": 43,
     "currency": "$",
-    "badge": "1-Pass Precision • 43% OFF",
+    "badge": "1-Pass Precision",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "Professional ceramic tourmaline floating plate hair straightener and flat iron",
@@ -3265,7 +3265,7 @@ export const products = [
     "originalPrice": 145,
     "discountPercent": 41,
     "currency": "$",
-    "badge": "Effortless Beach Waves • 41% OFF",
+    "badge": "Effortless Beach Waves",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "Professional auto rotating titanium ceramic curling iron wand for beach waves",
@@ -3851,7 +3851,7 @@ export const products = [
       "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=85"
     ],
     "fullReviewSections": {
-      "formula": "100% authentic cuticle-aligned virgin hair bundles and lace closures from Beauty Forever's authorized discount warehouse.",
+      "formula": "Virgin hair bundles and lace closures listed by Beauty Forever; confirm hair type, length and returns at the merchant.",
       "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Sew onto wig caps or sew directly into braided foundations. Wash with sulfate-free shampoo every 2 weeks.",
       "whoShouldBuy": "Deal seekers who want premium human hair without paying retail salon markups."

@@ -69,7 +69,7 @@ export default function HeroCarousel({ onOpenQuiz }) {
       <div className={`relative min-h-[480px] sm:min-h-[520px] lg:min-h-[560px] bg-gradient-to-r ${active.bgGradient} transition-all duration-700 ease-in-out flex items-center`}>
         {/* Background Image with soft gradient blending like dm.de */}
         <div className="absolute inset-0 z-0">
-          <img
+          <img loading="lazy" decoding="async" width="800" height="800"
             src={active.modelImg}
             alt={active.title}
             className="w-full h-full object-cover object-center lg:object-left opacity-35 lg:opacity-45 mix-blend-luminosity filter transition-opacity duration-700"
@@ -125,7 +125,7 @@ export default function HeroCarousel({ onOpenQuiz }) {
             <div className="lg:col-span-5 flex justify-center lg:justify-end">
               <div className="relative w-full max-w-sm rounded-2xl bg-[#141724]/90 backdrop-blur-md border border-slate-700/80 p-5 shadow-2xl hover:border-amber-500/50 transition-all text-left group">
                 <div className="relative rounded-xl overflow-hidden aspect-[4/3] bg-slate-950 mb-4 border border-slate-800">
-                  <img
+                  <img loading="lazy" decoding="async" width="800" height="800"
                     src={active.productImg}
                     alt={active.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"

@@ -13,6 +13,7 @@ import {
   Filter,
   Layers
 } from 'lucide-react';
+import BuyButton from '../components/BuyButton';
 
 export default function ComparisonsPage({ navigateTo }) {
   const [viewMode, setViewMode] = useState('sideBySide'); // 'sideBySide' | 'matrix'
@@ -133,7 +134,7 @@ export default function ComparisonsPage({ navigateTo }) {
                     <tr key={p.id} className="hover:bg-[#FAF8F5] transition-colors">
                       <td className="py-4 px-6">
                         <div className="flex items-center gap-3">
-                          <img
+                          <img loading="lazy" decoding="async" width="800" height="800"
                             src={p.frontImage || p.image}
                             alt={p.name}
                             className="w-12 h-12 object-cover rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] shrink-0"
@@ -195,15 +196,7 @@ export default function ComparisonsPage({ navigateTo }) {
                             <BookOpen className="w-3.5 h-3.5 text-[#8A7147]" />
                           </button>
 
-                          <a
-                            href={p.affiliateUrl || p.buyUrl}
-                            target="_blank"
-                            rel="sponsored nofollow noopener"
-                            className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#1A1A1A] hover:bg-[#A4895C] text-white text-xs font-semibold transition-colors shadow-xs"
-                          >
-                            <span>Shop</span>
-                            <ExternalLink className="w-3 h-3" />
-                          </a>
+                          <BuyButton product={p} label="Shop" className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#1A1A1A] hover:bg-[#A4895C] text-white text-xs font-semibold transition-colors shadow-xs" />
                         </div>
                       </td>
                     </tr>

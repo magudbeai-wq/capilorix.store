@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { products, beautyCategories } from '../data/products';
 import ProductCard from '../components/ProductCard';
+import { sortByEarningPotential } from '../data/merchantStatus';
 import { Sparkles, Search, Filter, ArrowUpDown, ShoppingBag } from 'lucide-react';
 
 export default function ProductsPage({ navigateTo, initialCategory = 'All' }) {
@@ -27,11 +28,11 @@ export default function ProductsPage({ navigateTo, initialCategory = 'All' }) {
   });
 
   // Sort
-  const sorted = [...filtered].sort((a, b) => {
+  const sorted = (sortBy === 'featured' ? sortByEarningPotential(filtered) : [...filtered]).sort((a, b) => {
     if (sortBy === 'name') return a.name.localeCompare(b.name);
     if (sortBy === 'price-low') return a.price - b.price;
     if (sortBy === 'price-high') return b.price - a.price;
-    return 0; // featured maintains curated order
+    return 0; // featured handled below
   });
 
   return (

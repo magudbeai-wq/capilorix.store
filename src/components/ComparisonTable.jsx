@@ -1,10 +1,12 @@
 import React from 'react';
 import { products } from '../data/products';
+import { sortByEarningPotential } from '../data/merchantStatus';
 import { Check, ExternalLink, Award, BookOpen, ArrowRight } from 'lucide-react';
+import BuyButton from './BuyButton';
 
 export default function ComparisonTable({ navigateTo }) {
   // Showcase top 8 compared products for clean matrix readability
-  const comparisonProducts = products.slice(0, 8);
+  const comparisonProducts = sortByEarningPotential(products).slice(0, 8);
 
   return (
     <section id="compare-section" className="py-16 bg-[#FAF8F5] border-b border-[#EFE8DA] text-[#1A1A1A]">
@@ -116,15 +118,7 @@ export default function ComparisonTable({ navigateTo }) {
                         <BookOpen className="w-3.5 h-3.5 text-[#8A7147]" />
                       </button>
 
-                      <a
-                        href={p.affiliateUrl}
-                        target="_blank"
-                        rel="sponsored nofollow noopener"
-                        className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#1A1A1A] hover:bg-[#A4895C] text-white text-xs font-semibold transition-colors shadow-xs"
-                      >
-                        <span>Shop</span>
-                        <ExternalLink className="w-3 h-3" />
-                      </a>
+                      <BuyButton product={p} label="Shop" className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#1A1A1A] hover:bg-[#A4895C] text-white text-xs font-semibold transition-colors shadow-xs" />
                     </div>
                   </td>
                 </tr>

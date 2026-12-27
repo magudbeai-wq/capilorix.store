@@ -5,6 +5,7 @@ import { productService } from './productService';
 import { articleService } from './articleService';
 import { mainCategories } from '../data/categories';
 import { getAuthorById } from '../data/authors';
+import { getMerchantStatus } from '../data/merchantStatus';
 
 const SITE_URL = 'https://www.capilorix.store';
 const DEFAULT_IMAGE = 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1200&q=85';
@@ -18,7 +19,7 @@ export const seoService = {
     if (norm === '' || norm === '/') {
       return {
         title: 'Capilorix | Discover Better Beauty. Make Smarter Choices.',
-        description: 'Discover luxury skincare, Korean skin care routines, and product guides on top beauty devices and serums across the USA, UK, and Canada.',
+        description: 'Hair care, skincare and beauty-device buying guides for US, UK, CA, AU and EU shoppers. Desk research, listed prices, disclosed affiliate links.',
         canonical: `${SITE_URL}/`,
         image: DEFAULT_IMAGE,
         type: 'website',
@@ -198,13 +199,56 @@ export const seoService = {
       };
     }
 
-    // Default Fallback
+    if (norm === '/about') {
+      return {
+        title: 'About Capilorix | Independent Beauty Editorial Team',
+        description: 'Capilorix is an independent beauty research publication covering hair care, skincare and beauty devices. Desk research by editors, not a testing laboratory.',
+        canonical: `${SITE_URL}/about`,
+        image: DEFAULT_IMAGE,
+        type: 'website',
+        schema: this.getBreadcrumbSchema([
+          { name: 'Home', url: SITE_URL },
+          { name: 'About', url: `${SITE_URL}/about` }
+        ])
+      };
+    }
+
+    // Subcategory pages: /skincare/serums etc. Canonicalise to the parent
+    // category to avoid thin duplicate pages competing in search.
+    for (const c of mainCategories) {
+      if (norm.startsWith(`/${c.slug}/`)) {
+        return {
+          title: c.seoTitle,
+          description: c.seoDescription,
+          canonical: `${SITE_URL}/${c.slug}`,
+          image: c.image || DEFAULT_IMAGE,
+          type: 'website',
+          schema: this.getCategorySchema(c)
+        };
+      }
+    }
+
+    // Admin / outbound redirect routes must never be indexed.
+    if (norm.startsWith('/admin') || norm.startsWith('/go/')) {
+      return {
+        title: 'Capilorix',
+        description: 'Capilorix beauty guides.',
+        canonical: `${SITE_URL}/`,
+        image: DEFAULT_IMAGE,
+        type: 'website',
+        robots: 'noindex, nofollow',
+        schema: null
+      };
+    }
+
+    // Unknown route: real 404 view in App, noindex so soft-404s stay out.
     return {
-      title: 'Capilorix | Discover Better Beauty. Make Smarter Choices.',
-      description: 'Luxury beauty editorial, independent product guides, and smart affiliate shopping guides.',
-      canonical: `${SITE_URL}${pathname}`,
+      title: 'Page not found | Capilorix',
+      description: 'This page could not be found. Browse hair care, skincare and beauty-device guides on Capilorix.',
+      canonical: `${SITE_URL}/`,
       image: DEFAULT_IMAGE,
       type: 'website',
+      robots: 'noindex, follow',
       schema: null
     };
   },
@@ -240,17 +284,31 @@ export const seoService = {
     }
     canonicalEl.setAttribute('href', meta.canonical);
 
+    // 3b. Robots
+    let robotsEl = document.querySelector('meta[name="robots"]');
+    if (!robotsEl) {
+      robotsEl = document.createElement('meta');
+      robotsEl.name = 'robots';
+      document.head.appendChild(robotsEl);
+    }
+    robotsEl.setAttribute('content', meta.robots || 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1');
+
     // 4. Open Graph
     this.setMetaProperty('og:title', meta.title);
     this.setMetaProperty('og:description', safeDesc);
     this.setMetaProperty('og:url', meta.canonical);
     this.setMetaProperty('og:image', meta.image);
     this.setMetaProperty('og:type', meta.type);
+    this.setMetaProperty('og:site_name', 'Capilorix');
+    this.setMetaProperty('og:locale', 'en_US');
+    this.setMetaProperty('og:image:alt', meta.title);
 
     // 5. Twitter
     this.setMetaProperty('twitter:title', meta.title);
     this.setMetaProperty('twitter:description', safeDesc);
     this.setMetaProperty('twitter:image', meta.image);
+    this.setMetaProperty('twitter:card', 'summary_large_image');
+    this.setMetaProperty('twitter:image:alt', meta.title);
 
     // 6. JSON-LD Structured Data
     let scriptEl = document.getElementById('capilorix-dynamic-jsonld');
@@ -309,6 +367,18 @@ export const seoService = {
     };
   },
 
+  getFaqSchema(faqs = []) {
+    if (!faqs.length) return null;
+    return {
+      '@type': 'FAQPage',
+      'mainEntity': faqs.map((f) => ({
+        '@type': 'Question',
+        'name': f.question || f.q,
+        'acceptedAnswer': { '@type': 'Answer', 'text': f.answer || f.a }
+      }))
+    };
+  },
+
   getBreadcrumbSchema(items = []) {
     return {
       '@context': 'https://schema.org',
@@ -323,8 +393,7 @@ export const seoService = {
   },
 
   getArticleSchema(article, author) {
-    return {
-      '@context': 'https://schema.org',
+    const graph = [{
       '@type': 'Article',
       'headline': article.title,
       'description': article.excerpt || article.metaDescription,
@@ -345,47 +414,81 @@ export const seoService = {
         '@type': 'WebPage',
         '@id': article.canonicalUrl || `${SITE_URL}/blog/${article.slug}`
       }
-    };
+    }];
+    const faq = this.getFaqSchema(article.faqs || []);
+    if (faq) graph.push(faq);
+    graph.push({
+      '@type': 'BreadcrumbList',
+      'itemListElement': [
+        { '@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE_URL },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Guides', 'item': `${SITE_URL}/blog` },
+        { '@type': 'ListItem', 'position': 3, 'name': article.title, 'item': article.canonicalUrl || `${SITE_URL}/blog/${article.slug}` }
+      ]
+    });
+    return { '@context': 'https://schema.org', '@graph': graph };
   },
 
   getProductSchema(product) {
-    return {
-      '@context': 'https://schema.org',
+    const status = getMerchantStatus(product.merchant);
+    const schema = {
       '@type': 'Product',
       'name': product.name,
       'image': product.frontImage || product.image,
       'description': product.description,
-      'brand': {
-        '@type': 'Brand',
-        'name': product.brand
-      },
-      'sku': product.sku || undefined,
-      'offers': {
+      'brand': { '@type': 'Brand', 'name': product.brand },
+      'sku': product.sku || undefined
+    };
+    // Only advertise an offer when the merchant link is actually live.
+    // No aggregateRating: we have no verified review counts.
+    if (status !== 'unavailable' && (product.affiliateUrl || product.buyUrl)) {
+      schema.offers = {
         '@type': 'Offer',
         'price': product.price,
         'priceCurrency': product.currency === '£' ? 'GBP' : product.currency === '€' ? 'EUR' : 'USD',
-        'url': product.affiliateUrl || product.buyUrl,
-        'seller': {
-          '@type': 'Organization',
-          'name': product.merchant
+        'url': `${SITE_URL}/reviews/${product.slug}`,
+        'seller': { '@type': 'Organization', 'name': product.merchant }
+      };
+    }
+    return {
+      '@context': 'https://schema.org',
+      '@graph': [
+        schema,
+        {
+          '@type': 'BreadcrumbList',
+          'itemListElement': [
+            { '@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE_URL },
+            { '@type': 'ListItem', 'position': 2, 'name': 'Products', 'item': `${SITE_URL}/products` },
+            { '@type': 'ListItem', 'position': 3, 'name': product.name, 'item': `${SITE_URL}/reviews/${product.slug}` }
+          ]
         }
-      }
+      ]
     };
   },
 
   getCategorySchema(category) {
-    return {
-      '@context': 'https://schema.org',
-      '@type': 'CollectionPage',
-      'name': category.name,
-      'description': category.seoDescription,
-      'url': `${SITE_URL}/${category.slug}`,
-      'mainEntity': {
-        '@type': 'ItemList',
-        'name': `${category.name} Formulas`,
-        'itemListOrder': 'https://schema.org/ItemListOrderDescending'
+    const graph = [
+      {
+        '@type': 'CollectionPage',
+        'name': category.name,
+        'description': category.seoDescription,
+        'url': `${SITE_URL}/${category.slug}`,
+        'mainEntity': {
+          '@type': 'ItemList',
+          'name': `${category.name} product guides`,
+          'itemListOrder': 'https://schema.org/ItemListOrderDescending'
+        }
+      },
+      {
+        '@type': 'BreadcrumbList',
+        'itemListElement': [
+          { '@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': SITE_URL },
+          { '@type': 'ListItem', 'position': 2, 'name': category.name, 'item': `${SITE_URL}/${category.slug}` }
+        ]
       }
-    };
+    ];
+    const faq = this.getFaqSchema(category.faqs || []);
+    if (faq) graph.push(faq);
+    return { '@context': 'https://schema.org', '@graph': graph };
   }
 };
 

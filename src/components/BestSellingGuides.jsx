@@ -73,7 +73,7 @@ export default function BestSellingGuides({ navigateTo }) {
             >
               <div>
                 <div className="relative h-52 w-full overflow-hidden bg-[#FAF8F5]">
-                  <img
+                  <img loading="lazy" decoding="async" width="800" height="800"
                     src={guide.image}
                     alt={guide.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"

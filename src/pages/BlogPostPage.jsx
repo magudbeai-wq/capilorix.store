@@ -21,6 +21,7 @@ import {
   HelpCircle,
   FileCheck
 } from 'lucide-react';
+import BuyButton from '../components/BuyButton';
 
 export default function BlogPostPage({ slug, navigateTo }) {
   // Check if slug matches a CMS Article or a Product Review
@@ -111,7 +112,7 @@ export default function BlogPostPage({ slug, navigateTo }) {
             {/* E-E-A-T Author & Reviewer Badge */}
             <div className="pt-4 border-t border-[#EFE8DA] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="flex items-center gap-3">
-                <img
+                <img loading="lazy" decoding="async" width="800" height="800"
                   src={author.avatar}
                   alt={author.name}
                   className="w-11 h-11 rounded-full object-cover border border-[#D4C3A3]"
@@ -133,7 +134,7 @@ export default function BlogPostPage({ slug, navigateTo }) {
 
           {/* Hero Cover Image */}
           <div className="mb-10 rounded-3xl overflow-hidden border border-[#EFE8DA] shadow-md bg-[#FAF8F5]">
-            <img
+            <img loading="lazy" decoding="async" width="800" height="800"
               src={article.coverImage}
               alt={article.title}
               className="w-full h-80 sm:h-[450px] object-cover"
@@ -184,15 +185,7 @@ export default function BlogPostPage({ slug, navigateTo }) {
                           </div>
                         </div>
 
-                        <a
-                          href={p.affiliateUrl || p.buyUrl}
-                          target="_blank"
-                          rel="sponsored nofollow noopener"
-                          className="px-4 py-2.5 rounded-xl bg-[#1A1A1A] text-white text-xs font-semibold hover:bg-[#2C2926] transition-all flex items-center gap-1.5 shadow-sm"
-                        >
-                          <span>Check Price</span>
-                          <ExternalLink className="w-3.5 h-3.5 text-[#D4C3A3]" />
-                        </a>
+                        <BuyButton product={p} label="Check Price" className="px-4 py-2.5 rounded-xl bg-[#1A1A1A] text-white text-xs font-semibold hover:bg-[#2C2926] transition-all flex items-center gap-1.5 shadow-sm" />
                       </div>
                     </div>
 
@@ -304,7 +297,7 @@ export default function BlogPostPage({ slug, navigateTo }) {
 
           {/* Comprehensive E-E-A-T Author Bio Card */}
           <div className="my-12 p-6 sm:p-8 rounded-3xl bg-[#FFFFFF] border border-[#EFE8DA] shadow-xs flex flex-col sm:flex-row items-start gap-6">
-            <img
+            <img loading="lazy" decoding="async" width="800" height="800"
               src={author.avatar}
               alt={author.name}
               className="w-20 h-20 rounded-2xl object-cover border border-[#D4C3A3] shrink-0"
@@ -358,7 +351,7 @@ export default function BlogPostPage({ slug, navigateTo }) {
                     className="cursor-pointer bg-white rounded-2xl border border-[#EFE8DA] overflow-hidden p-4 space-y-3 hover:border-[#A4895C] transition-all flex flex-col justify-between"
                   >
                     <div className="space-y-2">
-                      <img
+                      <img loading="lazy" decoding="async" width="800" height="800"
                         src={rel.coverImage}
                         alt={rel.title}
                         className="w-full h-32 object-cover rounded-xl"

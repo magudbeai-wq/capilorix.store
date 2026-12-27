@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { X, Sparkles, Check, ArrowRight, RotateCcw, ExternalLink, BookOpen } from 'lucide-react';
 import { products } from '../data/products';
+import BuyButton from './BuyButton';
 
 export default function QuizModal({ isOpen, onClose, navigateTo }) {
   const [step, setStep] = useState(1);
@@ -20,11 +21,11 @@ export default function QuizModal({ isOpen, onClose, navigateTo }) {
     } else if (concern === 'barrier') {
       matchedProduct = products.find(p => p.id === 'notino-beauty-formulas-ceramides-restorative-serum') || products[1];
     } else if (concern === 'anti-aging') {
-      matchedProduct = products.find(p => p.id === 'onbuy-meaningful-beauty-youth-activating-melon-serum-duo') || products[2];
+      matchedProduct = products.find(p => p.merchant.includes('First Aid Beauty')) || products[0];
     } else if (concern === 'makeup') {
-      matchedProduct = products.find(p => p.id === 'hera-black-cushion-foundation-duo') || products[24];
+      matchedProduct = products.find(p => p.merchant.includes('Stylevana')) || products[0];
     } else if (concern === 'hair') {
-      matchedProduct = products.find(p => p.id === 'longtake-blacktea-fig-shampoo') || products[22];
+      matchedProduct = products.find(p => p.id === 'isee-hair-balayage-highlight-colored-wigs') || products[0];
     } else {
       matchedProduct = products[0];
     }
@@ -164,7 +165,7 @@ export default function QuizModal({ isOpen, onClose, navigateTo }) {
             </h3>
 
             <div className="p-5 rounded-2xl bg-[#FFFFFF] border border-[#EFE8DA] shadow-sm flex flex-col sm:flex-row gap-4 items-center">
-              <img
+              <img loading="lazy" decoding="async" width="800" height="800"
                 src={result.image}
                 alt={result.name}
                 className="w-24 h-24 rounded-xl object-cover border border-[#EFE8DA] shrink-0"
@@ -198,15 +199,7 @@ export default function QuizModal({ isOpen, onClose, navigateTo }) {
                 <span>Read Full Review</span>
               </button>
 
-              <a
-                href={result.affiliateUrl}
-                target="_blank"
-                rel="sponsored nofollow noopener"
-                className="py-3 px-4 rounded-xl bg-[#1A1A1A] hover:bg-[#A4895C] text-white text-xs font-bold transition-colors flex items-center justify-center gap-1.5 shadow-xs"
-              >
-                <span>Shop Live Deal</span>
-                <ExternalLink className="w-3.5 h-3.5" />
-              </a>
+              <BuyButton product={result} label="Shop Live Deal" className="py-3 px-4 rounded-xl bg-[#1A1A1A] hover:bg-[#A4895C] text-white text-xs font-bold transition-colors flex items-center justify-center gap-1.5 shadow-xs" />
             </div>
 
             <button

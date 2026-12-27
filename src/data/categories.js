@@ -54,7 +54,7 @@ export const mainCategories = [
       'Curly hair products',
       'Damaged hair care'
     ],
-    seoTitle: 'Best Haircare & Scalp Solutions 2026 | Expert Reviews | Capilorix',
+    seoTitle: 'Haircare & Scalp Care Guides 2026 | Capilorix',
     seoDescription: 'Discover shampoos, conditioners, hair oils, and scalp-care products compared by ingredients, features and listed price.',
     faqs: [
       {
@@ -170,7 +170,7 @@ export const mainCategories = [
       'Fragrance gift sets'
     ],
     seoTitle: 'Best Fragrances, Hair Mists & Gift Sets 2026 | Capilorix',
-    seoDescription: 'Explore luxury niche aromatics, 72-hour long-lasting botanical hair perfumes, and French fragrance gift sets.',
+    seoDescription: 'Explore luxury niche aromatics, botanical hair perfumes, and French fragrance gift sets.',
     faqs: [
       {
         q: 'How does hair perfume differ from standard Eau de Parfum?',

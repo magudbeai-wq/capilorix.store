@@ -2,10 +2,12 @@ import React, { useEffect } from 'react';
 import { productService } from '../services/productService';
 import { analyticsService } from '../services/analyticsService';
 import { ExternalLink, ShieldCheck, ArrowRight, Loader2 } from 'lucide-react';
+import { getMerchantStatus } from '../data/merchantStatus';
 
 export default function AffiliateRedirectPage({ productId, navigateTo }) {
   const product = productService.getProductById(productId) || productService.getProductBySlug(productId);
-  const targetUrl = product ? (product.affiliateUrl || product.buyUrl) : null;
+  const unavailable = product ? getMerchantStatus(product.merchant) === 'unavailable' : false;
+  const targetUrl = product && !unavailable ? (product.affiliateUrl || product.buyUrl) : null;
 
   useEffect(() => {
     if (product && targetUrl) {
@@ -41,6 +43,21 @@ export default function AffiliateRedirectPage({ productId, navigateTo }) {
     );
   }
 
+  if (unavailable) {
+    return (
+      <div className="min-h-screen bg-[#FAF8F5] flex items-center justify-center p-4">
+        <div className="max-w-md w-full bg-[#FFFFFF] rounded-3xl border border-[#EFE8DA] p-8 text-center space-y-4">
+          <h1 className="text-xl font-serif font-black text-[#1A1A1A]">Currently unavailable</h1>
+          <p className="text-xs text-[#8A847F]">Our merchant link for {product.name} is currently unavailable. The editorial guide is still available, and related products with live merchant links are in the directory.</p>
+          <div className="flex flex-col gap-2">
+            <button onClick={() => navigateTo(`/reviews/${product.slug}`)} className="px-5 py-2.5 rounded-xl bg-[#1A1A1A] text-white text-xs font-semibold">Read the guide</button>
+            <button onClick={() => navigateTo('/products')} className="px-5 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] text-xs font-semibold">Browse available products</button>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
   return (
     <div className="min-h-screen bg-[#FAF8F5] flex items-center justify-center p-4">
       <div className="max-w-lg w-full bg-[#FFFFFF] rounded-3xl border border-[#EFE8DA] p-8 sm:p-10 text-center shadow-xl space-y-6">
@@ -65,7 +82,7 @@ export default function AffiliateRedirectPage({ productId, navigateTo }) {
         <div className="p-4 rounded-2xl bg-[#FAF8F5] border border-[#EFE8DA] flex items-center gap-4 text-left">
           <img
             src={product.frontImage || product.image}
-            alt={product.name}
+            alt={product.imageAlt || product.name} width="56" height="56" loading="lazy"
             className="w-14 h-14 rounded-xl object-cover border border-[#EFE8DA] bg-white shrink-0"
           />
           <div className="truncate">

@@ -1,6 +1,7 @@
 import React from 'react';
 import { Award, ExternalLink, BookOpen, ArrowRight } from 'lucide-react';
 import { products } from '../data/products';
+import BuyButton from './BuyButton';
 
 export default function EditorsPicks({ navigateTo }) {
   // Top 3 Hall of Fame products
@@ -11,9 +12,9 @@ export default function EditorsPicks({ navigateTo }) {
       editorNote: "A micro-spicule serum marketed for resurfacing without acids. Expect tingling, patch-test first, and check recent buyer reviews."
     },
     {
-      product: products[2], // Meaningful Beauty French Melon
-      hallOfFameTitle: "Editor's Pick: Luxury Serum Duo",
-      editorNote: "A premium melon-extract serum duo. Compare the ingredient list and listed price with simpler antioxidant serums before splurging."
+      product: products.find(p => p.id === 'isee-hair-balayage-highlight-colored-wigs') || products[2],
+      hallOfFameTitle: "Editor's Pick: Glueless Human Hair Wig",
+      editorNote: "A glueless balayage human-hair wig from ISEE Hair. Compare cap construction, density and listed price, and confirm colour and length at the merchant."
     },
     {
       product: products[1], // Beauty Formulas Ceramides
@@ -105,15 +106,7 @@ export default function EditorsPicks({ navigateTo }) {
                   <span>Review</span>
                 </button>
 
-                <a
-                  href={product.affiliateUrl}
-                  target="_blank"
-                  rel="sponsored nofollow noopener"
-                  className="py-2.5 px-3 rounded-xl bg-[#1A1A1A] hover:bg-[#A4895C] text-white text-xs font-bold transition-colors flex items-center justify-center gap-1.5 shadow-xs"
-                >
-                  <span>Shop Deal</span>
-                  <ExternalLink className="w-3.5 h-3.5" />
-                </a>
+                <BuyButton product={product} label="Shop Deal" className="py-2.5 px-3 rounded-xl bg-[#1A1A1A] hover:bg-[#A4895C] text-white text-xs font-bold transition-colors flex items-center justify-center gap-1.5 shadow-xs" />
               </div>
             </div>
           ))}

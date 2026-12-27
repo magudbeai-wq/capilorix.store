@@ -1,6 +1,7 @@
 import React from 'react';
 import { Sparkles, ArrowRight, ShieldCheck, Award, ExternalLink, BookOpen } from 'lucide-react';
 import { products } from '../data/products';
+import BuyButton from './BuyButton';
 
 export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct }) {
   const product = featuredProduct || {
@@ -13,7 +14,7 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
     originalPrice: 32.00,
     discountPercent: 28,
     currency: "$",
-    badge: "Viral Micro-Spicule Sensation • Editor's pick",
+    badge: "Micro-Spicule Serum • Editor's pick",
     image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=85",
     affiliateUrl: "https://www.anrdoezrs.net/click-101917646-13237228?url=http%3A%2F%2Fwww.revolve.com%2Fcontent%2Fdeeplink%2Fwomens%2Fproduct%2FRUHL-WU33&sid=capilorix_hero_rael",
   };
@@ -49,20 +50,20 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-serif font-black tracking-tight text-[#1A1A1A] leading-[1.12]">
-              The New Science of Radiance: <br className="hidden sm:inline" />
+              Hair Care, Skincare &amp; Beauty Devices, <br className="hidden sm:inline" />
               <span className="italic font-normal font-editorial text-[#8A7147]">
-                Micro-Spicules, Stem Cells &amp; Barrier Care.
+                Compared Before You Buy.
               </span>
             </h1>
 
             <p className="text-base sm:text-lg text-[#5A5552] leading-relaxed max-w-2xl font-light">
-              We compare published ingredients, product features and listed merchant prices across {products.length} beauty and wellness products, so you can see what is in a formula before you spend.
+              We compare published ingredients, product features and listed merchant prices across {products.length} hair, skincare and beauty-device products, so you can see what you are paying for before you spend.
             </p>
 
             {/* Author Byline */}
             <div className="flex items-center gap-4 py-2">
               <div className="w-11 h-11 rounded-full bg-[#EFE8DA] border-2 border-white shadow-xs overflow-hidden shrink-0">
-                <img 
+                <img loading="lazy" decoding="async" width="800" height="800" 
                   src="/pinterest-avatar.jpg" 
                   alt="Capilorix Editorial Team"
                   className="w-full h-full object-cover" 
@@ -140,7 +141,7 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
 
               {/* Product Image */}
               <div className="relative h-72 sm:h-80 w-full rounded-xl overflow-hidden bg-[#FAF8F5] mb-5 border border-[#F2ECE4]">
-                <img
+                <img loading="lazy" decoding="async" width="800" height="800"
                   src={product.image}
                   alt={product.name}
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
@@ -195,15 +196,7 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
                     <span>Read Review</span>
                   </button>
 
-                  <a
-                    href={product.affiliateUrl}
-                    target="_blank"
-                    rel="sponsored nofollow noopener"
-                    className="px-3 py-2.5 rounded-xl bg-[#1A1A1A] hover:bg-[#A4895C] text-white text-xs font-bold tracking-wide transition-colors flex items-center justify-center gap-1.5 shadow-xs"
-                  >
-                    <span>Shop Deal</span>
-                    <ExternalLink className="w-3.5 h-3.5" />
-                  </a>
+                  <BuyButton product={product} label="Shop Deal" className="px-3 py-2.5 rounded-xl bg-[#1A1A1A] hover:bg-[#A4895C] text-white text-xs font-bold tracking-wide transition-colors flex items-center justify-center gap-1.5 shadow-xs" />
                 </div>
 
               </div>

@@ -4,6 +4,8 @@ import {
   Share2, ArrowRight, Tag, Copy, CheckCircle2, AlertCircle,
   HelpCircle, Sparkles, Building2, Layers, Award, FileCheck
 } from 'lucide-react';
+import BuyButton from './BuyButton';
+import { sortByEarningPotential } from '../data/merchantStatus';
 
 export default function ProductReviewTemplate({ product, products = [], navigateTo }) {
   const [activeImage, setActiveImage] = useState(product.frontImage || product.image);
@@ -14,9 +16,9 @@ export default function ProductReviewTemplate({ product, products = [], navigate
     : [product.frontImage || product.image];
 
   // Section 9 Alternatives: pick 2-3 products in the same or related category
-  const alternatives = products
+  const alternatives = sortByEarningPotential(products
     .filter((p) => p.id !== product.id)
-    .filter((p) => p.mainCategory === product.mainCategory || p.category === product.category)
+    .filter((p) => p.mainCategory === product.mainCategory || p.category === product.category))
     .slice(0, 3);
 
   // Section 12 Related articles / guides
@@ -103,7 +105,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
 
           <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-[#F5EFE6] text-xs">
             <div className="flex items-center gap-3">
-              <img
+              <img loading="lazy" decoding="async" width="800" height="800"
                 src="/pinterest-avatar.jpg"
                 alt="Capilorix Editorial Team"
                 className="w-10 h-10 rounded-full object-cover border border-[#D4C3A3]"
@@ -124,9 +126,9 @@ export default function ProductReviewTemplate({ product, products = [], navigate
         <section aria-label="Product Image Gallery" className="space-y-4">
           <div className="bg-[#FFFFFF] p-4 sm:p-6 rounded-3xl border border-[#EFE8DA] shadow-sm space-y-4">
             <div className="relative h-80 sm:h-[460px] rounded-2xl overflow-hidden bg-[#FAF8F5] flex items-center justify-center">
-              <img
+              <img loading="lazy" decoding="async" width="800" height="800"
                 src={activeImage}
-                alt={product.name}
+                alt={product.imageAlt || product.name}
                 className="w-full h-full object-cover transition-all duration-300"
               />
               <div className="absolute top-4 left-4 flex gap-2">
@@ -150,7 +152,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
                       activeImage === imgUrl ? 'border-[#A4895C] scale-105 shadow-xs' : 'border-[#EFE8DA] opacity-70 hover:opacity-100'
                     }`}
                   >
-                    <img src={imgUrl} alt={`${product.name} angle ${i + 1}`} className="w-full h-full object-cover" />
+                    <img loading="lazy" decoding="async" width="800" height="800" src={imgUrl} alt={`${product.name} angle ${i + 1}`} className="w-full h-full object-cover" />
                   </button>
                 ))}
               </div>
@@ -388,13 +390,13 @@ export default function ProductReviewTemplate({ product, products = [], navigate
                 <div
                   key={alt.id}
                   onClick={() => {
-                    navigateTo(`/blog/${alt.slug}`);
+                    navigateTo(`/reviews/${alt.slug}`);
                     window.scrollTo({ top: 0, behavior: 'smooth' });
                   }}
                   className="cursor-pointer bg-[#FFFFFF] rounded-2xl border border-[#EFE8DA] hover:border-[#A4895C] p-4 space-y-3 transition-all flex flex-col justify-between"
                 >
                   <div className="space-y-2">
-                    <img
+                    <img loading="lazy" decoding="async" width="800" height="800"
                       src={alt.frontImage || alt.image}
                       alt={alt.name}
                       className="w-full h-36 object-cover rounded-xl bg-[#FAF8F5]"
@@ -454,15 +456,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
               </div>
 
               {/* Merchant CTA Button */}
-              <a
-                href={product.affiliateUrl || product.buyUrl}
-                target="_blank"
-                rel="sponsored nofollow noopener"
-                className="w-full sm:w-auto px-8 py-4 rounded-xl bg-[#1A1A1A] text-white text-xs sm:text-sm font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all flex items-center justify-center gap-2 shadow-md shrink-0"
-              >
-                <span>Check Best Price at {product.merchant}</span>
-                <ExternalLink className="w-4 h-4 text-[#D4C3A3]" />
-              </a>
+              <BuyButton product={product} label={`Check Best Price at ${product.merchant}`} className="w-full sm:w-auto px-8 py-4 rounded-xl bg-[#1A1A1A] text-white text-xs sm:text-sm font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all flex items-center justify-center gap-2 shadow-md shrink-0" />
             </div>
 
             {/* Exclusive Capilorix Discount Clipboard */}

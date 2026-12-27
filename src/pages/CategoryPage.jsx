@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { mainCategories } from '../data/categories';
 import { products } from '../data/products';
 import ProductCard from '../components/ProductCard';
+import { sortByEarningPotential } from '../data/merchantStatus';
 import { 
   Sparkles, 
   Search, 
@@ -41,7 +42,7 @@ export default function CategoryPage({ categorySlug, navigateTo, subCategoryPara
   });
 
   // Sort
-  const sortedProducts = [...categoryProducts].sort((a, b) => {
+  const sortedProducts = (sortBy === 'featured' ? sortByEarningPotential(categoryProducts) : [...categoryProducts]).sort((a, b) => {
     if (sortBy === 'name') return a.name.localeCompare(b.name);
     if (sortBy === 'price-low') return a.price - b.price;
     if (sortBy === 'price-high') return b.price - a.price;

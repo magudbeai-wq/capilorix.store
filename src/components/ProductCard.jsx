@@ -13,6 +13,8 @@ import {
   Sparkles,
   Award
 } from 'lucide-react';
+import BuyButton from './BuyButton';
+import { getMerchantStatus } from '../data/merchantStatus';
 
 export default function ProductCard({ product, rank, navigateTo }) {
   const [expanded, setExpanded] = useState(false);
@@ -64,6 +66,9 @@ export default function ProductCard({ product, rank, navigateTo }) {
               <div className="absolute bottom-3 right-3 px-2 py-0.5 rounded-md bg-white/95 backdrop-blur-xs text-[10px] font-bold text-[#3D7055] border border-[#EFE8DA] shadow-xs">
                 Check stock at merchant
               </div>
+              <div className="absolute bottom-3 left-3 px-2 py-0.5 rounded-md bg-black/55 text-[10px] font-semibold text-white">
+                Illustrative image
+              </div>
             </div>
 
             {/* Gallery Thumbnails (Front Image, Texture, Angle) */}
@@ -78,7 +83,7 @@ export default function ProductCard({ product, rank, navigateTo }) {
                     }`}
                     title={`View product angle ${i + 1}`}
                   >
-                    <img src={imgUrl} alt={`Thumbnail ${i + 1}`} className="w-full h-full object-cover" />
+                    <img loading="lazy" decoding="async" width="800" height="800" src={imgUrl} alt={`Thumbnail ${i + 1}`} className="w-full h-full object-cover" />
                   </button>
                 ))}
               </div>
@@ -203,18 +208,10 @@ export default function ProductCard({ product, rank, navigateTo }) {
                 <span>Read Editorial Review</span>
               </button>
 
-              <a
-                href={product.affiliateUrl}
-                target="_blank"
-                rel="sponsored nofollow noopener"
-                className="w-full py-3 px-4 rounded-xl bg-[#1A1A1A] hover:bg-[#A4895C] text-[#FDFBF7] text-xs font-bold tracking-wide transition-colors flex items-center justify-center gap-2 shadow-xs"
-              >
-                <span>Check Price at Merchant</span>
-                <ExternalLink className="w-4 h-4" />
-              </a>
+              <BuyButton product={product} label="Check Price at Merchant" className="w-full py-3 px-4 rounded-xl bg-[#1A1A1A] hover:bg-[#A4895C] text-[#FDFBF7] text-xs font-bold tracking-wide transition-colors flex items-center justify-center gap-2 shadow-xs" />
             </div>
             <p className="text-[11px] text-[#8A847F]">
-              Affiliate link: we may earn a commission if you buy, at no extra cost to you. Listed price can change — confirm at the merchant.
+              {getMerchantStatus(product.merchant) === 'unavailable' ? 'Merchant link currently unavailable — guide kept for reference. Listed price may be out of date.' : 'Affiliate link: we may earn a commission if you buy, at no extra cost to you. Listed price can change — confirm at the merchant.'}
             </p>
 
           </div>

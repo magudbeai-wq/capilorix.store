@@ -115,7 +115,7 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
             className="group cursor-pointer bg-[#FFFFFF] rounded-3xl border border-[#EFE8DA] hover:border-[#D4C3A3] shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden mb-12 grid grid-cols-1 lg:grid-cols-12"
           >
             <div className="lg:col-span-7 relative h-72 sm:h-96 lg:h-auto overflow-hidden bg-[#FAF8F5]">
-              <img
+              <img loading="lazy" decoding="async" width="800" height="800"
                 src={leadStory.coverImage}
                 alt={leadStory.title}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
@@ -150,7 +150,7 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
               <div className="pt-4 border-t border-[#F5EFE6]">
                 <div className="flex items-center justify-between text-xs text-[#8A847F] mb-3">
                   <div className="flex items-center gap-2">
-                    <img
+                    <img loading="lazy" decoding="async" width="800" height="800"
                       src={leadStory.authorAvatar}
                       alt={leadStory.author}
                       className="w-6 h-6 rounded-full object-cover border border-[#D4C3A3]"
@@ -243,7 +243,7 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
             >
               <div>
                 <div className="relative h-48 sm:h-52 overflow-hidden bg-[#FAF8F5]">
-                  <img
+                  <img loading="lazy" decoding="async" width="800" height="800"
                     src={item.coverImage}
                     alt={item.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
@@ -261,7 +261,7 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
                 <div className="p-5 sm:p-6 space-y-3">
                   <div className="flex items-center justify-between text-xs text-[#8A847F]">
                     <div className="flex items-center gap-1.5">
-                      <img
+                      <img loading="lazy" decoding="async" width="800" height="800"
                         src={item.authorAvatar}
                         alt={item.author}
                         className="w-5 h-5 rounded-full object-cover border border-[#EFE8DA]"
