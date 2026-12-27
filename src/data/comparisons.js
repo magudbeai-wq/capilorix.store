@@ -381,6 +381,28 @@ export const comparisons = [
       { useCase: 'Very little front hair', pick: 'B', why: 'Neither half wig blends well; consider a full lace wig instead.' },
     ],
   },
+  {
+    slug: 'kerastase-masquintense-vs-olaplex-no-3-plus',
+    aSlug: 'kerastase-masquintense-riche-review',
+    bSlug: 'olaplex-no-3-plus-review',
+    question: 'Kerastase Masquintense Riche vs Olaplex No. 3 Plus — moisture mask or repair?',
+    pinHeadline: 'Dry thick hair: mask or bond repair?',
+    chooseA: [
+      'Your thick hair is very dry, rough and winter-thirsty.',
+      'You want a rich weekly rinse-out mask for softness (6.8 oz, listed $67).',
+      'Conditioner alone leaves your lengths feeling coarse.',
+    ],
+    chooseB: [
+      'Bleach, colour or heat has left hair fragile and breaking.',
+      'You want a repair-treatment step, not just conditioning (3.3 oz, listed $34).',
+      'Damage, not dryness, is the main problem to solve first.',
+    ],
+    verdict: [
+      { useCase: 'Very dry thick hair', pick: 'A', why: 'Riche mask is made for very dry to thick hair; keep off roots if hair goes flat.' },
+      { useCase: 'Breakage from bleach/heat', pick: 'B', why: 'Repair treatment first, then condition; severe damage still needs a trim.' },
+      { useCase: 'Both dry and damaged', pick: 'B', why: 'Start with repair for breakage, add the rich mask on alternate weeks if budget allows.' },
+    ],
+  },
 ];
 
 export function getComparison(slug) {
