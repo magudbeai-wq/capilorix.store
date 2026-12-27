@@ -271,6 +271,28 @@ export const comparisons = [
       { useCase: 'Unsure about consistency', pick: 'B', why: 'Test the habit cheaply before a device.' },
     ],
   },
+  {
+    slug: 'epicutis-lipid-serum-vs-beauty-formulas-ceramide',
+    aSlug: 'epicutis-lipid-serum-review',
+    bSlug: 'beauty-formulas-ceramides-restorative-serum-review',
+    question: 'Premium 8-ingredient serum or budget ceramide serum — which barrier serum fits your skin?',
+    pinHeadline: 'Barrier serum: premium or budget pick',
+    chooseA: [
+      'Your skin is sensitive, stressed or post-procedure and reacts to long ingredient lists.',
+      'You want only eight ingredients with Epicutis patented TSC.',
+      'The $250 listed price for 1 oz fits your budget.',
+    ],
+    chooseB: [
+      'Your barrier is mainly dry and tight and you want ceramide support first.',
+      'You want the lowest listed price before spending on premium skincare.',
+      'You prefer a classic ceramide complex (NP, AP, EOP) in a 30ml serum.',
+    ],
+    verdict: [
+      { useCase: 'Reactive / post-procedure skin', pick: 'A', why: 'Shortest ingredient list, made for sensitive and stressed skin.' },
+      { useCase: 'Dry barrier on a budget', pick: 'B', why: 'Ceramide complex at a fraction of the listed price.' },
+      { useCase: 'First barrier serum ever', pick: 'B', why: 'Test the habit cheaply; upgrade only if minimalism matters.' },
+    ],
+  },
 ];
 
 export function getComparison(slug) {

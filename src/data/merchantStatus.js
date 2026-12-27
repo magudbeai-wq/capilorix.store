@@ -14,7 +14,7 @@
 
 const EARNING = [
   'isee hair', // RSE-ISEE HAIR, 5-6%
-  'ecosmetics', // eCosmetics.com, 8% (no products yet)
+  'ecosmetics', // eCosmetics.com, 8% (Epicutis Lipid Serum added 2026-12-27)
   'coofandy', // Coofandy, 10% (no products yet, menswear - use sparingly)
 ];
 

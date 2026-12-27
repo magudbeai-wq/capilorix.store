@@ -4,6 +4,74 @@
 
 export const products = [
   {
+    "id": "ecosmetics-epicutis-lipid-serum-1oz",
+    "slug": "epicutis-lipid-serum-review",
+    "adId": "14096339",
+    "advertiserId": "5384937",
+    "sku": "11073470",
+    "name": "Epicutis Lipid Serum (1 oz)",
+    "brand": "Epicutis",
+    "merchant": "eCosmetics.com (CJ Affiliate)",
+    "category": "Skincare",
+    "price": 250,
+    "originalPrice": 250,
+    "discountPercent": 0,
+    "currency": "$",
+    "badge": "8-Ingredient Barrier Serum \u2022 Premium pick",
+    "badgeColor": "champagne",
+    "image": "https://www.ecosmetics.com/wp-content/uploads/2025/11/Epicutis-Lipid-Serum-1oz-1-300x300.jpg",
+    "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14096339?sid=capilorix_epicutis-lipid-serum-review",
+    "destinationUrl": "https://www.ecosmetics.com/product/lipid-serum-3/?attribute_pa_epicutis_size=epicutis_1oz",
+    "inStock": true,
+    "targetAudience": "For inflamed, stressed, sensitive or post-procedure skin that reacts to long ingredient lists.",
+    "skinType": "Sensitive skin needing calm",
+    "keyIngredients": [
+      "TSC (Epicutis patented ingredient)",
+      "Hyaluronic Acid",
+      "Propanediol",
+      "Glycerin"
+    ],
+    "author": "Capilorix Editorial Team",
+    "publishedDate": "December 27, 2026",
+    "readTime": "5 min read",
+    "blogTitle": "Epicutis Lipid Serum Review: Is an 8-Ingredient $250 Barrier Serum Worth It?",
+    "blogSummary": "A minimalist 8-ingredient serum built around Epicutis's patented TSC for sensitive, stressed and post-procedure skin \u2014 who it suits, who should skip it, and the budget ceramide alternative to compare first. Ad: affiliate link disclosed; we did not personally test it.",
+    "features": [
+      "Only eight ingredients \u2014 a short list for skin that reacts to complex formulas",
+      "TSC, Epicutis's patented ingredient, is marketed to lock in hydration and calm the look of inflammation",
+      "Hyaluronic acid and glycerin are commonly used to draw in and hold moisture on dry, tight skin",
+      "Silky, fast-absorbing texture described by the manufacturer; 1 oz size listed at eCosmetics"
+    ],
+    "pros": [
+      "Shortest ingredient list in our barrier-serum guides \u2014 easy to check what you are putting on reactive skin",
+      "Made specifically for sensitive, stressed and post-procedure skin, per the manufacturer",
+      "Sold by eCosmetics.com, an approved Capilorix merchant, so price and stock are checkable before ordering"
+    ],
+    "cons": [
+      "Premium listed price ($250 for 1 oz) \u2014 compare the budget ceramide serum in our A vs B guide first",
+      "No fragrance, actives or exfoliants: it will not replace vitamin C, retinol or SPF steps",
+      "Listed price and stock come from the merchant feed \u2014 confirm both on the merchant page before ordering"
+    ],
+    "verdict": "Choose Epicutis Lipid Serum if your skin is sensitive, stressed or post-procedure and you want the shortest possible ingredient list with a patented calming ingredient \u2014 and the $250 listed price fits. Choose a budget ceramide serum instead if your barrier is simply dry and you want ceramide support for a fraction of the price. Either way, confirm the current price at the merchant before buying.",
+    "mainCategory": "skincare",
+    "subCategory": "Serums",
+    "secondaryCategories": [
+      "skincare"
+    ],
+    "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2025/11/Epicutis-Lipid-Serum-1oz-1-300x300.jpg",
+    "galleryImages": [
+      "https://www.ecosmetics.com/wp-content/uploads/2025/11/Epicutis-Lipid-Serum-1oz-1-300x300.jpg"
+    ],
+    "fullReviewSections": {
+      "formula": "Epicutis states the serum uses only eight ingredients, centred on TSC, its patented anti-inflammatory ingredient, with hyaluronic acid for moisture, propanediol and glycerin for glide and plumping feel. That minimalism is the benefit: fewer ingredients means fewer possible triggers for reactive skin, but also no vitamin C, retinoid or exfoliating acid.",
+      "testing": "Desk research only: we compared the manufacturer-stated ingredients, the merchant-listed price and size, and our closest budget alternative. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
+      "howToUse": "Follow the manufacturer's directions on the merchant page. As with any new serum for sensitive skin, patch-test first and introduce one new product at a time so you can tell what your skin likes.",
+      "whoShouldBuy": "Best for sensitive, inflamed-feeling, stressed or post-procedure skin and anyone who prefers a short ingredient list. Skip it if you want brightening or anti-aging actives, or if a $250 serum does not fit your budget \u2014 our A vs B comparison shows the budget ceramide option.",
+      "faq": "Is Epicutis Lipid Serum worth $250? Only if minimalism and post-procedure positioning matter to you; for basic dry-barrier support a ceramide serum costs far less. How big is it? The eCosmetics listing is the 1 oz size. Does it replace moisturizer or SPF? No \u2014 it is a serum step; keep moisturizer and daily SPF. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+    },
+    "imageAlt": "Epicutis Lipid Serum 1 oz bottle listed at eCosmetics.com"
+  },
+  {
     "id": "revolve-rael-microcrystal-activated-pm-serum-2000",
     "slug": "rael-microcrystal-activated-pm-serum-2000-review",
     "adId": "13237228",
