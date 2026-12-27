@@ -6,6 +6,8 @@ import {
 } from 'lucide-react';
 import BuyButton from './BuyButton';
 import { sortByEarningPotential } from '../data/merchantStatus';
+import { getBenefits } from '../data/benefits';
+import { comparisonsForProduct } from '../data/comparisons';
 
 export default function ProductReviewTemplate({ product, products = [], navigateTo }) {
   const [activeImage, setActiveImage] = useState(product.frontImage || product.image);
@@ -119,6 +121,33 @@ export default function ProductReviewTemplate({ product, products = [], navigate
             <span className="text-[11px] text-[#8A847F]">Desk research — not lab tested</span>
           </div>
         </header>
+
+        {/* Benefit-first summary: who it is for, why choose it, A/B links */}
+        <section aria-label="Who this is for" className="p-5 sm:p-6 rounded-3xl bg-[#FFFFFF] border border-[#D4C3A3] space-y-3">
+          <p className="text-sm font-bold text-[#3D7055]">{getBenefits(product).bestFor}</p>
+          <ul className="space-y-1.5 text-sm text-[#5A5552]">
+            {getBenefits(product).bullets.map((line, i) => (
+              <li key={i} className="flex items-start gap-2">
+                <Check className="w-4 h-4 text-[#3D7055] shrink-0 mt-0.5" />
+                <span>{line}</span>
+              </li>
+            ))}
+          </ul>
+          <p className="text-[11px] text-[#8A847F]">
+            Listed price {product.currency}{product.price} at {product.merchant} — confirm before ordering.
+            Affiliate disclosure: we may earn a commission if you buy through links on this page, at no extra cost to you.
+          </p>
+          {comparisonsForProduct(product.slug).length > 0 && (
+            <div className="flex flex-wrap gap-2 pt-1">
+              {comparisonsForProduct(product.slug).map((c) => (
+                <button key={c.slug} onClick={() => navigateTo(`/comparisons/${c.slug}`)}
+                  className="px-3.5 py-1.5 rounded-full bg-[#FAF8F5] border border-[#D4C3A3] text-xs font-bold text-[#8A7147] hover:bg-[#F2ECE4]">
+                  A vs B: {c.question}
+                </button>
+              ))}
+            </div>
+          )}
+        </section>
 
         {/* ========================================================
             SECTION 2: PRODUCT IMAGE GALLERY

@@ -14,12 +14,18 @@ import {
   Layers
 } from 'lucide-react';
 import BuyButton from '../components/BuyButton';
+import { comparisons, getComparison } from '../data/comparisons';
+import { getBenefits } from '../data/benefits';
 
-export default function ComparisonsPage({ navigateTo }) {
+export default function ComparisonsPage({ navigateTo, slug = null }) {
+  const comparison = slug ? getComparison(slug) : null;
+  const bySlug = (s) => products.find((p) => p.slug === s);
   const [viewMode, setViewMode] = useState('sideBySide'); // 'sideBySide' | 'matrix'
   const [selectedCat, setSelectedCat] = useState('All');
-  const [productA, setProductA] = useState(products[0]);
-  const [productB, setProductB] = useState(products[1] || products[0]);
+  const [productA, setProductA] = useState(
+    (comparison && bySlug(comparison.aSlug)) || bySlug(comparisons[0].aSlug) || products[0]);
+  const [productB, setProductB] = useState(
+    (comparison && bySlug(comparison.bSlug)) || bySlug(comparisons[0].bSlug) || products[1] || products[0]);
 
   const filtered = selectedCat === 'All' 
     ? products 
@@ -40,10 +46,11 @@ export default function ComparisonsPage({ navigateTo }) {
         <div className="flex items-center justify-between mb-8 pb-4 border-b border-[#EFE8DA]">
           <div>
             <h1 className="text-2xl sm:text-4xl font-serif font-black text-[#1A1A1A]">
-              Formulation Comparison Hub
+              A vs B: Choose by Benefit
             </h1>
             <p className="text-xs sm:text-sm text-[#5A5552] mt-1 font-light">
-              comparison actives, delivery mechanisms, size, pricing, and independent pros &amp; cons.
+              {comparisons.length} head-to-head comparisons — who each product is for, what problem it
+              addresses, ingredients, listed prices and verdict by use case. Affiliate links disclosed.
             </p>
           </div>
 
@@ -74,15 +81,35 @@ export default function ComparisonsPage({ navigateTo }) {
           </div>
         </div>
 
+        {/* Curated A/B index */}
+        <section aria-label="Curated comparisons" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
+          {comparisons.map((c) => {
+            const a = bySlug(c.aSlug); const b = bySlug(c.bSlug);
+            if (!a || !b) return null;
+            return (
+              <button key={c.slug} onClick={() => navigateTo(`/comparisons/${c.slug}`)}
+                className={`text-left p-5 rounded-2xl bg-[#FFFFFF] border transition-all hover:shadow-lg ${comparison?.slug === c.slug ? 'border-[#A4895C] ring-2 ring-[#D4C3A3]' : 'border-[#EFE8DA] hover:border-[#D4C3A3]'}`}>
+                <p className="text-[10px] font-bold uppercase tracking-widest text-[#B85D6A]">A vs B</p>
+                <p className="mt-1 font-serif font-bold text-[#1A1A1A] leading-snug">{c.question}</p>
+                <p className="mt-2 text-xs text-[#5A5552]">{a.brand} {a.currency}{a.price} · {b.brand} {b.currency}{b.price} (listed)</p>
+                <p className="mt-1 text-xs font-semibold text-[#3D7055]">{getBenefits(a).bestFor}</p>
+                <p className="text-xs font-semibold text-[#3D7055]">{getBenefits(b).bestFor}</p>
+              </button>
+            );
+          })}
+        </section>
+
         {/* MODE 1: Side-by-Side Dual Audit */}
         {viewMode === 'sideBySide' && (
           <ProductComparisonTemplate
+            key={comparison?.slug || 'custom'}
             productA={productA}
             productB={productB}
             allProducts={products}
             onSelectA={setProductA}
             onSelectB={setProductB}
             navigateTo={navigateTo}
+            comparison={comparison}
           />
         )}
 

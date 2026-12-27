@@ -50,14 +50,14 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-serif font-black tracking-tight text-[#1A1A1A] leading-[1.12]">
-              Hair Care, Skincare &amp; Beauty Devices, <br className="hidden sm:inline" />
+              Choose by Benefit, <br className="hidden sm:inline" />
               <span className="italic font-normal font-editorial text-[#8A7147]">
-                Compared Before You Buy.
+                Not by Photo.
               </span>
             </h1>
 
             <p className="text-base sm:text-lg text-[#5A5552] leading-relaxed max-w-2xl font-light">
-              We compare published ingredients, product features and listed merchant prices across {products.length} hair, skincare and beauty-device products, so you can see what you are paying for before you spend.
+              Dry hair or thinning? Barrier or breakouts? We compare hair care, skincare and beauty devices A vs B — who each product is for, what problem it addresses, ingredients and listed prices across {products.length} products — so you buy the benefit, not the picture.
             </p>
 
             {/* Author Byline */}

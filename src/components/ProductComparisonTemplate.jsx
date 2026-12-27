@@ -4,14 +4,21 @@ import {
   Sparkles, Award, Scale, HelpCircle, Layers 
 } from 'lucide-react';
 import BuyButton from './BuyButton';
+import PinTemplate from './PinTemplate';
+import { getBenefits } from '../data/benefits';
+import { comparisons } from '../data/comparisons';
 
-export default function ProductComparisonTemplate({ productA, productB, allProducts = [], onSelectA, onSelectB, navigateTo }) {
+export default function ProductComparisonTemplate({ productA, productB, allProducts = [], onSelectA, onSelectB, navigateTo, comparison = null }) {
   if (!productA || !productB) {
     return null;
   }
 
   // Feature criteria
+  const benefitsA = getBenefits(productA);
+  const benefitsB = getBenefits(productB);
   const features = [
+    { label: 'Best for', valA: benefitsA.bestFor.replace('Best for: ', ''), valB: benefitsB.bestFor.replace('Best for: ', '') },
+    { label: 'Key benefit', valA: benefitsA.bullets[1] || benefitsA.bullets[0], valB: benefitsB.bullets[1] || benefitsB.bullets[0] },
     { label: 'Category & Focus', valA: productA.category, valB: productB.category },
     { label: 'Merchant & Origin', valA: productA.merchant, valB: productB.merchant },
     { label: 'Affiliate Network', valA: productA.affiliateNetwork || 'CJ Affiliate', valB: productB.affiliateNetwork || 'CJ Affiliate' },
@@ -46,8 +53,12 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
             <span className="text-[#A4895C] font-sans font-light text-2xl sm:text-3xl">vs.</span> {productB.name}
           </h1>
 
-          <p className="text-xs sm:text-sm text-[#5A5552] font-light leading-relaxed">
-            Independent head-to-head comparison evaluating active ingredients, texture, dermal tolerance, pricing, and suitability across skin profiles.
+          <p className="text-sm sm:text-base font-semibold text-[#1A1A1A] leading-relaxed">
+            {comparison?.question || 'Which one fits your problem, routine and budget?'}
+          </p>
+          <p className="text-xs text-[#8A847F] leading-relaxed">
+            Ad — affiliate links disclosed: Capilorix may earn a commission if you buy through links on this page,
+            at no extra cost to you. Desk research only, not lab tested. Listed prices can change — confirm at the merchant.
           </p>
 
           {/* Interactive Switchers if allProducts available */}
@@ -116,9 +127,15 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
                 </div>
               </div>
 
-              <p className="text-xs text-[#5A5552] leading-relaxed font-light">
-                {productA.description}
-              </p>
+              <div className="text-xs text-[#5A5552] leading-relaxed">
+                <p className="font-bold text-[#3D7055]">{benefitsA.bestFor}</p>
+                <ul className="mt-1.5 space-y-1">
+                  {benefitsA.bullets.map((line, i) => <li key={i}>• {line}</li>)}
+                </ul>
+                <button onClick={() => navigateTo(`/reviews/${productA.slug}`)} className="mt-2 font-bold text-[#8A7147] underline">
+                  Read the full {productA.brand} guide
+                </button>
+              </div>
             </div>
 
             <div className="pt-4 border-t border-[#F5EFE6] space-y-3">
@@ -161,9 +178,15 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
                 </div>
               </div>
 
-              <p className="text-xs text-[#5A5552] leading-relaxed font-light">
-                {productB.description}
-              </p>
+              <div className="text-xs text-[#5A5552] leading-relaxed">
+                <p className="font-bold text-[#3D7055]">{benefitsB.bestFor}</p>
+                <ul className="mt-1.5 space-y-1">
+                  {benefitsB.bullets.map((line, i) => <li key={i}>• {line}</li>)}
+                </ul>
+                <button onClick={() => navigateTo(`/reviews/${productB.slug}`)} className="mt-2 font-bold text-[#8A7147] underline">
+                  Read the full {productB.brand} guide
+                </button>
+              </div>
             </div>
 
             <div className="pt-4 border-t border-[#F5EFE6] space-y-3">
@@ -292,7 +315,7 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
               Which Formula Should You Choose?
             </h3>
             <p className="text-xs text-[#8A847F] mt-1">
-              Dermatological guidelines to select based on your personal skin tolerance and routine.
+              Pick by your problem, routine and budget — not by the photo.
             </p>
           </div>
 
@@ -302,14 +325,12 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
                 Choose {productA.name} If:
               </span>
               <ul className="space-y-2 text-[#5A5552] leading-relaxed">
-                <li className="flex items-start gap-2">
-                  <Check className="w-3.5 h-3.5 text-[#A4895C] shrink-0 mt-0.5" />
-                  <span>Your primary concern is active barrier lipid regeneration and ingredient concentration.</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <Check className="w-3.5 h-3.5 text-[#A4895C] shrink-0 mt-0.5" />
-                  <span>You layer multiple serums and require rapid non-greasy absorption.</span>
-                </li>
+                {(comparison?.chooseA || benefitsA.chooseIf).map((line, i) => (
+                  <li key={i} className="flex items-start gap-2">
+                    <Check className="w-3.5 h-3.5 text-[#A4895C] shrink-0 mt-0.5" />
+                    <span>{line}</span>
+                  </li>
+                ))}
               </ul>
             </div>
 
@@ -318,14 +339,12 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
                 Choose {productB.name} If:
               </span>
               <ul className="space-y-2 text-[#5A5552] leading-relaxed">
-                <li className="flex items-start gap-2">
-                  <Check className="w-3.5 h-3.5 text-[#A4895C] shrink-0 mt-0.5" />
-                  <span>You seek maximum value per ounce or a richer emollient texture for nighttime occlusivity.</span>
-                </li>
-                <li className="flex items-start gap-2">
-                  <Check className="w-3.5 h-3.5 text-[#A4895C] shrink-0 mt-0.5" />
-                  <span>You prefer a multi-purpose barrier formula suitable for both face and body applications.</span>
-                </li>
+                {(comparison?.chooseB || benefitsB.chooseIf).map((line, i) => (
+                  <li key={i} className="flex items-start gap-2">
+                    <Check className="w-3.5 h-3.5 text-[#A4895C] shrink-0 mt-0.5" />
+                    <span>{line}</span>
+                  </li>
+                ))}
               </ul>
             </div>
           </div>
@@ -357,9 +376,58 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
           </div>
         </section>
 
+        {/* Verdict by use case */}
+        {comparison?.verdict && (
+          <section className="bg-[#FFFFFF] rounded-3xl border border-[#EFE8DA] shadow-xs overflow-hidden">
+            <div className="p-6 border-b border-[#EFE8DA]">
+              <h3 className="text-xl font-serif font-bold text-[#1A1A1A]">Verdict by Use Case</h3>
+              <p className="text-xs text-[#8A847F] mt-1">No single winner — the right pick depends on your situation.</p>
+            </div>
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse text-xs">
+                <thead>
+                  <tr className="bg-[#FAF8F5] text-[#5A5552] font-semibold uppercase tracking-wider text-[11px] border-b border-[#EFE8DA]">
+                    <th className="py-3 px-6">Your situation</th>
+                    <th className="py-3 px-6">Pick</th>
+                    <th className="py-3 px-6">Why</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-[#F5EFE6]">
+                  {comparison.verdict.map((v, i) => (
+                    <tr key={i} className="hover:bg-[#FCFAF7]">
+                      <td className="py-3.5 px-6 font-semibold text-[#1A1A1A]">{v.useCase}</td>
+                      <td className="py-3.5 px-6 font-bold text-[#3D7055]">{v.pick}</td>
+                      <td className="py-3.5 px-6 text-[#5A5552]">{v.why}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        )}
+
+        {/* Pin-ready creative + related comparisons */}
+        <section className="grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
+          <div>
+            <h3 className="text-lg font-serif font-bold text-[#1A1A1A] mb-3">Save this comparison</h3>
+            <PinTemplate productA={productA} productB={productB}
+              headline={comparison?.pinHeadline} navigateTo={navigateTo} comparisonSlug={comparison?.slug} />
+          </div>
+          <div className="bg-[#FFFFFF] p-6 rounded-3xl border border-[#EFE8DA] space-y-3">
+            <h3 className="text-lg font-serif font-bold text-[#1A1A1A]">More A vs B comparisons</h3>
+            {comparisons.filter((c) => c.slug !== comparison?.slug).slice(0, 6).map((c) => (
+              <button key={c.slug} onClick={() => navigateTo(`/comparisons/${c.slug}`)}
+                className="block w-full text-left p-3 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] hover:border-[#D4C3A3] text-xs">
+                <span className="font-bold text-[#1A1A1A]">{c.question}</span>
+                <span className="block mt-0.5 text-[#8A7147] font-semibold">Read A vs B →</span>
+              </button>
+            ))}
+          </div>
+        </section>
+
         {/* FTC Disclosure */}
         <div className="p-4 rounded-2xl bg-[#FFFFFF] border border-[#EFE8DA] text-[11px] text-[#8A847F] text-center leading-relaxed">
-          Capilorix is reader-supported. We independently audit products before recommendation. When you purchase via our merchant links, we may receive an affiliate commission.
+          Ad — affiliate disclosure: Capilorix is reader-supported and may earn a commission if you buy through links on this page, at no extra cost to you. Desk research only; listed prices can change, confirm at the merchant.
         </div>
 
       </div>

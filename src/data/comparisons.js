@@ -1,0 +1,282 @@
+// Curated A/B comparisons for earning + pending-merchant products.
+// William's order 2026-12-27: "A/B isbarbardhiga waxwalba" — compare
+// everything, benefit-first, so people can choose. Each pair answers one
+// buyer question with Choose A if / Choose B if + verdict by use case.
+// Copy is derived from products.js fields only; no ratings, no lab/trial
+// claims, prices are listed prices to confirm at the merchant.
+// Routes: /comparisons/<slug> (sitemap + prerender read this file).
+
+export const comparisons = [
+  {
+    slug: 'isee-half-wig-vs-isee-m-cap-9x6',
+    aSlug: 'isee-hair-wear-go-3-in-1-glueless-half-wig-review',
+    bSlug: 'isee-hair-m-cap-9x6-wear-go-lace-wig-review',
+    question: 'Half wig or full glueless lace wig — which is easier for beginners?',
+    pinHeadline: 'Half wig vs lace wig: beginners choose',
+    chooseA: [
+      'You want your own hairline showing for the most natural blend.',
+      'You want the lower listed price and a throw-on routine in minutes.',
+      'You like switching styles (3-in-1) without lace to manage.',
+    ],
+    chooseB: [
+      'You want deep 6-inch parting space and more styling freedom.',
+      'You want full coverage with a pre-cut, pre-bleached HD lace hairline.',
+      'You do not want to blend leave-out hair every morning.',
+    ],
+    verdict: [
+      { useCase: 'First wig ever', pick: 'A', why: 'Half wig blends with your hairline and needs no lace skills.' },
+      { useCase: 'Most natural full coverage', pick: 'B', why: '9x6 HD lace with pre-bleached knots, still glueless.' },
+      { useCase: 'Tightest budget', pick: 'A', why: 'Lower listed price at the same merchant.' },
+    ],
+  },
+  {
+    slug: 'isee-half-wig-vs-beauty-forever-v-part',
+    aSlug: 'isee-hair-wear-go-3-in-1-glueless-half-wig-review',
+    bSlug: 'beauty-forever-v-part-glueless-virgin-wig-review',
+    question: 'ISEE half wig vs Beauty Forever V-part — which glueless wig blends better?',
+    pinHeadline: 'Half wig vs V-part: which blends better',
+    chooseA: [
+      'You want the lower listed price from an approved merchant today.',
+      'You want 3-in-1 styling versatility from one unit.',
+      'Your hairline is healthy and blends easily with leave-out.',
+    ],
+    chooseB: [
+      'Your scalp is sensitive and you want zero adhesive contact.',
+      'You want minimal to no leave-out with a narrow V opening.',
+      'You prefer clip-in security (9 silicone-coated clips).',
+    ],
+    verdict: [
+      { useCase: 'Buy today, earn-safe link', pick: 'A', why: 'ISEE is an active merchant; Beauty Forever approval is pending.' },
+      { useCase: 'Sensitive scalp, no glue at all', pick: 'B', why: 'V-part design avoids lace and adhesive entirely.' },
+      { useCase: 'Least daily blending work', pick: 'B', why: 'Minimal leave-out means less styling each morning.' },
+    ],
+  },
+  {
+    slug: 'isee-m-cap-9x6-vs-beauty-forever-bye-bye-knots',
+    aSlug: 'isee-hair-m-cap-9x6-wear-go-lace-wig-review',
+    bSlug: 'beauty-forever-bye-bye-knots-glueless-hd-lace-wig-review',
+    question: 'ISEE M-Cap 9x6 vs Beauty Forever Bye Bye Knots — which glueless HD lace wig?',
+    pinHeadline: 'Glueless HD lace wigs compared honestly',
+    chooseA: [
+      'You want the lower listed price and deep parting space.',
+      'You want pre-cut zig-zag hairline with zero lace cutting.',
+      'You want to buy from an already-approved merchant.',
+    ],
+    chooseB: [
+      'You want pre-bleached invisible micro-knots for the closest scalp look.',
+      'You want high-density virgin hair with a snug anti-slip band.',
+      'You can wait for merchant approval or accept a pending link.',
+    ],
+    verdict: [
+      { useCase: 'Best value glueless lace', pick: 'A', why: 'Lower listed price, 9x6 parting, wear-and-go cap.' },
+      { useCase: 'Closest-to-scalp hairline', pick: 'B', why: 'Invisible micro-knots are its headline feature.' },
+      { useCase: 'Beginner, no customization', pick: 'Either', why: 'Both are pre-cut and glueless; choose by budget.' },
+    ],
+  },
+  {
+    slug: 'beauty-forever-13x4-vs-bye-bye-knots-7x5',
+    aSlug: 'beauty-forever-13x4-hd-lace-frontal-wig-review',
+    bSlug: 'beauty-forever-bye-bye-knots-glueless-hd-lace-wig-review',
+    question: '13x4 frontal vs 7x5 glueless — how much lace do you actually need?',
+    pinHeadline: '13x4 vs 7x5 lace: which you need',
+    chooseA: [
+      'You want ear-to-ear parting freedom and updo styling.',
+      'You (or your stylist) are comfortable installing a frontal.',
+      'Body wave texture with pre-plucked baby hairs is your look.',
+    ],
+    chooseB: [
+      'You want glueless wear-and-go with no install appointment.',
+      'You mostly wear middle/side parts, not full updos.',
+      'You want the lower listed price of the two.',
+    ],
+    verdict: [
+      { useCase: 'Maximum styling freedom', pick: 'A', why: '13x4 frontal gives ear-to-ear parting.' },
+      { useCase: 'Daily throw-on routine', pick: 'B', why: 'Glueless 7x5, pre-cut, no glue or salon.' },
+      { useCase: 'First lace wig', pick: 'B', why: 'Less lace to manage while you learn.' },
+    ],
+  },
+  {
+    slug: 'beauty-forever-headband-vs-isee-half-wig',
+    aSlug: 'beauty-forever-headband-virgin-human-hair-wig-review',
+    bSlug: 'isee-hair-wear-go-3-in-1-glueless-half-wig-review',
+    question: 'Headband wig vs half wig — fastest beginner routine?',
+    pinHeadline: 'Headband wig vs half wig for beginners',
+    chooseA: [
+      'You travel, work out, or want a chic routine with no blending.',
+      'You like the headband look and deep wave texture.',
+      'You want comb anchors and an adjustable nape closure.',
+    ],
+    chooseB: [
+      'You want your own hairline visible for the most natural finish.',
+      'You want 3-in-1 styling from one unit.',
+      'You want the lower listed price from an active merchant.',
+    ],
+    verdict: [
+      { useCase: 'Gym / travel / zero fuss', pick: 'A', why: 'Headband covers the hairline, nothing to blend.' },
+      { useCase: 'Most natural hairline', pick: 'B', why: 'Your own edges show, half wig adds length/volume.' },
+      { useCase: 'Budget first wig', pick: 'B', why: 'Lower listed price, approved merchant link.' },
+    ],
+  },
+  {
+    slug: 'isee-bundles-vs-isee-crochet-braiding-hair',
+    aSlug: 'isee-hair-raw-virgin-human-hair-bundles-review',
+    bSlug: 'isee-hair-crochet-human-hair-braiding-bundles-review',
+    question: 'Virgin bundles or crochet braiding hair — sew-in or protective style?',
+    pinHeadline: 'Bundles vs crochet hair: choose your style',
+    chooseA: [
+      'You want a sew-in or custom wig with length you choose.',
+      'You plan to bleach or dye (listed as bleachable virgin hair).',
+      'You want the lowest listed entry price and will pay install separately.',
+    ],
+    chooseB: [
+      'You want a protective style that rests your natural hair.',
+      'You want pre-looped, reusable human-hair crochet braids.',
+      'You want bohemian/island curl looks without a sew-in.',
+    ],
+    verdict: [
+      { useCase: 'Sleek sew-in or custom unit', pick: 'A', why: 'Bundles give length, fullness and color freedom.' },
+      { useCase: 'Protective style, low manipulation', pick: 'B', why: 'Crochet installs over cornrows and is reusable.' },
+      { useCase: 'Color experiment', pick: 'A', why: 'Virgin bundles are listed as bleachable.' },
+    ],
+  },
+  {
+    slug: 'rael-microcrystal-serum-vs-ceramide-barrier-serum',
+    aSlug: 'rael-microcrystal-activated-pm-serum-2000-review',
+    bSlug: 'beauty-formulas-ceramides-restorative-serum-review',
+    question: 'Resurfacing serum or barrier serum — what does your skin need first?',
+    pinHeadline: 'Resurface or repair? Serum choice explained',
+    chooseA: [
+      'Your concern is texture, visible pores and congestion.',
+      'You want overnight resurfacing without acids, 2-3x weekly.',
+      'Your barrier feels strong, not tight or flaky.',
+    ],
+    chooseB: [
+      'Your skin feels tight, dry, sensitized or barrier-depleted.',
+      'You want ceramides for daily barrier support first.',
+      'You want the lowest listed price to start a routine.',
+    ],
+    verdict: [
+      { useCase: 'Dry, tight, reactive skin', pick: 'B', why: 'Repair the barrier before any resurfacing.' },
+      { useCase: 'Congested, textured, resilient skin', pick: 'A', why: 'Micro-spicule night serum targets texture/pores.' },
+      { useCase: 'Both concerns', pick: 'B first', why: 'Barrier first for 2-4 weeks, then add resurfacing slowly.' },
+    ],
+  },
+  {
+    slug: 'first-aid-beauty-barrier-balm-vs-ceramide-serum',
+    aSlug: 'first-aid-beauty-ultra-repair-rescue-barrier-balm-review',
+    bSlug: 'beauty-formulas-ceramides-restorative-serum-review',
+    question: 'Barrier balm or ceramide serum for dry, compromised winter skin?',
+    pinHeadline: 'Winter barrier: balm vs ceramide serum',
+    chooseA: [
+      'Skin is cracked, chapped, peeling or windburned right now.',
+      'You want a rich balm with colloidal oatmeal and dimethicone.',
+      'Retinoid irritation is your main problem.',
+    ],
+    chooseB: [
+      'Skin is dehydrated and tight but not cracked.',
+      'You prefer a light serum layer under moisturizer.',
+      'Budget is tight — lowest listed price wins.',
+    ],
+    verdict: [
+      { useCase: 'Cracked / peeling emergency', pick: 'A', why: 'Balm texture seals and protects better.' },
+      { useCase: 'Daily prevention, layering', pick: 'B', why: 'Serum layers under cream without heaviness.' },
+      { useCase: 'Winter routine for both', pick: 'Both', why: 'Serum first, balm on top at night.' },
+    ],
+  },
+  {
+    slug: 'biologique-p50-vs-rael-microcrystal-serum',
+    aSlug: 'biologique-recherche-lotion-p50-1970-review',
+    bSlug: 'rael-microcrystal-activated-pm-serum-2000-review',
+    question: 'Acid exfoliating lotion vs micro-spicule serum — which resurfacing route?',
+    pinHeadline: 'Acid exfoliation vs micro-spicule serum',
+    chooseA: [
+      'You want a classic AHA/BHA/PHA exfoliating lotion step.',
+      'Oily/combination skin and oil control are your concerns.',
+      'You accept a premium listed price for a cult formula.',
+    ],
+    chooseB: [
+      'Acids sting or sensitize your skin.',
+      'You want a night serum format, 2-3x weekly, lower listed price.',
+      'Texture and pore appearance are the target, not oil control.',
+    ],
+    verdict: [
+      { useCase: 'Acid-tolerant, oily/combination', pick: 'A', why: 'P50 is built for that profile.' },
+      { useCase: 'Acid-sensitive, textured skin', pick: 'B', why: 'No-acid resurfacing route, far lower listed price.' },
+      { useCase: 'Budget resurfacing', pick: 'B', why: 'Listed price is a fraction of P50.' },
+    ],
+  },
+  {
+    slug: 'first-aid-beauty-kp-lotion-vs-barrier-balm',
+    aSlug: 'first-aid-beauty-kp-smoothing-body-lotion-review',
+    bSlug: 'first-aid-beauty-ultra-repair-rescue-barrier-balm-review',
+    question: 'Rough bumpy body skin or cracked dry skin — which First Aid Beauty pick?',
+    pinHeadline: 'Bumpy skin vs cracked skin: choose right',
+    chooseA: [
+      'Rough, bumpy keratosis pilaris or strawberry legs bother you.',
+      'You want 10% lactic acid smoothing for arms/legs.',
+      'Body texture, not face dryness, is the problem.',
+    ],
+    chooseB: [
+      'Skin is cracked, chapped or retinoid-irritated.',
+      'You need a face-and-body rescue balm for winter.',
+      'Exfoliating acids currently sting your skin.',
+    ],
+    verdict: [
+      { useCase: 'KP / strawberry legs', pick: 'A', why: 'AHA body lotion is made for that texture.' },
+      { useCase: 'Cracked, sensitive, winter skin', pick: 'B', why: 'Barrier balm, no exfoliating acid.' },
+      { useCase: 'Both, different areas', pick: 'Both', why: 'KP lotion on limbs, balm on face/hands.' },
+    ],
+  },
+  {
+    slug: 'beauty-of-joseon-spf-vs-first-aid-beauty-kit',
+    aSlug: 'beauty-of-joseon-relief-sun-rice-probiotics-spf50-review',
+    bSlug: 'first-aid-beauty-cleanse-hydrate-soothe-kit-review',
+    question: 'One perfect SPF or a full starter kit — where should beginners spend first?',
+    pinHeadline: 'Beginner skincare: SPF or starter kit',
+    chooseA: [
+      'You already cleanse/moisturize but skip sunscreen.',
+      'You hate white cast, grease and eye sting in SPF.',
+      'You want the lowest listed price, highest daily payoff.',
+    ],
+    chooseB: [
+      'You have no routine yet and want cleanse + hydrate + pads in one box.',
+      'Sensitive, reactive skin needs a simple, gentle system.',
+      'You prefer one brand kit over mixing products.',
+    ],
+    verdict: [
+      { useCase: 'No SPF habit yet', pick: 'A', why: 'Daily SPF protects every other step.' },
+      { useCase: 'No routine at all', pick: 'B', why: 'Kit removes guesswork for sensitive skin.' },
+      { useCase: 'Complete beginner budget', pick: 'A + basics', why: 'SPF first, add cleanser/moisturizer next.' },
+    ],
+  },
+  {
+    slug: 'medicube-booster-pro-vs-rael-serum',
+    aSlug: 'medicube-age-r-booster-pro-review',
+    bSlug: 'rael-microcrystal-activated-pm-serum-2000-review',
+    question: 'Beauty device or serum — where does the money work harder?',
+    pinHeadline: 'Device vs serum: spend smarter first',
+    chooseA: [
+      'You already own serums and want a device step at home.',
+      'You enjoy gadgets and will actually use it several times a week.',
+      'A premium listed price fits your budget.',
+    ],
+    chooseB: [
+      'You want a visible routine change for a low listed price first.',
+      'Texture/pores are the concern and acids sensitize you.',
+      'You are not sure you will stick to a device routine.',
+    ],
+    verdict: [
+      { useCase: 'First purchase, tight budget', pick: 'B', why: 'Serum first; devices only pay off with consistent use.' },
+      { useCase: 'Skincare maximalist with basics covered', pick: 'A', why: 'Device adds a step serums cannot.' },
+      { useCase: 'Unsure about consistency', pick: 'B', why: 'Test the habit cheaply before a device.' },
+    ],
+  },
+];
+
+export function getComparison(slug) {
+  return comparisons.find((c) => c.slug === slug) || null;
+}
+
+export function comparisonsForProduct(productSlug) {
+  return comparisons.filter((c) => c.aSlug === productSlug || c.bSlug === productSlug);
+}

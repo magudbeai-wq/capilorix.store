@@ -37,6 +37,7 @@ import SEOHead from './components/SEOHead';
 import { products } from './data/products';
 import { sortByEarningPotential } from './data/merchantStatus';
 import HomeFaq from './components/HomeFaq';
+import ChoiceBlocks from './components/ChoiceBlocks';
 import { mainCategories } from './data/categories';
 import { Sparkles, ArrowRight, Award, PlusCircle, ShieldCheck } from 'lucide-react';
 
@@ -117,9 +118,12 @@ export default function App() {
       return <BlogPage navigateTo={navigateTo} initialCategory={selectedCategory} />;
     }
 
-    // 3. Comparisons Page: /comparisons
+    // 3. Comparisons: /comparisons and /comparisons/:slug (curated A vs B)
     if (normPath === '/comparisons') {
       return <ComparisonsPage navigateTo={navigateTo} />;
+    }
+    if (normPath.startsWith('/comparisons/')) {
+      return <ComparisonsPage slug={normPath.replace('/comparisons/', '')} navigateTo={navigateTo} />;
     }
 
     // 4. Guides Page: /guides
@@ -193,6 +197,9 @@ export default function App() {
           onSelectCategory={setSelectedCategory}
           categories={categories}
         />
+
+        {/* Benefit-led A/B choice blocks */}
+        <ChoiceBlocks navigateTo={navigateTo} />
 
         {/* Section 4: Featured Beauty Categories (All 8 Core Departments) */}
         <CategoryShowcase

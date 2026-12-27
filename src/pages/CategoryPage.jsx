@@ -93,6 +93,15 @@ export default function CategoryPage({ categorySlug, navigateTo, subCategoryPara
                 {category.description}
               </p>
 
+              <p className="text-sm font-semibold text-[#1A1A1A]">
+                Choose by benefit, not by photo: every product below says who it is for and what
+                problem it addresses — then compare A vs B before you buy.
+              </p>
+              <button onClick={() => navigateTo('/comparisons')}
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#1A1A1A] text-white text-xs font-bold uppercase tracking-wider hover:bg-[#A4895C] transition-colors">
+                A vs B comparisons
+              </button>
+
               {/* Department Statistics */}
               <div className="pt-2 flex flex-wrap items-center gap-6 text-xs text-[#8A847F]">
                 <div>

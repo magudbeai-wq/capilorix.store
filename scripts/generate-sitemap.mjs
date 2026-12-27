@@ -5,6 +5,7 @@ import { writeFileSync } from 'node:fs';
 import { products } from '../src/data/products.js';
 import { seedArticles } from '../src/data/articles.js';
 import { mainCategories } from '../src/data/categories.js';
+import { comparisons } from '../src/data/comparisons.js';
 
 const SITE = 'https://www.capilorix.store';
 const today = new Date().toISOString().slice(0, 10);
@@ -19,6 +20,11 @@ const entries = [
   { path: '/blog', priority: '0.9', changefreq: 'daily' },
   { path: '/guides', priority: '0.8', changefreq: 'weekly' },
   { path: '/comparisons', priority: '0.8', changefreq: 'weekly' },
+  ...comparisons.map((c) => ({
+    path: `/comparisons/${c.slug}`,
+    priority: '0.8',
+    changefreq: 'weekly',
+  })),
   ...mainCategories
     .filter((c) => !['haircare', 'skincare', 'beauty-tools', 'hair-tools'].includes(c.slug))
     .map((c) => ({ path: `/${c.slug}`, priority: '0.7', changefreq: 'weekly' })),

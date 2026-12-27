@@ -11,6 +11,7 @@ import { products } from '../src/data/products.js';
 import { seedArticles } from '../src/data/articles.js';
 import { mainCategories } from '../src/data/categories.js';
 import { getMerchantStatus } from '../src/data/merchantStatus.js';
+import { comparisons } from '../src/data/comparisons.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
@@ -68,6 +69,21 @@ add('/guides', 'Beauty Buying Guides | Capilorix Editorial',
 add('/comparisons', 'Beauty Product Comparisons | Capilorix',
   'Side-by-side comparisons of ingredients, features and listed merchant prices.',
   DEFAULT_IMAGE, 'website', [breadcrumb([{ name: 'Home', url: SITE }, { name: 'Comparisons', url: `${SITE}/comparisons` }])]);
+
+for (const cmp of comparisons) {
+  const a = products.find((p) => p.slug === cmp.aSlug);
+  const b = products.find((p) => p.slug === cmp.bSlug);
+  if (!a || !b) continue;
+  add(`/comparisons/${cmp.slug}`,
+    `${a.brand} vs ${b.brand}: Which Should You Choose? | Capilorix`,
+    `${cmp.question} Benefit-first A vs B comparison: who each is for, ingredients, listed prices and verdict by use case. Affiliate links disclosed.`,
+    a.frontImage || a.image, 'article',
+    [breadcrumb([
+      { name: 'Home', url: SITE },
+      { name: 'Comparisons', url: `${SITE}/comparisons` },
+      { name: `${a.brand} vs ${b.brand}`, url: `${SITE}/comparisons/${cmp.slug}` },
+    ])]);
+}
 
 for (const c of mainCategories) {
   const graph = [

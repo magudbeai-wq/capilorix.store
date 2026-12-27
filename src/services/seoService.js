@@ -6,6 +6,8 @@ import { articleService } from './articleService';
 import { mainCategories } from '../data/categories';
 import { getAuthorById } from '../data/authors';
 import { getMerchantStatus } from '../data/merchantStatus';
+import { products } from '../data/products';
+import { getComparison } from '../data/comparisons';
 
 const SITE_URL = 'https://www.capilorix.store';
 const DEFAULT_IMAGE = 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1200&q=85';
@@ -55,6 +57,27 @@ export const seoService = {
           { name: 'Comparisons', url: `${SITE_URL}/comparisons` }
         ])
       };
+    }
+
+    // 3b. Curated A vs B comparison: /comparisons/:slug
+    if (norm.startsWith('/comparisons/')) {
+      const cmp = getComparison(norm.replace('/comparisons/', ''));
+      const a = cmp && products.find((p) => p.slug === cmp.aSlug);
+      const b = cmp && products.find((p) => p.slug === cmp.bSlug);
+      if (cmp && a && b) {
+        return {
+          title: `${a.brand} vs ${b.brand}: Which Should You Choose? | Capilorix`,
+          description: `${cmp.question} Benefit-first A vs B comparison: who each is for, ingredients, listed prices and verdict by use case. Affiliate links disclosed.`,
+          canonical: `${SITE_URL}/comparisons/${cmp.slug}`,
+          image: a.frontImage || a.image || DEFAULT_IMAGE,
+          type: 'article',
+          schema: this.getBreadcrumbSchema([
+            { name: 'Home', url: SITE_URL },
+            { name: 'Comparisons', url: `${SITE_URL}/comparisons` },
+            { name: `${a.brand} vs ${b.brand}`, url: `${SITE_URL}/comparisons/${cmp.slug}` }
+          ])
+        };
+      }
     }
 
     // 4. Guides Page

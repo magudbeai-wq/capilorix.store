@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import BuyButton from './BuyButton';
 import { getMerchantStatus } from '../data/merchantStatus';
+import { getBenefits } from '../data/benefits';
 
 export default function ProductCard({ product, rank, navigateTo }) {
   const [expanded, setExpanded] = useState(false);
@@ -132,13 +133,18 @@ export default function ProductCard({ product, rank, navigateTo }) {
                 </a>
               </h3>
 
-              {/* Skin Type & Target Concern */}
-              {product.skinType && (
-                <div className="mt-2 inline-flex items-center gap-1.5 text-xs text-[#5A5552] bg-[#FAF8F5] px-2.5 py-1 rounded-md border border-[#EFE8DA]">
-                  <span className="font-semibold text-[#1A1A1A]">Target Concern:</span>
-                  <span>{product.skinType}</span>
-                </div>
-              )}
+              {/* Benefit-first: who it is for + why choose it (not image-only) */}
+              <div className="mt-3 p-3 rounded-xl bg-[#FDFBF7] border border-[#D4C3A3]">
+                <p className="text-xs font-bold text-[#3D7055]">{getBenefits(product).bestFor}</p>
+                <ul className="mt-1.5 space-y-1 text-xs text-[#5A5552]">
+                  {getBenefits(product).bullets.map((line, i) => (
+                    <li key={i} className="flex items-start gap-1.5">
+                      <Check className="w-3.5 h-3.5 text-[#3D7055] shrink-0 mt-0.5" />
+                      <span>{line}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </div>
 
             {/* Key Active Ingredients */}
@@ -165,7 +171,7 @@ export default function ProductCard({ product, rank, navigateTo }) {
               <div className="p-3 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA]">
                 <div className="flex items-center gap-1.5 text-xs font-bold text-[#3D7055] uppercase tracking-wider mb-2">
                   <Check className="w-3.5 h-3.5" />
-                  <span>Lab Pros</span>
+                  <span>Pros</span>
                 </div>
                 <ul className="space-y-1.5 text-xs text-[#5A5552]">
                   {product.pros.map((pro, i) => (
