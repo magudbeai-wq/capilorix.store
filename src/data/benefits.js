@@ -33,6 +33,8 @@ const INGREDIENT_BENEFITS = [
   [/bundles|weave|closure|frontal/i, 'Bundles let you choose length and fullness for a sew-in or custom unit'],
   [/keratin/i, 'Keratin is commonly used for smoother, less frizzy-feeling hair'],
   [/argan|moroccan oil/i, 'Argan oil is commonly used for shine and dry ends'],
+  [/shatavari|dha omega/i, 'Shatavari and DHA omega-3 are the postpartum-focused blend, with no ashwagandha or saw palmetto'],
+  [/ashwagandha|saw palmetto/i, 'Ashwagandha and saw palmetto are the original-formula botanicals — not for pregnancy or nursing'],
   [/biotin/i, 'Biotin is marketed for hair and nail support'],
   [/lash|eyelash/i, 'Lash conditioners are marketed for fuller-looking lashes over weeks of use'],
   [/fragrance|parfum|perfume/i, 'A signature scent is the fastest way to feel put-together'],

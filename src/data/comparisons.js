@@ -293,6 +293,28 @@ export const comparisons = [
       { useCase: 'First barrier serum ever', pick: 'B', why: 'Test the habit cheaply; upgrade only if minimalism matters.' },
     ],
   },
+  {
+    slug: 'nutrafol-postpartum-vs-nutrafol-women',
+    aSlug: 'nutrafol-postpartum-review',
+    bSlug: 'nutrafol-women-review',
+    question: 'Nutrafol Postpartum vs Women — which one after baby?',
+    pinHeadline: 'After baby shedding? Choose by life stage',
+    chooseA: [
+      'You gave birth within the last year and shedding peaked around month 4.',
+      'You are nursing — Postpartum is the only Nutrafol formula labeled suitable for nursing (still check with your doctor).',
+      'You want shatavari, DHA omega-3 and L-theanine, with no ashwagandha or saw palmetto.',
+    ],
+    chooseB: [
+      'Thinning is an everyday, hormonal-feeling concern, not postpartum shedding.',
+      'You are not pregnant or nursing and want the original formula.',
+      'You specifically want ashwagandha and saw palmetto in the blend.',
+    ],
+    verdict: [
+      { useCase: 'First year after baby / nursing', pick: 'A', why: 'Nursing-labeled life-stage formula; shedding usually settles within a year, no regrowth promise.' },
+      { useCase: 'Everyday thinning, not nursing', pick: 'B', why: 'Original Synergen Complex made for women 18-44.' },
+      { useCase: 'Lowest commitment start', pick: 'B', why: 'Single bottle listed at $79; Postpartum single bottle is also $79, 3-pack $209 — confirm at eCosmetics.' },
+    ],
+  },
 ];
 
 export function getComparison(slug) {

@@ -4,6 +4,141 @@
 
 export const products = [
   {
+    "id": "ecosmetics-nutrafol-postpartum-3pack",
+    "slug": "nutrafol-postpartum-review",
+    "adId": "14096339",
+    "advertiserId": "5384937",
+    "sku": "31070599",
+    "name": "Nutrafol Postpartum Hair Growth Nutraceutical (3-Pack, 3 x 120 Capsules)",
+    "brand": "Nutrafol",
+    "merchant": "eCosmetics.com (CJ Affiliate)",
+    "category": "Haircare",
+    "price": 209,
+    "originalPrice": 209,
+    "discountPercent": 0,
+    "currency": "$",
+    "badge": "Nursing-labeled • First year after baby",
+    "badgeColor": "champagne",
+    "image": "https://www.ecosmetics.com/wp-content/uploads/2025/06/Nutrafol-Postpartum-NutraCeutical-Hair-Growth-Pack-3x120-Capsules-810102111159-1.jpg",
+    "affiliateUrl": "https://www.dpbolvw.net/click-101917646-14096339?url=https%3A%2F%2Fwww.ecosmetics.com%2Fproduct%2Fpostpartum-2%2F&cjsku=31070599",
+    "destinationUrl": "https://www.ecosmetics.com/product/postpartum-2/",
+    "inStock": true,
+    "targetAudience": "For new mothers in the first year after birth who want a nursing-labeled, once-daily routine while postpartum shedding settles.",
+    "skinType": "New mothers, first year after baby",
+    "keyIngredients": [
+      "Synergen Recovery Complex (DHA omega-3, shatavari, L-theanine, marine collagen)",
+      "Biotin 3,000 mcg",
+      "No ashwagandha or saw palmetto"
+    ],
+    "author": "Capilorix Editorial Team",
+    "publishedDate": "December 27, 2026",
+    "readTime": "5 min read",
+    "blogTitle": "Nutrafol Postpartum Review: Support for Shedding After Baby",
+    "blogSummary": "Shedding a few months after birth is common and usually temporary. Nutrafol Postpartum is the only Nutrafol formula labeled suitable for nursing — who it fits, what the 3-pack costs, and how it compares with Nutrafol Women. Ad: affiliate link disclosed; we did not personally test it.",
+    "features": [
+      "Formulated for the first year postpartum, when shedding typically peaks around month 4 and usually settles within the first year",
+      "Synergen Recovery Complex with DHA omega-3, shatavari, L-theanine and marine collagen, per the manufacturer",
+      "No ashwagandha or saw palmetto — the only Nutrafol formula labeled suitable for nursing (still check with your doctor)",
+      "4 capsules once daily with a meal; 120 capsules per bottle. Single bottle listed at $79, 3-pack at $209 at eCosmetics — confirm price at the merchant"
+    ],
+    "pros": [
+      "Life-stage specific: made for the first year after birth, not a generic hair supplement",
+      "Nursing-labeled, unlike Nutrafol Women — see our A vs B comparison before choosing",
+      "Clear routine expectation: the brand suggests 3-6 months, which is what the 3-pack covers"
+    ],
+    "cons": [
+      "Premium price: $209 for the 3-pack ($79 single bottle) — and postpartum shedding usually settles on its own within a year",
+      "4 large capsules daily; not vegan (marine collagen); biotin can interfere with lab tests, so tell your doctor",
+      "Not for use during pregnancy; evidence in postpartum women is limited, so check with your doctor or OBGYN first"
+    ],
+    "verdict": "Choose Nutrafol Postpartum if you gave birth within the last year and/or are nursing and want a nursing-labeled routine while shedding settles — with your doctor's OK. Choose Nutrafol Women instead only if you are not pregnant or nursing and thinning is an everyday concern. Either way, shedding after baby is usually temporary and no supplement can promise regrowth; confirm the current price at eCosmetics before buying.",
+    "mainCategory": "haircare",
+    "subCategory": "Scalp care",
+    "secondaryCategories": [
+      "haircare"
+    ],
+    "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2025/06/Nutrafol-Postpartum-NutraCeutical-Hair-Growth-Pack-3x120-Capsules-810102111159-1.jpg",
+    "galleryImages": [
+      "https://www.ecosmetics.com/wp-content/uploads/2025/06/Nutrafol-Postpartum-NutraCeutical-Hair-Growth-Pack-3x120-Capsules-810102111159-1.jpg",
+      "https://www.ecosmetics.com/wp-content/uploads/2024/01/Nutrafol-Postpartum-Hair-Growth-Nutraceutical-120-Capsules-810102111159-3.jpg"
+    ],
+    "fullReviewSections": {
+      "formula": "Nutrafol states the Postpartum formula uses its Synergen Recovery Complex — DHA omega-3, shatavari, L-theanine and marine collagen — with biotin 3,000 mcg, and deliberately leaves out ashwagandha and saw palmetto. That is why it is the only Nutrafol formula labeled suitable for nursing. It is a dietary supplement, not an FDA-approved drug, and marine collagen means it is not vegan.",
+      "testing": "Desk research only: we compared the manufacturer-stated ingredients, the nursing label, and the merchant-listed prices for the single bottle ($79) and 3-pack ($209), plus our closest alternative, Nutrafol Women. We did not personally test this product. Postpartum shedding peaks around 4 months after birth and usually settles within the first year, so weigh that natural recovery against the cost.",
+      "howToUse": "Take 4 capsules once daily with a meal, per the manufacturer. Do not use during pregnancy. If you are nursing, the label says suitable, but still ask your doctor or OBGYN first — and mention the biotin, which can interfere with some lab tests.",
+      "whoShouldBuy": "Best for new mothers in the first year after birth who want a nursing-labeled, once-daily routine while shedding settles. Skip it if you are pregnant, want a vegan formula, or would rather wait out the usual temporary shedding — our A vs B comparison shows exactly how it differs from Nutrafol Women.",
+      "faq": "When does postpartum shedding peak? Around 4 months after birth, and it usually settles within the first year. Can I take it while nursing? The label says suitable for nursing, but still check with your doctor. During pregnancy? No. How long should I take it? The brand suggests 3-6 months, which the 3-pack covers; a single bottle ($79) is the lower-commitment start. Postpartum or Women? Choose by life stage and nursing — see our comparison. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+    },
+    "imageAlt": "Nutrafol Postpartum Hair Growth Nutraceutical 3-pack listed at eCosmetics.com"
+  },
+  {
+    "id": "ecosmetics-nutrafol-women-120ct",
+    "slug": "nutrafol-women-review",
+    "adId": "14096339",
+    "advertiserId": "5384937",
+    "sku": "31065650",
+    "name": "Nutrafol Women Hair Growth Nutraceutical (120 Capsules)",
+    "brand": "Nutrafol",
+    "merchant": "eCosmetics.com (CJ Affiliate)",
+    "category": "Haircare",
+    "price": 79,
+    "originalPrice": 79,
+    "discountPercent": 0,
+    "currency": "$",
+    "badge": "Original formula • Women 18-44",
+    "badgeColor": "champagne",
+    "image": "https://www.ecosmetics.com/wp-content/uploads/2024/01/810102118110-hero-1000x1000-1-1.jpg",
+    "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14096339?url=https%3A%2F%2Fwww.ecosmetics.com%2Fproduct%2Fnutrafol-women-hair-growth-nutraceutical%2F&cjsku=31065650",
+    "destinationUrl": "https://www.ecosmetics.com/product/nutrafol-women-hair-growth-nutraceutical/",
+    "inStock": true,
+    "targetAudience": "For women 18-44 with everyday, hormonal-feeling thinning who are not pregnant or nursing and want the original Nutrafol formula.",
+    "skinType": "Everyday thinning, not nursing",
+    "keyIngredients": [
+      "Synergen Complex (ashwagandha, saw palmetto, marine collagen)",
+      "Biotin",
+      "Curcumin and tocotrienol complex"
+    ],
+    "author": "Capilorix Editorial Team",
+    "publishedDate": "December 27, 2026",
+    "readTime": "5 min read",
+    "blogTitle": "Nutrafol Women Review: The Original Formula, Honestly Compared",
+    "blogSummary": "Nutrafol Women is the original formula for everyday thinning in women 18-44 — but it is not for pregnancy or nursing. Who it fits, what $79 buys, and when the Postpartum formula is the right pick instead. Ad: affiliate link disclosed; we did not personally test it.",
+    "features": [
+      "Original Synergen Complex with ashwagandha and saw palmetto, per the manufacturer — the botanicals the Postpartum formula leaves out",
+      "Made for women 18-44 with everyday thinning linked to stress, hormones and nutrition, per the manufacturer",
+      "4 capsules once daily with a meal; 120 capsules per bottle, listed at $79 at eCosmetics — confirm price at the merchant",
+      "Not labeled for pregnancy or nursing — new mothers should compare the Postpartum formula first"
+    ],
+    "pros": [
+      "The original, most widely sold Nutrafol formula for everyday thinning",
+      "Same $79 listed bottle price as Postpartum, so the choice is about life stage, not cost",
+      "Clear routine: 4 capsules once daily, brand suggests 3-6 months"
+    ],
+    "cons": [
+      "Do not use if pregnant or nursing — that is exactly what the Postpartum formula is for",
+      "Premium ongoing cost: $79 a month at listed price, with no regrowth promise",
+      "4 large capsules daily; not vegan (marine collagen); biotin can interfere with lab tests"
+    ],
+    "verdict": "Choose Nutrafol Women if thinning is an everyday concern, you are not pregnant or nursing, and you want the original ashwagandha/saw-palmetto formula. Choose Nutrafol Postpartum instead if you gave birth within the last year and/or are nursing. Confirm the current price at eCosmetics before buying.",
+    "mainCategory": "haircare",
+    "subCategory": "Scalp care",
+    "secondaryCategories": [
+      "haircare"
+    ],
+    "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2024/01/810102118110-hero-1000x1000-1-1.jpg",
+    "galleryImages": [
+      "https://www.ecosmetics.com/wp-content/uploads/2024/01/810102118110-hero-1000x1000-1-1.jpg"
+    ],
+    "fullReviewSections": {
+      "formula": "Nutrafol states Women uses its Synergen Complex — ashwagandha, saw palmetto, marine collagen, curcumin and a tocotrienol complex, plus biotin. Those first two botanicals are why this formula is not labeled for pregnancy or nursing, unlike the Postpartum version. It is a dietary supplement, not an FDA-approved drug, and it is not vegan.",
+      "testing": "Desk research only: we compared the manufacturer-stated ingredients, the life-stage labels, and the merchant-listed $79 bottle price against Nutrafol Postpartum. We did not personally test this product, so check the merchant page and talk to your doctor, especially about biotin and lab tests.",
+      "howToUse": "Take 4 capsules once daily with a meal, per the manufacturer. Do not use during pregnancy or while nursing. The brand suggests giving it 3-6 months before judging.",
+      "whoShouldBuy": "Best for women 18-44 with everyday, hormonal-feeling thinning who are not pregnant or nursing. Skip it if you are a new mother — our A vs B comparison shows why the Postpartum formula fits that life stage.",
+      "faq": "Postpartum or Women? Choose by life stage: Postpartum for the first year after birth and nursing, Women for everyday thinning when not pregnant or nursing. How much is it? Listed at $79 for 120 capsules at eCosmetics; confirm at the merchant. How long? The brand suggests 3-6 months. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+    },
+    "imageAlt": "Nutrafol Women Hair Growth Nutraceutical 120 capsules listed at eCosmetics.com"
+  },
+  {
     "id": "ecosmetics-epicutis-lipid-serum-1oz",
     "slug": "epicutis-lipid-serum-review",
     "adId": "14096339",
