@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FAF7F2"/><stop offset="1" stop-color="#E8DCCD"/></linearGradient></defs>
+<rect width="800" height="800" fill="url(#g)"/>
+<circle cx="400" cy="330" r="140" fill="none" stroke="#84683C" stroke-width="6"/>
+<text x="400" y="365" font-family="Georgia,serif" font-size="110" font-weight="bold" fill="#84683C" text-anchor="middle">C</text>
+<text x="400" y="570" font-family="Georgia,serif" font-size="64" font-weight="bold" letter-spacing="8" fill="#211D19" text-anchor="middle">CAPILORIX</text>
+<text x="400" y="635" font-family="Arial,sans-serif" font-size="30" fill="#6F655B" text-anchor="middle">Choose by benefit, not by photo</text>
+</svg>

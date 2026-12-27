@@ -20,7 +20,7 @@ export default function GuidesPage({ navigateTo }) {
       title: "The Dermal Lipid Blueprint: Rebuilding a Stripped Moisture Barrier in 14 Days",
       readTime: "6 min read",
       author: "Capilorix Editorial Team",
-      image: "https://images.unsplash.com/photo-1608248597359-001097e8832a?auto=format&fit=crop&w=800&q=80",
+      image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
       excerpt: "How the 3:1:1 physiological ratio of ceramides, cholesterol, and free fatty acids halts transepidermal water loss (TEWL) and calms persistent facial erythema.",
       targetSlug: "beauty-formulas-ceramides-restorative-serum-review"
     },
@@ -60,7 +60,7 @@ export default function GuidesPage({ navigateTo }) {
       title: "Next-Gen Chemical UV Filters: Why Korea's SPF50+ Sunscreens Outperform Western Formulas",
       readTime: "5 min read",
       author: "Capilorix Editorial Team",
-      image: "https://images.unsplash.com/photo-1556228722-d0b5de70b774?auto=format&fit=crop&w=800&q=80",
+      image: "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=80",
       excerpt: "Evaluating photostable Tinosorb and Uvinul molecules, PM2.5 particulate anti-pollution shields, and delicate rosy tone-up calamine finishes.",
       targetSlug: "iope-uv-shield-tone-up-sun-spf50-pa-four-plus-review"
     }

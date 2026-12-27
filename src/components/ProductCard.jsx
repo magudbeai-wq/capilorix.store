@@ -54,6 +54,10 @@ export default function ProductCard({ product, rank, navigateTo }) {
                 alt={product.imageAlt || product.name}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 loading="lazy"
+                decoding="async"
+                width="800"
+                height="600"
+                onError={(e) => { if (!e.currentTarget.src.endsWith('/placeholder-beauty.svg')) e.currentTarget.src = '/placeholder-beauty.svg'; }}
               />
               
               <div className="absolute bottom-3 left-3 px-2 py-0.5 rounded-md bg-black/55 text-xs font-semibold text-white">

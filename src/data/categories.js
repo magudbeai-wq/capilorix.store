@@ -184,7 +184,7 @@ export const mainCategories = [
     path: '/k-beauty',
     headline: 'Korean Skin Care, Glass Skin Routines & Next-Gen Sun Protection',
     description: 'Direct from Seoul: high-protection Korean skin care routines, SPF50+ sunscreens, Medicube skin care devices, fermented essences, and cushion bases.',
-    image: 'https://images.unsplash.com/photo-1556228722-d0b5de70b774?auto=format&fit=crop&w=1200&q=85',
+    image: 'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1200&q=85',
     subcategories: [
       'Korean skin care',
       'Korean sunscreens',

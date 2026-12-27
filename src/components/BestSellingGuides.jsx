@@ -19,7 +19,7 @@ export default function BestSellingGuides({ navigateTo }) {
       title: "The Dermal Lipid Blueprint: Rebuilding a Stripped Moisture Barrier in 14 Days",
       readTime: "6 min read",
       author: "Capilorix Editorial Team",
-      image: "https://images.unsplash.com/photo-1608248597359-001097e8832a?auto=format&fit=crop&w=800&q=80",
+      image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
       excerpt: "How the 3:1:1 physiological ratio of ceramides, cholesterol, and free fatty acids halts transepidermal water loss (TEWL) and calms persistent facial erythema.",
       targetSlug: "beauty-formulas-ceramides-restorative-serum-review"
     },

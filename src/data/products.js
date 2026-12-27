@@ -19,7 +19,7 @@ export const products = [
     "currency": "$",
     "badge": "Nursing-labeled • First year after baby",
     "badgeColor": "champagne",
-    "image": "https://www.ecosmetics.com/wp-content/uploads/2025/06/Nutrafol-Postpartum-NutraCeutical-Hair-Growth-Pack-3x120-Capsules-810102111159-1.jpg",
+    "image": "https://www.ecosmetics.com/wp-content/uploads/2024/01/Nutrafol-Postpartum-Hair-Growth-Nutraceutical-120-Capsules-810102111159-3.jpg",
     "affiliateUrl": "https://www.dpbolvw.net/click-101917646-14096339?url=https%3A%2F%2Fwww.ecosmetics.com%2Fproduct%2Fpostpartum-2%2F&cjsku=31070599",
     "destinationUrl": "https://www.ecosmetics.com/product/postpartum-2/",
     "inStock": true,
@@ -57,9 +57,9 @@ export const products = [
     "secondaryCategories": [
       "haircare"
     ],
-    "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2025/06/Nutrafol-Postpartum-NutraCeutical-Hair-Growth-Pack-3x120-Capsules-810102111159-1.jpg",
+    "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2024/01/Nutrafol-Postpartum-Hair-Growth-Nutraceutical-120-Capsules-810102111159-3.jpg",
     "galleryImages": [
-      "https://www.ecosmetics.com/wp-content/uploads/2025/06/Nutrafol-Postpartum-NutraCeutical-Hair-Growth-Pack-3x120-Capsules-810102111159-1.jpg",
+      "https://www.ecosmetics.com/wp-content/uploads/2024/01/Nutrafol-Postpartum-Hair-Growth-Nutraceutical-120-Capsules-810102111159-3.jpg",
       "https://www.ecosmetics.com/wp-content/uploads/2024/01/Nutrafol-Postpartum-Hair-Growth-Nutraceutical-120-Capsules-810102111159-3.jpg"
     ],
     "fullReviewSections": {
@@ -154,7 +154,7 @@ export const products = [
     "currency": "$",
     "badge": "8-Ingredient Barrier Serum \u2022 Premium pick",
     "badgeColor": "champagne",
-    "image": "https://www.ecosmetics.com/wp-content/uploads/2025/11/Epicutis-Lipid-Serum-1oz-1-300x300.jpg",
+    "image": "https://images.unsplash.com/photo-1556228852-80b6e5eeff06?auto=format&fit=crop&w=800&q=80",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14096339?sid=capilorix_epicutis-lipid-serum-review",
     "destinationUrl": "https://www.ecosmetics.com/product/lipid-serum-3/?attribute_pa_epicutis_size=epicutis_1oz",
     "inStock": true,
@@ -193,9 +193,9 @@ export const products = [
     "secondaryCategories": [
       "skincare"
     ],
-    "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2025/11/Epicutis-Lipid-Serum-1oz-1-300x300.jpg",
+    "frontImage": "https://images.unsplash.com/photo-1556228852-80b6e5eeff06?auto=format&fit=crop&w=800&q=80",
     "galleryImages": [
-      "https://www.ecosmetics.com/wp-content/uploads/2025/11/Epicutis-Lipid-Serum-1oz-1-300x300.jpg"
+      "https://images.unsplash.com/photo-1556228852-80b6e5eeff06?auto=format&fit=crop&w=800&q=80"
     ],
     "fullReviewSections": {
       "formula": "Epicutis states the serum uses only eight ingredients, centred on TSC, its patented anti-inflammatory ingredient, with hyaluronic acid for moisture, propanediol and glycerin for glide and plumping feel. That minimalism is the benefit: fewer ingredients means fewer possible triggers for reactive skin, but also no vitamin C, retinoid or exfoliating acid.",
