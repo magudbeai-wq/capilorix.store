@@ -6,6 +6,7 @@ import { products } from '../src/data/products.js';
 import { seedArticles } from '../src/data/articles.js';
 import { mainCategories } from '../src/data/categories.js';
 import { comparisons } from '../src/data/comparisons.js';
+import { hubs, checklists } from '../src/data/hubs.js';
 
 const SITE = 'https://www.capilorix.store';
 const today = new Date().toISOString().slice(0, 10);
@@ -40,6 +41,9 @@ const entries = [
     changefreq: 'weekly',
     lastmod: (a.updatedAt || a.publishedAt || today).slice(0, 10),
   })),
+  ...hubs.map((h) => ({ path: h.path, priority: '0.9', changefreq: 'weekly' })),
+  ...checklists.map((c) => ({ path: c.path, priority: '0.8', changefreq: 'monthly' })),
+  { path: '/authors/capilorix-editorial-team', priority: '0.6', changefreq: 'monthly' },
   { path: '/about', priority: '0.5', changefreq: 'monthly' },
   { path: '/how-we-review', priority: '0.5', changefreq: 'monthly' },
   { path: '/editorial-policy', priority: '0.4', changefreq: 'monthly' },

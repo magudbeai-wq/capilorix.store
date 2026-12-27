@@ -53,10 +53,25 @@ export default function HowWeReviewPage({ navigateTo }) {
             <p className="text-[#4F4A46]">{s.body}</p>
           </div>
         ))}
-        <p className="text-xs text-[#6F655B] text-center">
-          Affiliate disclosure: some links on this site are affiliate links. If you
-          buy through them we may earn a commission at no extra cost to you.
-        </p>
+        <div className="p-8 rounded-3xl bg-[#FFFFFF] border border-[#D4C3A3] shadow-xs space-y-4">
+          <h2 className="text-2xl font-serif font-bold text-[#211D19]">Our labels — what they mean</h2>
+          <ul className="space-y-3 text-[#4F4A46]">
+            <li><strong className="text-[#211D19]">Researched</strong> — desk research: published ingredients, features, listed prices, merchant terms and visible buyer signals. This is most Capilorix guides.</li>
+            <li><strong className="text-[#211D19]">Editor&rsquo;s pick</strong> — our curation: we chose it for a clear benefit, routine fit or value at its listed price. Still desk research, still disclosed.</li>
+            <li><strong className="text-[#211D19]">Tested by us</strong> — only if we personally used the product, with dates and notes on the page. We do not use this label today, and we never claim laboratory or clinical testing.</li>
+          </ul>
+          <h2 className="text-2xl font-serif font-bold text-[#211D19] pt-2">How products are chosen</h2>
+          <p className="text-[#4F4A46]">We start from a reader problem (dry hair, winter barrier, first wig), shortlist products that plausibly address it, then compare A vs B by benefit, ingredients or features, listed price and who should skip. Commission rate does not decide the verdict, and unavailable merchants have their buy buttons hidden rather than promoted.</p>
+          <h2 className="text-2xl font-serif font-bold text-[#211D19] pt-2">Prices, updates &amp; corrections</h2>
+          <p className="text-[#4F4A46]">Listed prices are noted at publication and can change at any time — the merchant page always shows the current price and stock. We update guides when prices, formulas or merchant availability change materially, and we correct verified errors. Found a mistake? Contact the editorial team and we will check it.</p>
+          <h2 className="text-2xl font-serif font-bold text-[#211D19] pt-2">Disclosure</h2>
+          <p className="text-[#4F4A46]">Capilorix is reader-supported. Links marked as affiliate links may earn us a commission if you buy, at no extra cost to you. Disclosure appears at the top of every guide, above the first affiliate link, and on our Pinterest Pins.</p>
+          <div className="flex flex-wrap gap-3 pt-2">
+            <button onClick={() => navigateTo && navigateTo('/authors/capilorix-editorial-team')} className="min-h-11 rounded-full bg-[#211D19] px-6 py-3 text-xs font-bold uppercase tracking-wider text-white hover:bg-[#84683C]">Meet the editorial team</button>
+            <button onClick={() => navigateTo && navigateTo('/affiliate-disclosure')} className="min-h-11 rounded-full border border-[#D4C3A3] px-6 py-3 text-xs font-bold uppercase tracking-wider hover:bg-[#F2ECE4]">Full affiliate disclosure</button>
+            <button onClick={() => navigateTo && navigateTo('/editorial-policy')} className="min-h-11 rounded-full border border-[#D4C3A3] px-6 py-3 text-xs font-bold uppercase tracking-wider hover:bg-[#F2ECE4]">Editorial policy</button>
+          </div>
+        </div>
       </div>
     </div>
   );

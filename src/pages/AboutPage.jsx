@@ -13,7 +13,7 @@ export default function AboutPage() {
           About Capilorix
         </h1>
         <p className="text-base text-[#4F4A46] max-w-2xl mx-auto font-light leading-relaxed">
-          Discover Better Beauty. Make Smarter Choices. We are an independent beauty guide dedicated to ingredient analysis, ingredient and feature reviews, and listed merchant prices.
+          Choose by benefit, not by photo. We are an independent beauty guide dedicated to ingredient analysis, ingredient and feature reviews, and listed merchant prices.
         </p>
       </div>
 

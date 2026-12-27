@@ -8,6 +8,7 @@ import { getAuthorById } from '../data/authors';
 import { getMerchantStatus } from '../data/merchantStatus';
 import { products } from '../data/products';
 import { getComparison } from '../data/comparisons';
+import { getHub, getChecklist } from '../data/hubs';
 
 const SITE_URL = 'https://www.capilorix.store';
 const DEFAULT_IMAGE = 'https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1200&q=85';
@@ -20,7 +21,7 @@ export const seoService = {
     // 1. Homepage
     if (norm === '' || norm === '/') {
       return {
-        title: 'Capilorix | Discover Better Beauty. Make Smarter Choices.',
+        title: 'Capilorix | Choose by Benefit, Not by Photo — Hair, Skincare & Wig Guides',
         description: 'Hair care, skincare and beauty-device buying guides for US, UK, CA, AU and EU shoppers. Desk research, listed prices, disclosed affiliate links.',
         canonical: `${SITE_URL}/`,
         image: DEFAULT_IMAGE,
@@ -78,6 +79,53 @@ export const seoService = {
           ])
         };
       }
+    }
+
+    // 3c. Topical hubs / checklists / author
+    const hub = getHub(norm.slice(1));
+    if (hub && norm === hub.path) {
+      return {
+        title: `${hub.name} Guide: Routines, Comparisons & Listed Prices | Capilorix`,
+        description: hub.description,
+        canonical: `${SITE_URL}${hub.path}`,
+        image: hub.image,
+        type: 'website',
+        schema: { '@context': 'https://schema.org', '@graph': [
+          { '@type': 'CollectionPage', name: `${hub.name} hub`, description: hub.description, url: `${SITE_URL}${hub.path}` },
+          this.getFaqSchema(hub.faqs),
+          { '@type': 'BreadcrumbList', itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: SITE_URL },
+            { '@type': 'ListItem', position: 2, name: hub.name, item: `${SITE_URL}${hub.path}` } ] },
+        ].filter(Boolean) }
+      };
+    }
+    if (norm.startsWith('/checklists/')) {
+      const checklist = getChecklist(norm.replace('/checklists/', ''));
+      if (checklist) return {
+        title: `${checklist.title} (Free, No Email Needed) | Capilorix`,
+        description: checklist.description,
+        canonical: `${SITE_URL}${checklist.path}`,
+        image: DEFAULT_IMAGE,
+        type: 'article',
+        schema: this.getBreadcrumbSchema([
+          { name: 'Home', url: SITE_URL },
+          { name: checklist.title, url: `${SITE_URL}${checklist.path}` } ])
+      };
+    }
+    if (norm === '/authors/capilorix-editorial-team' || norm === '/authors') {
+      return {
+        title: 'Capilorix Editorial Team | Independent Beauty Research Editors',
+        description: 'Meet the Capilorix Editorial Team: editors doing desk research on ingredients, features and listed prices. Not doctors, not a testing laboratory.',
+        canonical: `${SITE_URL}/authors/capilorix-editorial-team`,
+        image: `${SITE_URL}/pinterest-avatar.jpg`,
+        type: 'profile',
+        schema: { '@context': 'https://schema.org', '@graph': [
+          { '@type': 'Organization', '@id': `${SITE_URL}/#organization`, name: 'Capilorix Editorial Team',
+            url: `${SITE_URL}/authors/capilorix-editorial-team`,
+            sameAs: ['https://www.pinterest.com/capilorix/'] },
+          { '@type': 'ProfilePage', url: `${SITE_URL}/authors/capilorix-editorial-team` },
+        ] }
+      };
     }
 
     // 4. Guides Page
@@ -372,6 +420,7 @@ export const seoService = {
           'logo': `${SITE_URL}/pinterest-avatar.jpg`,
           'description': 'Independent beauty guide comparing ingredients, features and listed merchant prices. Desk research by editors, not a testing laboratory.',
           'sameAs': [
+            'https://www.pinterest.com/capilorix/'
           ]
         },
         {
@@ -426,7 +475,7 @@ export const seoService = {
       'author': {
         '@type': 'Organization',
         'name': author.name,
-        'url': `${SITE_URL}/about`
+        'url': `${SITE_URL}/authors/capilorix-editorial-team`
       },
       'publisher': {
         '@type': 'Organization',

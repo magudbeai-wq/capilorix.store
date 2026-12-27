@@ -15,7 +15,7 @@ export const authors = [
       'Affiliate links disclosed on every guide'
     ],
     avatar: '/pinterest-avatar.jpg',
-    social: {}
+    social: { pinterest: 'https://www.pinterest.com/capilorix/' }
   }
 ];
 

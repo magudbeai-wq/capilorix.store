@@ -25,7 +25,7 @@ export default function Footer({ navigateTo, onOpenQuiz }) {
                 CAPILORIX<span className="text-[#D4C3A3]">.</span>
               </span>
               <span className="text-xs tracking-[0.25em] text-[#D4C3A3] uppercase font-semibold block mt-1">
-                Discover Better Beauty. Make Smarter Choices.
+                Choose by benefit, not by photo.
               </span>
             </div>
 
@@ -56,6 +56,13 @@ export default function Footer({ navigateTo, onOpenQuiz }) {
                 <li key={c.slug}>
                   <button onClick={() => handleNav(`/${c.slug}`)} className="hover:text-white transition-colors py-1.5 inline-block">
                     {c.name}
+                  </button>
+                </li>
+              ))}
+              {[['/hair-care-guide','Hair Care Hub'],['/skincare-guide','Skincare Hub'],['/wigs-guide','Wigs & Hair Pieces Hub'],['/checklists/hair-reset','Hair Reset Checklist'],['/checklists/winter-barrier','Winter Barrier Checklist'],['/checklists/wig-beginner','Wig Beginner Checklist']].map(([path,label]) => (
+                <li key={path}>
+                  <button onClick={() => handleNav(path)} className="hover:text-white transition-colors py-1.5 inline-block font-semibold text-[#D4C3A3]">
+                    {label}
                   </button>
                 </li>
               ))}
@@ -91,6 +98,11 @@ export default function Footer({ navigateTo, onOpenQuiz }) {
               <li>
                 <button onClick={() => handleNav('/how-we-review')} className="hover:text-white transition-colors py-1.5 inline-block">
                   How We Review
+                </button>
+              </li>
+              <li>
+                <button onClick={() => handleNav('/authors/capilorix-editorial-team')} className="hover:text-white transition-colors py-1.5 inline-block">
+                  Capilorix Editorial Team
                 </button>
               </li>
               <li>
@@ -155,7 +167,7 @@ export default function Footer({ navigateTo, onOpenQuiz }) {
         {/* Bottom Copyright & Masthead */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#B9AEA0]">
           <div>
-            © {new Date().getFullYear()} Capilorix Inc. All rights reserved. Discover Better Beauty. Make Smarter Choices.
+            © {new Date().getFullYear()} Capilorix. All rights reserved. Choose by benefit, not by photo.
           </div>
           <div className="flex items-center gap-6">
             <button onClick={() => handleNav('/privacy-policy')} className="hover:text-[#CFC6B8] transition-colors">Privacy</button>

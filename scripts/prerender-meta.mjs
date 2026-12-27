@@ -12,6 +12,7 @@ import { seedArticles } from '../src/data/articles.js';
 import { mainCategories } from '../src/data/categories.js';
 import { getMerchantStatus } from '../src/data/merchantStatus.js';
 import { comparisons } from '../src/data/comparisons.js';
+import { hubs, checklists } from '../src/data/hubs.js';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
@@ -131,7 +132,7 @@ for (const a of seedArticles) {
     image: a.coverImage,
     datePublished: a.publishedAt,
     dateModified: a.updatedAt || a.publishedAt,
-    author: { '@type': 'Organization', name: 'Capilorix Editorial Team', url: `${SITE}/about` },
+    author: { '@type': 'Organization', name: 'Capilorix Editorial Team', url: `${SITE}/authors/capilorix-editorial-team` },
     publisher: { '@type': 'Organization', name: 'Capilorix', url: SITE },
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE}/blog/${a.slug}` },
   }];
@@ -145,6 +146,33 @@ for (const a of seedArticles) {
   add(`/blog/${a.slug}`, a.metaTitle || `${a.title} | Capilorix`,
     a.metaDescription || a.excerpt, a.coverImage, 'article', graph);
 }
+
+for (const hub of hubs) {
+  const graph = [
+    { '@type': 'CollectionPage', name: `${hub.name} hub`, description: hub.description, url: `${SITE}${hub.path}` },
+    breadcrumb([{ name: 'Home', url: SITE }, { name: hub.name, url: `${SITE}${hub.path}` }]),
+  ];
+  const faq = faqSchema(hub.faqs || []);
+  if (faq) graph.push(faq);
+  add(hub.path, `${hub.name} Guide: Routines, Comparisons & Listed Prices | Capilorix`,
+    hub.description, hub.image, 'website', graph);
+}
+for (const c of checklists) {
+  add(c.path, `${c.title} (Free, No Email Needed) | Capilorix`, c.description,
+    DEFAULT_IMAGE, 'article',
+    [{ '@type': 'Article', headline: c.headline, description: c.description,
+       author: { '@type': 'Organization', name: 'Capilorix Editorial Team', url: `${SITE}/authors/capilorix-editorial-team` },
+       publisher: { '@type': 'Organization', name: 'Capilorix', url: SITE, sameAs: ['https://www.pinterest.com/capilorix/'] } },
+     breadcrumb([{ name: 'Home', url: SITE }, { name: c.title, url: `${SITE}${c.path}` }])]);
+}
+add('/authors/capilorix-editorial-team',
+  'Capilorix Editorial Team | Independent Beauty Research Editors',
+  'Meet the Capilorix Editorial Team: editors doing desk research on ingredients, features and listed prices. Not doctors, not a testing laboratory.',
+  `${SITE}/pinterest-avatar.jpg`, 'profile',
+  [{ '@type': 'Organization', '@id': `${SITE}/#organization`, name: 'Capilorix Editorial Team',
+     url: `${SITE}/authors/capilorix-editorial-team`, sameAs: ['https://www.pinterest.com/capilorix/'] },
+   { '@type': 'ProfilePage', url: `${SITE}/authors/capilorix-editorial-team` },
+   breadcrumb([{ name: 'Home', url: SITE }, { name: 'Capilorix Editorial Team', url: `${SITE}/authors/capilorix-editorial-team` }])]);
 
 const staticPages = [
   ['/about', 'About Capilorix | Independent Beauty Editorial Team', 'Capilorix is an independent beauty research publication covering hair care, skincare and beauty devices. Desk research by editors, not a testing laboratory.'],

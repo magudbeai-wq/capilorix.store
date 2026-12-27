@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { mainCategories } from '../data/categories';
 import { products } from '../data/products';
 import ProductCard from '../components/ProductCard';
+import TrustNotice from '../components/TrustNotice';
 import { sortByEarningPotential } from '../data/merchantStatus';
 import { 
   Sparkles, 
@@ -142,6 +143,7 @@ export default function CategoryPage({ categorySlug, navigateTo, subCategoryPara
             </div>
           </div>
         </header>
+        <div className="mb-10"><TrustNotice navigateTo={navigateTo} /></div>
 
         {/* Subcategories Filter Pills Bar */}
         <div className="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#E9DFCE] shadow-xs mb-8 space-y-4">

@@ -1,6 +1,7 @@
 import React from 'react';
 import { BookOpen, Clock, ArrowRight, ShieldCheck, Sparkles } from 'lucide-react';
 import BestSellingGuides from '../components/BestSellingGuides';
+import TrustNotice from '../components/TrustNotice';
 
 export default function GuidesPage({ navigateTo }) {
   const editorialGuides = [
@@ -90,6 +91,8 @@ export default function GuidesPage({ navigateTo }) {
             In-depth ingredient explainers on active cosmetic chemistry, lipid barrier restoration, and how to make smarter beauty choices.
           </p>
         </header>
+
+        <div className="max-w-3xl mx-auto mb-10"><TrustNotice navigateTo={navigateTo} label="Editor's pick" /></div>
 
         {/* Guides Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-16">

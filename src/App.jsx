@@ -23,6 +23,9 @@ const DisclosurePage = lazy(() => import('./pages/DisclosurePage'));
 const PrivacyPage = lazy(() => import('./pages/PrivacyPage'));
 const TermsPage = lazy(() => import('./pages/TermsPage'));
 const ContactPage = lazy(() => import('./pages/ContactPage'));
+const HubPage = lazy(() => import('./pages/HubPage'));
+const ChecklistPage = lazy(() => import('./pages/ChecklistPage'));
+const AuthorPage = lazy(() => import('./pages/AuthorPage'));
 
 // Step 4 & 5: Admin & Outbound Tracking Pages
 const AdminLoginPage = lazy(() => import('./pages/admin/AdminLoginPage'));
@@ -35,6 +38,7 @@ import { products } from './data/products';
 import { sortByEarningPotential } from './data/merchantStatus';
 import HomeFaq from './components/HomeFaq';
 import ChoiceBlocks from './components/ChoiceBlocks';
+import HubSection from './components/HubSection';
 import { mainCategories } from './data/categories';
 import { Sparkles, ArrowRight, Award, PlusCircle, ShieldCheck } from 'lucide-react';
 
@@ -123,6 +127,17 @@ export default function App() {
       return <ComparisonsPage slug={normPath.replace('/comparisons/', '')} navigateTo={navigateTo} />;
     }
 
+    // 3b. Topical hubs + checklists + author (P0 brand architecture)
+    if (['/hair-care-guide', '/skincare-guide', '/wigs-guide'].includes(normPath)) {
+      return <HubPage hubSlug={normPath.slice(1)} navigateTo={navigateTo} />;
+    }
+    if (normPath.startsWith('/checklists/')) {
+      return <ChecklistPage checklistSlug={normPath.replace('/checklists/', '')} navigateTo={navigateTo} />;
+    }
+    if (normPath === '/authors/capilorix-editorial-team' || normPath === '/authors') {
+      return <AuthorPage navigateTo={navigateTo} />;
+    }
+
     // 4. Guides Page: /guides
     if (normPath === '/guides') {
       return <GuidesPage navigateTo={navigateTo} />;
@@ -197,6 +212,9 @@ export default function App() {
 
         {/* Benefit-led A/B choice blocks */}
         <ChoiceBlocks navigateTo={navigateTo} />
+
+        {/* Brand hubs: Hair Care / Skincare / Wigs + trust bar */}
+        <HubSection navigateTo={navigateTo} />
 
         {/* Section 4: Featured Beauty Categories (All 8 Core Departments) */}
         <CategoryShowcase

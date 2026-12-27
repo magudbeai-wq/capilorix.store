@@ -4,6 +4,7 @@ import {
   Sparkles, Award, Scale, HelpCircle, Layers 
 } from 'lucide-react';
 import BuyButton from './BuyButton';
+import TrustNotice from './TrustNotice';
 import PinTemplate from './PinTemplate';
 import { getBenefits } from '../data/benefits';
 import { comparisons } from '../data/comparisons';
@@ -98,6 +99,8 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
             </div>
           )}
         </header>
+
+        <div className="max-w-3xl mx-auto"><TrustNotice navigateTo={navigateTo} /></div>
 
         {/* Answer-first summary for readers and answer engines */}
         <section aria-label="Quick answer" className="quick-answer max-w-3xl mx-auto space-y-2">

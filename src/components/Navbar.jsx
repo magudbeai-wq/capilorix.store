@@ -150,7 +150,7 @@ export default function Navbar({
                 CAPILORIX<span className="text-[#84683C]">.</span>
               </span>
               <span className="text-[9px] sm:text-xs tracking-[0.18em] sm:tracking-[0.25em] text-[#75592F] uppercase font-semibold block -mt-0.5">
-                Discover Better Beauty. Make Smarter Choices.
+                Choose by benefit, not by photo.
               </span>
             </button>
           </div>
@@ -220,6 +220,12 @@ export default function Navbar({
                 All ({products.length})
               </button>
 
+              {[['/hair-care-guide','Hair Care'],['/skincare-guide','Skincare'],['/wigs-guide','Wigs']].map(([path,label]) => (
+                <button key={path} onClick={() => handleNav(path)}
+                  className={`px-3.5 py-2 min-h-10 rounded-full whitespace-nowrap transition-all text-xs font-bold ${currentPath === path ? 'bg-[#84683C] text-white shadow-xs' : 'text-[#75592F] hover:bg-[#F2ECE4]'}`}>
+                  {label} Hub
+                </button>
+              ))}
               {mainCategories.map((cat) => {
                 const isActive = currentPath === `/${cat.slug}` || currentPath === `/${cat.slug}/`;
                 return (
@@ -328,7 +334,11 @@ export default function Navbar({
           </div>
 
           <div className="pt-3 border-t border-[#E9DFCE] flex flex-wrap gap-3 text-xs text-[#4F4A46]">
+            <button onClick={() => handleNav('/hair-care-guide')} className="hover:underline">Hair Care Hub</button>
+            <button onClick={() => handleNav('/skincare-guide')} className="hover:underline">Skincare Hub</button>
+            <button onClick={() => handleNav('/wigs-guide')} className="hover:underline">Wigs Hub</button>
             <button onClick={() => handleNav('/how-we-review')} className="hover:underline">How We Review</button>
+            <button onClick={() => handleNav('/authors/capilorix-editorial-team')} className="hover:underline">Who We Are</button>
             <button onClick={() => handleNav('/editorial-policy')} className="hover:underline">Editorial Policy</button>
             <button onClick={() => handleNav('/about')} className="hover:underline">About</button>
             <button onClick={() => handleNav('/disclosure')} className="hover:underline">FTC Disclosure</button>

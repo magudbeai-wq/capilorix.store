@@ -8,6 +8,8 @@ import BuyButton from './BuyButton';
 import { sortByEarningPotential } from '../data/merchantStatus';
 import { getBenefits } from '../data/benefits';
 import { comparisonsForProduct } from '../data/comparisons';
+import TrustNotice from './TrustNotice';
+import { hubForProduct } from '../data/hubs';
 
 export default function ProductReviewTemplate({ product, products = [], navigateTo }) {
   const [activeImage, setActiveImage] = useState(product.frontImage || product.image);
@@ -113,7 +115,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
                 className="w-10 h-10 rounded-full object-cover border border-[#D4C3A3]"
               />
               <div>
-                <div className="font-bold text-[#211D19]">{product.author || 'Capilorix Editorial Team'}</div>
+                <button onClick={() => navigateTo('/authors/capilorix-editorial-team')} className="font-bold text-[#211D19] hover:underline text-left">{product.author || 'Capilorix Editorial Team'}</button>
                 <div className="text-xs text-[#6F655B]">Independent Beauty Research Editors</div>
               </div>
             </div>
@@ -121,6 +123,8 @@ export default function ProductReviewTemplate({ product, products = [], navigate
             <span className="text-xs text-[#6F655B]">Desk research — not lab tested</span>
           </div>
         </header>
+
+        <TrustNotice navigateTo={navigateTo} />
 
         {/* Benefit-first summary: who it is for, why choose it, A/B links */}
         <section aria-label="Quick answer" className="quick-answer space-y-3">
@@ -138,6 +142,12 @@ export default function ProductReviewTemplate({ product, products = [], navigate
               </li>
             ))}
           </ul>
+          {product.verdict && (
+            <div className="rounded-xl border border-[#D4C3A3] bg-[#FFFFFF] p-4">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#75592F]">Verdict — who should buy, who should skip</p>
+              <p className="mt-1 text-sm leading-relaxed text-[#211D19]">{product.verdict}</p>
+            </div>
+          )}
           <p className="text-xs text-[#6F655B]">
             Listed price {product.currency}{product.price} at {product.merchant} — confirm before ordering.
             Affiliate disclosure: we may earn a commission if you buy through links on this page, at no extra cost to you.
@@ -152,6 +162,15 @@ export default function ProductReviewTemplate({ product, products = [], navigate
               ))}
             </div>
           )}
+          <p className="text-xs text-[#6F655B]">
+            More in this hub:{' '}
+            <button onClick={() => navigateTo(hubForProduct(product).path)} className="font-semibold text-[#75592F] underline underline-offset-2">
+              {hubForProduct(product).name} hub
+            </button>{' '}·{' '}
+            <button onClick={() => navigateTo('/how-we-review')} className="font-semibold text-[#75592F] underline underline-offset-2">
+              How we review
+            </button>
+          </p>
         </section>
 
         {/* ========================================================
