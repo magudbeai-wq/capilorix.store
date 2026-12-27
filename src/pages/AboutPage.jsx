@@ -13,7 +13,7 @@ export default function AboutPage() {
           About Capilorix
         </h1>
         <p className="text-base text-[#5A5552] max-w-2xl mx-auto font-light leading-relaxed">
-          Discover Better Beauty. Make Smarter Choices. We are an independent international beauty publication dedicated to forensic ingredient analysis, clinical efficacy reviews, and verified merchant pricing.
+          Discover Better Beauty. Make Smarter Choices. We are an independent beauty guide dedicated to ingredient analysis, ingredient and feature reviews, and listed merchant prices.
         </p>
       </div>
 
@@ -24,34 +24,34 @@ export default function AboutPage() {
             <span>Why Capilorix Was Founded</span>
           </h2>
           <p className="mb-4 text-[#5A5552]">
-            The international beauty and cosmetics industry is flooded with exaggerated marketing claims, counterfeit products, and confusing price fluctuations. <strong>Capilorix (capilorix.store)</strong> was built to serve as an authoritative, independent guide for discerning consumers across the USA, UK, Canada, and Australia.
+            The international beauty and cosmetics industry is flooded with exaggerated marketing claims, counterfeit products, and confusing price fluctuations. <strong>Capilorix (capilorix.store)</strong> was built to serve as an independent guide for discerning consumers across the USA, UK, Canada, and Australia.
           </p>
           <p className="text-[#5A5552]">
-            Whether we are evaluating microcrystal spicule serums from REVOLVE, bio-identical ceramide restoratives from NOTINO Europe, Cindy Crawford's melon stem cell elixirs on OnBuy, or K-beauty cushions from Amorepacific, our mission is unwavering: empower readers with forensic clarity and direct access to genuine merchant deals.
+            Whether we are evaluating microcrystal spicule serums from REVOLVE, bio-identical ceramide restoratives from NOTINO Europe, Cindy Crawford's melon stem cell elixirs on OnBuy, or K-beauty cushions from Amorepacific, our mission is unwavering: empower readers with clear ingredient information and links to merchant listings.
           </p>
         </div>
 
         <div className="p-8 rounded-3xl bg-[#FFFFFF] border border-[#EFE8DA] shadow-xs">
           <h2 className="text-2xl font-bold text-[#1A1A1A] font-serif mb-4 flex items-center gap-2">
             <ShieldCheck className="w-5 h-5 text-[#3D7055]" />
-            <span>Our 4-Stage Forensic Testing Standard</span>
+            <span>How We Research</span>
           </h2>
           <ul className="space-y-4 text-[#5A5552]">
             <li className="flex items-start gap-3">
-              <span className="font-bold text-[#A4895C] shrink-0 font-mono">1. Active Ingredient Forensics:</span>
-              <span>We audit published dermatological literature (PubMed, clinical trials) to determine whether claimed actives (e.g., Docosanol 10%, Urea 10%, French cantaloupe SOD, Micro-spicules) possess genuine, peer-reviewed clinical efficacy.</span>
+              <span className="font-bold text-[#A4895C] shrink-0 font-mono">1. Active Ingredient Research:</span>
+              <span>We read published ingredient lists and plain-language explanations of common actives (for example urea, niacinamide or salicylic acid) so readers can see what is in a formula. We are editors, not doctors or a laboratory.</span>
             </li>
             <li className="flex items-start gap-3">
-              <span className="font-bold text-[#A4895C] shrink-0 font-mono">2. Formulation Purity & Safety:</span>
-              <span>We verify absence of toxic contaminants, assess comedogenicity, check pH stability, and ensure formulas are suitable for delicate skin and scalp barriers.</span>
+              <span className="font-bold text-[#A4895C] shrink-0 font-mono">2. What to Check Before Buying:</span>
+              <span>We flag things shoppers may want to check first — fragrance, strong actives, allergens and usage warnings from the merchant listing. We cannot certify a product's safety or authenticity.</span>
             </li>
             <li className="flex items-start gap-3">
-              <span className="font-bold text-[#A4895C] shrink-0 font-mono">3. Real-World Sensorial Testing:</span>
-              <span>We evaluate absorption speed, weight, fragrance nuance, and practical daily wearability across diverse skin tones and skin types.</span>
+              <span className="font-bold text-[#A4895C] shrink-0 font-mono">3. Buyer Signals:</span>
+              <span>We point readers to recent buyer reviews on the merchant page for texture, scent and wear, and we never invent ratings or review counts.</span>
             </li>
             <li className="flex items-start gap-3">
-              <span className="font-bold text-[#A4895C] shrink-0 font-mono">4. Direct Pricing & Merchant Verification:</span>
-              <span>We track real-time pricing across authorized international retailers (CJ Affiliate, Revolve, Notino, OnBuy, Amore Mall, Macy's, Wayfair, Woot) to ensure readers secure genuine stock at authentic discounts.</span>
+              <span className="font-bold text-[#A4895C] shrink-0 font-mono">4. Listed Prices & Merchant Links:</span>
+              <span>We note the listed price when we publish and link to the merchant listing through affiliate networks such as CJ Affiliate. The merchant page always shows the current price.</span>
             </li>
           </ul>
         </div>
@@ -62,7 +62,7 @@ export default function AboutPage() {
             <span>Serving Global Beauty Connoisseurs</span>
           </h2>
           <p className="text-[#5A5552]">
-            Capilorix proudly serves readers in the United States, United Kingdom, Canada, Australia, and European Union. Our editorial board curates products with international availability, verified merchant tracking, and transparent currency localization.
+            Capilorix proudly serves readers in the United States, United Kingdom, Canada, Australia, and European Union. Our editorial team curates products with international availability, merchant links, and transparent currency localization.
           </p>
         </div>
       </div>

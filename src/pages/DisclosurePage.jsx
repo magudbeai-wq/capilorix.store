@@ -29,7 +29,7 @@ export default function DisclosurePage() {
                 In compliance with FTC guidelines, please assume that any link on <strong>Capilorix (capilorix.store)</strong> that directs you to an external merchant website is an affiliate tracking link. When you click these links and complete a purchase, Capilorix may earn a commission from the merchant partner.
               </p>
               <p className="mt-3 text-[#8A7147] font-semibold">
-                Crucially: This commission comes at ZERO additional cost to you. In many instances, using our verified promo links and discount codes provides exclusive discounts and savings negotiated with our retail partners.
+                Crucially: This commission comes at ZERO additional cost to you. In many instances, the price you pay is the merchant's price; we do not negotiate exclusive discounts.
               </p>
             </div>
           </div>
@@ -37,28 +37,28 @@ export default function DisclosurePage() {
 
         <div className="p-6 sm:p-8 rounded-3xl bg-[#FFFFFF] border border-[#EFE8DA] shadow-xs">
           <h2 className="text-xl font-bold text-[#1A1A1A] font-serif mb-3">
-            Our Verified Affiliate Network Partnerships
+            Affiliate Networks We Use
           </h2>
           <p className="mb-3 text-[#5A5552]">
-            Capilorix operates as an authorized digital publisher across reputable affiliate marketing networks, including:
+            Capilorix participates in affiliate marketing networks, including:
           </p>
           <ul className="list-disc list-inside space-y-2 text-[#5A5552]">
-            <li><strong>CJ Affiliate (Commission Junction)</strong>: Partnering with premier retail merchants such as REVOLVE, NOTINO Europe, OnBuy (UK, DE, FR, IE), Amore Mall (Amorepacific luxury beauty), Macy's, Wayfair North America, and Woot! / Amazon.</li>
-            <li><strong>Direct Merchant Programs</strong>: Authorized European and American beauty laboratories, dermatological skincare brands, and trichology specialists.</li>
+            <li><strong>CJ Affiliate (Commission Junction)</strong>: we link to merchant listings through CJ where we have been accepted into a merchant's program. A link to a merchant does not by itself mean that merchant endorses Capilorix.</li>
+            <li><strong>Direct Merchant Programs</strong>: where a brand offers its own affiliate program and we are accepted into it.</li>
           </ul>
         </div>
 
         <div className="p-6 sm:p-8 rounded-3xl bg-[#FFFFFF] border border-[#EFE8DA] shadow-xs">
           <h2 className="text-xl font-bold text-[#1A1A1A] font-serif mb-3">
-            Editorial Independence &amp; How We Test
+            Editorial Independence &amp; How We Research
           </h2>
           <p className="mb-4 text-[#5A5552]">
-            Affiliate compensation does not determine our product evaluations, comparison matrix rankings, or editorial scores. We frequently review and benchmark products with which we have no financial association if our readers benefit from the analysis.
+            Affiliate compensation does not determine which products we cover or what we say about them. Our guides are desk research based on published ingredients, features and listed prices; we are not a testing laboratory and we do not invent ratings.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
             <div className="flex items-center gap-2 p-3 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA]">
               <CheckCircle className="w-4 h-4 text-[#3D7055] shrink-0" />
-              <span>Independent Laboratory Testing</span>
+              <span>Independent desk research</span>
             </div>
             <div className="flex items-center gap-2 p-3 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA]">
               <CheckCircle className="w-4 h-4 text-[#3D7055] shrink-0" />
@@ -66,7 +66,7 @@ export default function DisclosurePage() {
             </div>
             <div className="flex items-center gap-2 p-3 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA]">
               <CheckCircle className="w-4 h-4 text-[#3D7055] shrink-0" />
-              <span>Transparent Price &amp; Stock Audits</span>
+              <span>Transparent Listed Prices</span>
             </div>
             <div className="flex items-center gap-2 p-3 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA]">
               <CheckCircle className="w-4 h-4 text-[#3D7055] shrink-0" />

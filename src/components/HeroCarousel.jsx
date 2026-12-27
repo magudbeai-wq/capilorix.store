@@ -7,13 +7,13 @@ export default function HeroCarousel({ onOpenQuiz }) {
   const slides = [
     {
       id: 1,
-      badge: "Clinical Hair Restoration",
+      badge: "At-Home Hair Devices",
       tagline: "FDA-Cleared Laser Tech",
-      title: "Activate Natural Follicle Regrowth",
-      subtitle: "Medical-grade 650nm photobiomodulation clinically proven to increase hair density by 37% without prescriptions.",
+      title: "Activate Natural Follicle support the look of fullerth",
+      subtitle: "at-home 650nm photobiomodulation marketed for at-home scalp care; results vary and are not guaranteed.",
       ctaText: "Explore Laser Caps",
       ctaLink: "#picks-section",
-      dealBadge: "Verified $100 OFF",
+      dealBadge: "Listed Offer",
       modelImg: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=80",
       productImg: "https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=600&q=80",
       bgGradient: "from-amber-950/40 via-[#121624] to-[#0b0d13]"
@@ -34,12 +34,12 @@ export default function HeroCarousel({ onOpenQuiz }) {
     {
       id: 3,
       badge: "Amore Mall Featured Partner",
-      tagline: "Ad ID: 17067613 • IOPE Clinical Sun Care",
+      tagline: "Ad ID: 17067613 • IOPE Sun Care",
       title: "IOPE UV Shield Tone Up Sun SPF50+",
       subtitle: "High-performance Korean anti-aging sunscreen with tone-up correction. Blocks micro-dust and UV rays with zero greasy hairline residue.",
       ctaText: "Check IOPE Price ($38)",
       ctaLink: "https://global.amoremall.com/products/iope-uv-sheild-tone-up-sun-spf50-pa-4?variant=45414287376522&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic",
-      dealBadge: "$38.00 • In Stock",
+      dealBadge: "$38.00 listed price",
       modelImg: "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1200&q=80",
       productImg: "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80",
       bgGradient: "from-emerald-950/40 via-[#121624] to-[#0b0d13]"
@@ -137,7 +137,7 @@ export default function HeroCarousel({ onOpenQuiz }) {
 
                 <div className="space-y-1.5">
                   <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 block">
-                    Verified Commercial Offer
+                    Merchant Offer
                   </span>
                   <h3 className="text-base font-bold text-white group-hover:text-amber-300 transition-colors">
                     {active.title}
@@ -150,7 +150,7 @@ export default function HeroCarousel({ onOpenQuiz }) {
                 <div className="mt-4 pt-3 border-t border-slate-800 flex items-center justify-between">
                   <span className="text-xs font-bold text-emerald-400 flex items-center gap-1">
                     <ShieldCheck className="w-3.5 h-3.5" />
-                    <span>Lab Tested</span>
+                    <span>desk reviewed</span>
                   </span>
                   <a
                     href="#picks-section"

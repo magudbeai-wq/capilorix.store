@@ -15,11 +15,11 @@ export default function BuyingGuide() {
     },
     {
       q: "How can I prevent ingrown hair bumps and inflamed follicles?",
-      a: "Follicular bumps typically occur when dead skin cells trap growing hairs inside the pore lining. Dermatologists recommend combining a BHA (such as 2% Salicylic Acid) to dissolve deep sebum with an AHA (such as Glycolic Acid) to exfoliate surface dead skin. Products like First Aid Beauty Ingrown Hair Pads provide this exact clinical combination."
+      a: "Follicular bumps typically occur when dead skin cells trap growing hairs inside the pore lining. Dermatologists recommend combining a BHA (such as 2% Salicylic Acid) to dissolve deep sebum with an AHA (such as Glycolic Acid) to exfoliate surface dead skin. Products like First Aid Beauty Ingrown Hair Pads provide this exact combination."
     },
     {
-      q: "Are the discounts and promo codes on Capilorix verified?",
-      a: "Yes. Our team works directly with official merchant affiliate networks (including CJ Affiliate and direct brand partnerships). Every coupon code, promotional discount, and bundled package displayed on Capilorix is hand-verified weekly."
+      q: "Are the prices on Capilorix guaranteed?",
+      a: "No. Prices and discounts shown here were the merchant's listed prices when we published the guide, and they can change. We do not issue coupon codes. Always confirm the final price on the merchant page before you buy."
     }
   ];
 
@@ -29,13 +29,13 @@ export default function BuyingGuide() {
         <div className="text-center max-w-2xl mx-auto mb-12">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-semibold uppercase tracking-wider mb-3">
             <BookOpen className="w-3.5 h-3.5" />
-            <span>Educational Authority</span>
+            <span>Buying Guidance</span>
           </div>
           <h2 className="text-3xl font-serif font-bold text-white">
             The Science of Hair & Scalp Restoration
           </h2>
           <p className="mt-3 text-sm text-slate-300">
-            Understand how clinical technologies work before investing your hard-earned money.
+            Understand how beauty technologies work before investing your hard-earned money.
           </p>
         </div>
 
@@ -77,7 +77,7 @@ export default function BuyingGuide() {
           <div className="flex items-center gap-2 mb-6">
             <HelpCircle className="w-5 h-5 text-amber-400" />
             <h3 className="text-xl font-bold text-white font-serif">
-              Frequently Asked Clinical Questions
+              Frequently Asked Questions
             </h3>
           </div>
 

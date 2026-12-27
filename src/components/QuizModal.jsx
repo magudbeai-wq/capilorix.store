@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { X, Sparkles, Check, ArrowRight, RotateCcw, ExternalLink, BookOpen, Star } from 'lucide-react';
+import { X, Sparkles, Check, ArrowRight, RotateCcw, ExternalLink, BookOpen } from 'lucide-react';
 import { products } from '../data/products';
 
 export default function QuizModal({ isOpen, onClose, navigateTo }) {
@@ -156,7 +156,7 @@ export default function QuizModal({ isOpen, onClose, navigateTo }) {
           <div className="space-y-4">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF8F5] border border-[#3D7055] text-xs font-semibold text-[#3D7055] uppercase tracking-wider">
               <Check className="w-3.5 h-3.5" />
-              <span>Clinical Match Formulated</span>
+              <span>Your Match</span>
             </div>
 
             <h3 className="text-2xl sm:text-3xl font-serif font-bold text-[#1A1A1A]">
@@ -176,11 +176,6 @@ export default function QuizModal({ isOpen, onClose, navigateTo }) {
                 <h4 className="font-serif font-bold text-base text-[#1A1A1A] leading-snug">
                   {result.name}
                 </h4>
-                <div className="flex items-center justify-center sm:justify-start gap-1 text-xs text-[#A4895C]">
-                  <Star className="w-3.5 h-3.5 fill-[#D4C3A3] text-[#A4895C]" />
-                  <span className="font-bold text-[#1A1A1A]">{result.rating}</span>
-                  <span className="text-[#8A847F]">({result.reviewCount} reviews)</span>
-                </div>
                 <div className="font-serif font-bold text-lg text-[#1A1A1A] pt-1">
                   {result.currency}{result.price.toFixed(2)}
                 </div>

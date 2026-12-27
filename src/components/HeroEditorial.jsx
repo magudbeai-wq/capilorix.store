@@ -1,5 +1,5 @@
 import React from 'react';
-import { Sparkles, ArrowRight, ShieldCheck, Award, Star, ExternalLink, BookOpen } from 'lucide-react';
+import { Sparkles, ArrowRight, ShieldCheck, Award, ExternalLink, BookOpen } from 'lucide-react';
 import { products } from '../data/products';
 
 export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct }) {
@@ -13,12 +13,9 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
     originalPrice: 32.00,
     discountPercent: 28,
     currency: "$",
-    rating: 4.96,
-    reviewCount: 3890,
-    badge: "Viral Micro-Spicule Sensation • High EPC",
+    badge: "Viral Micro-Spicule Sensation • Editor's pick",
     image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=85",
     affiliateUrl: "https://www.anrdoezrs.net/click-101917646-13237228?url=http%3A%2F%2Fwww.revolve.com%2Fcontent%2Fdeeplink%2Fwomens%2Fproduct%2FRUHL-WU33&sid=capilorix_hero_rael",
-    verifiedCoupon: "REVOLVEDEAL (Verified $23.00 Price)"
   };
 
   return (
@@ -32,7 +29,7 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
         <div className="flex flex-wrap items-center justify-between gap-3 mb-8 pb-4 border-b border-[#EFE8DA]">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FAF8F5] border border-[#D4C3A3] text-xs font-semibold text-[#8A7147] tracking-wider uppercase">
             <Award className="w-3.5 h-3.5 text-[#A4895C]" />
-            <span>Autumn/Winter 2026 Clinical Evaluation Issue</span>
+            <span>Autumn/Winter 2026 Beauty Guide Issue</span>
           </div>
 
           <div className="text-xs text-[#8A847F] tracking-widest uppercase font-mono">
@@ -48,36 +45,36 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
             
             <div className="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-[#B85D6A] uppercase">
               <span className="w-8 h-[1px] bg-[#B85D6A]"></span>
-              <span>The Independent Dermal Authority</span>
+              <span>Independent Beauty Research</span>
             </div>
 
             <h1 className="text-3xl sm:text-5xl lg:text-6xl font-serif font-black tracking-tight text-[#1A1A1A] leading-[1.12]">
               The New Science of Radiance: <br className="hidden sm:inline" />
               <span className="italic font-normal font-editorial text-[#8A7147]">
-                Micro-Spicules, Stem Cells &amp; Barrier Healing.
+                Micro-Spicules, Stem Cells &amp; Barrier Care.
               </span>
             </h1>
 
             <p className="text-base sm:text-lg text-[#5A5552] leading-relaxed max-w-2xl font-light">
-              We conduct forensic ingredient breakdowns, laboratory efficacy benchmarks, and real-world 30-day trials on the season's {products.length} most potent beauty and wellness formulas—connecting you directly to verified merchant pricing.
+              We compare published ingredients, product features and listed merchant prices across {products.length} beauty and wellness products, so you can see what is in a formula before you spend.
             </p>
 
-            {/* Author Byline & Verification Credentials */}
+            {/* Author Byline */}
             <div className="flex items-center gap-4 py-2">
               <div className="w-11 h-11 rounded-full bg-[#EFE8DA] border-2 border-white shadow-xs overflow-hidden shrink-0">
                 <img 
-                  src="https://images.unsplash.com/photo-1594824813589-4b68fd5bb49a?auto=format&fit=crop&w=200&q=80" 
-                  alt="Dr. Sarah Lin, Clinical Dermal Specialist"
+                  src="/pinterest-avatar.jpg" 
+                  alt="Capilorix Editorial Team"
                   className="w-full h-full object-cover" 
                 />
               </div>
               <div className="text-xs">
                 <div className="font-semibold text-[#1A1A1A] flex items-center gap-1.5">
-                  <span>Curated by Dr. Sarah Lin &amp; The Capilorix Editorial Board</span>
+                  <span>Curated by the Capilorix Editorial Team</span>
                   <ShieldCheck className="w-3.5 h-3.5 text-[#3D7055]" />
                 </div>
                 <div className="text-[#8A847F]">
-                  Peer-Benchmarked • Zero Sponsored Biases • Updated Daily
+                  Desk research • Affiliate links disclosed • Prices change — confirm at the merchant
                 </div>
               </div>
             </div>
@@ -92,7 +89,7 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
                 }}
                 className="px-7 py-3.5 rounded-full bg-[#1A1A1A] hover:bg-[#2D2D2A] text-[#FDFBF7] text-sm font-semibold tracking-wide transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2 group"
               >
-                <span>Explore All {products.length} Verified Reviews</span>
+                <span>Explore All {products.length} Product Guides</span>
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
               </button>
 
@@ -109,15 +106,15 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
             <div className="pt-4 grid grid-cols-3 gap-3 border-t border-[#EFE8DA] text-center sm:text-left">
               <div>
                 <span className="block text-xl sm:text-2xl font-serif font-black text-[#1A1A1A]">{products.length}</span>
-                <span className="text-[11px] text-[#8A847F] uppercase tracking-wider">Formulas Benchmarked</span>
+                <span className="text-[11px] text-[#8A847F] uppercase tracking-wider">Products compared</span>
               </div>
               <div>
-                <span className="block text-xl sm:text-2xl font-serif font-black text-[#1A1A1A]">4.94<span className="text-[#A4895C] text-sm font-sans font-normal">/5</span></span>
-                <span className="text-[11px] text-[#8A847F] uppercase tracking-wider">Average Clinical Score</span>
+                <span className="block text-xl sm:text-2xl font-serif font-black text-[#1A1A1A]">Desk</span>
+                <span className="text-[11px] text-[#8A847F] uppercase tracking-wider">Research, not lab testing</span>
               </div>
               <div>
-                <span className="block text-xl sm:text-2xl font-serif font-black text-[#1A1A1A]">100%</span>
-                <span className="text-[11px] text-[#8A847F] uppercase tracking-wider">Authentic Photography</span>
+                <span className="block text-xl sm:text-2xl font-serif font-black text-[#1A1A1A]">Affiliate</span>
+                <span className="text-[11px] text-[#8A847F] uppercase tracking-wider">Links disclosed</span>
               </div>
             </div>
 
@@ -130,7 +127,6 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
               {/* Gold Ribbon Sticker */}
               <div className="absolute top-4 left-4 z-20">
                 <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF8F5] border border-[#D4C3A3] text-[11px] font-bold text-[#8A7147] tracking-wider uppercase shadow-xs">
-                  <Star className="w-3.5 h-3.5 fill-[#D4C3A3] text-[#A4895C]" />
                   <span>Editor's #1 Overall Pick</span>
                 </span>
               </div>
@@ -138,11 +134,11 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
               {/* Discount Sticker */}
               <div className="absolute top-4 right-4 z-20">
                 <span className="inline-block px-2.5 py-1 rounded-full bg-[#B85D6A] text-white text-xs font-bold shadow-xs">
-                  {product.discountPercent}% OFF
+                  Listed {product.discountPercent}% off
                 </span>
               </div>
 
-              {/* High-Resolution Authentic Image Container */}
+              {/* Product Image */}
               <div className="relative h-72 sm:h-80 w-full rounded-xl overflow-hidden bg-[#FAF8F5] mb-5 border border-[#F2ECE4]">
                 <img
                   src={product.image}
@@ -154,7 +150,7 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
                 {/* Floating Image Caption */}
                 <div className="absolute bottom-3 left-3 right-3 text-white text-xs flex items-center justify-between">
                   <span className="bg-black/60 backdrop-blur-xs px-2.5 py-1 rounded-md font-mono text-[11px]">
-                    Verified Lab Sample
+                    Illustrative photo
                   </span>
                   <span className="bg-white/90 backdrop-blur-xs text-[#1A1A1A] px-2.5 py-1 rounded-md font-bold text-[11px]">
                     {product.merchant}
@@ -166,15 +162,6 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
               <div className="space-y-3">
                 <div className="flex items-center justify-between text-xs text-[#8A847F]">
                   <span className="font-semibold uppercase tracking-wider text-[#B85D6A]">{product.brand}</span>
-                  <div className="flex items-center gap-1 text-[#A4895C]">
-                    <div className="flex">
-                      {[...Array(5)].map((_, i) => (
-                        <Star key={i} className="w-3.5 h-3.5 fill-[#D4C3A3] text-[#A4895C]" />
-                      ))}
-                    </div>
-                    <span className="font-bold text-[#1A1A1A] ml-1">{product.rating}</span>
-                    <span className="text-[#8A847F]">({product.reviewCount})</span>
-                  </div>
                 </div>
 
                 <h3 className="text-xl font-serif font-bold text-[#1A1A1A] leading-snug">
@@ -182,7 +169,7 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
                 </h3>
 
                 <p className="text-xs text-[#5A5552] line-clamp-2">
-                  Viral 2,000-strength microcrystal spicules penetrate deep beneath the epidermal surface to accelerate turnover, shrink pores, and restore glass-skin clarity.
+                  A micro-spicule night serum marketed for resurfacing and pore appearance. Expect a tingling sensation; patch-test first and check buyer reviews.
                 </p>
 
                 {/* Pricing & Deals */}
@@ -194,7 +181,7 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
                     {product.currency}{product.originalPrice.toFixed(2)}
                   </span>
                   <span className="text-xs font-semibold text-[#3D7055] ml-auto">
-                    In Stock &amp; Verified
+                    Check price &amp; stock at merchant
                   </span>
                 </div>
 

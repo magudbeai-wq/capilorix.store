@@ -3,7 +3,7 @@ import { articleService } from '../services/articleService';
 import { productService } from '../services/productService';
 import { authors, getAuthorById } from '../data/authors';
 import { mainCategories } from '../data/categories';
-import { BookOpen, Search, Clock, ArrowRight, Star, ShieldCheck, Sparkles, Filter, Layers } from 'lucide-react';
+import { BookOpen, Search, Clock, ArrowRight, ShieldCheck, Sparkles, Filter, Layers } from 'lucide-react';
 
 export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
   const [selectedCategory, setSelectedCategory] = useState(initialCategory);
@@ -31,7 +31,6 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
       authorTitle: authorObj.title,
       authorAvatar: authorObj.avatar,
       readTime: art.readTime || '8 min read',
-      rating: 4.95,
       date: art.publishedAt || '2026-10-28',
       isCmsArticle: true
     };
@@ -41,18 +40,17 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
   const formattedProductReviews = products.map((p) => ({
     id: p.id,
     slug: p.slug,
-    title: p.blogTitle || `${p.name} In-Depth Laboratory Review`,
+    title: p.blogTitle || `${p.name} In-Depth editorial review`,
     subtitle: `${p.brand} • ${p.merchant}`,
     excerpt: p.blogSummary || p.description,
     coverImage: p.frontImage || p.image,
     category: p.mainCategory || p.category.toLowerCase(),
     format: 'review',
-    author: p.author || 'Dr. Elena Vance, PhD',
-    authorTitle: 'Senior Cosmetic Chemist',
-    authorAvatar: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80',
+    author: 'Capilorix Editorial Team',
+    authorTitle: 'Independent Beauty Research Editors',
+    authorAvatar: '/pinterest-avatar.jpg',
     readTime: p.readTime || '6 min read',
-    rating: p.rating || 4.85,
-    date: p.lastVerifiedDate || '2026-10-30',
+    date: p.publishedDate || '',
     isCmsArticle: false
   }));
 
@@ -97,10 +95,10 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
                 <span>The Capilorix Beauty Dispatch</span>
               </div>
               <h1 className="text-3xl sm:text-5xl font-serif font-black text-[#1A1A1A]">
-                Clinical Reviews &amp; Forensic Guides
+                product guides &amp; ingredient guides
               </h1>
               <p className="mt-2 text-sm text-[#5A5552] max-w-2xl font-light">
-                Every formula evaluated by board-certified dermal specialists, cosmetic chemists, and trichologists. Explore {allEditorial.length} forensic reviews and guides below.
+                Every formula evaluated by our editorial team, using published ingredient lists and merchant information. Explore {allEditorial.length} ingredient reviews and guides below.
               </p>
             </div>
 
@@ -124,7 +122,7 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
               />
               <div className="absolute top-4 left-4 flex gap-2">
                 <span className="px-3 py-1 rounded-full bg-[#1A1A1A] text-white text-xs font-serif font-bold">
-                  Lead Story • Clinical Roundup
+                  Lead Story • Editorial Roundup
                 </span>
                 <span className="px-2.5 py-1 rounded-full bg-white/90 backdrop-blur-xs text-[#8A7147] text-xs font-bold uppercase tracking-wider font-mono">
                   {leadStory.category}
@@ -136,12 +134,8 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
               <div className="space-y-3">
                 <div className="flex items-center justify-between text-xs text-[#8A847F]">
                   <span className="font-bold text-[#A4895C] uppercase tracking-wider font-mono">
-                    Verified Laboratory Audit
+                    Editorial Guide
                   </span>
-                  <div className="flex items-center gap-1 text-[#A4895C]">
-                    <Star className="w-3.5 h-3.5 fill-[#D4C3A3] text-[#A4895C]" />
-                    <span className="font-bold text-[#1A1A1A]">{leadStory.rating}</span>
-                  </div>
                 </div>
 
                 <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#1A1A1A] leading-snug group-hover:text-[#8A7147] transition-colors">

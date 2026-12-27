@@ -4,7 +4,7 @@ import { mainCategories } from '../data/categories';
 import ProductComparisonTemplate from '../components/ProductComparisonTemplate';
 import { 
   Award, 
-  Star, 
+  
   ExternalLink, 
   BookOpen, 
   Scale,
@@ -32,7 +32,7 @@ export default function ComparisonsPage({ navigateTo }) {
         <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-[#8A847F] mb-6">
           <button onClick={() => navigateTo('/')} className="hover:text-[#1A1A1A]">Home</button>
           <span>/</span>
-          <span className="text-[#1A1A1A] font-semibold">Comparisons &amp; Benchmarks</span>
+          <span className="text-[#1A1A1A] font-semibold">Comparisons &amp; comparisons</span>
         </nav>
 
         {/* View Mode Switcher */}
@@ -42,7 +42,7 @@ export default function ComparisonsPage({ navigateTo }) {
               Formulation Comparison Hub
             </h1>
             <p className="text-xs sm:text-sm text-[#5A5552] mt-1 font-light">
-              Benchmark actives, delivery mechanisms, size, pricing, and independent pros &amp; cons.
+              comparison actives, delivery mechanisms, size, pricing, and independent pros &amp; cons.
             </p>
           </div>
 
@@ -122,7 +122,7 @@ export default function ComparisonsPage({ navigateTo }) {
                   <tr className="bg-[#FDFBF7] border-b border-[#EFE8DA] text-xs text-[#8A7147] uppercase tracking-wider font-mono">
                     <th className="py-4 px-6 font-semibold">Formula &amp; Brand</th>
                     <th className="py-4 px-4 font-semibold">Category</th>
-                    <th className="py-4 px-4 font-semibold">Score</th>
+                    <th className="py-4 px-4 font-semibold">Merchant</th>
                     <th className="py-4 px-4 font-semibold">Key Actives</th>
                     <th className="py-4 px-4 font-semibold">Price</th>
                     <th className="py-4 px-6 text-right font-semibold">Quick Actions</th>
@@ -159,11 +159,7 @@ export default function ComparisonsPage({ navigateTo }) {
                       </td>
 
                       <td className="py-4 px-4 whitespace-nowrap">
-                        <div className="flex items-center gap-1.5">
-                          <Star className="w-3.5 h-3.5 fill-[#D4C3A3] text-[#A4895C]" />
-                          <span className="font-bold text-[#1A1A1A]">{p.rating}</span>
-                          <span className="text-xs text-[#8A847F]">({p.reviewCount})</span>
-                        </div>
+                        <span className="text-xs text-[#5A5552]">{p.merchant}</span>
                       </td>
 
                       <td className="py-4 px-4">

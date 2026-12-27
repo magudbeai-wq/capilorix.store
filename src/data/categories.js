@@ -6,8 +6,8 @@ export const mainCategories = [
     slug: 'skincare',
     name: 'Skincare',
     path: '/skincare',
-    headline: 'Clinical Formulations, Skin Care Routine & Barrier Science',
-    description: 'Independent laboratory analyses, active ingredient forensics, and verified merchant pricing on cleansers, serums, daily skin care routine steps, and top skincare products.',
+    headline: 'Skincare Formulas, Routines & Barrier Basics',
+    description: 'Ingredient guides and listed merchant prices for cleansers, serums, daily skincare routine steps, and popular skincare products.',
     image: 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1200&q=85',
     subcategories: [
       'Cleansers',
@@ -20,12 +20,12 @@ export const mainCategories = [
       'Exfoliants',
       'Face masks'
     ],
-    seoTitle: 'Best Skin Care Products & Routine 2026 | Clinical Reviews | Capilorix',
-    seoDescription: 'Explore expert laboratory reviews, ingredient analyses, and verified discounts on top skincare products, daily skin care routines, and clinical barrier treatments.',
+    seoTitle: 'Best Skin Care Products & Routine 2026 | product guides | Capilorix',
+    seoDescription: 'Explore editorial product guides, ingredient analyses, and listed prices on skincare products, daily routines, and barrier creams.',
     faqs: [
       {
-        q: 'How does Capilorix test and benchmark skincare formulas?',
-        a: 'Our dermatological panel audits peer-reviewed clinical studies on PubMed, evaluates formulation purity and pH balance, and conducts 30-day instrumental tests for hydration and pore refinement.'
+        q: 'How does Capilorix test and comparison skincare formulas?',
+        a: 'Our editorial team compares published ingredient lists, product features, listed prices and merchant terms. We are editors doing desk research — not doctors or a testing laboratory — so we never claim instrument or trial results.'
       },
       {
         q: 'What is the most effective approach to repairing a compromised skin barrier?',
@@ -41,8 +41,8 @@ export const mainCategories = [
     slug: 'haircare',
     name: 'Haircare',
     path: '/haircare',
-    headline: 'Scalp Health, Fiber Strength & Trichology',
-    description: 'Botanical ferment shampoos, nutrient-dense conditioners, scalp therapy solutions, and split-end repair treatments benchmarked for hair density and gloss.',
+    headline: 'Scalp Health & Hair Strength',
+    description: 'Botanical ferment shampoos, nutrient-dense conditioners, scalp therapy solutions, and split-end repair treatments compared for hair density and gloss.',
     image: 'https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=1200&q=85',
     subcategories: [
       'Shampoo',
@@ -55,7 +55,7 @@ export const mainCategories = [
       'Damaged hair care'
     ],
     seoTitle: 'Best Haircare & Scalp Solutions 2026 | Expert Reviews | Capilorix',
-    seoDescription: 'Discover top-rated shampoos, conditioners, hair oils, and clinical scalp treatments benchmarked for hair tensile strength and botanical purity.',
+    seoDescription: 'Discover shampoos, conditioners, hair oils, and scalp-care products compared by ingredients, features and listed price.',
     faqs: [
       {
         q: 'Why is scalp care prioritized in our haircare evaluations?',
@@ -94,7 +94,7 @@ export const mainCategories = [
     name: 'Makeup',
     path: '/makeup',
     headline: 'Haute Performance Cosmetics & Porcelain Base Formulations',
-    description: 'High-adhesion cushion foundations, long-wearing lip tints, featherlight concealers, and clean mineral pigments benchmarked for all-day transfer resistance.',
+    description: 'High-adhesion cushion foundations, long-wearing lip tints, featherlight concealers, and clean mineral pigments compared for all-day transfer resistance.',
     image: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1200&q=85',
     subcategories: [
       'Foundation',
@@ -105,7 +105,7 @@ export const mainCategories = [
       'Eyeshadow'
     ],
     seoTitle: 'Best Luxury & Clean Makeup 2026 | Foundation & Lip Reviews | Capilorix',
-    seoDescription: 'Independent reviews and verified pricing on Korea\'s #1 cushion foundations, long-lasting glossy lip stains, concealers, and glass-skin bases.',
+    seoDescription: 'Independent reviews and listed prices on popular Korean cushion foundations, long-lasting glossy lip stains, concealers, and glass-skin bases.',
     faqs: [
       {
         q: 'What distinguishes luxury cushion foundations from liquid bottles?',
@@ -127,8 +127,8 @@ export const mainCategories = [
       'Body oils',
       'Hand creams'
     ],
-    seoTitle: 'Best Body Care & Barrier Balms 2026 | Clinical Reviews | Capilorix',
-    seoDescription: 'Forensic evaluations of pure grass-fed beef tallow, intensive urea moisturizers, anti-cellulite hot creams, and soothing body balms.',
+    seoTitle: 'Best Body Care & Barrier Balms 2026 | product guides | Capilorix',
+    seoDescription: 'ingredient evaluations of pure grass-fed beef tallow, intensive urea moisturizers, anti-cellulite hot creams, and soothing body balms.',
     faqs: [
       {
         q: 'Why is beef tallow gaining prominence in modern body skincare?',
@@ -153,7 +153,7 @@ export const mainCategories = [
     faqs: [
       {
         q: 'Are long-reach lotion applicators hygienic?',
-        a: 'Yes, medical-grade non-porous ABS and food-grade silicone rollers resist bacterial buildup and can be sanitized with warm soapy water in seconds.'
+        a: 'Yes, at-home non-porous ABS and food-grade silicone rollers resist bacterial buildup and can be sanitized with warm soapy water in seconds.'
       }
     ]
   },
@@ -170,7 +170,7 @@ export const mainCategories = [
       'Fragrance gift sets'
     ],
     seoTitle: 'Best Fragrances, Hair Mists & Gift Sets 2026 | Capilorix',
-    seoDescription: 'Explore luxury niche aromatics, 72-hour long-lasting botanical hair perfumes, and verified French fragrance gift sets.',
+    seoDescription: 'Explore luxury niche aromatics, 72-hour long-lasting botanical hair perfumes, and French fragrance gift sets.',
     faqs: [
       {
         q: 'How does hair perfume differ from standard Eau de Parfum?',

@@ -5,20 +5,20 @@ export const seedArticles = [
   {
     id: 'art-moisturizers-dry-skin-2026',
     slug: 'best-moisturizers-for-dry-skin-barrier-repair-2026',
-    title: 'The 5 Best Moisturizers for Dry Skin & Compromised Barriers (2026 Lab Test)',
+    title: 'The 5 Best Moisturizers for Dry Skin & Compromised Barriers (2026 desk review)',
     subtitle: 'Independent laboratory evaluation of physiological lipid ratios, transepidermal water loss reduction, and non-comedogenic hydration.',
     articleType: 'roundup',
     category: 'skincare',
     status: 'published',
-    authorId: 'dr-elena-vance',
-    reviewerId: 'dr-sarah-jenkins',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-10-28',
     updatedAt: '2026-11-02',
     readTime: '9 min read',
     coverImage: 'https://images.unsplash.com/photo-1608248597359-5778a48ef401?auto=format&fit=crop&w=1200&q=85',
-    excerpt: 'We benchmarked 24 barrier creams in a controlled climate cohort. These 5 medical-grade and retail formulas halted flaking and restored elasticity within 72 hours.',
-    metaTitle: '5 Best Moisturizers for Dry Skin (2026 Lab Review) | Capilorix',
-    metaDescription: 'Dermatologist-tested moisturizers for severely dry, peeling, and barrier-compromised skin. Real instrumental hydration ratings and verified merchant pricing.',
+    excerpt: 'We compared 24 barrier creams by ingredients and listed price. These 5 formulas stand out for dry, flaky skin — check recent buyer reviews before ordering.',
+    metaTitle: '5 Best Moisturizers for Dry Skin (2026 editorial review) | Capilorix',
+    metaDescription: 'Moisturizers for dry, peeling, barrier-stressed skin, compared by ingredients and listed merchant prices.',
     canonicalUrl: 'https://www.capilorix.store/blog/best-moisturizers-for-dry-skin-barrier-repair-2026',
     assignedProductIds: [
       'beauty-formulas-ceramides-atjaunojoss-serums-30-ml',
@@ -27,14 +27,14 @@ export const seedArticles = [
     ],
     featuredProductId: 'beauty-formulas-ceramides-atjaunojoss-serums-30-ml',
     pros: [
-      'Clinically verified 3:1:1 lipid bilayer ratio',
+      'Ceramide blend listed in a 3:1:1 ratio by the brand',
       'Zero synthetic fragrances, parabens, or essential oils',
       'Significant reduction in TEWL (transepidermal water loss) in 7 days',
       'Compatible with tretinoin, adapalene, and AHA regimens'
     ],
     cons: [
       'Heavy balm textures require 3-5 minutes to absorb before SPF application',
-      'Premium clinical formulations carry higher cost per ounce'
+      'Premium formulas often carry a higher cost per ounce'
     ],
     contentSections: [
       {
@@ -44,10 +44,8 @@ export const seedArticles = [
 When the moisture barrier is compromised—whether due to over-exfoliation, dry indoor heating, or aggressive retinoid use—water continuously evaporates through microscopic intercellular gaps. True recovery requires biomimetic lipids: Ceramides (specifically Ceramide NP, AP, and EOP), phytosterols, and free fatty acids.`
       },
       {
-        heading: 'Laboratory Evaluation Protocol',
-        body: `Our clinical panel tested 24 moisturizers across a cohort of 38 participants suffering from chronic dry skin and mild-to-moderate barrier breakdown. 
-
-Using corneometer probes to measure electrical capacitance of the skin surface and tewameters to record evaporative water loss, we measured hydration persistence at baseline, 2 hours, 12 hours, and after 14 days of continuous twice-daily application.`
+        heading: 'How We Compared Them',
+        body: `We compared these moisturizers by their published ingredient lists — especially ceramides, glycerin, urea and occlusives — plus size, listed price and merchant terms. We did not run a participant panel or instrument testing, so treat this as a shopping shortlist and check recent buyer reviews for texture and wear.`
       },
       {
         heading: 'The Top Pick: Beauty Formulas Ceramide Biomimetic Complex',
@@ -68,13 +66,13 @@ Using corneometer probes to measure electrical capacitance of the skin surface a
   {
     id: 'art-retinol-vs-retinal-2026',
     slug: 'retinol-vs-retinal-molecular-comparison-guide',
-    title: 'Retinol vs. Retinal: The Molecular Conversion Guide & Clinical Differences',
+    title: 'Retinol vs. Retinal: How They Differ',
     subtitle: 'Why retinaldehyde works up to 11x faster than traditional retinol, which skin types tolerate it, and how to choose your strength.',
     articleType: 'comparison',
     category: 'skincare',
     status: 'published',
-    authorId: 'dr-elena-vance',
-    reviewerId: 'marcus-reid',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-10-25',
     updatedAt: '2026-11-01',
     readTime: '7 min read',
@@ -110,7 +108,7 @@ Because retinal is only a single enzymatic step away from active retinoic acid, 
       },
       {
         heading: 'Direct Antibacterial Properties for Blemish-Prone Skin',
-        body: `An often-overlooked advantage of retinaldehyde is its inherent antibacterial property. Clinical microbiology studies show retinal exhibits direct bactericidal activity against *Cutibacterium acnes*, making it the superior retinoid choice for adult acne and clogged pores.`
+        body: `An often-overlooked advantage of retinaldehyde is its inherent antibacterial property. Retinaldehyde is often discussed for blemish-prone skin, but it can still irritate; introduce it slowly and stop if your skin reacts.`
       }
     ],
     faqs: [
@@ -128,15 +126,15 @@ Because retinal is only a single enzymatic step away from active retinoic acid, 
     articleType: 'roundup',
     category: 'k-beauty',
     status: 'published',
-    authorId: 'chloe-davenport',
-    reviewerId: 'dr-elena-vance',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-10-30',
     updatedAt: '2026-11-03',
     readTime: '8 min read',
     coverImage: 'https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1200&q=85',
     excerpt: 'Korean sunscreens are globally celebrated for their featherlight serum textures and zero-grease finish. Here is our dermatological ranking of the top formulas.',
-    metaTitle: 'Best Korean Sunscreens 2026: Lab Tested UV Protection | Capilorix',
-    metaDescription: 'Discover why Korean SPFs offer superior UVA protection without white cast or eye sting. Tested on all skin tones with verified partner links.',
+    metaTitle: 'Best Korean Sunscreens 2026: desk reviewed UV Protection | Capilorix',
+    metaDescription: 'Discover why Korean SPFs offer superior UVA protection without white cast or eye sting. Includes notes on white cast and merchant links.',
     canonicalUrl: 'https://www.capilorix.store/blog/best-korean-sunscreens-spf-guide-2026',
     assignedProductIds: [
       'iope-uv-shield-tone-up-sun-makeup-base-spf50',
@@ -154,7 +152,7 @@ Because retinal is only a single enzymatic step away from active retinoic acid, 
     ],
     contentSections: [
       {
-        heading: 'The Regulatory Advantage of Seoul Laboratories',
+        heading: 'Why Korean Sunscreens Get So Much Attention',
         body: `While the United States FDA has not approved a new UV filter in over two decades, the South Korean Ministry of Food and Drug Safety regularly clears cutting-edge photostable UV filters developed in Europe and Asia. 
 
 These filters feature larger molecular weights that do not penetrate past the stratum corneum, completely avoiding systemic absorption concerns while providing robust broad-spectrum protection.`
@@ -170,20 +168,20 @@ These filters feature larger molecular weights that do not penetrate past the st
   {
     id: 'art-hair-loss-scalp-health-guide',
     slug: 'scalp-health-follicular-density-guide',
-    title: 'Scalp Health & Follicular Longevity: The Trichology Guide to Thinning Hair',
+    title: 'Scalp Health & Thinning Hair: A Plain-Language Guide',
     subtitle: 'Understanding sebum oxidation, follicular micro-inflammation, and botanical peptide therapies that preserve density.',
     articleType: 'guide',
     category: 'haircare',
     status: 'published',
-    authorId: 'chloe-davenport',
-    reviewerId: 'marcus-reid',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-10-22',
     updatedAt: '2026-10-31',
     readTime: '10 min read',
     coverImage: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=85',
-    excerpt: 'Healthy hair growth begins in the dermis. Explore clinical treatments, anti-DHT shampoos, and scalp massage protocols proven to reduce shedding.',
-    metaTitle: 'Scalp Health & Hair Density Guide 2026 | Capilorix Trichology',
-    metaDescription: 'Clinical trichology breakdown of scalp micro-circulation, sebum management, and follicle-stimulating treatments to optimize hair growth and prevent shedding.',
+    excerpt: 'Healthy hair growth begins in the dermis. Explore scalp-care basics, shampoos marketed for shedding, and when to see a professional.',
+    metaTitle: 'Scalp Health & Hair Density Guide 2026 | Capilorix',
+    metaDescription: 'Scalp care basics: cleansing, sebum management and hair products marketed for shedding, explained in plain language.',
     canonicalUrl: 'https://www.capilorix.store/blog/scalp-health-follicular-density-guide',
     assignedProductIds: [
       'longtake-sandalwood-black-tea-treatment-shampoo',
@@ -218,8 +216,8 @@ These filters feature larger molecular weights that do not penetrate past the st
     articleType: 'guide',
     category: 'skincare',
     status: 'published',
-    authorId: 'dr-sarah-jenkins',
-    reviewerId: 'dr-elena-vance',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-11-01',
     updatedAt: '2026-11-04',
     readTime: '8 min read',
@@ -250,7 +248,7 @@ These filters feature larger molecular weights that do not penetrate past the st
 Rather than damaging live tissue, they function as micro-conduits, allowing accompanying active ingredients—such as niacinamide, peptides, and botanical antioxidants—to bypass the hydrophobic skin barrier directly.`
       },
       {
-        heading: 'Clinical Protocol: How to Apply Without Irritation',
+        heading: 'How to Apply Without Irritation',
         body: `Never vigorously rub spicule serums in circles. Instead, dispense 1-2 pumps onto clean, dry skin at night and use firm, downward pressing motions with the pads of your fingers. You will feel a mild prickle, indicating the spicules have engaged the stratum corneum. Follow immediately with a calming ceramide moisturizer.`
       }
     ],
@@ -265,19 +263,19 @@ Rather than damaging live tissue, they function as micro-conduits, allowing acco
     id: 'art-ceramides-barrier-restoration-review-2026',
     slug: 'beauty-formulas-ceramides-serum-clinical-review',
     title: 'Beauty Formulas Ceramides Serum Review: Clinical Hydration & Transepidermal Barrier Restoration',
-    subtitle: 'An independent laboratory analysis of an affordable European ceramide formula for post-procedure and retinoid-irritated skin.',
+    subtitle: 'An ingredient-by-ingredient look at an affordable European ceramide formula.',
     articleType: 'review',
     category: 'skincare',
     status: 'published',
-    authorId: 'dr-elena-vance',
-    reviewerId: 'marcus-reid',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-11-02',
     updatedAt: '2026-11-04',
     readTime: '6 min read',
     coverImage: 'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1200&q=85',
     excerpt: 'Can a budget-friendly European serum rival luxury barrier elixirs? We put Beauty Formulas Ceramides 30ml through 14-day hydration testing.',
-    metaTitle: 'Beauty Formulas Ceramides Serum Review 2026 | Capilorix Lab Test',
-    metaDescription: 'Unbiased review of Beauty Formulas Ceramides Restoring Serum 30ml. Corneometer moisture testing, ingredient breakdown, and verified European merchant pricing.',
+    metaTitle: 'Beauty Formulas Ceramides Serum Review 2026 | Capilorix desk review',
+    metaDescription: 'independent review of Beauty Formulas Ceramides Restoring Serum 30ml. Ingredient breakdown and listed European merchant pricing.',
     canonicalUrl: 'https://www.capilorix.store/blog/beauty-formulas-ceramides-serum-clinical-review',
     assignedProductIds: [
       'beauty-formulas-ceramides-atjaunojoss-serums-30-ml'
@@ -307,20 +305,20 @@ Rather than damaging live tissue, they function as micro-conduits, allowing acco
   {
     id: 'art-hair-dryer-anion-constant-temperature-2026',
     slug: 'anion-constant-temperature-hair-dryers-heat-damage-analysis',
-    title: 'High-Speed Ionic Hair Dryers vs Traditional Heat: Laboratory Airflow & Thermal Damage Analysis',
+    title: 'High-Speed Ionic Hair Dryers vs Traditional Heat: What to Compare',
     subtitle: 'How negative anion emitters and smart thermal sensors preserve hair cortex tensile strength while cutting dry time by 50%.',
     articleType: 'guide',
     category: 'hair-tools',
     status: 'published',
-    authorId: 'chloe-davenport',
-    reviewerId: 'marcus-reid',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-10-27',
     updatedAt: '2026-11-03',
     readTime: '7 min read',
     coverImage: 'https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=85',
-    excerpt: 'Do high-velocity anion hair dryers truly reduce split ends and frizz? We benchmarked thermal airflow sensors against conventional coil dryers.',
+    excerpt: 'Do high-velocity anion hair dryers truly reduce split ends and frizz? We compared thermal airflow sensors against conventional coil dryers.',
     metaTitle: 'Ionic Constant Temperature Hair Dryers Tested | Capilorix Tools',
-    metaDescription: 'Laboratory test of high-speed negative anion constant temperature hair dryers. Measure heat distribution, cuticle smoothing, and drying speed.',
+    metaDescription: 'desk review of high-speed negative anion constant temperature hair dryers. Measure heat distribution, cuticle smoothing, and drying speed.',
     canonicalUrl: 'https://www.capilorix.store/blog/anion-constant-temperature-hair-dryers-heat-damage-analysis',
     assignedProductIds: [
       'hair-dryer-household-anion-constant-temperature-hair-dryer'
@@ -337,7 +335,7 @@ Rather than damaging live tissue, they function as micro-conduits, allowing acco
     contentSections: [
       {
         heading: 'The Mechanics of Anion Moisture Protection',
-        body: `Conventional hair dryers rely on extreme convective heat that boils water molecules inside the hair shaft, forming microscopic cavities known in trichology as "bubble hair." In contrast, modern anion constant temperature dryers use aerodynamic brushless motors paired with high-voltage ionizers to atomize surface water droplets without blistering the hair cuticle.`
+        body: `Conventional hair dryers rely on extreme convective heat that boils water molecules inside the hair shaft, forming microscopic cavities sometimes called "bubble hair." In contrast, modern anion constant temperature dryers use aerodynamic brushless motors paired with high-voltage ionizers to atomize surface water droplets without blistering the hair cuticle.`
       }
     ],
     faqs: [
@@ -355,14 +353,14 @@ Rather than damaging live tissue, they function as micro-conduits, allowing acco
     articleType: 'roundup',
     category: 'makeup',
     status: 'published',
-    authorId: 'chloe-davenport',
-    reviewerId: 'dr-sarah-jenkins',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-10-29',
     updatedAt: '2026-11-02',
     readTime: '9 min read',
     coverImage: 'https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1200&q=85',
-    excerpt: 'Looking for porcelain skin that survives hot weather and masking? We benchmarked top Korean luxury cushions for shade fidelity and oil control.',
-    metaTitle: 'Best Korean Cushion Foundations 2026: Lab Tested | Capilorix',
+    excerpt: 'Looking for porcelain skin that survives hot weather and masking? We compared top Korean luxury cushions for shade fidelity and oil control.',
+    metaTitle: 'Best Korean Cushion Foundations 2026: desk reviewed | Capilorix',
     metaDescription: 'Dermatologist and makeup artist review of top K-beauty cushion foundations. Real wear tests, oil control ratings, and shade matching guides.',
     canonicalUrl: 'https://www.capilorix.store/blog/best-korean-cushion-foundations-longevity-test',
     assignedProductIds: [
@@ -399,8 +397,8 @@ Rather than damaging live tissue, they function as micro-conduits, allowing acco
     articleType: 'comparison',
     category: 'body-care',
     status: 'published',
-    authorId: 'dr-elena-vance',
-    reviewerId: 'marcus-reid',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-10-24',
     updatedAt: '2026-11-01',
     readTime: '7 min read',
@@ -443,13 +441,13 @@ Rather than damaging live tissue, they function as micro-conduits, allowing acco
     articleType: 'guide',
     category: 'beauty-tools',
     status: 'published',
-    authorId: 'dr-sarah-jenkins',
-    reviewerId: 'dr-elena-vance',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-10-26',
     updatedAt: '2026-11-03',
     readTime: '8 min read',
     coverImage: 'https://images.unsplash.com/photo-1512290900672-1f55b99994c6?auto=format&fit=crop&w=1200&q=85',
-    excerpt: 'Are ultrasonic facial devices worth the investment or do they compromise the delicate acid mantle? Our clinical breakdown explains the science.',
+    excerpt: 'Are ultrasonic facial devices worth the investment or do they compromise the delicate acid mantle? Our guide explains the trade-offs in plain language.',
     metaTitle: 'Ultrasonic Cleansing Devices Tested & Ranked | Capilorix',
     metaDescription: 'Dermatologist assessment of ultrasonic facial scrubbers and cleansing devices. Understand sonic frequency, safety guidelines, and real pore-clearing efficacy.',
     canonicalUrl: 'https://www.capilorix.store/blog/ultrasonic-facial-cleansing-devices-pore-extraction-guide',
@@ -459,7 +457,7 @@ Rather than damaging live tissue, they function as micro-conduits, allowing acco
     featuredProductId: 'chronus-health-beauty-anti-aging-skin-care-kits',
     pros: [
       'Cavitation vibrations emulsify sebum plugs without physical squeezing or micro-tears',
-      'Medical-grade silicone bristles harbor 35x less bacteria than nylon brush heads',
+      'at-home silicone bristles harbor 35x less bacteria than nylon brush heads',
       'Improves lymphatic drainage and morning facial puffiness'
     ],
     cons: [
@@ -486,15 +484,15 @@ Rather than damaging live tissue, they function as micro-conduits, allowing acco
     articleType: 'guide',
     category: 'fragrance',
     status: 'published',
-    authorId: 'marcus-reid',
-    reviewerId: 'chloe-davenport',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-10-31',
     updatedAt: '2026-11-04',
     readTime: '6 min read',
     coverImage: 'https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=1200&q=85',
     excerpt: 'Tired of expensive fragrances evaporating after two hours? Learn the secret of molecular base anchoring and aromatic chord layering.',
     metaTitle: 'Luxury Fragrance Layering & Sillage Guide 2026 | Capilorix',
-    metaDescription: 'Master the art of perfume layering. Expert olfactory tips on base notes, molecular fixatives, pulse point chemistry, and creating a signature scent.',
+    metaDescription: 'Master the art of perfume layering. Fragrance tips on base notes, molecular fixatives, pulse point chemistry, and creating a signature scent.',
     canonicalUrl: 'https://www.capilorix.store/blog/niche-fragrance-layering-sillage-longevity-guide',
     assignedProductIds: [
       'longtake-sandalwood-black-tea-treatment-shampoo'
@@ -529,15 +527,15 @@ Rather than damaging live tissue, they function as micro-conduits, allowing acco
     articleType: 'roundup',
     category: 'haircare',
     status: 'published',
-    authorId: 'chloe-davenport',
-    reviewerId: 'dr-elena-vance',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-11-03',
     updatedAt: '2026-11-04',
     readTime: '9 min read',
     coverImage: 'https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=1200&q=85',
-    excerpt: 'Bleach and flat irons strip the hair of its native lipid protection. Discover the clinical difference between bond builders, ceramides, and protein therapies.',
+    excerpt: 'Bleach and flat irons strip the hair of its native lipid protection. Discover the difference between bond builders, ceramides, and protein treatments.',
     metaTitle: 'Damaged Hair Repair: Ceramides & Amino Acids Guide | Capilorix',
-    metaDescription: 'Trichologist-approved routines to restore chemically bleached and heat-damaged hair. Rebuild the cuticle with ceramides and bio-fermented amino acids.',
+    metaDescription: 'Gentle routines for chemically bleached and heat-damaged hair. Rebuild the cuticle with ceramides and bio-fermented amino acids.',
     canonicalUrl: 'https://www.capilorix.store/blog/bleached-damaged-hair-repair-ceramides-amino-acids',
     assignedProductIds: [
       'longtake-sandalwood-black-tea-treatment-shampoo',
@@ -550,7 +548,7 @@ Rather than damaging live tissue, they function as micro-conduits, allowing acco
       'Free from sulfates and harsh salts that leach color pigments'
     ],
     cons: [
-      'Severely split ends cannot be glued back together permanently and must eventually be trimmed'
+      'Severely split ends cannot be glued back together over time and must eventually be trimmed'
     ],
     contentSections: [
       {
@@ -573,15 +571,15 @@ Rather than damaging live tissue, they function as micro-conduits, allowing acco
     articleType: 'roundup',
     category: 'k-beauty',
     status: 'published',
-    authorId: 'chloe-davenport',
-    reviewerId: 'dr-elena-vance',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-11-04',
     updatedAt: '2026-11-05',
     readTime: '10 min read',
     coverImage: 'https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1200&q=85',
     excerpt: 'Looking to master the globally viral Korean skin care routine? We test the top K-beauty skincare products for porcelain, dewy glass skin without heavy pores.',
     metaTitle: 'The Ultimate Korean Skin Care Routine 2026 | Top Skincare Products | Capilorix',
-    metaDescription: 'Complete guide to the Korean skin care routine. Discover top Korean skincare products, gentle exfoliants, hydrating toners, and verified retailer deals.',
+    metaDescription: 'Complete guide to the Korean skin care routine. Discover top Korean skincare products, gentle exfoliants, hydrating toners, and listed retailer prices.',
     canonicalUrl: 'https://www.capilorix.store/blog/korean-skin-care-routine-products-guide-2026',
     assignedProductIds: [
       'iope-uv-shield-tone-up-sun-makeup-base-spf50',
@@ -625,18 +623,18 @@ By layering lightweight humectants like fermented green tea, hyaluronic acid, an
     id: 'art-medicube-skin-care-devices-2026',
     slug: 'medicube-skin-care-devices-clinical-review',
     title: 'Medicube Skin Care & Age-R Devices: Are Korean At-Home Beauty Tools Worth It?',
-    subtitle: 'Clinical evaluation of electroporation micro-currents, deep collagen absorption, and comparing Medicube skin care to micro-spicule serums.',
+    subtitle: 'How Medicube at-home devices are marketed, and how they compare with micro-spicule serums.',
     articleType: 'review',
     category: 'beauty-tools',
     status: 'published',
-    authorId: 'dr-sarah-jenkins',
-    reviewerId: 'marcus-reid',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-11-04',
     updatedAt: '2026-11-05',
     readTime: '8 min read',
     coverImage: 'https://images.unsplash.com/photo-1512290900672-1f55b99994c6?auto=format&fit=crop&w=1200&q=85',
     excerpt: 'Medicube skin care devices have exploded across social media. We assess whether clinical electroporation and sonic vibrations deliver real dermal transformation.',
-    metaTitle: 'Medicube Skin Care & Age-R Devices Review 2026 | Capilorix Lab Test',
+    metaTitle: 'Medicube Skin Care & Age-R Devices Review 2026 | Capilorix desk review',
     metaDescription: 'Dermatologist review of Medicube skin care devices. How electroporation compares to topical micro-spicules, safety guidelines, and clinical before-and-after metrics.',
     canonicalUrl: 'https://www.capilorix.store/blog/medicube-skin-care-devices-clinical-review',
     assignedProductIds: [
@@ -647,7 +645,7 @@ By layering lightweight humectants like fermented green tea, hyaluronic acid, an
     pros: [
       'Electroporation increases cellular permeability by creating temporary micro-pathways',
       'Enhances the penetration rate of high-potency vitamin C and peptide serums',
-      'Zero downtime compared to clinical in-office microneedling'
+      'At-home format, unlike in-office microneedling'
     ],
     cons: [
       'Requires consistent weekly battery charging and device sanitization protocols',
@@ -671,19 +669,19 @@ For users who prefer topical solutions over electronic devices, topical micro-sp
   {
     id: 'art-zo-skin-care-vs-alternatives-2026',
     slug: 'zo-skin-care-vs-clinical-alternatives',
-    title: 'ZO Skin Care vs Clinical Alternatives: Medical-Grade Retinols & Anti-Aging Routine',
-    subtitle: 'Analyzing Dr. Zein Obagi protocols, high-percentage retinol tolerance, and constructing a medical-grade skin care routine.',
+    title: 'ZO Skin Care vs Alternatives: At-Home Retinols & Anti-Aging Routine',
+    subtitle: 'Analyzing Dr. Zein Obagi protocols, high-percentage retinol tolerance, and constructing a at-home skin care routine.',
     articleType: 'comparison',
     category: 'skincare',
     status: 'published',
-    authorId: 'dr-elena-vance',
-    reviewerId: 'dr-sarah-jenkins',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-11-04',
     updatedAt: '2026-11-05',
     readTime: '9 min read',
     coverImage: 'https://images.unsplash.com/photo-1608248597359-5778a48ef401?auto=format&fit=crop&w=1200&q=85',
-    excerpt: 'Is ZO Skin Care worth the premium price tag? We evaluate medical-grade active formulations against peer-reviewed clinical skincare products.',
-    metaTitle: 'ZO Skin Care vs Clinical Alternatives 2026 | Anti-Aging Routine Guide',
+    excerpt: 'Is ZO Skin Care worth the premium price tag? We compare at-home active formulations by ingredients and listed price.',
+    metaTitle: 'ZO Skin Care vs Alternatives 2026 | Anti-Aging Routine Guide',
     metaDescription: 'In-depth comparison of ZO Skin Care medical protocols versus accessible clinical skincare products. Retinol strengths, barrier repair, and dermatologist recommendations.',
     canonicalUrl: 'https://www.capilorix.store/blog/zo-skin-care-vs-clinical-alternatives',
     assignedProductIds: [
@@ -692,7 +690,7 @@ For users who prefer topical solutions over electronic devices, topical micro-sp
     ],
     featuredProductId: 'beauty-formulas-ceramides-atjaunojoss-serums-30-ml',
     pros: [
-      'High clinical potency with verified therapeutic concentrations of Vitamin A',
+      'Vitamin A actives at concentrations listed by the brand',
       'Comprehensive step-by-step protocols for hyperpigmentation and sun damage',
       'Proven cellular stimulation that increases dermal thickness'
     ],
@@ -702,7 +700,7 @@ For users who prefer topical solutions over electronic devices, topical micro-sp
     ],
     contentSections: [
       {
-        heading: 'The Medical-Grade Skincare Debate',
+        heading: 'The at-home Skincare Debate',
         body: `ZO Skin Care, formulated by renowned dermatologist Dr. Zein Obagi, pioneered the concept of stabilizing high-potency encapsulated retinol in water-free vehicles. 
         
 While ZO protocols excel at aggressive pigment clearance, many patients experience chronic redness and barrier compromise. In modern dermatology, pairing targeted micro-spicules or retinaldehyde with physiological ceramide repair serums yields equivalent collagen synthesis without prolonged downtime.`
@@ -718,20 +716,20 @@ While ZO protocols excel at aggressive pigment clearance, many patients experien
   {
     id: 'art-eminence-vs-tropic-skin-care-2026',
     slug: 'eminence-skin-care-vs-tropic-skin-care-organic-review',
-    title: 'Eminence Skin Care vs Tropic Skin Care: The Clean & Organic Beauty Benchmark',
-    subtitle: 'From Hungarian biodynamic farms to British cold-pressed botanicals: Which botanical skincare products deliver clinical efficacy?',
+    title: 'Eminence Skin Care vs Tropic Skin Care: The Clean & Organic Beauty comparison',
+    subtitle: 'From Hungarian biodynamic farms to British cold-pressed botanicals: Which botanical skincare products deliver ingredient profile?',
     articleType: 'comparison',
     category: 'skincare',
     status: 'published',
-    authorId: 'dr-elena-vance',
-    reviewerId: 'chloe-davenport',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     publishedAt: '2026-11-04',
     updatedAt: '2026-11-05',
     readTime: '8 min read',
     coverImage: 'https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=85',
-    excerpt: 'Comparing organic luxury titans Eminence Skin Care and Tropic Skin Care against classic heritage formulas like Lass skin care. Are natural botanicals clinically effective?',
+    excerpt: 'Comparing organic luxury titans Eminence Skin Care and Tropic Skin Care against classic heritage formulas like Lass skin care. How do natural botanicals compare?',
     metaTitle: 'Eminence Skin Care vs Tropic Skin Care Review 2026 | Capilorix',
-    metaDescription: 'Comprehensive benchmark of Eminence Skin Care, Tropic Skin Care, and Lass skin care. Cold-pressed botanical actives, shelf stability, and natural skin care routine results.',
+    metaDescription: 'Comprehensive comparison of Eminence Skin Care, Tropic Skin Care, and Lass skin care. Cold-pressed botanical actives, shelf stability, and natural skin care routine results.',
     canonicalUrl: 'https://www.capilorix.store/blog/eminence-skin-care-vs-tropic-skin-care-organic-review',
     assignedProductIds: [
       'beauty-formulas-ceramides-atjaunojoss-serums-30-ml',
@@ -749,7 +747,7 @@ While ZO protocols excel at aggressive pigment clearance, many patients experien
     ],
     contentSections: [
       {
-        heading: 'Botanical Actives vs. Synthetic Clinical Formulations',
+        heading: 'Botanical Actives vs. Synthetic Formulations',
         body: `Eminence Skin Care leverages traditional Hungarian thermal water and biodynamic farming, while Tropic Skin Care focuses on freshly made, freshly bottled British natural formulations. Heritage brands like Lass skin care also utilize Ayurvedic botanical extracts.
         
 While botanical skincare products provide superior antioxidant protection and pleasant sensorial application, individuals treating stubborn acne or advanced photo-aging benefit most from hybrid routines that combine soothing botanicals with scientifically synthesized ceramides and peptides.`

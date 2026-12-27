@@ -41,10 +41,8 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
     affiliateUrl: '',
     affiliateNetwork: 'CJ Affiliate',
     targetCountry: 'US',
-    commissionInfo: '10% CPS / EPC: $8.33',
+    commissionInfo: 'Commission terms vary by merchant',
     status: 'published',
-    rating: 4.8,
-    reviewCount: 120
   };
 
   const [formData, setFormData] = useState(initialForm);
@@ -505,7 +503,7 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
                     type="text"
                     value={formData.commissionInfo || ''}
                     onChange={(e) => setFormData({ ...formData, commissionInfo: e.target.value })}
-                    placeholder="e.g. 10% CPS / EPC $8.33"
+                    placeholder="e.g. 10% commission"
                     className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
                   />
                 </div>

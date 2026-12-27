@@ -52,13 +52,13 @@ export default function AffiliateRedirectPage({ productId, navigateTo }) {
         <div>
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF8F5] border border-[#D4C3A3] text-[11px] font-semibold uppercase tracking-wider text-[#8A7147] mb-2">
             <ShieldCheck className="w-3.5 h-3.5 text-[#A4895C]" />
-            <span>Capilorix Verified Commercial Partner</span>
+            <span>Affiliate Link Disclosure</span>
           </div>
           <h1 className="text-2xl font-serif font-black text-[#1A1A1A]">
             Redirecting to {product.merchant}
           </h1>
           <p className="text-xs text-[#8A847F] mt-2 max-w-sm mx-auto">
-            You are being securely directed to the official merchant storefront for <span className="font-semibold text-[#1A1A1A]">{product.name}</span> with verified pricing and discounts applied.
+            You are being securely directed to the official merchant storefront for <span className="font-semibold text-[#1A1A1A]">{product.name}</span> — please confirm the current price and any discount on the merchant page.
           </p>
         </div>
 
@@ -71,7 +71,7 @@ export default function AffiliateRedirectPage({ productId, navigateTo }) {
           <div className="truncate">
             <div className="font-bold text-xs text-[#1A1A1A] truncate">{product.name}</div>
             <div className="text-[11px] text-[#A4895C] font-semibold mt-0.5">
-              Verified Price: {product.currency || '$'}{product.price}
+              Listed price (confirm at merchant): {product.currency || '$'}{product.price}
             </div>
             <div className="text-[10px] text-[#8A847F] mt-0.5">
               Partner: {product.merchant} ({product.affiliateNetwork || 'CJ Affiliate'})

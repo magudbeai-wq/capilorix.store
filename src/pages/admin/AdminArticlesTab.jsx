@@ -25,8 +25,8 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
     articleType: 'roundup', // 'roundup', 'review', 'comparison', 'guide'
     category: 'skincare',
     status: 'draft', // 'draft', 'under-review', 'published', 'archived'
-    authorId: 'dr-elena-vance',
-    reviewerId: 'dr-sarah-jenkins',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
     readTime: '8 min read',
     coverImage: 'https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1200&q=85',
     excerpt: '',
@@ -39,7 +39,7 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
     consText: '',
     bodyContent: '',
     faqs: [
-      { question: 'How was this tested?', answer: 'Tested using instrumental corneometer and cohort evaluations over 30 days.' }
+      { question: 'How was this researched?', answer: 'Desk research: ingredients, features, listed price and merchant terms. No lab or trial testing.' }
     ]
   };
 
@@ -421,7 +421,7 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                   required
                   value={formData.title}
                   onChange={(e) => handleTitleChange(e.target.value)}
-                  placeholder="e.g. The 5 Best Moisturizers for Dry Skin (2026 Lab Test)"
+                  placeholder="e.g. The 5 Best Moisturizers for Dry Skin (2026 desk review)"
                   className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-sm text-[#1A1A1A] font-serif font-bold focus:outline-none focus:border-[#A4895C]"
                 />
               </div>
@@ -648,7 +648,7 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                   rows="7"
                   value={formData.bodyContent}
                   onChange={(e) => setFormData({ ...formData, bodyContent: e.target.value })}
-                  placeholder="### Why Most Barrier Creams Fail&#10;&#10;Standard commercial lotions rely on...&#10;&#10;### Laboratory Evaluation Protocol&#10;&#10;Our clinical panel tested 24 moisturizers..."
+                  placeholder="### Why Most Barrier Creams Fail&#10;&#10;Standard commercial lotions rely on...&#10;&#10;### How We Compared Them&#10;&#10;We compared ingredients, size and listed price..."
                   className="w-full px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] font-mono text-xs focus:outline-none focus:border-[#A4895C]"
                 />
               </div>

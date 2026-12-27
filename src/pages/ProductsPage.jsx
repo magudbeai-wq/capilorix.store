@@ -28,7 +28,7 @@ export default function ProductsPage({ navigateTo, initialCategory = 'All' }) {
 
   // Sort
   const sorted = [...filtered].sort((a, b) => {
-    if (sortBy === 'rating') return b.rating - a.rating;
+    if (sortBy === 'name') return a.name.localeCompare(b.name);
     if (sortBy === 'price-low') return a.price - b.price;
     if (sortBy === 'price-high') return b.price - a.price;
     return 0; // featured maintains curated order
@@ -59,10 +59,10 @@ export default function ProductsPage({ navigateTo, initialCategory = 'All' }) {
                 <span>The Capilorix Curated Directory</span>
               </div>
               <h1 className="text-3xl sm:text-5xl font-serif font-black text-[#1A1A1A]">
-                All Benchmarked Beauty Formulas
+                All compared Beauty Formulas
               </h1>
               <p className="mt-2 text-sm text-[#5A5552] max-w-2xl font-light">
-                Browse our complete catalog of {products.length} laboratory-tested skincare, haircare, cosmetics, anti-aging, and dermal recovery products with verified direct merchant pricing.
+                Browse {products.length} skincare, haircare, cosmetics, anti-aging, and body-care products compared by ingredients, features and listed merchant prices.
               </p>
             </div>
 
@@ -100,7 +100,7 @@ export default function ProductsPage({ navigateTo, initialCategory = 'All' }) {
                 className="bg-[#FAF8F5] border border-[#EFE8DA] rounded-xl px-3 py-2 text-xs font-semibold text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
               >
                 <option value="featured">Editorial Rank (Featured)</option>
-                <option value="rating">Highest Peer Rating</option>
+                <option value="name">Name A–Z</option>
                 <option value="price-low">Price: Low to High</option>
                 <option value="price-high">Price: High to Low</option>
               </select>

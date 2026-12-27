@@ -23,7 +23,7 @@ export default function CategoryShowcase({ navigateTo }) {
               Featured Beauty Categories
             </h2>
             <p className="mt-2 text-sm text-[#5A5552] max-w-xl font-light">
-              Explore lab-verified benchmarks and editorial reviews across all 8 specialized beauty and dermatological sectors.
+              Explore ingredient comparisons and editorial reviews across all 8 specialized beauty and beauty categories.
             </p>
           </div>
 

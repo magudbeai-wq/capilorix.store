@@ -21,7 +21,7 @@ export default function LatestBeautyArticles({ navigateTo }) {
               Latest Editorial Reviews &amp; Articles
             </h2>
             <p className="mt-2 text-sm text-[#5A5552] max-w-xl font-light">
-              Unbiased reviews written by clinical dermal specialists, cosmetic chemists, and trichology contributors.
+              independent reviews written by our editorial team, our editorial team.
             </p>
           </div>
 

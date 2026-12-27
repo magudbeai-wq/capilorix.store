@@ -42,7 +42,7 @@ export default function CategoryPage({ categorySlug, navigateTo, subCategoryPara
 
   // Sort
   const sortedProducts = [...categoryProducts].sort((a, b) => {
-    if (sortBy === 'rating') return b.rating - a.rating;
+    if (sortBy === 'name') return a.name.localeCompare(b.name);
     if (sortBy === 'price-low') return a.price - b.price;
     if (sortBy === 'price-high') return b.price - a.price;
     return 0; // featured maintains curated ranking
@@ -77,7 +77,7 @@ export default function CategoryPage({ categorySlug, navigateTo, subCategoryPara
             <div className="lg:col-span-8 space-y-4">
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF8F5] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#8A7147]">
                 <Award className="w-3.5 h-3.5 text-[#A4895C]" />
-                <span>Capilorix Department Benchmark</span>
+                <span>Capilorix Department comparison</span>
               </div>
 
               <h1 className="text-3xl sm:text-5xl font-serif font-black text-[#1A1A1A] tracking-tight">
@@ -98,19 +98,19 @@ export default function CategoryPage({ categorySlug, navigateTo, subCategoryPara
                   <span className="font-serif font-bold text-lg text-[#1A1A1A] block">
                     {categoryProducts.length}
                   </span>
-                  <span className="uppercase text-[10px] tracking-wider">Benchmarked Formulas</span>
+                  <span className="uppercase text-[10px] tracking-wider">Products Compared</span>
                 </div>
                 <div className="w-[1px] h-8 bg-[#EFE8DA] hidden sm:block" />
                 <div>
                   <span className="font-serif font-bold text-lg text-[#3D7055] block">
                     100%
                   </span>
-                  <span className="uppercase text-[10px] tracking-wider">Independent Audits</span>
+                  <span className="uppercase text-[10px] tracking-wider">Editorial Research</span>
                 </div>
                 <div className="w-[1px] h-8 bg-[#EFE8DA] hidden sm:block" />
                 <div>
                   <span className="font-serif font-bold text-lg text-[#1A1A1A] block">
-                    Verified
+                    Desk-researched
                   </span>
                   <span className="uppercase text-[10px] tracking-wider">Direct Merchant Pricing</span>
                 </div>
@@ -161,7 +161,7 @@ export default function CategoryPage({ categorySlug, navigateTo, subCategoryPara
                 className="bg-[#FAF8F5] border border-[#EFE8DA] rounded-xl px-3 py-2 text-xs font-semibold text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
               >
                 <option value="featured">Editorial Rank (Featured)</option>
-                <option value="rating">Highest Peer Rating</option>
+                <option value="name">Name A–Z</option>
                 <option value="price-low">Price: Low to High</option>
                 <option value="price-high">Price: High to Low</option>
               </select>
@@ -232,7 +232,7 @@ export default function CategoryPage({ categorySlug, navigateTo, subCategoryPara
           <section className="bg-[#FFFFFF] rounded-3xl border border-[#EFE8DA] p-6 sm:p-10 shadow-xs space-y-6">
             <div className="flex items-center gap-2 text-xs font-bold text-[#8A7147] uppercase tracking-wider font-mono">
               <HelpCircle className="w-4 h-4 text-[#A4895C]" />
-              <span>Dermatological Guidance &amp; FAQ</span>
+              <span>General Guidance &amp; FAQ</span>
             </div>
 
             <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#1A1A1A]">
@@ -256,7 +256,7 @@ export default function CategoryPage({ categorySlug, navigateTo, subCategoryPara
             <div className="pt-4 border-t border-[#F5EFE6] flex flex-wrap items-center justify-between gap-4 text-xs text-[#8A847F]">
               <div className="flex items-center gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#3D7055]" />
-                <span>Audited against peer-reviewed clinical research and FTC 16 CFR § 255.</span>
+                <span>Researched from published ingredient information. Affiliate links are disclosed.</span>
               </div>
               <button
                 onClick={() => navigateTo('/editorial-policy')}

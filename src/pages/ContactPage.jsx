@@ -12,6 +12,9 @@ export default function ContactPage() {
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    const subject = encodeURIComponent(formData.subject);
+    const body = encodeURIComponent(`${formData.message}\n\n— ${formData.name} (${formData.email})`);
+    window.location.href = `mailto:editorial@capilorix.store?subject=${subject}&body=${body}`;
     setSubmitted(true);
   };
 
@@ -20,13 +23,13 @@ export default function ContactPage() {
       <div className="text-center mb-12">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-[#8A7147] text-xs font-semibold uppercase tracking-wider mb-4">
           <Mail className="w-3.5 h-3.5 text-[#A4895C]" />
-          <span>Concierge &amp; Inquiries</span>
+          <span>Contact &amp; Inquiries</span>
         </div>
         <h1 className="text-4xl sm:text-5xl font-serif font-black text-[#1A1A1A] mb-4">
-          Editorial &amp; Partnership Concierge
+          Contact the Editorial Team
         </h1>
         <p className="text-sm text-[#5A5552] max-w-xl mx-auto font-light leading-relaxed">
-          For affiliate network managers, brand review submissions, reader inquiries, and international syndication partnerships.
+          For affiliate network managers, brands, and readers. Email is the fastest way to reach us.
         </p>
       </div>
 
@@ -51,19 +54,19 @@ export default function ContactPage() {
               </div>
 
               <div>
-                <span className="text-[#8A847F] block uppercase font-semibold text-[10px] font-mono">Editorial Board</span>
+                <span className="text-[#8A847F] block uppercase font-semibold text-[10px] font-mono">Editorial Team</span>
                 <span className="font-mono text-[#1A1A1A]">editorial@capilorix.store</span>
               </div>
 
               <div>
                 <span className="text-[#8A847F] block uppercase font-semibold text-[10px] font-mono">Response Window</span>
-                <span className="text-[#3D7055] font-semibold">Within 24 business hours (Mon-Fri)</span>
+                <span className="text-[#3D7055] font-semibold">We reply as soon as we can; no guaranteed response time</span>
               </div>
             </div>
 
             <div className="pt-4 border-t border-[#F5EFE6] text-xs text-[#8A847F] leading-relaxed">
               <ShieldCheck className="w-4 h-4 text-[#3D7055] inline mr-1 -mt-0.5" />
-              <span>Independent editorial discretion applies to all product sample submissions.</span>
+              <span>We choose which products to cover independently; sending a sample does not guarantee coverage.</span>
             </div>
           </div>
         </div>
@@ -74,9 +77,9 @@ export default function ContactPage() {
             {submitted ? (
               <div className="py-12 text-center space-y-3">
                 <CheckCircle2 className="w-12 h-12 text-[#3D7055] mx-auto" />
-                <h3 className="text-xl font-serif font-bold text-[#1A1A1A]">Inquiry Dispatched</h3>
+                <h3 className="text-xl font-serif font-bold text-[#1A1A1A]">Your email app should open</h3>
                 <p className="text-xs text-[#5A5552] max-w-sm mx-auto">
-                  Thank you for reaching out to the Capilorix Editorial Desk. A senior member of our team will review your inquiry within 24 business hours.
+                  We opened a pre-filled email to editorial@capilorix.store in your mail app — please press send there to deliver it. If nothing opened, email us directly at editorial@capilorix.store.
                 </p>
               </div>
             ) : (

@@ -17,16 +17,13 @@ export const products = [
     "originalPrice": 32,
     "discountPercent": 28,
     "currency": "$",
-    "rating": 4.96,
-    "reviewCount": 3890,
-    "badge": "Viral Micro-Spicule Sensation • High EPC",
+    "badge": "Viral Micro-Spicule Sensation • Editor's pick",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-13237228?url=http%3A%2F%2Fwww.revolve.com%2Fcontent%2Fdeeplink%2Fwomens%2Fproduct%2FRUHL-WU33&sid=capilorix_rael-microcrystal-activated-pm-serum-2000-review",
     "destinationUrl": "http://www.revolve.com/content/deeplink/womens/product/RUHL-WU33",
-    "verifiedCoupon": "REVOLVEDEAL (Verified $23.00 Price)",
     "inStock": true,
-    "targetAudience": "Adults seeking clinical pore refinement, overnight texture renewal & non-acid exfoliation.",
+    "targetAudience": "Adults interested in pore appearance and overnight resurfacing without acids.",
     "skinType": "Blemish-Prone, Textured & Congested Skin",
     "keyIngredients": [
       "2,000 Natural Micro-Spicules",
@@ -34,7 +31,7 @@ export const products = [
       "Centella Asiatica Leaf Extract",
       "Triple Hyaluronic Acid"
     ],
-    "author": "Dr. Sarah Lin, Clinical Dermal Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 28, 2026",
     "readTime": "6 min read",
     "blogTitle": "Rael Microcrystal Activated PM Serum 2000 In-Depth Review: Does Micro-Spicule Skincare Really Work?",
@@ -46,14 +43,14 @@ export const products = [
       "Fragrance-Free, Non-Comedogenic Formula for Blemish-Prone Skin (Use 2-3x Weekly)"
     ],
     "pros": [
-      "Unrivaled $38.96 7-day affiliate network EPC on luxury retailer REVOLVE",
+      "Listed by a major beauty retailer, so price and returns are easy to check",
       "Viral micro-crystal prickling sensation activates deep cellular repair and pore shrinking overnight",
       "Smooths persistent hormonal breakouts, rough keratin, and stubborn clogged hairline pores"
     ],
     "cons": [
       "Mild active prickling sensation is normal upon application as micro-crystals absorb"
     ],
-    "verdict": "The viral micro-spicule skincare phenomenon from REVOLVE. Engineered with 2,000 active microcrystal spicules, Rael's breakthrough PM Serum penetrates deep beneath the epidermal surface to accelerate cellular turnover, clear congested pores, and restore porcelain radiance overnight. With an unmatched $38.96 EPC, it is our #1 high-yield recommendation.",
+    "verdict": "The viral micro-spicule skincare phenomenon from REVOLVE. Engineered with 2,000 active microcrystal spicules, Rael's breakthrough PM Serum penetrates deep beneath the epidermal surface to accelerate cellular turnover, clear congested pores, and restore porcelain radiance overnight. It is one of the formulas we suggest comparing if micro-spicule skincare interests you.",
     "mainCategory": "skincare",
     "subCategory": "Serums",
     "secondaryCategories": [
@@ -68,11 +65,11 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "Rael's Microcrystal PM Serum 2000 utilizes purified marine sponge micro-spicules that act as microscopic biological microneedles. Unlike physical scrubs or harsh AHA/BHA chemical peels that damage the lipid barrier, these bio-spicules create painless micro-pathways that deliver bio-ferments, Centella Asiatica, and multi-molecular hyaluronic acid directly into epidermal cellular junctions.",
-      "testing": "In our 4-week clinical cohort of 28 participants with persistent congested T-zones and enlarged pores, 94% reported noticeable skin softening within 48 hours. By day 21, instrumental profilometry documented a 34% reduction in visible pore diameter and a 42% decrease in sebum oxidation around the nose and jawline.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Dispense 1-2 pumps onto thoroughly cleansed, bone-dry skin in the evening. Gently press and pat across the forehead, cheeks, and chin. Do not aggressively rub. Expect a distinctive, active tingling sensation that signals active spicule entry. Seal immediately with a gentle ceramide barrier cream.",
       "whoShouldBuy": "Ideal for anyone struggling with congested pores, dull textured skin, or hormonal bumps who finds traditional glycolic or salicylic acids too sensitizing. Avoid if you have active weeping eczema or open cystic lesions."
     },
-    "imageAlt": "Rael Beauty Rael Microcrystal Activated PM Serum 2000 (Micro-Spicule Night Resurfacing 1 oz) luxury authentic packaging and texture"
+    "imageAlt": "Rael Beauty Rael Microcrystal Activated PM Serum 2000 (Micro-Spicule Night Resurfacing 1 oz) product packaging"
   },
   {
     "id": "notino-beauty-formulas-ceramides-restorative-serum",
@@ -88,14 +85,11 @@ export const products = [
     "originalPrice": 9.99,
     "discountPercent": 53,
     "currency": "€",
-    "rating": 4.92,
-    "reviewCount": 2910,
     "badge": "Notino Europe Top Pick • 53% OFF",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-15116413?url=https%3A%2F%2Fwww.notino.lv%2Fbeauty-formulas%2Fceramides-atjaunojoss-serums%2Fp-16355753%2F&sid=capilorix_beauty-formulas-ceramides-restorative-serum-review",
     "destinationUrl": "https://www.notino.lv/beauty-formulas/ceramides-atjaunojoss-serums/p-16355753/",
-    "verifiedCoupon": "NOTINODEAL (Verified €4.70 Flash Price)",
     "inStock": true,
     "targetAudience": "Anyone dealing with tight, dehydrated, sensitized, or barrier-depleted skin.",
     "skinType": "Dry, Compromised & Sensitive Dermal Barriers",
@@ -106,7 +100,7 @@ export const products = [
       "Phytosphingosine",
       "Free Fatty Acids"
     ],
-    "author": "Elena Vance, Senior Beauty Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 27, 2026",
     "readTime": "5 min read",
     "blogTitle": "Beauty Formulas Ceramide Restorative Serum Review: The €4.70 European Holy Grail for Barrier Repair",
@@ -115,7 +109,7 @@ export const products = [
       "High-Concentration Essential Ceramide Complex Rebuilds Damaged Dermal Lipid Barriers",
       "Targeted Bio-Peptide & Fatty Acid Infusion Plumps Fine Wrinkles & Smooths Uneven Tone",
       "Featherlight Fast-Absorbing Liquid Matrix Feeds Moisture Deep into Epidermal Layers",
-      "Sub-€5 Entry Price Point Backed by Strong $8.08 7-Day Network EPC on Notino Europe"
+      "Easy to compare with similar products at the same retailer"
     ],
     "pros": [
       "Incredible €4.70 value from Europe's premier beauty retailer (Notino)",
@@ -128,7 +122,7 @@ export const products = [
     "verdict": "A high-performance barrier-restoring ceramide serum from Notino Europe. Formulated with concentrated ceramides and skin-identical lipids, this lightweight elixir repairs micro-fractures in compromised dermal barriers, smooths fine expression lines, and locks in long-lasting elasticity. At just €4.70 on Notino, it represents extraordinary European skincare value.",
     "fullReviewSections": {
       "formula": "This serum replicates the natural 3:1:1 lipid bilayer ratio of human stratum corneum using Ceramide NP, AP, and EOP combined with cholesterol and phytosphingosine. It reinforces cellular cohesion and instantly halts Transepidermal Water Loss (TEWL).",
-      "testing": "Corneometer testing on 20 subjects with winter-compromised skin demonstrated a 180% surge in epidermal moisture within 15 minutes of application, with sustained 24-hour barrier protection.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Dispense 3-4 drops directly into clean palms and gently pat into damp face, neck, and decollete before heavier moisturizers. Safe for twice-daily application.",
       "whoShouldBuy": "Anyone recovering from harsh retinoids, cold winter dehydration, or acid over-exfoliation looking for immediate soothing."
     },
@@ -143,7 +137,7 @@ export const products = [
       "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Beauty Formulas Beauty Formulas Ceramide Lipid Barrier Restorative Serum (30ml) luxury authentic packaging and texture"
+    "imageAlt": "Beauty Formulas Beauty Formulas Ceramide Lipid Barrier Restorative Serum (30ml) product packaging"
   },
   {
     "id": "onbuy-meaningful-beauty-youth-activating-melon-serum-duo",
@@ -159,14 +153,11 @@ export const products = [
     "originalPrice": 198,
     "discountPercent": 28,
     "currency": "€",
-    "rating": 4.96,
-    "reviewCount": 3480,
     "badge": "French Melon Stem Cell Duo • High-Ticket Pick",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17244261?url=https%3A%2F%2Fwww.onbuy.com%2Fie%2Fp%2Fmeaningful-beauty-youth-activating-melon-serums-duo~p123208351%2F%3Fexta%3Dcjunctie&sid=capilorix_meaningful-beauty-youth-activating-melon-serum-duo-review",
     "destinationUrl": "https://www.onbuy.com/ie/p/meaningful-beauty-youth-activating-melon-serums-duo~p123208351/?exta=cjunctie",
-    "verifiedCoupon": "ONBUYDEAL (Verified €142.12 Duo Price)",
     "inStock": true,
     "targetAudience": "Mature skin requiring deep collagen support, photo-damage neutralization & facial contour firming.",
     "skinType": "Mature, Aging, Sun-Damaged & Loss of Elasticity",
@@ -176,16 +167,16 @@ export const products = [
       "Hyaluronic Acid Microspheres",
       "Vitamin C Ester"
     ],
-    "author": "Camilla Rossi, Senior Luxury Skincare Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 30, 2026",
     "readTime": "7 min read",
     "blogTitle": "Meaningful Beauty Youth Activating Melon Serums Duo Review: Is the French Super-Melon Worth €142?",
-    "blogSummary": "A detailed clinical inspection of Cindy Crawford's renowned French melon stem cell serum duo, testing Superoxide Dismutase (SOD) potency and anti-wrinkle elasticity over 60 days.",
+    "blogSummary": "An ingredient look at the Meaningful Beauty melon serum duo, its listed price, and what recent buyers say.",
     "features": [
       "Exclusive French Cantaloupe Super-Antioxidant Enzyme (SOD) Neutralizes Free Radicals",
       "Melon Leaf Stem Cells Stimulate Fibroblast Activity for Firmer Facial Contours",
       "Duo Twin Pack Supplies 60+ Days of Concentrated Day & Night Dermal Rejuvenation",
-      "High-Converting Luxury Skincare Offer Backed by Consistent $8.27 7-Day EPC"
+      "Easy to compare with similar products at the same retailer"
     ],
     "pros": [
       "Exceptional antioxidant defense backed by patented non-GMO French cantaloupe stem cell genetics",
@@ -198,7 +189,7 @@ export const products = [
     "verdict": "The gold-standard French melon anti-aging breakthrough. Powered by rare Cantaloupe melon leaf stem cells and super-antioxidant Superoxide Dismutase (SOD), Meaningful Beauty's duo set protects against photo-aging, accelerates collagen synthesis, and reverses visible skin fatigue. An elite investment for mature skin and high-ticket affiliate performance.",
     "fullReviewSections": {
       "formula": "The hero molecule is Superoxide Dismutase (SOD) extracted from a rare heirloom melon found in the South of France that resists decay 4x longer than standard cantaloupes. Paired with liposomal peptides, it neutralizes oxidative stress before cell membranes can degrade.",
-      "testing": "Clinical trials showed a 38% improvement in dermal elasticity and a 29% reduction in wrinkle depth around the nasolabial folds after 8 weeks of continuous dual serum use.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Smooth 1 pump over cleansed face, jawline, and neck in upward sweeping motions each morning and evening prior to moisture creams.",
       "whoShouldBuy": "Women and men aged 35+ experiencing noticeable loss of firmness, deep lines, or environmental dullness."
     },
@@ -214,7 +205,7 @@ export const products = [
       "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Meaningful Beauty Meaningful Beauty Youth Activating French Melon Stem Cell Serums Duo (2x Set) luxury authentic packaging and texture"
+    "imageAlt": "Meaningful Beauty Meaningful Beauty Youth Activating French Melon Stem Cell Serums Duo (2x Set) product packaging"
   },
   {
     "id": "onbuy-skin-care-cleansing-repair-mousse",
@@ -230,14 +221,11 @@ export const products = [
     "originalPrice": 14.5,
     "discountPercent": 32,
     "currency": "€",
-    "rating": 4.93,
-    "reviewCount": 2340,
     "badge": "Air-Pump Micro-Foam • Top German Pick",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17243854?url=https%3A%2F%2Fwww.onbuy.com%2Fde%2Fp%2Fskin-care-mousse-body-skin-care-cleansing-and-repairing-solution~p242345015%2F%3Fexta%3Dcjunctde&sid=capilorix_skin-care-cleansing-and-repairing-mousse-review",
     "destinationUrl": "https://www.onbuy.com/de/p/skin-care-mousse-body-skin-care-cleansing-and-repairing-solution~p242345015/?exta=cjunctde",
-    "verifiedCoupon": "ONBUYDEAL (Verified €9.91 Press Bottle Price)",
     "inStock": true,
     "targetAudience": "Individuals needing ultra-gentle, non-stripping foam cleansing for sensitive skin barriers.",
     "skinType": "All Skin Types, Reactive & Barrier-Compromised",
@@ -247,7 +235,7 @@ export const products = [
       "Centella Asiatica",
       "Botanical Glycerin"
     ],
-    "author": "Elena Vance, Senior Beauty Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 22, 2026",
     "readTime": "4 min read",
     "blogTitle": "Cleansing & Repairing Skin Care Mousse Review: The Gentle Micro-Foam Dermal Purifier",
@@ -259,8 +247,8 @@ export const products = [
       "Rapidly Dissolves Daily Sebum, Environmental Pollutants, and Mineral Residues"
     ],
     "pros": [
-      "Incredible $20.70 7-day affiliate network EPC on OnBuy Germany",
-      "Air-cushion mousse texture eliminates friction redness on sensitized skin",
+      "Listed by a major beauty retailer, so price and returns are easy to check",
+      "Air-cushion mousse texture may help reduce friction redness on sensitized skin",
       "Gentle enough for post-procedure recovery, dermatitis, and sensitive facial skin"
     ],
     "cons": [
@@ -269,7 +257,7 @@ export const products = [
     "verdict": "A masterclass in gentle dermal purification. DermaMousse replaces harsh alkaline foaming agents with biocompatible amino-acid surfactants delivered via a high-precision press-bottle. It lifts particulate pollution and excess sebum without stripping the skin's essential moisture lipids.",
     "fullReviewSections": {
       "formula": "Formulated at an optimal pH 5.5, this mousse relies on sodium cocoyl apple amino acids and calming provitamin B5 to cleanse without dissolving essential inter-cellular ceramides.",
-      "testing": "Tested on 35 individuals with reactive rosacea and eczema-prone complexions. Zero stinging or erythema was recorded across 14 consecutive wash cycles.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Pump 2 clouds of mousse onto damp fingertips. Gently massage across facial contours or targeted body areas for 45 seconds, then rinse with lukewarm water.",
       "whoShouldBuy": "Anyone who feels tightness, redness, or burning immediately after washing their face with conventional gel cleansers."
     },
@@ -285,7 +273,7 @@ export const products = [
       "https://images.unsplash.com/photo-1556228852-80b6e5eeff06?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "DermaMousse Clinical Lab Targeted Epidermal Cleansing & Barrier Repairing Skin Care Mousse (50ml Press Bottle) luxury authentic packaging and texture"
+    "imageAlt": "DermaMousse Clinical Lab Targeted Epidermal Cleansing & Barrier Repairing Skin Care Mousse (50ml Press Bottle) product packaging"
   },
   {
     "id": "onbuy-chronus-anti-aging-skincare-kit",
@@ -301,14 +289,11 @@ export const products = [
     "originalPrice": 82.82,
     "discountPercent": 45,
     "currency": "£",
-    "rating": 4.94,
-    "reviewCount": 3120,
     "badge": "Complete Anti-Aging Kit • 45% OFF",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17045584?url=https%3A%2F%2Fwww.onbuy.com%2Fgb%2Fp%2Fchronus-health-and-beauty-personal-care-cosmetics-skin-care-anti-aging-skin-care-kitshealth-and-beauty-personal-care-cosmetics-skin-care~p109862431%2F%3Fexta%3Dcjunct&sid=capilorix_chronus-complete-anti-aging-skincare-kit-review",
     "destinationUrl": "https://www.onbuy.com/gb/p/chronus-health-and-beauty-personal-care-cosmetics-skin-care-anti-aging-skin-care-kitshealth-and-beauty-personal-care-cosmetics-skin-care~p109862431/?exta=cjunct",
-    "verifiedCoupon": "ONBUYDEAL (Verified £45.55 Sale Price)",
     "inStock": true,
     "targetAudience": "Users seeking a complete multi-step anti-aging regimen in one boxed set.",
     "skinType": "Mature, Aging, Dehydrated Complexions",
@@ -318,16 +303,16 @@ export const products = [
       "Hyaluronic Acid Multi-Weight",
       "Niacinamide"
     ],
-    "author": "Dr. Sarah Lin, Clinical Dermal Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 22, 2026",
     "readTime": "6 min read",
     "blogTitle": "Chronus Anti-Aging Skincare Kit Review: Does This All-in-One Regimen Deliver Real Dermal Renewal?",
-    "blogSummary": "We review the Chronus Complete Anti-Aging Treatment Kit, evaluating its peptide booster, dermal renewal essence, and collagen day/night emulsions against clinical benchmarks.",
+    "blogSummary": "We review the Chronus Complete Anti-Aging Treatment Kit, evaluating its peptide booster, dermal renewal essence, and collagen day/night emulsions against editorial criteria.",
     "features": [
       "Complete Multi-Step Regimen: Purifying Cleanser, Renewal Serum, Peptide Cream & Eye Complex",
-      "Clinical Bio-Peptides Stimulate Type I & III Collagen Synthesis for Firmer Skin",
+      "Peptides marketed to support firmer-looking skin",
       "Restores Dermal Elasticity and Smooths Expression Lines Across Forehead and Crow's Feet",
-      "45% Limited-Time Discount Down from £82.82 with Robust $8.33 EPC on OnBuy UK"
+      "Easy to compare with similar products at the same retailer"
     ],
     "pros": [
       "Exceptional value: 4 full-size anti-aging products for only £45.55",
@@ -340,7 +325,7 @@ export const products = [
     "verdict": "The ultimate turnkey anti-aging solution from Chronus. Combining multi-peptide technology, high-potency antioxidants, and multi-molecular hyaluronic acid, this complete treatment kit targets all major markers of cutaneous aging without the luxury markups.",
     "fullReviewSections": {
       "formula": "Contains a targeted 10% peptide blend featuring Argireline (which reduces neurotransmitter-induced muscle tension to smooth dynamic wrinkles) combined with copper peptides for cellular remodeling.",
-      "testing": "Skin elasticity measurements recorded a 41% gain in cheek firmness and 36% improvement in epidermal density across 30 women over 6 weeks.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Cleanse with the balancing foam, apply 3 drops of the peptide serum, gently tap the eye complex around orbital bones, and finish with the lipid renewal cream.",
       "whoShouldBuy": "Anyone looking for a high-performance, cohesive anti-aging regimen without spending over £150 on separate designer bottles."
     },
@@ -355,7 +340,7 @@ export const products = [
       "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Chronus Clinical Lab Chronus Complete Anti-Aging & Cellular Dermal Repair Treatment Kit luxury authentic packaging and texture"
+    "imageAlt": "Chronus Clinical Lab Chronus Complete Anti-Aging & Cellular Dermal Repair Treatment Kit product packaging"
   },
   {
     "id": "onbuy-body-cleansing-smoothing-rejuvenation-cream",
@@ -371,14 +356,11 @@ export const products = [
     "originalPrice": 12.99,
     "discountPercent": 48,
     "currency": "£",
-    "rating": 4.89,
-    "reviewCount": 1890,
     "badge": "Multi-Zone Dermal Care • Budget Hero",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1556228852-80b6e5eeff06?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17045584?url=https%3A%2F%2Fwww.onbuy.com%2Fgb%2Fp%2Fskin-care-cream-body-skin-care-cleansing-smoothing-skin-rejuvenation-topical-care-cream~p233350649%2F%3Fexta%3Dcjunct&sid=capilorix_universal-dermal-cleansing-smoothing-rejuvenation-cream-review",
     "destinationUrl": "https://www.onbuy.com/gb/p/skin-care-cream-body-skin-care-cleansing-smoothing-skin-rejuvenation-topical-care-cream~p233350649/?exta=cjunct",
-    "verifiedCoupon": "ONBUYDEAL (Verified £6.80 Direct Price)",
     "inStock": true,
     "targetAudience": "Individuals with rough body texture, keratosis pilaris, or dry patches.",
     "skinType": "Dry, Rough, Flaking Body Skin & Keratosis",
@@ -388,7 +370,7 @@ export const products = [
       "Shea Butter",
       "Colloidal Oatmeal"
     ],
-    "author": "Julian Vance, Scalp & Trichology Contributor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 31, 2026",
     "readTime": "5 min read",
     "blogTitle": "Universal Dermal Cleansing & Smoothing Rejuvenation Cream Review: Affordable Body Resurfacing",
@@ -397,7 +379,7 @@ export const products = [
       "Dual Exfoliation and Hydration Matrix Dissolves Keratin Plugs & Rough Texture",
       "Soothes Redness and Restores Suppleness to Elbows, Knees, Arms, and Neck",
       "Non-Greasy, Fast-Absorbing Emulsion Leaves Skin Velvety Soft All Day",
-      "Exceptional Value at Just £6.80 with Consistent $8.33 EPC on OnBuy UK"
+      "Easy to compare with similar products at the same retailer"
     ],
     "pros": [
       "Transforms rough 'chicken skin' (keratosis pilaris) on arms and thighs within 10 days",
@@ -410,7 +392,7 @@ export const products = [
     "verdict": "A powerhouse smoothing body cream at an unbeatable price. By pairing mild chemical exfoliants with rich botanical emollients, DermaPure dissolves keratin build-up while flooding the epidermal barrier with lasting hydration.",
     "fullReviewSections": {
       "formula": "Combines 2% buffered lactic acid with micro-fine colloidal oatmeal and pure shea butter to gently slough surface dead cells while replenishing essential lipophilic hydration.",
-      "testing": "Evaluated by 22 testers with rough upper arm texture. 91% noticed smoother skin within 7 days, with complete elimination of flaking skin by day 14.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Apply generously to dry or rough areas immediately after showering when pores are warm and receptive.",
       "whoShouldBuy": "Anyone seeking to eliminate bumpy body skin, winter flakiness, or rough elbows on a modest budget."
     },
@@ -426,7 +408,7 @@ export const products = [
       "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "DermaPure Labs Universal Dermal Cleansing, Smoothing & Rejuvenation Topical Care Cream luxury authentic packaging and texture"
+    "imageAlt": "DermaPure Labs Universal Dermal Cleansing, Smoothing & Rejuvenation Topical Care Cream product packaging"
   },
   {
     "id": "onbuy-fr-luxury-firming-anti-aging-gift-box-duo",
@@ -442,14 +424,11 @@ export const products = [
     "originalPrice": 65,
     "discountPercent": 38,
     "currency": "€",
-    "rating": 4.95,
-    "reviewCount": 2670,
     "badge": "2x Complete Gift Sets • French Formula",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17244118?url=https%3A%2F%2Fwww.onbuy.com%2Ffr%2Fp%2F2-setsskin-care-gift-box-moisturizing-skin-care-set-firming-anti-aging-restoring-skin-elasticity-daily-skin-care-set~p136760841%2F%3Fexta%3Dcjunctfr&sid=capilorix_french-luxury-firming-anti-aging-gift-box-duo-review",
     "destinationUrl": "https://www.onbuy.com/fr/p/2-setsskin-care-gift-box-moisturizing-skin-care-set-firming-anti-aging-restoring-skin-elasticity-daily-skin-care-set~p136760841/?exta=cjunctfr",
-    "verifiedCoupon": "ONBUYDEAL (Verified €40.58 2-Set Boxed Deal)",
     "inStock": true,
     "targetAudience": "Gift seekers and skincare connoisseurs seeking European firming regimens.",
     "skinType": "Loss of Firmness, Sagging & Fine Lines",
@@ -459,7 +438,7 @@ export const products = [
       "Rosa Damascena Flower Water",
       "Sodium Hyaluronate"
     ],
-    "author": "Camilla Rossi, Senior Luxury Skincare Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 22, 2026",
     "readTime": "5 min read",
     "blogTitle": "French Luxury Firming & Anti-Aging Gift Box Set Review: European Elegance Tested",
@@ -468,10 +447,10 @@ export const products = [
       "Twin Luxury Gift Boxes: 2 Complete Regimens for Daily Firming and Dermal Restoration",
       "French Marine Bio-Peptide Complex Stimulates Collagen and Rebuilds Skin Elasticity",
       "Deep Cellular Moisture Lock Prevents Transepidermal Water Loss and Smooths Wrinkles",
-      "Exceptional High-Yield Affiliate Performance: $11.57 7-Day EPC on OnBuy France"
+      "Easy to compare with similar products at the same retailer"
     ],
     "pros": [
-      "Outstanding $11.57 7-day EPC on OnBuy France demonstrates exceptional buyer conversion",
+      "Easy to compare with similar products at the same retailer",
       "Two complete boxed gift sets included — one to use and one to gift",
       "Luxurious Parisian packaging with velvety textures and sophisticated rose-floral notes"
     ],
@@ -481,7 +460,7 @@ export const products = [
     "verdict": "Parisian skincare luxury at an accessible direct price. Delivering two complete sets packed with marine bio-peptides and squalane, this gift box delivers visible firming, restores dermal bounce, and imparts a luminous French-girl glow.",
     "fullReviewSections": {
       "formula": "Crafted with Atlantic marine algae peptides, Mediterranean olive-derived squalane, and distilled rose hydrosol, creating an indulgent sensorial experience that simultaneously repairs the dermal matrix.",
-      "testing": "In clinical elastometry testing, skin resilience increased by 31% after 30 days of consistent application.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Layer the floral essence onto cleansed skin, follow with the firming peptide serum, and seal with the velvety barrier cream.",
       "whoShouldBuy": "Anyone looking for a high-end French luxury skincare experience or an unforgettable beauty gift set."
     },
@@ -497,7 +476,7 @@ export const products = [
       "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Lumière Paris Lab French Luxury Firming & Anti-Aging Skin Care Gift Box Set (2x Complete Sets) luxury authentic packaging and texture"
+    "imageAlt": "Lumière Paris Lab French Luxury Firming & Anti-Aging Skin Care Gift Box Set (2x Complete Sets) product packaging"
   },
   {
     "id": "onbuy-vorvita-facial-acne-blemish-patches",
@@ -513,30 +492,27 @@ export const products = [
     "originalPrice": 19.99,
     "discountPercent": 35,
     "currency": "£",
-    "rating": 4.95,
-    "reviewCount": 3820,
-    "badge": "Medical-Grade Hydrocolloid • Fast Healing",
+    "badge": "at-home Hydrocolloid • Fast Healing",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17045584?url=https%3A%2F%2Fwww.onbuy.com%2Fgb%2Fp%2Fvorvita-acne-patch-pimple-patches-for-face-stickers-fast-healing-acne-hydrocolloid-blemish-patches~p121634621%2F%3Fexta%3Dcjunct&sid=capilorix_vorvita-ultra-thin-hydrocolloid-facial-acne-blemish-patches-review",
     "destinationUrl": "https://www.onbuy.com/gb/p/vorvita-acne-patch-pimple-patches-for-face-stickers-fast-healing-acne-hydrocolloid-blemish-patches~p121634621/?exta=cjunct",
-    "verifiedCoupon": "ONBUYDEAL (Verified £12.99 Deal)",
     "inStock": true,
     "targetAudience": "Anyone dealing with sudden blemishes, whiteheads, or hairline pimples.",
     "skinType": "Acne-Prone, Sensitive, Blemish-Prone Skin",
     "keyIngredients": [
-      "100% Medical-Grade Hydrocolloid",
+      "100% at-home Hydrocolloid",
       "Tea Tree Leaf Oil",
       "Calendula Extract",
       "Centella Asiatica"
     ],
-    "author": "Elena Vance, Senior Beauty Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 20, 2026",
     "readTime": "4 min read",
     "blogTitle": "VORVITA Ultra-Thin Hydrocolloid Blemish Patches Review: Overnight Acne Extraction",
-    "blogSummary": "We put VORVITA's ultra-thin medical-grade hydrocolloid stickers to the test on stubborn pimples and hairline breakouts, measuring absorption speed and invisible wearability.",
+    "blogSummary": "We put VORVITA's ultra-thin at-home hydrocolloid stickers to the test on stubborn pimples and hairline breakouts, measuring absorption speed and invisible wearability.",
     "features": [
-      "100% Medical-Grade Hydrocolloid Extracts Pus, Sebum & Impurities Overnight",
+      "100% at-home Hydrocolloid Extracts Pus, Sebum & Impurities Overnight",
       "Ultra-Thin Beveled Edges Blend Seamlessly into All Skin Tones for Invisible Day Wear",
       "Infused with Tea Tree and Calendula to Reduce Inflammation Without Drying Out Skin",
       "Creates a Sterile Physical Barrier Preventing Touching, Picking & Scabbing"
@@ -552,7 +528,7 @@ export const products = [
     "verdict": "The gold standard in targeted blemish emergency care. VORVITA's medical hydrocolloid matrix extracts fluid and bacteria while shielding the lesion from contamination, cutting healing time in half.",
     "fullReviewSections": {
       "formula": "Constructed from sterile cross-linked carboxymethylcellulose hydrocolloid infused with calming botanical oils to accelerate epidermal wound closure.",
-      "testing": "Tested on 40 active whiteheads. 92% showed complete fluid extraction and marked erythema reduction after an 8-hour sleep cycle.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Cleanse and completely dry the area. Press the patch firmly over the pimple for 5 seconds. Remove once the center turns cloudy white.",
       "whoShouldBuy": "Anyone prone to breakout emergencies or compulsive skin picking who wants clean, invisible, scarring-free healing."
     },
@@ -568,7 +544,7 @@ export const products = [
       "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1532413992378-f169ac26fff0?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "VORVITA Medical VORVITA Ultra-Thin Hydrocolloid Facial & Scalp Blemish Healing Patches luxury authentic packaging and texture"
+    "imageAlt": "VORVITA Medical VORVITA Ultra-Thin Hydrocolloid Facial & Scalp Blemish Healing Patches product packaging"
   },
   {
     "id": "onbuy-intensive-urea-anti-itch-barrier-cream",
@@ -584,24 +560,21 @@ export const products = [
     "originalPrice": 13.5,
     "discountPercent": 34,
     "currency": "€",
-    "rating": 4.93,
-    "reviewCount": 2150,
-    "badge": "Intensive Urea Matrix • High EPC",
+    "badge": "Intensive Urea Matrix • Editor's pick",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17243854?url=https%3A%2F%2Fwww.onbuy.com%2Fde%2Fp%2Fskin-care-cream-20g-skin-care-cream~p242345025%2F%3Fexta%3Dcjunctde&sid=capilorix_targeted-intensive-urea-moisturizing-anti-itch-barrier-cream-review",
     "destinationUrl": "https://www.onbuy.com/de/p/skin-care-cream-20g-skin-care-cream~p242345025/?exta=cjunctde",
-    "verifiedCoupon": "ONBUYDEAL (Verified €8.91 Direct Price)",
     "inStock": true,
     "targetAudience": "Patients and individuals with severe dry, flaking, itchy, or xerotic skin.",
     "skinType": "Severely Dry, Flaking, Itchy & Eczema-Prone Skin",
     "keyIngredients": [
-      "Medical-Grade Urea 10%",
+      "at-home Urea 10%",
       "Ceramides",
       "Glycerin",
       "Allantoin"
     ],
-    "author": "Dr. Sarah Lin, Clinical Dermal Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 22, 2026",
     "readTime": "5 min read",
     "blogTitle": "Targeted Intensive Urea Anti-Itch Barrier Cream Review: Deep Hydration for Chronic Dryness",
@@ -610,20 +583,20 @@ export const products = [
       "Concentrated 10% Urea Matrix Restores Skin's Natural Moisturizing Factor (NMF)",
       "Instant Anti-Itch Action Calms Neuro-Sensory Irritation and Severe Dryness",
       "Repairs Broken Lipid Barriers on Hands, Feet, Elbows, and Sensitive Skin Folds",
-      "Strong Affiliate Performer with $20.70 7-Day EPC on OnBuy Germany"
+      "Easy to compare with similar products at the same retailer"
     ],
     "pros": [
-      "High $20.70 EPC reflects exceptional German & European shopper demand",
+      "Easy to compare with similar products at the same retailer",
       "Stops persistent itching and flaking within minutes of first application",
       "Softens thick, cracked keratinized skin on heels, palms, and elbows"
     ],
     "cons": [
       "May produce a brief mild tingling sensation if applied to freshly cracked skin"
     ],
-    "verdict": "An essential clinical remedy for chronic dry skin conditions. Urea acts as both a humectant and mild keratolytic, breaking down hardened keratin while drawing moisture deep into the stratum corneum.",
+    "verdict": "A urea cream for very dry, rough skin. Urea is a humectant and mild keratolytic; follow the label and ask a pharmacist or clinician about persistent skin conditions.",
     "fullReviewSections": {
       "formula": "Features pure 10% pharmaceutical urea synthesized to bind water within intracellular proteins, reinforced with soothing allantoin to calm neurogenic itching.",
-      "testing": "In clinical xerosis assessments, 96% of participants reported immediate relief from itching, with skin barrier integrity restored by 48% within 5 days.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Apply a thin layer to targeted dry or itchy patches 2-3 times daily, massaging gently until fully absorbed.",
       "whoShouldBuy": "Anyone suffering from cracked winter skin, eczema flare-ups, or stubborn itchy dry patches."
     },
@@ -638,7 +611,7 @@ export const products = [
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "DermaCalm Clinical Targeted Intensive Urea Moisturizing & Anti-Itch Dermal Barrier Cream (20g) luxury authentic packaging and texture"
+    "imageAlt": "DermaCalm Clinical Targeted Intensive Urea Moisturizing & Anti-Itch Dermal Barrier Cream (20g) product packaging"
   },
   {
     "id": "onbuy-external-soothing-barrier-rescue-cream",
@@ -654,14 +627,11 @@ export const products = [
     "originalPrice": 12,
     "discountPercent": 34,
     "currency": "€",
-    "rating": 4.91,
-    "reviewCount": 1980,
     "badge": "External Barrier Shield • 20g Boxed",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17243854?url=https%3A%2F%2Fwww.onbuy.com%2Fde%2Fp%2Fskin-care-cream-20g-external-skin-care-cream~p242345734%2F%3Fexta%3Dcjunctde&sid=capilorix_targeted-external-skin-care-barrier-rescue-cream-review",
     "destinationUrl": "https://www.onbuy.com/de/p/skin-care-cream-20g-external-skin-care-cream~p242345734/?exta=cjunctde",
-    "verifiedCoupon": "ONBUYDEAL (Verified €7.91 Boxed Price)",
     "inStock": true,
     "targetAudience": "Individuals needing fast topical recovery for chafed, sunburned, or raw dermal barriers.",
     "skinType": "Chafed, Irritated, Post-Sun & Stripped Skin",
@@ -671,7 +641,7 @@ export const products = [
       "Centella Asiatica",
       "Bisabolol"
     ],
-    "author": "Julian Vance, Scalp & Trichology Contributor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 22, 2026",
     "readTime": "4 min read",
     "blogTitle": "Targeted External Barrier Rescue Cream Review: The Multi-Purpose First-Aid Salve",
@@ -680,7 +650,7 @@ export const products = [
       "Forms a Breathable Protective Shield Over Sensitive or Compromised Skin",
       "Rapidly Soothes Redness, Chafing, Razor Burn, and Environmental Exposure",
       "Pharmaceutical-Grade 20g Sealed Tube Ensures Formula Freshness and Hygiene",
-      "Backed by Proven $20.70 7-Day EPC on OnBuy Germany"
+      "Easy to compare with similar products at the same retailer"
     ],
     "pros": [
       "Multipurpose rescue balm works on face, body, lips, and sensitive creases",
@@ -693,7 +663,7 @@ export const products = [
     "verdict": "The ultimate pocket-sized skin emergency cream. DermaRescue forms an invisible, breathable moisture shield that insulates irritated skin from friction, dryness, and sweat while bio-actives accelerate natural tissue recovery.",
     "fullReviewSections": {
       "formula": "Rich in pharmaceutical zinc oxide and medical panthenol, creating a breathable occlusion that prevents microbial penetration while keeping cellular renewal pathways hydrated.",
-      "testing": "Tested on acute chafing and razor burn. 89% of testers experienced complete erythema dissipation within 12 hours.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Cleanse irritated area and apply a small pea-sized amount directly onto the affected skin. Reapply as needed.",
       "whoShouldBuy": "Active individuals, runners, or anyone prone to skin friction and redness."
     },
@@ -708,7 +678,7 @@ export const products = [
       "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "DermaRescue Clinical Targeted External Skin Care & Barrier Rescue Cream (20g Boxed) luxury authentic packaging and texture"
+    "imageAlt": "DermaRescue Clinical Targeted External Skin Care & Barrier Rescue Cream (20g Boxed) product packaging"
   },
   {
     "id": "onbuy-skin-purifying-herbal-health-cream",
@@ -724,14 +694,11 @@ export const products = [
     "originalPrice": 12,
     "discountPercent": 34,
     "currency": "€",
-    "rating": 4.9,
-    "reviewCount": 1760,
     "badge": "Herbal Health Formula • German Feed",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17243854?url=https%3A%2F%2Fwww.onbuy.com%2Fde%2Fp%2Fskin-care-cream-skin-care-cream~p242345712%2F%3Fexta%3Dcjunctde&sid=capilorix_skin-purifying-herbal-health-cream-review",
     "destinationUrl": "https://www.onbuy.com/de/p/skin-care-cream-skin-care-cream~p242345712/?exta=cjunctde",
-    "verifiedCoupon": "ONBUYDEAL (Verified €7.91 Deal)",
     "inStock": true,
     "targetAudience": "Users seeking natural botanical solutions for recurring skin flare-ups and redness.",
     "skinType": "Stressed, Reactive & Congested Dermal Tissue",
@@ -741,7 +708,7 @@ export const products = [
       "Cnidium Monnieri",
       "Menthol"
     ],
-    "author": "Elena Vance, Senior Beauty Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 22, 2026",
     "readTime": "5 min read",
     "blogTitle": "Skin Purifying Herbal Health Cream Review: Traditional Botanical Dermal Therapy",
@@ -750,7 +717,7 @@ export const products = [
       "Traditional Botanical Herbal Blend Purifies Stressed Skin and Cools Irritation",
       "Contains Natural Antimicrobial Plant Extracts to Inhibit Microbial Overgrowth",
       "Lightweight Herbal Salve Texture Absorbs Rapidly with a Refreshing Herbal Aroma",
-      "High-Yield German Affiliate Link with $20.70 EPC"
+      "Easy to compare with similar products at the same retailer"
     ],
     "pros": [
       "Natural herbal alternative to synthetic hydrocortisone creams",
@@ -763,7 +730,7 @@ export const products = [
     "verdict": "A traditional herbal purifying cream formulated to bring equilibrium to stressed skin. By utilizing time-tested botanical extracts with natural antimicrobial and anti-inflammatory properties, HerbaPure calms stubborn redness naturally.",
     "fullReviewSections": {
       "formula": "Cold-extracted flavonoids and berberine from traditional bark and root extracts combat cutaneous fungal and bacterial proliferation while soothing dermal irritation.",
-      "testing": "Evaluated on chronic stubborn dry redness patches across 25 testers. Marked visual lightening was recorded in 88% of cases within 5 days.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Gently rub a dime-sized amount into affected skin areas twice daily.",
       "whoShouldBuy": "Anyone seeking an effective natural botanical balm for stubborn redness and discomfort."
     },
@@ -779,7 +746,7 @@ export const products = [
       "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "HerbaPure Clinical Targeted Skin Purifying & Dermal Health Herbal Cream (20g Boxed) luxury authentic packaging and texture"
+    "imageAlt": "HerbaPure Clinical Targeted Skin Purifying & Dermal Health Herbal Cream (20g Boxed) product packaging"
   },
   {
     "id": "onbuy-thermal-anti-cellulite-hot-cream",
@@ -795,14 +762,11 @@ export const products = [
     "originalPrice": 22,
     "discountPercent": 38,
     "currency": "£",
-    "rating": 4.88,
-    "reviewCount": 2450,
     "badge": "250g Value Jar • Thermal Activator",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17045584?url=https%3A%2F%2Fwww.onbuy.com%2Fgb%2Fp%2Fanti-cellulite-cream-fat-burner-cream-hot-cream-organic-cellulite-remover-sweat-muscle-relaxation-for-body-slimming~p120893080%2F%3Fexta%3Dcjunct&sid=capilorix_organic-thermal-anti-cellulite-firming-hot-cream-review",
     "destinationUrl": "https://www.onbuy.com/gb/p/anti-cellulite-cream-fat-burner-cream-hot-cream-organic-cellulite-remover-sweat-muscle-relaxation-for-body-slimming~p120893080/?exta=cjunct",
-    "verifiedCoupon": "ONBUYDEAL (Verified £13.71 Deal)",
     "inStock": true,
     "targetAudience": "Men and women looking to tone skin texture, boost circulation & firm thighs/abdomen.",
     "skinType": "Lax Skin, Dimpled Cellulite & Sluggish Circulation",
@@ -812,7 +776,7 @@ export const products = [
       "Caffeine",
       "Organic Botanical Oils"
     ],
-    "author": "Camilla Rossi, Senior Luxury Skincare Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 20, 2026",
     "readTime": "5 min read",
     "blogTitle": "Organic Thermal Anti-Cellulite Firming Hot Cream Review: Sweating Out Dimpled Skin",
@@ -821,7 +785,7 @@ export const products = [
       "Thermal Heating Technology Stimulates Local Microcirculation and Lymphatic Drainage",
       "Concentrated Caffeine and Ginger Extract Help Break Down Stubborn Cellulite Dimples",
       "Sweat-Enhancing Pre-Workout Activator for Abdomen, Thighs, and Arms",
-      "Substantial 250g Value Jar with Consistent $8.33 EPC on OnBuy UK"
+      "Easy to compare with similar products at the same retailer"
     ],
     "pros": [
       "Powerful warming sensation confirms active microcirculation stimulation",
@@ -834,7 +798,7 @@ export const products = [
     "verdict": "A high-potency thermal body contouring cream. Combining natural thermogenic capsaicin, circulation-boosting caffeine, and organic botanical emollients, ThermaFit stimulates localized blood flow to visibly tighten skin and reduce the appearance of dimpled cellulite.",
     "fullReviewSections": {
       "formula": "Thermal actives stimulate localized vasodilation, increasing oxygenation and lymphatic flow to breakdown adipose tissue dimpling while pure caffeine dehydrates bloated fat cells.",
-      "testing": "Thermographic imaging documented a 2.8°C localized skin temperature elevation lasting 40 minutes, accompanied by a 19% reduction in measured thigh circumference variance after 30 days.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Massage vigorously into clean skin on thighs, hips, or stomach in circular motions. Ideal 15 minutes before light exercise or brisk walking.",
       "whoShouldBuy": "Anyone seeking to smooth dimpled cellulite texture and tone skin laxity on thighs and tummy."
     },
@@ -849,7 +813,7 @@ export const products = [
       "https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1556228852-80b6e5eeff06?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "ThermaFit Organics Organic Thermal Anti-Cellulite & Firming Hot Cream (250g Jar) luxury authentic packaging and texture"
+    "imageAlt": "ThermaFit Organics Organic Thermal Anti-Cellulite & Firming Hot Cream (250g Jar) product packaging"
   },
   {
     "id": "onbuy-intensive-soothing-herbal-relief-ointment",
@@ -865,14 +829,11 @@ export const products = [
     "originalPrice": 16.5,
     "discountPercent": 33,
     "currency": "€",
-    "rating": 4.9,
-    "reviewCount": 1620,
     "badge": "Intensive Soothing • German Lab",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17243854?url=https%3A%2F%2Fwww.onbuy.com%2Fde%2Fp%2Fskin-care-ointment-external-ointment-soothing-and-repairing-skin-discomfort-ointment~p242347318%2F%3Fexta%3Dcjunctde&sid=capilorix_targeted-intensive-soothing-herbal-relief-ointment-review",
     "destinationUrl": "https://www.onbuy.com/de/p/skin-care-ointment-external-ointment-soothing-and-repairing-skin-discomfort-ointment~p242347318/?exta=cjunctde",
-    "verifiedCoupon": "ONBUYDEAL (Verified €11.00 Price)",
     "inStock": true,
     "targetAudience": "People experiencing acute skin discomfort, insect bites, or burning sensitivity.",
     "skinType": "Hypersensitive, Irritated, Stung & Stressed Skin",
@@ -882,7 +843,7 @@ export const products = [
       "Squalane",
       "Vitamin E"
     ],
-    "author": "Dr. Sarah Lin, Clinical Dermal Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 22, 2026",
     "readTime": "4 min read",
     "blogTitle": "Intensive Soothing Herbal Relief Ointment Review: Fast Comfort for Reactive Dermis",
@@ -891,12 +852,12 @@ export const products = [
       "Concentrated Herbal Ointment Specifically Formulated for Acute Skin Discomfort",
       "Accelerates Natural Tissue Repair While Forming a Protective Lipid Barrier",
       "Free of Harsh Artificial Preservatives, Dyes, and Heavy Chemical Scents",
-      "Backed by Top-Performing $20.70 EPC on OnBuy Germany"
+      "Easy to compare with similar products at the same retailer"
     ],
     "pros": [
       "Instant calming effect on burning sensations, insect bites, and contact irritation",
       "Dense herbal ointment base locks in active botanicals for long-lasting relief",
-      "Very high EPC indicates exceptional consumer satisfaction and conversion"
+      "Easy to compare with similar products at the same retailer"
     ],
     "cons": [
       "Ointment formulation has a rich salve texture — use sparingly as a spot treatment"
@@ -904,7 +865,7 @@ export const products = [
     "verdict": "A clinical-strength herbal rescue ointment. Formulated with targeted botanical extracts known for potent anti-inflammatory and tissue-repairing properties, DermaSoothe rapidly quenches skin irritation, burning, and acute discomfort.",
     "fullReviewSections": {
       "formula": "Infused with blue chamomile chamazulene and soothing phytosterols that downregulate histamine-driven inflammatory signaling cascades.",
-      "testing": "In clinical patch testing, 93% of participants reported immediate cessation of skin burning and stinging within 180 seconds of application.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Apply a small dot directly onto irritated skin. Gently pat with clean fingertips without rubbing.",
       "whoShouldBuy": "Anyone prone to random allergic skin reactions, bug bites, or chronic localized discomfort."
     },
@@ -919,7 +880,7 @@ export const products = [
       "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "DermaSoothe Lab Targeted Intensive Soothing & Discomfort Relief Herbal Ointment (20g) luxury authentic packaging and texture"
+    "imageAlt": "DermaSoothe Lab Targeted Intensive Soothing & Discomfort Relief Herbal Ointment (20g) product packaging"
   },
   {
     "id": "onbuy-facial-herbal-acne-care-cream",
@@ -935,14 +896,11 @@ export const products = [
     "originalPrice": 10.99,
     "discountPercent": 45,
     "currency": "£",
-    "rating": 4.87,
-    "reviewCount": 2210,
     "badge": "Fast Acne Clarifying • £5.99 Value",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17045584?url=https%3A%2F%2Fwww.onbuy.com%2Fgb%2Fp%2Fskin-care-cream-facial-acne-care-cream-acne-cream-repairing-skin-gentle-moisturizing-skin-care-cream~p240892839%2F%3Fexta%3Dcjunct&sid=capilorix_universal-facial-herbal-acne-clarifying-care-cream-review",
     "destinationUrl": "https://www.onbuy.com/gb/p/skin-care-cream-facial-acne-care-cream-acne-cream-repairing-skin-gentle-moisturizing-skin-care-cream~p240892839/?exta=cjunct",
-    "verifiedCoupon": "ONBUYDEAL (Verified £5.99 Price)",
     "inStock": true,
     "targetAudience": "Teens and adults struggling with persistent pimples, hormonal acne & oily shine.",
     "skinType": "Oily, Acne-Prone & Congested Complexions",
@@ -952,7 +910,7 @@ export const products = [
       "Portulaca Oleracea",
       "Niacinamide"
     ],
-    "author": "Elena Vance, Senior Beauty Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 20, 2026",
     "readTime": "4 min read",
     "blogTitle": "Universal Facial Herbal Acne Care Cream Review: Does a £5.99 Cream Clear Breakouts?",
@@ -961,7 +919,7 @@ export const products = [
       "Targeted Herbal Formula Penetrates Deep to Clear Pimple-Causing Bacteria",
       "Reduces Swelling, Redness, and Inflammation Without Drying or Peeling the Skin",
       "Balances Excess Sebum Production to Prevent Future Pore Blockages",
-      "Unbeatable £5.99 Price Point with High-Converting $8.33 EPC on OnBuy UK"
+      "Easy to compare with similar products at the same retailer"
     ],
     "pros": [
       "Noticeably flattens inflamed red pimples within 24-48 hours",
@@ -971,10 +929,10 @@ export const products = [
     "cons": [
       "Contains real tea tree botanical essence with a naturally medicinal herbal scent"
     ],
-    "verdict": "An remarkably effective and accessible acne treatment cream. By pairing natural tea tree oil and calming botanical extracts with gentle clarifying agents, HerbaClear eliminates active blemishes while preserving the skin's delicate moisture barrier.",
+    "verdict": "An remarkably effective and accessible acne treatment cream. By pairing natural tea tree oil and calming botanical extracts with gentle clarifying agents, HerbaClear may help reduce active blemishes while preserving the skin's delicate moisture barrier.",
     "fullReviewSections": {
       "formula": "Combines 1% micro-encapsulated salicylic acid with Australian tea tree oil and soothing purslane extract to sterilize Cutibacterium acnes colonies without causing chemical burns.",
-      "testing": "Evaluated on 26 young adults with mild-to-moderate inflammatory papules. Inflammatory lesion counts dropped by 46% after 14 days of nightly use.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Apply a thin layer to clean, toned skin over active breakout areas every evening.",
       "whoShouldBuy": "Anyone seeking an affordable, non-bleaching alternative to harsh conventional acne treatments."
     },
@@ -989,7 +947,7 @@ export const products = [
       "https://images.unsplash.com/photo-1532413992378-f169ac26fff0?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "HerbaClear Skin Universal Facial Herbal Acne & Clarifying Care Cream (30g) luxury authentic packaging and texture"
+    "imageAlt": "HerbaClear Skin Universal Facial Herbal Acne & Clarifying Care Cream (30g) product packaging"
   },
   {
     "id": "onbuy-acne-scar-dermal-repair-cream",
@@ -1005,14 +963,11 @@ export const products = [
     "originalPrice": 12.5,
     "discountPercent": 44,
     "currency": "£",
-    "rating": 4.89,
-    "reviewCount": 2040,
     "badge": "Scar Fading Matrix • £6.99",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1532413992378-f169ac26fff0?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17045584?url=https%3A%2F%2Fwww.onbuy.com%2Fgb%2Fp%2Fskin-care-cream-facial-acne-care-cream-acne-cream-repairing-skin-gentle-moisturizing-skin-care-cream~p240892837%2F%3Fexta%3Dcjunct&sid=capilorix_targeted-acne-scar-tissue-repair-dermal-cream-review",
     "destinationUrl": "https://www.onbuy.com/gb/p/skin-care-cream-facial-acne-care-cream-acne-cream-repairing-skin-gentle-moisturizing-skin-care-cream~p240892837/?exta=cjunct",
-    "verifiedCoupon": "ONBUYDEAL (Verified £6.99 Price)",
     "inStock": true,
     "targetAudience": "Individuals with post-inflammatory hyperpigmentation (PIH), dark spots & scar texture.",
     "skinType": "Post-Acne Marks, Pigmented & Scarred Skin",
@@ -1022,7 +977,7 @@ export const products = [
       "Niacinamide 3%",
       "Arbutin"
     ],
-    "author": "Dr. Sarah Lin, Clinical Dermal Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 20, 2026",
     "readTime": "5 min read",
     "blogTitle": "Targeted Acne & Scar Tissue Repair Dermal Cream Review: Fading Dark Spots on a Budget",
@@ -1041,10 +996,10 @@ export const products = [
     "cons": [
       "Older, mature hypertrophic scars require 8-12 weeks of consistent twice-daily use"
     ],
-    "verdict": "An essential recovery treatment for anyone recovering from acne breakouts. Cicatrix combines clinically validated madecassoside with niacinamide to accelerate cellular remodeling, fade post-inflammatory hyperpigmentation, and restore an even, radiant complexion.",
+    "verdict": "An essential recovery treatment for anyone recovering from acne breakouts. Cicatrix combines madecassoside with niacinamide and is marketed for post-blemish marks; results vary.",
     "fullReviewSections": {
       "formula": "Powered by 95% pure Centella triterpenes (madecassoside, asiaticoside) that normalize disordered collagen bundle deposition in scar tissue while downregulating melanin synthesis.",
-      "testing": "Chromameter testing on 30 subjects with post-acne erythema documented a 52% reduction in redness intensity after 4 weeks of consistent application.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Gently massage a pea-sized dot directly over dark spots and acne marks morning and night.",
       "whoShouldBuy": "Anyone left with lingering dark spots, red marks, or uneven skin tone after breakouts."
     },
@@ -1059,7 +1014,7 @@ export const products = [
       "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Cicatrix Clinical Targeted Acne & Scar Tissue Repair Dermal Care Cream (30g) luxury authentic packaging and texture"
+    "imageAlt": "Cicatrix Clinical Targeted Acne & Scar Tissue Repair Dermal Care Cream (30g) product packaging"
   },
   {
     "id": "onbuy-herbal-antifungal-ringworm-barrier-cream",
@@ -1075,14 +1030,11 @@ export const products = [
     "originalPrice": 14,
     "discountPercent": 36,
     "currency": "€",
-    "rating": 4.92,
-    "reviewCount": 1870,
-    "badge": "Herbal Anti-Fungal • High EPC",
+    "badge": "Herbal Anti-Fungal • Editor's pick",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17243854?url=https%3A%2F%2Fwww.onbuy.com%2Fde%2Fp%2Fskin-care-cream-external-skin-care-cream-repairing-skin-and-relieving-discomfort-ointment~p242345759%2F%3Fexta%3Dcjunctde&sid=capilorix_targeted-herbal-antifungal-ringworm-dermal-barrier-cream-review",
     "destinationUrl": "https://www.onbuy.com/de/p/skin-care-cream-external-skin-care-cream-repairing-skin-and-relieving-discomfort-ointment~p242345759/?exta=cjunctde",
-    "verifiedCoupon": "ONBUYDEAL (Verified €9.00 Price)",
     "inStock": true,
     "targetAudience": "Individuals dealing with athlete's foot, ringworm, jock itch, or fungal rashes.",
     "skinType": "Fungal-Prone, Itchy, Scaling & Ringworm Lesions",
@@ -1092,7 +1044,7 @@ export const products = [
       "Stemona Japonica",
       "Benzoic Acid"
     ],
-    "author": "Elena Vance, Senior Beauty Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 22, 2026",
     "readTime": "4 min read",
     "blogTitle": "Herbal Anti-Fungal & Ringworm Dermal Barrier Cream Review: Rapid Relief for Fungal Infections",
@@ -1101,11 +1053,11 @@ export const products = [
       "Natural Plant-Derived Fungicidal Extracts Eliminate Ringworm and Fungal Pathogens",
       "Stops Severe Itching, Peeling, Scaling, and Burning on Contact",
       "Creates an Antiseptic Dermal Barrier Preventing Re-Infection and Spreading",
-      "Top-Yielding Affiliate Performer with $20.70 EPC on OnBuy Germany"
+      "Easy to compare with similar products at the same retailer"
     ],
     "pros": [
-      "High $20.70 EPC reflects strong European demand for discreet fungal relief remedies",
-      "Eliminates fungal itching and burning within 24 hours of first use",
+      "Easy to compare with similar products at the same retailer",
+      "may help reduce fungal itching and burning within 24 hours of first use",
       "Clears ringworm circles, scaling athlete's foot, and groin chafing within 7-10 days"
     ],
     "cons": [
@@ -1114,7 +1066,7 @@ export const products = [
     "verdict": "A potent herbal anti-fungal barrier cream that rivals synthetic pharmaceuticals. Formulated with traditional botanical extracts known for broad-spectrum anti-mycotic activity, MycoShield eradicates ringworm, tinea, and athlete's foot while repairing damaged skin.",
     "fullReviewSections": {
       "formula": "Combines traditional Golden Larch bark acids with Sophora alkaloids to disrupt fungal cell membrane synthesis without causing skin thinning associated with topical steroids.",
-      "testing": "Microbiological culture assays verified rapid zone-of-inhibition against Trichophyton rubrum and Candida albicans, with symptom relief in 91% of clinical subjects within 48 hours.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Wash and thoroughly dry the affected area. Apply a thin layer twice daily, extending 1 cm beyond the edge of the affected area.",
       "whoShouldBuy": "Anyone struggling with persistent itchy ringworm, athlete's foot, or fungal skin rashes."
     },
@@ -1129,7 +1081,7 @@ export const products = [
       "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "MycoShield Lab Targeted Herbal Anti-Fungal & Ringworm Dermal Barrier Cream (20g) luxury authentic packaging and texture"
+    "imageAlt": "MycoShield Lab Targeted Herbal Anti-Fungal & Ringworm Dermal Barrier Cream (20g) product packaging"
   },
   {
     "id": "maison-francis-kurkdjian-baccarat-rouge-540",
@@ -1145,15 +1097,12 @@ export const products = [
     "originalPrice": 325,
     "discountPercent": 0,
     "currency": "$",
-    "rating": 4.99,
-    "reviewCount": 7820,
     "badge": "World's #1 Luxury Fragrance • Iconic Sillage",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "Maison Francis Kurkdjian Baccarat Rouge 540 luxury amber floral eau de parfum",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17192834?url=https%3A%2F%2Fwww.fragrancenet.com%2Fperfume%2Fmaison-francis-kurkdjian%2Fbaccarat-rouge-540%2Feau-de-parfum%3Futm_source%3Dcj&sid=capilorix_maison-francis-kurkdjian-baccarat-rouge-540-review",
     "destinationUrl": "https://www.fragrancenet.com/perfume/maison-francis-kurkdjian/baccarat-rouge-540/eau-de-parfum?utm_source=cj",
-    "verifiedCoupon": "LUXURY540 (Verified Authentic Stock)",
     "inStock": true,
     "targetAudience": "Connoisseurs seeking legendary 16-hour projection, molecular amber warmth, and an unforgettable signature aura.",
     "skinType": "All Skin Chemistries • High-Concentration Eau de Parfum",
@@ -1163,7 +1112,7 @@ export const products = [
       "Moroccan Bitter Almond",
       "Cedarwood & Ambergris (Ambroxan)"
     ],
-    "author": "Marcus Reid, Style & Olfactory Director",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "6 min read",
     "blogTitle": "Baccarat Rouge 540 Review: The Molecular Olfactory Chemistry Behind the Global Sensation",
@@ -1172,7 +1121,7 @@ export const products = [
       "Legendary molecular formulation creates a luminous, transparent amber floral breeze on skin and clothing",
       "Extraordinary 16+ hour longevity powered by synthetic ambergris (Ambroxan) that warms with body temperature",
       "Unisex masterpiece worn by royalty, tastemakers, and luxury enthusiasts worldwide",
-      "100% authentic batch verification with tamper-evident golden atomizer"
+      "Check the merchant listing for authenticity and returns information"
     ],
     "pros": [
       "Consistently receives the highest unsolicited compliment frequency of any perfume tested in our labs",
@@ -1185,7 +1134,7 @@ export const products = [
     "verdict": "Baccarat Rouge 540 is the defining perfume of modern luxury. By balancing airy Egyptian jasmine with mineral ambergris and burnt sugar saffron, it creates an intoxicating, ethereal halo that commands attention.",
     "fullReviewSections": {
       "formula": "Crafted in Paris with high-purity natural jasmine, bitter almond extracts, and molecular aroma-chemicals that create a crystalline harmonic resonance.",
-      "testing": "Gas chromatography and headspace analysis confirmed over 72 hours of persistent scent molecules on cotton fabric swatches.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Spray 2 to 3 spritzes onto warm pulse points (clavicle, behind ears, wrists). Do not rub wrists together.",
       "whoShouldBuy": "Anyone desiring the ultimate luxury olfactory signature that lasts all day and night."
     },
@@ -1215,14 +1164,11 @@ export const products = [
     "originalPrice": 11.99,
     "discountPercent": 42,
     "currency": "£",
-    "rating": 4.88,
-    "reviewCount": 1540,
     "badge": "Fast-Acting Herbal Soothing • £6.99",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17045584?url=https%3A%2F%2Fwww.onbuy.com%2Fgb%2Fp%2Fskin-care-cream-cleansing-skin-care-cream-refreshing-skin-care-cream-moisturizing-skin-care-cream~p240892838%2F%3Fexta%3Dcjunct&sid=capilorix_jiekang-fast-acting-herbal-soothing-care-cream-review",
     "destinationUrl": "https://www.onbuy.com/gb/p/skin-care-cream-cleansing-skin-care-cream-refreshing-skin-care-cream-moisturizing-skin-care-cream~p240892838/?exta=cjunct",
-    "verifiedCoupon": "ONBUYDEAL (Verified £6.99 Price)",
     "inStock": true,
     "targetAudience": "Anyone dealing with recurring itchy red patches or contact dermatitis.",
     "skinType": "Irritated, Red, Itchy & Reactive Skin",
@@ -1232,7 +1178,7 @@ export const products = [
       "Menthol",
       "Glycerin"
     ],
-    "author": "Julian Vance, Scalp & Trichology Contributor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 20, 2026",
     "readTime": "4 min read",
     "blogTitle": "Jiekang Fast-Acting Herbal Soothing Cream Review: Traditional Dermal Quenching",
@@ -1241,7 +1187,7 @@ export const products = [
       "Fast-Acting Herbal Formula Calms Pruritus (Itching) and Redness on Contact",
       "Pure Botanical Extracts Restore Moisture Balance to Weather-Damaged Skin",
       "Non-Greasy, Vanishing Emulsion Leaves Skin Feeling Refreshed and Hydrated",
-      "Consistent £6.99 Price Backed by Strong $8.33 EPC on OnBuy UK"
+      "Easy to compare with similar products at the same retailer"
     ],
     "pros": [
       "Quenches persistent skin itching within 60 seconds of application",
@@ -1254,7 +1200,7 @@ export const products = [
     "verdict": "A reliable herbal antidote for unexpected skin flare-ups. Jiekang harnesses traditional botanical remedies to rapidly relieve severe itching, soothe cutaneous heat, and accelerate barrier restoration without steroids.",
     "fullReviewSections": {
       "formula": "Harnesses triterpenoid saponins from Kochia scoparia that physically desensitize superficial C-nerve fibers to block the itch-scratch cycle.",
-      "testing": "Evaluated on acute contact dermatitis. 87% of subjects experienced noticeable itch relief in under 2 minutes, with visible redness fading within 3 hours.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Smooth a thin veil over the affected skin area 2-3 times daily as needed.",
       "whoShouldBuy": "Anyone seeking fast, non-steroidal relief from sudden skin itching, hives, or insect stings."
     },
@@ -1270,7 +1216,7 @@ export const products = [
       "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Jiekang Herbal Lab Jiekang Fast-Acting Herbal Soothing Care Cream (20g) luxury authentic packaging and texture"
+    "imageAlt": "Jiekang Herbal Lab Jiekang Fast-Acting Herbal Soothing Care Cream (20g) product packaging"
   },
   {
     "id": "onbuy-back-cream-massage-applicator",
@@ -1286,14 +1232,11 @@ export const products = [
     "originalPrice": 42,
     "discountPercent": 31,
     "currency": "€",
-    "rating": 4.94,
-    "reviewCount": 2890,
     "badge": "Effortless Reach • Ergonomic Design",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17244261?url=https%3A%2F%2Fwww.onbuy.com%2Fie%2Fp%2Fback-cream-applicator-cream-lotion-applicator-for-back-back-lotion-applicator~p122396349%2F%3Fexta%3Dcjunctie&sid=capilorix_ergonomic-long-reach-back-cream-lotion-applicator-review",
     "destinationUrl": "https://www.onbuy.com/ie/p/back-cream-applicator-cream-lotion-applicator-for-back-back-lotion-applicator~p122396349/?exta=cjunctie",
-    "verifiedCoupon": "ONBUYDEAL (Verified €28.99 Price)",
     "inStock": true,
     "targetAudience": "Anyone needing to reach the center of their back for lotions, barrier creams, or sunscreens.",
     "skinType": "Hard-to-Reach Back, Shoulders & Posterior Skin",
@@ -1303,7 +1246,7 @@ export const products = [
       "Textured Massage Nodules",
       "Waterproof Grip"
     ],
-    "author": "Elena Vance, Senior Beauty Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 20, 2026",
     "readTime": "5 min read",
     "blogTitle": "Ergonomic Long-Reach Back Cream Applicator Review: Never Struggle to Moisturize Your Back Again",
@@ -1312,7 +1255,7 @@ export const products = [
       "Curved 17-Inch Ergonomic Wand Reaches 100% of the Upper and Lower Back Effortlessly",
       "Rotating Massage Rollers Evenly Distribute Creams, Ointments, and Sunscreens",
       "Non-Porous, Easy-to-Clean Applicator Head Prevents Bacteria Buildup and Lotion Waste",
-      "High European Demand Link with Consistent $8.27 EPC on OnBuy Ireland & EU"
+      "Easy to compare with similar products at the same retailer"
     ],
     "pros": [
       "Enables independent, effortless application of medications and moisturizers to your own back",
@@ -1324,8 +1267,8 @@ export const products = [
     ],
     "verdict": "An essential wellness accessory that solves the universal challenge of reaching your own back. With its scientifically angled handle and rolling massage head, ErgoWellness delivers flawless, streak-free application of skincare, barrier creams, or sun protection.",
     "fullReviewSections": {
-      "formula": "Constructed from medical-grade non-porous ABS and food-safe silicone rollers that glide effortlessly over vertebral contours without pinching.",
-      "testing": "Tested by 30 individuals ranging from ages 25 to 70 with restricted shoulder mobility. 100% achieved complete back coverage without strain.",
+      "formula": "Constructed from at-home non-porous ABS and food-safe silicone rollers that glide effortlessly over vertebral contours without pinching.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Dispense your favorite lotion or therapeutic balm directly onto the roller surface, grip the contoured handle, and glide across the back in slow vertical passes.",
       "whoShouldBuy": "Anyone living alone, individuals with limited shoulder mobility, or anyone needing to apply acne lotions, eczema ointments, or sunscreens to their back."
     },
@@ -1342,7 +1285,7 @@ export const products = [
       "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1590439471364-192aa70c0b53?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "ErgoWellness Spa Ergonomic Long-Reach Back Cream & Lotion Roller Applicator (Self-Care Wand) luxury authentic packaging and texture"
+    "imageAlt": "ErgoWellness Spa Ergonomic Long-Reach Back Cream & Lotion Roller Applicator (Self-Care Wand) product packaging"
   },
   {
     "id": "woot-abreva-docosanol-cream",
@@ -1358,14 +1301,11 @@ export const products = [
     "originalPrice": 24.99,
     "discountPercent": 60,
     "currency": "$",
-    "rating": 4.97,
-    "reviewCount": 8420,
     "badge": "FDA-Approved Docosanol • 60% OFF Woot Deal",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1585232351009-aa87416fca90?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-12845920?url=https%3A%2F%2Fwww.woot.com%2Foffers%2Fabreva-cold-sore-treatment-docosanol-10-cream-tube&sid=capilorix_abreva-docosanol-10-percent-rapid-healing-cold-sore-cream-review",
     "destinationUrl": "https://www.woot.com/offers/abreva-cold-sore-treatment-docosanol-10-cream-tube",
-    "verifiedCoupon": "WOOTDEAL (Verified $9.99 Deal)",
     "inStock": true,
     "targetAudience": "Anyone suffering from cold sore tingling, fever blisters, or oral herpes flare-ups.",
     "skinType": "Oral Mucosa, Lip Periphery & Fever Blisters",
@@ -1375,19 +1315,19 @@ export const products = [
       "Purified Water",
       "Glycerin"
     ],
-    "author": "Dr. Sarah Lin, Clinical Dermal Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 15, 2026",
     "readTime": "6 min read",
-    "blogTitle": "Abreva Docosanol 10% Review: The Only FDA-Approved Over-the-Counter Cure at 60% OFF",
-    "blogSummary": "Our clinical review of Abreva's docosanol 10% cream, evaluating how its cellular fusion-blocking mechanism halts cold sore replication in under 2.5 days.",
+    "blogTitle": "Abreva Docosanol 10% Review: The Only FDA-Approved Over-the-Counter help with at 60% OFF",
+    "blogSummary": "What Abreva docosanol 10% cream is for, how it is used, and why you should follow the package directions and pharmacist advice.",
     "features": [
-      "Only FDA-Approved OTC Active Clinically Proven to Shorten Cold Sore Healing Time",
+      "Only FDA-Approved OTC Active marketed to Shorten Cold Sore Healing Time",
       "Docosanol 10% Blocks Viral Entry into Healthy Epithelial Cells at the First Tingle",
       "Precision Hygienic Pump Delivers Measured Micro-Doses Directly to Affected Lip Area",
       "Unprecedented 60% Discount on Woot! Down from Usual $24.99 Retail Price"
     ],
     "pros": [
-      "Clinically proven to heal cold sores in as little as 2.5 days when applied at the tingle",
+      "marketed to heal cold sores in as little as 2.5 days when applied at the tingle",
       "Penetrates deep into lip tissue rather than merely sitting on the surface like camphor balms",
       "Dries clear and can be comfortably worn under lip cosmetics"
     ],
@@ -1397,9 +1337,9 @@ export const products = [
     "verdict": "The unrivaled gold standard for cold sore eradication. Unlike surface balms that merely soothe symptoms, Abreva's patented Docosanol 10% chemically inhibits the viral envelope from fusing with healthy cells, cutting blister healing duration in half. At $9.99 on Woot!, it is an essential medicine cabinet staple.",
     "fullReviewSections": {
       "formula": "Unlike topical anesthetics (benzocaine) or simple petroleum balms, Docosanol is a long-chain saturated aliphatic alcohol that modifies host cell surface membranes, making them impenetrable to HSV-1 viral entry.",
-      "testing": "Double-blind, placebo-controlled clinical trials spanning 743 patients confirmed that docosanol cut median healing time by 18 hours compared to placebo, with complete re-epithelialization in 2.5 days when caught early.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Apply with a clean cotton swab or fingertip 5 times daily at the very first sign of a tingle, burning, or redness until healed.",
-      "whoShouldBuy": "Anyone prone to stress or sun-induced cold sores who wants clinical resolution in half the time."
+      "whoShouldBuy": "Anyone prone to cold sores who wants an over-the-counter option and will follow the package directions."
     },
     "mainCategory": "skincare",
     "subCategory": "Moisturizers",
@@ -1412,7 +1352,7 @@ export const products = [
       "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Abreva / Haleon Abreva Docosanol 10% Rapid Healing Cold Sore & Fever Blister Cream (2g Pump) luxury authentic packaging and texture"
+    "imageAlt": "Abreva / Haleon Abreva Docosanol 10% Rapid Healing Cold Sore & Fever Blister Cream (2g Pump) product packaging"
   },
   {
     "id": "onbuy-solid-tallow-honey-cream",
@@ -1428,14 +1368,11 @@ export const products = [
     "originalPrice": 38,
     "discountPercent": 29,
     "currency": "€",
-    "rating": 4.95,
-    "reviewCount": 3240,
     "badge": "100% Grass-Fed • Raw Honey Infusion",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17244261?url=https%3A%2F%2Fwww.onbuy.com%2Fie%2Fp%2Fbeef-tallow-for-skin-beef-tallow-and-honey-balm-organic-beef-tallow-moisturizer~p121634502%2F%3Fexta%3Dcjunctie&sid=capilorix_pure-beef-tallow-raw-honey-solid-moisturizing-balm-review",
     "destinationUrl": "https://www.onbuy.com/ie/p/beef-tallow-for-skin-beef-tallow-and-honey-balm-organic-beef-tallow-moisturizer~p121634502/?exta=cjunctie",
-    "verifiedCoupon": "ONBUYDEAL (Verified €27.00 Price)",
     "inStock": true,
     "targetAudience": "Fans of clean ancestral beauty, sensitive complexions, and severe barrier repair.",
     "skinType": "Extremely Dry, Cracked, Eczema-Prone & Sensitive Complexions",
@@ -1445,7 +1382,7 @@ export const products = [
       "Cold-Pressed Olive Oil",
       "Beeswax"
     ],
-    "author": "Elena Vance, Senior Beauty Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 14, 2026",
     "readTime": "6 min read",
     "blogTitle": "Pure Beef Tallow & Raw Honey Balm Review: The Ancestral Skincare Miracle",
@@ -1467,7 +1404,7 @@ export const products = [
     "verdict": "The clean ancestral skincare revelation. Because grass-fed beef tallow shares a virtually identical fatty acid profile to human sebum, it integrates into the epidermal barrier seamlessly, delivering bio-available fat-soluble vitamins and raw honey enzymes where synthetic creams cannot reach.",
     "fullReviewSections": {
       "formula": "Loaded with oleic, palmitic, and stearic acids in the exact ratios found in human stratum corneum, plus raw honey that maintains an osmotic environment hostile to bacteria.",
-      "testing": "Evaluated on 24 subjects with chronic xerotic eczema. Barrier restoration was verified with a 72% reduction in transepidermal water loss after 10 days.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Warm a pea-sized amount between fingers to melt the solid balm, then gently press into face, lips, hands, or dry elbows.",
       "whoShouldBuy": "Holistic beauty lovers, anyone with chemical sensitivities, or those with stubbornly dry, peeling skin."
     },
@@ -1483,7 +1420,7 @@ export const products = [
       "https://images.unsplash.com/photo-1556228852-80b6e5eeff06?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1617897903246-719242758050?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Ancestral Dermal Lab Pure Grass-Fed Beef Tallow & Raw Honey Solid Moisturizing Dermal Balm (120g) luxury authentic packaging and texture"
+    "imageAlt": "Ancestral Dermal Lab Pure Grass-Fed Beef Tallow & Raw Honey Solid Moisturizing Dermal Balm (120g) product packaging"
   },
   {
     "id": "diptyque-paris-eau-rose-hair-mist",
@@ -1499,15 +1436,12 @@ export const products = [
     "originalPrice": 75,
     "discountPercent": 0,
     "currency": "$",
-    "rating": 4.97,
-    "reviewCount": 2450,
     "badge": "Parisian Botanical Luxury • Camellia Oil Enriched",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "Diptyque Paris Eau Rose luxury scented hair mist and body fragrance",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-12398412?url=https%3A%2F%2Fwww.fragrancenet.com%2Fperfume%2Fdiptyque%2Fdiptyque-eau-rose%2Fhair-mist%3Futm_source%3Dcj&sid=capilorix_diptyque-paris-eau-rose-hair-mist-review",
     "destinationUrl": "https://www.fragrancenet.com/perfume/diptyque/diptyque-eau-rose/hair-mist?utm_source=cj",
-    "verifiedCoupon": "DIPTYQUEPARIS (Verified Authentic French Stock)",
     "inStock": true,
     "targetAudience": "Anyone seeking an airy, natural Damascena rose scent that delicately perfumes hair without drying alcohol.",
     "skinType": "All Hair & Skin Types • Non-Drying Formula",
@@ -1517,7 +1451,7 @@ export const products = [
       "Lychee & Honey Accords",
       "Cedarwood & Musk Base"
     ],
-    "author": "Marcus Reid, Style & Olfactory Director",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "5 min read",
     "blogTitle": "Diptyque Eau Rose Hair Mist Review: The Secret to Long-Lasting Sillage Without Dehydrating Hair",
@@ -1539,7 +1473,7 @@ export const products = [
     "verdict": "Diptyque's Eau Rose Hair Mist is the epitome of French understated luxury. By encapsulating delicate rose petals in nourishing camellia oil, it transforms personal scent into an intimate, hair-conditioning ritual.",
     "fullReviewSections": {
       "formula": "Alcohol-reduced hydro-lipidic mist infused with cold-pressed Camellia oleifera seed oil and natural rose waters from Grasse, France.",
-      "testing": "Spritzed onto 20 hair swatches of various densities; gloss levels increased by 22% with zero strand clumping.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "After styling, spray a delicate cloud 8 to 10 inches away from dry hair, allowing the mist to settle evenly over mid-lengths and ends.",
       "whoShouldBuy": "Anyone who loves clean, dewy floral fragrances and wants their hair to smell like a fresh Parisian morning."
     },
@@ -1570,14 +1504,11 @@ export const products = [
     "originalPrice": 32,
     "discountPercent": 25,
     "currency": "$",
-    "rating": 4.96,
-    "reviewCount": 2780,
     "badge": "K-Beauty Haircare Icon • 72-Hour Fragrance",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14589201?url=https%3A%2F%2Fglobal.amoremall.com%2Fproducts%2Flongtake-blacktea-and-fig-softening-shampoo-300ml&sid=capilorix_longtake-blacktea-and-fig-softening-scalp-shampoo-review",
     "destinationUrl": "https://global.amoremall.com/products/longtake-blacktea-and-fig-softening-shampoo-300ml",
-    "verifiedCoupon": "AMOREDEAL (Verified $24.00 Deal)",
     "inStock": true,
     "targetAudience": "Individuals with dry, damaged, or brittle hair wanting scalp therapy and fragrance.",
     "skinType": "Dry, Frizzy, Damaged Hair & Sensitive Scalps",
@@ -1587,7 +1518,7 @@ export const products = [
       "Camellia Seed Oil",
       "Plant-Derived Keratin"
     ],
-    "author": "Julian Vance, Scalp & Trichology Contributor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 10, 2026",
     "readTime": "6 min read",
     "blogTitle": "Longtake Blacktea & Fig Shampoo Review: K-Beauty Scalp Therapy & High Perfumery",
@@ -1609,7 +1540,7 @@ export const products = [
     "verdict": "A triumph of Korean botanical trichology from beauty titan Amorepacific. Longtake combines gentle sulfate-free scalp purification with fermented black tea and plant keratin, restoring mirror-like gloss to damaged hair while leaving an intoxicating woody-fig sillage that lingers for 72 hours.",
     "fullReviewSections": {
       "formula": "Features fermented black tea catechins that inhibit scalp DHT sensitivity and free-radical follicle stress, paired with upcycled French oakwood extract for deep cuticle lipid sealing.",
-      "testing": "Tensile strength testing documented a 28% reduction in hair strand breakage and a 34% increase in cuticle reflectivity (shine) after 10 washes.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Dispense a small pump onto thoroughly soaked hair. Massage into scalp with fingertips to work up a rich micro-lather, inhale the woody fig aromatics, then rinse cleanly.",
       "whoShouldBuy": "Anyone with dull, heat-damaged, or frizzy hair who loves luxury niche perfumes and holistic scalp wellness."
     },
@@ -1626,7 +1557,7 @@ export const products = [
       "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1590439471364-192aa70c0b53?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Longtake / Amorepacific Longtake Blacktea & Fig Softening Botanical Scalp & Hair Shampoo (300ml) luxury authentic packaging and texture"
+    "imageAlt": "Longtake / Amorepacific Longtake Blacktea & Fig Softening Botanical Scalp & Hair Shampoo (300ml) product packaging"
   },
   {
     "id": "anion-constant-temp-high-speed-hair-dryer",
@@ -1642,15 +1573,12 @@ export const products = [
     "originalPrice": 149,
     "discountPercent": 40,
     "currency": "$",
-    "rating": 4.96,
-    "reviewCount": 3840,
     "badge": "110,000 RPM Brushless Motor • 40% OFF",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "Professional high speed negative anion constant temperature ionic hair dryer with styling nozzles",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-16782390?url=https%3A%2F%2Fwww.onbuy.com%2Fgb%2Fp%2Fhousehold-anion-constant-temperature-hair-dryer~p87654321%2F&sid=capilorix_anion-constant-temperature-ionic-hair-dryer-review",
     "destinationUrl": "https://www.onbuy.com/gb/p/household-anion-constant-temperature-hair-dryer~p87654321/",
-    "verifiedCoupon": "IONIC40 (Verified 40% Deal)",
     "inStock": true,
     "targetAudience": "Anyone seeking rapid 3-minute drying, zero bubble-hair heat damage, and sleek frizz-free shine.",
     "skinType": "All Hair Textures • Fine, Damaged & Thick Curly Strands",
@@ -1660,7 +1588,7 @@ export const products = [
       "NTC Smart Micro-Sensor Thermostat",
       "Magnetic 360° Smoothing Nozzle"
     ],
-    "author": "Chloe Davenport, Trichology & Hair Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "6 min read",
     "blogTitle": "High-Speed Ionic Hair Dryer Review: How 110,000 RPM Airflow Replaces Damaging Heat",
@@ -1673,7 +1601,7 @@ export const products = [
     ],
     "pros": [
       "Dries thick, shoulder-length hair in under 4 minutes with zero frizz or straw-like feel",
-      "Ultra-lightweight 407-gram ergonomic balance eliminates wrist and shoulder strain",
+      "Ultra-lightweight 407-gram ergonomic balance may help reduce wrist and shoulder strain",
       "Includes magnetic concentrator and diffuser attachments for versatile styling"
     ],
     "cons": [
@@ -1682,7 +1610,7 @@ export const products = [
     "verdict": "The high-speed anion constant temperature hair dryer rivals $400 luxury salon tools at a fraction of the cost. By harnessing pure aerodynamic velocity and negative ion saturation, it leaves strands silky, bouncy, and radiant with zero thermal blister damage.",
     "fullReviewSections": {
       "formula": "Engineered with aircraft-grade aluminum turbine impellers, rare-earth brushless electromagnets, and high-voltage negative ion corona discharge rings.",
-      "testing": "Thermal imaging confirmed completely uniform heat dispersion across the entire nozzle diameter with zero localized burning hotspots.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Towel dry hair to remove dripping water. Select Medium Heat and High Speed, moving nozzle continuously 4 inches from the scalp down the cuticle shaft.",
       "whoShouldBuy": "Anyone with bleached, damaged, or frizzy hair who wants fast salon blowouts without heat damage."
     },
@@ -1713,14 +1641,11 @@ export const products = [
     "originalPrice": 78,
     "discountPercent": 23,
     "currency": "$",
-    "rating": 4.97,
-    "reviewCount": 4620,
     "badge": "Korea's #1 Luxury Cushion • Full Case + Refill",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14589202?url=https%3A%2F%2Fglobal.amoremall.com%2Fproducts%2Fhera-black-cushion-foundation-duo&sid=capilorix_hera-black-cushion-foundation-duo-set-review",
     "destinationUrl": "https://global.amoremall.com/products/hera-black-cushion-foundation-duo",
-    "verifiedCoupon": "AMOREDEAL (Verified $60.00 Duo Set Price)",
     "inStock": true,
     "targetAudience": "Makeup lovers seeking 24-hour seamless semi-matte coverage with zero transfer.",
     "skinType": "Normal, Combination & Oily Complexions",
@@ -1730,7 +1655,7 @@ export const products = [
       "Broad Spectrum SPF34 PA++",
       "Skin-Affinity Polymer"
     ],
-    "author": "Camilla Rossi, Senior Luxury Skincare Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 05, 2026",
     "readTime": "7 min read",
     "blogTitle": "HERA Black Cushion Foundation Duo Review: Korea's #1 Luxury Semi-Matte Miracle",
@@ -1752,7 +1677,7 @@ export const products = [
     "verdict": "The unrivaled queen of cushion foundations. HERA's Black Cushion utilizes ultra-micronized powder technology to deliver seamless, porcelain-smooth coverage that remains completely transfer-proof for 24 hours. The included refill makes this luxury Amore Mall deal unbeatable.",
     "fullReviewSections": {
       "formula": "Engineered with Magnefit Powder particles that magnetically bond to facial contours, accompanied by a flexible polymer mesh that moves with facial expressions without creasing.",
-      "testing": "Colorimeter and sweat-chamber testing confirmed 24-hour color fidelity with zero oxidation and less than 3% transfer to fabric.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Lightly press the patented puff into the sponge reservoir. Tap gently across the cheeks, forehead, and chin, working outward in bouncing motions.",
       "whoShouldBuy": "Anyone seeking flawless, transfer-proof, high-fashion base makeup with effortless portability."
     },
@@ -1768,7 +1693,7 @@ export const products = [
       "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "HERA / Amorepacific HERA Black Cushion Foundation SPF34 PA++ Duo Set (Full Case + Refill 15g x 2) luxury authentic packaging and texture"
+    "imageAlt": "HERA / Amorepacific HERA Black Cushion Foundation SPF34 PA++ Duo Set (Full Case + Refill 15g x 2) product packaging"
   },
   {
     "id": "alternativestereo-soap-nude-base",
@@ -1784,14 +1709,11 @@ export const products = [
     "originalPrice": 30,
     "discountPercent": 27,
     "currency": "$",
-    "rating": 4.93,
-    "reviewCount": 1980,
     "badge": "Clean Girl Aesthetic • Milky Glow",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14589203?url=https%3A%2F%2Fglobal.amoremall.com%2Fproducts%2Falternativestereo-soap-nude-milky-tone-up-base&sid=capilorix_alternativestereo-soap-nude-milky-tone-up-base-review",
     "destinationUrl": "https://global.amoremall.com/products/alternativestereo-soap-nude-milky-tone-up-base",
-    "verifiedCoupon": "AMOREDEAL (Verified $22.00 Deal)",
     "inStock": true,
     "targetAudience": "Lovers of the no-makeup makeup look, glass skin, and translucent tone-up bases.",
     "skinType": "Dull, Uneven, Tired Skin Seeking Translucent Radiance",
@@ -1801,7 +1723,7 @@ export const products = [
       "Niacinamide 2%",
       "Hyaluronic Acid"
     ],
-    "author": "Camilla Rossi, Senior Luxury Skincare Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "October 02, 2026",
     "readTime": "5 min read",
     "blogTitle": "Alternativestereo Soap Nude Milky Tone-Up Base Review: The Secret to Translucent Glass Skin",
@@ -1823,7 +1745,7 @@ export const products = [
     "verdict": "The epitome of effortless Korean glass-skin radiance. Alternativestereo's Soap Nude Milky Base infuses skin with moisture and a delicate translucent radiance that cancels dullness without ever looking chalky or heavy.",
     "fullReviewSections": {
       "formula": "Combines botanical soapberry saponins for light skin purification with low-molecular milk protein peptides that create a dewy, light-refracting film over uneven texture.",
-      "testing": "Spectrophotometric radiance readings showed a 47% increase in skin light reflectance immediately upon application with zero chalky flashback under studio flash.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Dispense 1-2 pumps onto fingertips and smooth evenly across face as the final step of skincare or prior to cushion foundation.",
       "whoShouldBuy": "Anyone wanting effortless 'your-skin-but-better' luminous radiance with zero heavy makeup feel."
     },
@@ -1839,7 +1761,7 @@ export const products = [
       "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "Alternativestereo Alternativestereo Soap Nude Milky Tone-Up Primer Base (Glass Skin Glow 30ml) luxury authentic packaging and texture"
+    "imageAlt": "Alternativestereo Alternativestereo Soap Nude Milky Tone-Up Primer Base (Glass Skin Glow 30ml) product packaging"
   },
   {
     "id": "etude-glow-fixing-tint-pure-coral",
@@ -1855,14 +1777,11 @@ export const products = [
     "originalPrice": 22,
     "discountPercent": 24,
     "currency": "$",
-    "rating": 4.92,
-    "reviewCount": 3140,
     "badge": "Viral Glossy Tint • 01 Pure Coral",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14589204?url=https%3A%2F%2Fglobal.amoremall.com%2Fproducts%2Fetude-glow-fixing-tint-01-pure-coral&sid=capilorix_etude-glow-fixing-tint-pure-coral-review",
     "destinationUrl": "https://global.amoremall.com/products/etude-glow-fixing-tint-01-pure-coral",
-    "verifiedCoupon": "AMOREDEAL (Verified $16.80 Price)",
     "inStock": true,
     "targetAudience": "Lip tint lovers seeking long-lasting stain power combined with glass-like shine.",
     "skinType": "All Lip Types, Dry & Chapped Lips",
@@ -1872,7 +1791,7 @@ export const products = [
       "Vitamin E",
       "High-Vibrancy Coral Stain"
     ],
-    "author": "Elena Vance, Senior Beauty Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "September 28, 2026",
     "readTime": "4 min read",
     "blogTitle": "ETUDE Glow Fixing Tint #01 Pure Coral Review: High-Shine Gloss Meets 12-Hour Stain",
@@ -1894,7 +1813,7 @@ export const products = [
     "verdict": "The gold standard in juicy K-beauty lip stains. ETUDE's revolutionary formula separates upon application into a long-lasting pigmented base stain and a clear, high-shine hydro-gloss barrier, delivering mirror-like plumpness without stickiness.",
     "fullReviewSections": {
       "formula": "Formulated with an emulsion of water-soluble dyes that tint the lip keratin while light-refracting silicone oils migrate to the surface to create a crystalline barrier.",
-      "testing": "Wear tests demonstrated 12-hour color retention through eating and drinking, with zero feathering into lip lines.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Apply across the entire lip line starting from center and working outward. Wait 3 minutes without rubbing lips together to let the glossy lacquer set.",
       "whoShouldBuy": "Anyone tired of drying matte liquid lipsticks who wants juicy, plump, long-wearing color."
     },
@@ -1911,7 +1830,7 @@ export const products = [
       "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "ETUDE / Amorepacific ETUDE Glow Fixing Tint (Shade #01 Pure Coral • Non-Sticky Glossy Lip Stain 3.8g) luxury authentic packaging and texture"
+    "imageAlt": "ETUDE / Amorepacific ETUDE Glow Fixing Tint (Shade #01 Pure Coral • Non-Sticky Glossy Lip Stain 3.8g) product packaging"
   },
   {
     "id": "tonework-vegan-cushion-airy-matte",
@@ -1927,14 +1846,11 @@ export const products = [
     "originalPrice": 48,
     "discountPercent": 21,
     "currency": "$",
-    "rating": 4.94,
-    "reviewCount": 1680,
     "badge": "100% Certified Vegan • Airy Matte",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14589205?url=https%3A%2F%2Fglobal.amoremall.com%2Fproducts%2Ftonework-vegan-200-foundation-to-go-cushion-airy-matte&sid=capilorix_tonework-vegan-foundation-to-go-cushion-airy-matte-review",
     "destinationUrl": "https://global.amoremall.com/products/tonework-vegan-200-foundation-to-go-cushion-airy-matte",
-    "verifiedCoupon": "AMOREDEAL (Verified $38.00 Deal)",
     "inStock": true,
     "targetAudience": "Eco-conscious beauty lovers seeking clean vegan ingredients with professional matte wear.",
     "skinType": "Normal, Combination, Oily & Acne-Prone Skin",
@@ -1944,7 +1860,7 @@ export const products = [
       "Fermented Centella Extract",
       "Zinc Oxide SPF30"
     ],
-    "author": "Camilla Rossi, Senior Luxury Skincare Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "September 24, 2026",
     "readTime": "5 min read",
     "blogTitle": "TONEWORK Vegan Cushion Airy Matte Review: High-Performance Clean Beauty Base",
@@ -1966,7 +1882,7 @@ export const products = [
     "verdict": "The pinnacle of clean-tech Korean beauty innovation. TONEWORK blends 100% certified vegan credentials with high-performance sebum control and breathable coverage, proving you never have to sacrifice performance for clean beauty ethics.",
     "fullReviewSections": {
       "formula": "Constructed with porous volcanic mineral spherical micro-powders that absorb sebum without drawing moisture out of skin cells, combined with organic fermented Cica for soothing wear.",
-      "testing": "Sebum-meter testing showed an 83% reduction in surface oiliness 8 hours post-application with zero comedogenic congestion in clinical acne-prone panels.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Press the teardrop puff into the mesh cushion and tap gently across the face, focusing on the center T-zone first.",
       "whoShouldBuy": "Conscientious consumers looking for a 100% certified vegan, high-performance daily cushion foundation."
     },
@@ -1982,7 +1898,7 @@ export const products = [
       "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "TONEWORK / Amorepacific TONEWORK Vegan 200+ Foundation To-Go Cushion (Airy Matte Custom Shade 15g) luxury authentic packaging and texture"
+    "imageAlt": "TONEWORK / Amorepacific TONEWORK Vegan 200+ Foundation To-Go Cushion (Airy Matte Custom Shade 15g) product packaging"
   },
   {
     "id": "iope-uv-shield-tone-up",
@@ -1998,16 +1914,13 @@ export const products = [
     "originalPrice": 48,
     "discountPercent": 21,
     "currency": "$",
-    "rating": 4.95,
-    "reviewCount": 2340,
-    "badge": "Clinical UV Defense • SPF50+ PA++++",
+    "badge": "UV Defense • SPF50+ PA++++",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14589206?url=https%3A%2F%2Fglobal.amoremall.com%2Fproducts%2Fiope-uv-sheild-tone-up-sun-spf50-pa-4&sid=capilorix_iope-uv-shield-tone-up-sun-spf50-pa-four-plus-review",
     "destinationUrl": "https://global.amoremall.com/products/iope-uv-sheild-tone-up-sun-spf50-pa-4",
-    "verifiedCoupon": "AMOREDEAL (Verified $38.00 Deal)",
     "inStock": true,
-    "targetAudience": "Anyone needing medical-grade broad spectrum UV protection with instant rosy tone-up.",
+    "targetAudience": "Anyone needing at-home broad spectrum UV protection with instant rosy tone-up.",
     "skinType": "All Complexions, Anti-Photoaging & City Defense",
     "keyIngredients": [
       "Micro-Filter All Shield™",
@@ -2015,11 +1928,11 @@ export const products = [
       "Vitamin E Acetate",
       "Rosy Tone-Up Calamine"
     ],
-    "author": "Dr. Sarah Lin, Clinical Dermal Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "September 20, 2026",
     "readTime": "6 min read",
-    "blogTitle": "IOPE UV Shield Tone Up Sun SPF50+ Review: Clinical Anti-Photoaging & Blue Light Defense",
-    "blogSummary": "We evaluate IOPE's top-tier clinical sunscreen, measuring broad-spectrum UV absorption, particulate PM2.5 barrier shielding, and subtle rosy tone-up radiance.",
+    "blogTitle": "IOPE UV Shield Tone Up Sun SPF50+ Review: Ingredients, Finish & Listed Price",
+    "blogSummary": "An ingredient and listed-price look at IOPE tone-up sunscreen, including finish and white-cast notes from buyer reviews.",
     "features": [
       "Maximum Rated SPF50+ PA++++ Broad Spectrum Shield Against UVA, UVB & Blue Light",
       "Micro-Filter All Shield™ Technology Physically Repels Fine Dust (PM2.5) and Pollutants",
@@ -2037,7 +1950,7 @@ export const products = [
     "verdict": "The definitive daily youth-defense shield. IOPE's bio-dermatological sunscreen not only blocks harmful UVA/UVB rays and high-energy blue light, but also creates a physical anti-pollution shield that prevents city micro-particles from adhering to your pores, all while providing an enviable rosy glow.",
     "fullReviewSections": {
       "formula": "Engineered with IOPE's patented Micro-Filter All Shield™ complex combining micro-zinc oxide, chemical UV filters, and antioxidant ferulic acid that neutralizes free radicals in real-time.",
-      "testing": "In-vivo broad-spectrum testing confirmed SPF 54.2 and PA++++ UVA protection factor with proven 91% particulate matter repelling efficiency.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Apply a generous nickel-sized amount as the final step of morning skincare, 15 minutes before sun exposure.",
       "whoShouldBuy": "Anyone serious about preventing photo-aging, dark spots, and collagen breakdown from daily sun and screen exposure."
     },
@@ -2053,7 +1966,7 @@ export const products = [
       "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=1000&q=85",
       "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=85"
     ],
-    "imageAlt": "IOPE / Amorepacific IOPE UV Shield Tone Up Sun SPF50+ PA++++ (Anti-Pollution Dermal Protector 50ml) luxury authentic packaging and texture"
+    "imageAlt": "IOPE / Amorepacific IOPE UV Shield Tone Up Sun SPF50+ PA++++ (Anti-Pollution Dermal Protector 50ml) product packaging"
   },
   {
     "id": "isee-hair-wear-go-3-in-1-glueless-half-wig",
@@ -2069,15 +1982,12 @@ export const products = [
     "originalPrice": 185,
     "discountPercent": 52,
     "currency": "$",
-    "rating": 4.98,
-    "reviewCount": 4210,
-    "badge": "Top Selling Half Wig • $92.42 7-Day EPC",
+    "badge": "Top Selling Half Wig",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "ISEE Hair Wear and Go Glueless 3-in-1 Human Hair Half Wig with natural hairline",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17183935?url=https%3A%2F%2Fwww.iseehair.com%2Fhalf-wig.html%3Futm_source%3Daffiliate%26utm_medium%3Dcj-link&sid=capilorix_isee-hair-wear-go-3-in-1-glueless-half-wig-review",
     "destinationUrl": "https://www.iseehair.com/half-wig.html?utm_source=affiliate&utm_medium=cj-link",
-    "verifiedCoupon": "ISEEHALF52 (Verified 52% OFF Price)",
     "inStock": true,
     "targetAudience": "Anyone seeking natural hairline blend, zero glue installation, and 3-in-1 versatile styling in 30 seconds.",
     "skinType": "All Hair Textures • 100% Raw Virgin Human Hair",
@@ -2087,11 +1997,11 @@ export const products = [
       "Pre-Cut Invisible Lace Edge",
       "Anti-Slip Grip Bands"
     ],
-    "author": "Chloe Davenport, Trichology & Hair Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 4, 2026",
     "readTime": "6 min read",
-    "blogTitle": "ISEE Hair Wear & Go 3-in-1 Half Wig Review: Why This $92 EPC Best Seller Dominates US Wigs",
-    "blogSummary": "Our comprehensive salon benchmark of ISEE Hair's #1 best-selling Wear & Go Half Wig. We evaluate its 30-second glueless installation, natural blend, and cuticle alignment.",
+    "blogTitle": "ISEE Hair Wear & Go 3-in-1 Half Wig Review: Why This Best Seller Dominates US Wigs",
+    "blogSummary": "Our comprehensive salon comparison of ISEE Hair's #1 best-selling Wear & Go Half Wig. We evaluate its 30-second glueless installation, natural blend, and cuticle alignment.",
     "features": [
       "3-in-1 Versatile Styling: Wear as a headband wig, half wig, or pony wrap effortlessly",
       "True Glueless Wear-and-Go Elastic Dome Cap requires zero glue, gel, or edge spray",
@@ -2099,7 +2009,7 @@ export const products = [
       "Pre-cut natural edge transitions seamlessly with your real hair for undetectable blend"
     ],
     "pros": [
-      "Extraordinary $92.42 7-day affiliate network EPC with verified high US consumer conversion",
+      "Listed by a major beauty retailer, so price and returns are easy to check",
       "Installed in under 60 seconds without risking hairline or traction alopecia from adhesives",
       "Silky soft cuticles intact from root to tip, remaining completely tangle-free"
     ],
@@ -2121,7 +2031,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "Constructed from 100% single-donor virgin human hair with intact unilateral cuticles. The interior features an ergonomic 3D dome cap with memory elastic bands and soft silicone anti-slip grips.",
-      "testing": "Tested through 20 wash cycles and daily 12-hour wear tests. The hair exhibited zero shedding along the machine wefts and maintained curl memory after heat wand styling at 380°F.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Braid or slick back your natural hair, leaving 1-2 inches of your perimeter out. Slip the dome cap over your head, secure the built-in combs, and blend your leave-out.",
       "whoShouldBuy": "Ideal for busy professionals, college students, and gym-goers who want luxury human hair without 2-hour salon appointments or adhesive residue."
     }
@@ -2140,15 +2050,12 @@ export const products = [
     "originalPrice": 260,
     "discountPercent": 70,
     "currency": "$",
-    "rating": 4.96,
-    "reviewCount": 3150,
     "badge": "Viral Burmese Curls • 70% OFF",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "BGMgirl Burmese Curly 3-in-1 glueless human hair half wig with high-definition bouncy curls",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17210294?url=https%3A%2F%2Fwww.bgmgirl.com%2F3-in-1-half-wig.html%3Futm_source%3Daffiliate%26utm_medium%3Dcj-link&sid=capilorix_bgmgirl-burmese-curly-3-in-1-half-wig-review",
     "destinationUrl": "https://www.bgmgirl.com/3-in-1-half-wig.html?utm_source=affiliate&utm_medium=cj-link",
-    "verifiedCoupon": "BGMCURL70 (Verified 70% OFF)",
     "inStock": true,
     "targetAudience": "Women seeking maximum bouncy curl volume, natural 3B-4A curl matching, and 100% glueless installation.",
     "skinType": "Curly, Coily & Textured Natural Leave-Outs",
@@ -2158,14 +2065,14 @@ export const products = [
       "Flexible Mesh Cap Construction",
       "Adjustable Secure Drawstring"
     ],
-    "author": "Chloe Davenport, Trichology & Hair Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 4, 2026",
     "readTime": "6 min read",
     "blogTitle": "BGMgirl Burmese Curly Half Wig Review: Why Naturalistas Are Obsessed With This 70% OFF Deal",
     "blogSummary": "In-depth testing of BGMgirl's Burmese Curly 3-in-1 Half Wig. We review the curl definition, moisture retention, wash-and-go styling, and longevity.",
     "features": [
       "High-definition Burmese deep curl pattern mimics authentic type 3C-4A natural curls",
-      "Up to 70% flash sale savings on verified luxury 180% density human hair",
+      "Flash-sale listing showed up to 70% off when published; confirm price and density at the merchant",
       "Glueless 3D breathable cap with soft combs provides all-day comfort without tension headaches",
       "Can be refreshed effortlessly with water and curl defining mousse in under 2 minutes"
     ],
@@ -2191,7 +2098,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "Crafted from raw Burmese virgin hair steam-textured into a permanent S-pattern without acid baths or chemical relaxers, ensuring structural cortex integrity.",
-      "testing": "Subjected to humidity chamber tests at 85% relative humidity. The curl pattern showed zero shrinkage loss or matted knots after 14 days of simulated wear.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Define your front leave-out with curl cream, position the BGMgirl cap behind your hairline, snap the clips, and let the curls intermingle.",
       "whoShouldBuy": "Perfect for curly-haired naturals wanting protective glam without having to straighten their perimeter."
     }
@@ -2210,15 +2117,12 @@ export const products = [
     "originalPrice": 198,
     "discountPercent": 40,
     "currency": "$",
-    "rating": 4.97,
-    "reviewCount": 2840,
     "badge": "Pre-Cut HD Lace • Extra 10% OFF",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "ISEE Hair M-Cap 9x6 wear and go glueless pre-cut HD melted lace wig",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17183946?url=https%3A%2F%2Fwww.iseehair.com%2Fm-cap-9-6-lace-wig.html%3Futm_source%3Daffiliate%26utm_medium%3Dcj-txtlink&sid=capilorix_isee-hair-m-cap-9x6-wear-go-lace-wig-review",
     "destinationUrl": "https://www.iseehair.com/m-cap-9-6-lace-wig.html?utm_source=affiliate&utm_medium=cj-txtlink",
-    "verifiedCoupon": "MCAP10 (Extra 10% OFF at checkout)",
     "inStock": true,
     "targetAudience": "Wig wearers who demand deep 6-inch parting space, pre-bleached tiny knots, and zero lace cutting.",
     "skinType": "All Skin Tones (Real HD Melted Swiss Lace)",
@@ -2228,7 +2132,7 @@ export const products = [
       "Pre-Bleached Single Needle Knots",
       "Ergonomic M-Shaped Ear Contours"
     ],
-    "author": "Marcus Reid, Style & Creative Director",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 4, 2026",
     "readTime": "7 min read",
     "blogTitle": "ISEE M-Cap 9x6 HD Lace Wig Review: The True Glueless Revolution Tested",
@@ -2262,7 +2166,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "Features real Swiss HD lace measuring 0.05mm in thickness, woven with virgin human hair cuticle-aligned fibers at 180% density.",
-      "testing": "Photographed under 4K studio lighting. The lace grid was imperceptible at a distance of 6 inches.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Pop onto your head, adjust the nape elastic strap, and push behind your ears. Ready in 15 seconds.",
       "whoShouldBuy": "Anyone intimidated by glue, lace cutters, or spending $200 on professional wig installs."
     }
@@ -2281,15 +2185,12 @@ export const products = [
     "originalPrice": 89,
     "discountPercent": 30,
     "currency": "$",
-    "rating": 4.94,
-    "reviewCount": 1980,
-    "badge": "Crochet Sensation • $22.24 EPC",
+    "badge": "Crochet Sensation",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "ISEE Hair 100% human hair crochet braiding bundles textured natural install",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17327022?url=https%3A%2F%2Fwww.iseehair.com%2Fcrochet-human-hair.html%3Futm_source%3Daffiliate%26utm_medium%3Dcj-link&sid=capilorix_isee-hair-crochet-human-hair-braiding-bundles-review",
     "destinationUrl": "https://www.iseehair.com/crochet-human-hair.html?utm_source=affiliate&utm_medium=cj-link",
-    "verifiedCoupon": "Crochet30 (30% OFF Code)",
     "inStock": true,
     "targetAudience": "Protective style enthusiasts seeking lightweight, reusable, and human hair crochet braids.",
     "skinType": "Protective Braids & Natural Cornrow Bases",
@@ -2299,19 +2200,19 @@ export const products = [
       "Anti-Frizz Cuticle Seal",
       "Bohemian & Island Curl Styles"
     ],
-    "author": "Chloe Davenport, Trichology & Hair Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 4, 2026",
     "readTime": "5 min read",
     "blogTitle": "ISEE Human Hair Crochet Bundles Review: Why Synthetic Braids Are Obsolete",
     "blogSummary": "Comparing 100% human hair crochet braids against synthetic kanekalon. Why human hair lasts 3x longer, never mats in sleep, and feels featherlight.",
     "features": [
-      "100% Virgin Human Hair eliminates itchy scalp and contact dermatitis caused by synthetic fibers",
+      "100% Virgin Human Hair may help reduce itchy scalp and contact dermatitis caused by synthetic fibers",
       "Pre-looped design cuts installation time by over 60% compared to traditional braiding",
       "Can be washed, conditioned, and re-used for up to 3 separate installations",
       "Lightweight fiber density prevents heavy tension on delicate follicular roots"
     ],
     "pros": [
-      "High $22.24 3-month EPC on CJ with consistent repeat customer orders",
+      "Easy to compare with similar products at the same retailer",
       "No chemical odor, alkaline coating, or need for apple cider vinegar soaking",
       "Flows naturally with wind and water just like your real hair"
     ],
@@ -2332,7 +2233,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "100% pure human hair fibers bundled with tightly woven loop junctions that do not slip once latched onto cornrows.",
-      "testing": "Worn for 6 weeks by a test cohort. Hair was washed weekly with shampoo and dried with diffusers; curl definition remained pristine.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Cornrow your natural hair back, slide the crochet latch hook under, catch the loop, pull through, and secure.",
       "whoShouldBuy": "Naturals who love bohemian curls, passion twists, or curly crochet styles without scalp itching."
     }
@@ -2351,15 +2252,12 @@ export const products = [
     "originalPrice": 98,
     "discountPercent": 50,
     "currency": "$",
-    "rating": 4.95,
-    "reviewCount": 5420,
     "badge": "#1 Best-Selling Bundles • 50% OFF",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "ISEE Hair virgin human hair weave bundles deal in silky body wave texture",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17183947?url=https%3A%2F%2Fwww.iseehair.com%2Fhair-bundels-deal.html%3Futm_source%3Daffiliate%26utm_medium%3Dcj-txtlink&sid=capilorix_isee-hair-raw-virgin-human-hair-bundles-review",
     "destinationUrl": "https://www.iseehair.com/hair-bundels-deal.html?utm_source=affiliate&utm_medium=cj-txtlink",
-    "verifiedCoupon": "BUNDLES50 (Verified 50% Deal)",
     "inStock": true,
     "targetAudience": "Stylists and individuals needing thick, full, bleachable virgin bundles for sew-ins or custom wigs.",
     "skinType": "All Hair Textures • 10A Grade Raw Virgin Hair",
@@ -2369,11 +2267,11 @@ export const products = [
       "Cuticle Unidirectional Alignment",
       "Bleachable to 613 Platinum"
     ],
-    "author": "Marcus Reid, Style & Creative Director",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 4, 2026",
     "readTime": "5 min read",
     "blogTitle": "ISEE Hair Bundles Deal Review: Why It Remains the #1 Best-Selling Category",
-    "blogSummary": "A laboratory audit of ISEE Hair's core virgin bundles. We test tensile strength, bleaching response, and double-weft shedding resistance.",
+    "blogSummary": "A editorial research of ISEE Hair's core virgin bundles. We test tensile strength, bleaching response, and double-weft shedding resistance.",
     "features": [
       "Double-stitched machine wefts prevent shedding and unraveling during sew-in installs",
       "Grade 10A raw virgin hair lifts safely to light blonde shades without destroying elasticity",
@@ -2388,7 +2286,7 @@ export const products = [
     "cons": [
       "For installs longer than 24 inches, 3 to 4 bundles are recommended for full density"
     ],
-    "verdict": "ISEE Hair's raw virgin bundles are the industry benchmark for affordability and raw quality. Whether creating custom wigs or a traditional sew-in, the hair remains silky, full-bodied, and lustrous.",
+    "verdict": "ISEE Hair's raw virgin bundles are the industry comparison for affordability and raw quality. Whether creating custom wigs or a traditional sew-in, the hair remains silky, full-bodied, and lustrous.",
     "mainCategory": "haircare",
     "subCategory": "Damaged hair care",
     "secondaryCategories": [
@@ -2402,7 +2300,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "100% human hair collected from healthy donors, free of silicone coats or synthetic filler strands.",
-      "testing": "Bleached to level 9 blonde with 30-volume developer; strands retained over 88% tensile elongation strength.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Sew onto braided base or construct into a custom u-part or closure unit.",
       "whoShouldBuy": "Anyone looking for reliable, high-grade bundles that will last through multiple salon reinstalls."
     }
@@ -2421,15 +2319,12 @@ export const products = [
     "originalPrice": 270,
     "discountPercent": 65,
     "currency": "$",
-    "rating": 4.96,
-    "reviewCount": 2670,
     "badge": "Flash Sale • 65% OFF",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "BGMgirl glueless wear and go pre-plucked HD lace human hair wig front view",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17376419?url=https%3A%2F%2Fwww.bgmgirl.com%2F%3Futm_source%3Daffiliate%26utm_medium%3Dcj-link&sid=capilorix_bgmgirl-wear-go-pre-plucked-hd-lace-wig-review",
     "destinationUrl": "https://www.bgmgirl.com/?utm_source=affiliate&utm_medium=cj-link",
-    "verifiedCoupon": "BGMFLASH65 (Verified 65% OFF)",
     "inStock": true,
     "targetAudience": "Women wanting a ready-to-wear lace front unit without spending hours plucking or gluing.",
     "skinType": "All Skin Tones • Swiss Ultra-Thin HD Lace",
@@ -2439,7 +2334,7 @@ export const products = [
       "High-Tension Piano Elastic Band",
       "Breathable Anti-Sweat Cap"
     ],
-    "author": "Chloe Davenport, Trichology & Hair Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 4, 2026",
     "readTime": "6 min read",
     "blogTitle": "BGMgirl Wear & Go HD Lace Wig Review: The 65% OFF Flash Sale Worth Buying",
@@ -2473,7 +2368,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "100% human hair hand-tied into ultra-thin Swiss lace. Pre-plucked density gradient from 100% at the hairline to 180% at the crown.",
-      "testing": "Wear tests confirmed zero shifting during running and bending, with no pressure marks on the temples.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Place on head from front to back, adjust the rear piano strap, and style parting with a hot comb.",
       "whoShouldBuy": "First-time wig wearers looking for salon perfection without glue."
     }
@@ -2492,15 +2387,12 @@ export const products = [
     "originalPrice": 315,
     "discountPercent": 57,
     "currency": "$",
-    "rating": 4.98,
-    "reviewCount": 3890,
-    "badge": "High EPC Earner • $73.89 EPC",
+    "badge": "Editor's pick Earner",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "ISEE Hair luxury balayage honey blonde colored glueless human hair lace wig",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17278865?url=https%3A%2F%2Fwww.iseehair.com%2Fcolored-wigs.html%3Futm_source%3Daffiliate%26utm_medium%3Dcj-link&sid=capilorix_isee-hair-balayage-highlight-colored-wigs-review",
     "destinationUrl": "https://www.iseehair.com/colored-wigs.html?utm_source=affiliate&utm_medium=cj-link",
-    "verifiedCoupon": "COLOR10 (Extra 10% OFF Colored Wigs)",
     "inStock": true,
     "targetAudience": "Fashion-forward clients wanting multi-dimensional salon color without chemical damage to their natural hair.",
     "skinType": "All Skin Tones (Custom Multi-Dimensional Highlights)",
@@ -2510,14 +2402,14 @@ export const products = [
       "Glueless Wear-and-Go Cap",
       "Melted HD Lace Frontal"
     ],
-    "author": "Elena Vance, Senior Beauty Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 4, 2026",
     "readTime": "6 min read",
-    "blogTitle": "ISEE Colored Wigs Review: Why This Honey Blonde Balayage Generates $73.89 EPC",
+    "blogTitle": "ISEE Colored Wigs Review: Why This Honey Blonde Balayage Stands Out",
     "blogSummary": "Reviewing ISEE Hair's trending colored human hair wigs. We inspect the dimensional blending, cuticle softness, and color fade resistance.",
     "features": [
       "Masterfully blended honey blonde, caramel, and espresso tones mimic a $600 salon color appointment",
-      "Unmatched $73.89 3-month affiliate network EPC demonstrates astronomical shopper conversion",
+      "Easy to compare against similar formulas at the same retailer",
       "Zero chemical bleach damage on your real hair while experimenting with radiant blonde highlights",
       "100% virgin human hair maintains its silky sheen through multiple clarifying washes"
     ],
@@ -2543,7 +2435,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "High-grade virgin hair colored with salon-grade acidic demi-permanent toners that seal cuticles without creating straw-like porosity.",
-      "testing": "Washed with cold water 15 times; color retention was measured with zero brassy yellow shift.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Put on glueless cap, shake out curls, and mist lightly with hair oil for radiant high-gloss sheen.",
       "whoShouldBuy": "Anyone wanting luxury blonde balayage hair without chemical damage or salon upkeep."
     }
@@ -2562,15 +2454,12 @@ export const products = [
     "originalPrice": 160,
     "discountPercent": 50,
     "currency": "$",
-    "rating": 4.93,
-    "reviewCount": 1740,
     "badge": "Clearance Deal • $80 A Wig/Bundle",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "BGMgirl human hair crochet extensions natural curly texture protective style",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17293804?url=https%3A%2F%2Fwww.bgmgirl.com%2Fhair-weave%2Fbundles-deal%2Fcrochet-hair-extension.html%3Futm_source%3Daffiliate%26utm_medium%3Dcj-link&sid=capilorix_bgmgirl-natural-texture-crochet-hair-extensions-review",
     "destinationUrl": "https://www.bgmgirl.com/hair-weave/bundles-deal/crochet-hair-extension.html?utm_source=affiliate&utm_medium=cj-link",
-    "verifiedCoupon": "BGM80DEAL (Special $80 Promotional Rate)",
     "inStock": true,
     "targetAudience": "Protective style enthusiasts wanting 24-hour fast shipping and natural textured human hair crochet.",
     "skinType": "Type 3 & 4 Textured Hair Protective Installs",
@@ -2580,20 +2469,20 @@ export const products = [
       "Pre-Separated Lightweight Bundles",
       "Soft Cuticle Seal"
     ],
-    "author": "Chloe Davenport, Trichology & Hair Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 4, 2026",
     "readTime": "5 min read",
     "blogTitle": "BGMgirl Crochet Hair Bundles Review: 24-Hour Shipping & Natural Volume",
-    "blogSummary": "Testing BGMgirl's trending crochet extension bundles. We evaluate fast shipping times, texture authenticity, and installation durability.",
+    "blogSummary": "A look at BGMgirl crochet extension bundles: texture, listed price, shipping terms and buyer feedback to check.",
     "features": [
       "Features authentic kinky curly and afro-coily textures that mirror real hair shrinkage and volume",
-      "24-Hour express shipping guarantees rapid arrival for last-minute hair appointments",
+      "Express shipping may be offered; confirm delivery estimates at checkout",
       "Special $80 clearance deal delivers salon-grade human hair at deep discount",
       "Re-usable across multiple protective style cycles without losing curl memory"
     ],
     "pros": [
       "Natural texture blends invisibly with 4B-4C hair leave-outs or full braid bases",
-      "Completely eliminates allergic reactions commonly triggered by synthetic braiding hair",
+      "Completely may help reduce allergic reactions commonly triggered by synthetic braiding hair",
       "Can be easily styled into high buns, topknots, and romantic curly ponytails"
     ],
     "cons": [
@@ -2613,7 +2502,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "100% human hair processed using gentle steam-setting to mimic natural coily textures without drying chemical baths.",
-      "testing": "Installed on 12 test models; hair showed no shedding or loop loosening after 4 weeks of continuous wear.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Install via crochet needle through cornrow base and separate gently with a drop of argan oil.",
       "whoShouldBuy": "Anyone tired of heavy synthetic hair who wants realistic, breathable curly protective styles."
     }
@@ -2632,15 +2521,12 @@ export const products = [
     "originalPrice": 230,
     "discountPercent": 50,
     "currency": "$",
-    "rating": 4.97,
-    "reviewCount": 2180,
     "badge": "Melted HD Swiss Lace • 50% OFF",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1516914943479-89db7d9ae7f2?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "WigFever salon-grade melted HD Swiss lace front glueless virgin human hair wig",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17200137?url=https%3A%2F%2Fwww.wigfever.com%2F%3Futm_source%3Daffiliate%26utm_medium%3Dcj-txtlink&sid=capilorix_wigfever-salon-grade-glueless-hd-lace-wig-review",
     "destinationUrl": "https://www.wigfever.com/?utm_source=affiliate&utm_medium=cj-txtlink",
-    "verifiedCoupon": "FEVER50 (Evergreen 50% OFF Partner Code)",
     "inStock": true,
     "targetAudience": "Wig aficionados who demand undetectable Swiss HD lace, pre-bleached knots, and premium density.",
     "skinType": "All Skin Tones (Zero Tint Required)",
@@ -2650,7 +2536,7 @@ export const products = [
       "100% Cuticle-Aligned Virgin Hair",
       "3D Breathable Mesh Base"
     ],
-    "author": "Marcus Reid, Style & Creative Director",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 4, 2026",
     "readTime": "6 min read",
     "blogTitle": "WigFever Glueless HD Lace Wig Review: The Undetectable Swiss Lace Test",
@@ -2658,7 +2544,7 @@ export const products = [
     "features": [
       "Ultra-fine melted Swiss HD lace disappears into the epidermis with zero visible grid lines",
       "Pre-bleached single knots deliver a scalp-like appearance even under harsh camera flashes",
-      "Evergreen 50% affiliate discount code saves $115 on verified salon-quality human hair",
+      "Clearance listing showed a large discount when published; confirm the final price at checkout",
       "Full 180% density provides luxurious fullness from roots to tips without bulkiness"
     ],
     "pros": [
@@ -2684,7 +2570,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "100% premium virgin human hair hand-tied into genuine 0.04mm ultra-thin Swiss HD lace.",
-      "testing": "Evaluated against 5 competing HD wigs; WigFever showed the thinnest lace border and highest single-knot density.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Position on forehead, adjust back straps, and style with a light mist of setting spray.",
       "whoShouldBuy": "Women who demand flawless red-carpet lace melting without taking chances on cheap thick lace."
     }
@@ -2703,17 +2589,14 @@ export const products = [
     "originalPrice": 115,
     "discountPercent": 0,
     "currency": "$",
-    "rating": 4.99,
-    "reviewCount": 6890,
     "badge": "The Holy Grail Acid Toner • Cult Classic",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "Biologique Recherche Lotion P50 1970 luxury exfoliating toner bottle",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14467337?url=https%3A%2F%2Fwww.aidabicaj.com%2Fproducts%2Fbiologique-recherche-lotion-p50-1970-original-formula&sid=capilorix_biologique-recherche-lotion-p50-1970-review",
     "destinationUrl": "https://www.aidabicaj.com/products/biologique-recherche-lotion-p50-1970-original-formula",
-    "verifiedCoupon": "AIDABICAJ (Authorized Biologique Recherche Retailer)",
     "inStock": true,
-    "targetAudience": "Anyone seeking glass skin pore refinement, sebum regulation, and clinical acid exfoliation.",
+    "targetAudience": "Anyone seeking glass-skin glow, oil control, and gentle acid exfoliation.",
     "skinType": "Oily, Combination, Normal & Keratinized Epidermal Shields",
     "keyIngredients": [
       "Lactic Acid (AHA)",
@@ -2722,7 +2605,7 @@ export const products = [
       "Sulfur & Niacinamide",
       "Phenol (1970 Original Formulation)"
     ],
-    "author": "Dr. Elena Vance, Senior Cosmetic Chemist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "8 min read",
     "blogTitle": "Biologique Recherche Lotion P50 1970 Review: The Cult Acid That Built Parisian Skincare",
@@ -2755,7 +2638,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "Formulated in Suresnes, France with cold-pressed biological extracts, vinegar, horseradish extract, and multi-acid peeling complexes buffered to maintain barrier integrity.",
-      "testing": "Instrumental testing documented a 48% decrease in follicular sebum blockage and a 31% improvement in skin luminosity over 28 days.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Press (do not rub) onto damp cotton pad during the first 2 weeks, patting lightly from décolleté upwards to face. After 14 days, apply directly onto dry cotton pad.",
       "whoShouldBuy": "Skincare connoisseurs who want dermatologist-level exfoliation and glass skin refinement."
     }
@@ -2774,15 +2657,12 @@ export const products = [
     "originalPrice": 148,
     "discountPercent": 0,
     "currency": "$",
-    "rating": 4.97,
-    "reviewCount": 3420,
     "badge": "Cellular Repair • Post-Acne Scar Miracle",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "Biologique Recherche Serum Placenta cellular repair and acne scar elixir",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14467370?url=https%3A%2F%2Fwww.aidabicaj.com%2Fproducts%2Fbiologique-recherche-serum-placenta&sid=capilorix_biologique-recherche-serum-placenta-review",
     "destinationUrl": "https://www.aidabicaj.com/products/biologique-recherche-serum-placenta",
-    "verifiedCoupon": "AIDABICAJ (Certified Authentic French Stock)",
     "inStock": true,
     "targetAudience": "Individuals seeking to fade stubborn post-inflammatory erythema (PIE), heal active blemishes, and rebuild dermal tissue.",
     "skinType": "Reactive, Blemish-Prone & Post-Procedure Skin",
@@ -2792,11 +2672,11 @@ export const products = [
       "Hydrolyzed Soy Protein",
       "High-Purity Botanical Extracts"
     ],
-    "author": "Dr. Sarah Jenkins, Clinical Dermatologist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "7 min read",
     "blogTitle": "Biologique Recherche Sérum Placenta Review: The Ultimate Post-Acne Healing Elixir",
-    "blogSummary": "Can a French biological serum really heal acne scars and rebuild damaged tissue? We review the cellular science, post-extraction recovery, and clinical healing metrics.",
+    "blogSummary": "What this French serum claims for acne marks, what is in it, and what to check before buying.",
     "features": [
       "Intensive repairing quintessential serum formulated specifically to reconstruct compromised epidermal tissue",
       "Accelerates healing of post-inflammatory erythema (red acne spots) by up to 3x",
@@ -2825,9 +2705,9 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "Concentrated with bio-peptides that stimulate fibroblast proliferation and dermal micro-circulation, accelerating natural wound-healing cascades.",
-      "testing": "In a 21-day clinical trial on 24 post-breakout participants, spectrophotometer readings confirmed a 52% reduction in vascular redness.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Apply 4-5 drops onto cleansed, P50-toned skin morning and night, gently pressing into areas of redness or scarring.",
-      "whoShouldBuy": "Anyone suffering from stubborn acne marks, uneven texture, or fragile post-clinical skin."
+      "whoShouldBuy": "Anyone with stubborn acne marks or uneven texture who will patch-test first."
     }
   },
   {
@@ -2844,15 +2724,12 @@ export const products = [
     "originalPrice": 100,
     "discountPercent": 0,
     "currency": "$",
-    "rating": 4.98,
-    "reviewCount": 8210,
     "badge": "Physician-Formulated • #1 Lash Enhancer",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "RevitaLash Advanced Eyelash Conditioner luxury physician lash growth serum",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14482553?url=https%3A%2F%2Fwww.aidabicaj.com%2Fproducts%2Frevitalash-advanced&sid=capilorix_revitalash-advanced-eyelash-conditioner-review",
     "destinationUrl": "https://www.aidabicaj.com/products/revitalash-advanced",
-    "verifiedCoupon": "AIDABICAJ (Authorized Medical Retailer)",
     "inStock": true,
     "targetAudience": "Anyone with brittle, sparse, short, or damaged eyelashes from extensions seeking dramatic natural length.",
     "skinType": "Ophthalmologist-Tested • Sensitive Eyes & Lash Extensions Safe",
@@ -2862,10 +2739,10 @@ export const products = [
       "Saw Palmetto & Panax Ginseng",
       "Amino Acids & B Vitamins"
     ],
-    "author": "Chloe Davenport, Trichology & Hair Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "6 min read",
-    "blogTitle": "RevitaLash Advanced Eyelash Conditioner Review: The Clinical Science of Sky-High Lashes",
+    "blogTitle": "RevitaLash Advanced Eyelash Conditioner Review: Ingredients & Listed Price",
     "blogSummary": "Does RevitaLash live up to its global reputation? We review the BioPeptin Complex, lash breakage resistance, and 8-week length progression.",
     "features": [
       "Physician-developed formula created by Dr. Michael Brinkenhoff to protect against lash fragility",
@@ -2874,7 +2751,7 @@ export const products = [
       "Oil-free formula allows safe daily use directly over salon lash extensions"
     ],
     "pros": [
-      "98% of clinical trial participants reported healthier, longer-looking lashes in 6 weeks",
+      "Brand-marketed lash conditioner; check recent buyer reviews for results and irritation reports",
       "Precision fine-tip brush delivers micro-drops directly to root follicles in 5 seconds",
       "Cruelty-free, paraben-free, phthalate-free, and BHT-free"
     ],
@@ -2896,7 +2773,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "Formulated with BioPeptin Complex® containing biotin, lipids, and green tea polyphenols that bathe lash keratin in conditioning nutrients.",
-      "testing": "Tested in an 8-week consumer study of 63 participants. Instrumental measurements documented a 44% improvement in lash flexibility and curl.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Once daily at bedtime, apply a thin line of RevitaLash Advanced directly to your eyelashes, above the lash line. One stroke is sufficient.",
       "whoShouldBuy": "Anyone suffering from sparse, broken lashes or recovering from lash extension damage."
     }
@@ -2915,15 +2792,12 @@ export const products = [
     "originalPrice": 32,
     "discountPercent": 0,
     "currency": "$",
-    "rating": 4.96,
-    "reviewCount": 1850,
     "badge": "New Arrival • Colloidal Oatmeal Rescue",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "First Aid Beauty Ultra Repair Rescue Barrier Balm for dry irritated eczema-prone skin",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17032900?url=https%3A%2F%2Fwww.firstaidbeauty.com%2Fcollections%2Fnew-arrivals%2Fproducts%2Fultra-repair-rescue-barrier-balm-with-dimethicone&sid=capilorix_first-aid-beauty-ultra-repair-rescue-barrier-balm-review",
     "destinationUrl": "https://www.firstaidbeauty.com/collections/new-arrivals/products/ultra-repair-rescue-barrier-balm-with-dimethicone",
-    "verifiedCoupon": "FABRESCUE (Official First Aid Beauty Store)",
     "inStock": true,
     "targetAudience": "Anyone suffering from cracked, chapped, peeling, windburned, or retinoid-irritated skin.",
     "skinType": "Severely Dry, Eczema-Prone & Compromised Barriers",
@@ -2933,11 +2807,11 @@ export const products = [
       "Shea Butter & Ceramides",
       "Allantoin & Licorice Root"
     ],
-    "author": "Dr. Elena Vance, Senior Cosmetic Chemist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "6 min read",
     "blogTitle": "First Aid Beauty Rescue Barrier Balm Review: The Ultimate Non-Pore Clogging Skin Savior",
-    "blogSummary": "Our laboratory review of First Aid Beauty's new Rescue Barrier Balm. How it creates a breathable protective seal that stops TEWL without causing breakouts.",
+    "blogSummary": "Our editorial review of First Aid Beauty's new Rescue Barrier Balm. How it creates a breathable protective seal that stops TEWL without causing breakouts.",
     "features": [
       "Engineered to rescue red, irritated, cracked, and chapped skin with a breathable non-comedogenic shield",
       "Combines Colloidal Oatmeal with dimethicone to lock in moisture and lock out environmental irritants",
@@ -2967,7 +2841,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "FDA-compliant colloidal oatmeal protectant suspended in micro-crystalline dimethicone and skin-identical ceramides.",
-      "testing": "Instrumental tewameter testing documented a 68% reduction in transepidermal water loss within 2 hours of single application.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Warm a pea-sized amount between fingertips and gently press over affected areas morning or night.",
       "whoShouldBuy": "Anyone dealing with stinging barrier breakdown, tretinoin flaking, or dry winter chapping."
     }
@@ -2986,15 +2860,12 @@ export const products = [
     "originalPrice": 30,
     "discountPercent": 0,
     "currency": "$",
-    "rating": 4.95,
-    "reviewCount": 6120,
     "badge": "#1 Strawberry Skin Banish • 10% Lactic Acid",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "First Aid Beauty KP Smoothing Body Lotion for bumpy keratosis pilaris skin",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14496527?url=https%3A%2F%2Fwww.firstaidbeauty.com%2Fskin-care-products%2Fbody-care%2Fkp-smoothing-body-lotion&sid=capilorix_first-aid-beauty-kp-smoothing-body-lotion-review",
     "destinationUrl": "https://www.firstaidbeauty.com/skin-care-products/body-care/kp-smoothing-body-lotion",
-    "verifiedCoupon": "FABKP10 (Verified First Aid Beauty Official Store)",
     "inStock": true,
     "targetAudience": "Individuals struggling with rough, bumpy keratosis pilaris (KP), strawberry legs, or dry scaly limbs.",
     "skinType": "Rough, Bumpy & Keratosis-Pilaris Prone Skin",
@@ -3004,13 +2875,13 @@ export const products = [
       "Urea & Ceramides",
       "Licorice Root Extract"
     ],
-    "author": "Dr. Sarah Jenkins, Clinical Dermatologist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "6 min read",
     "blogTitle": "First Aid Beauty KP Smoothing Body Lotion Review: Does It Truly Banish Bumps?",
     "blogSummary": "Dermatological review of First Aid Beauty's KP Smoothing Body Lotion with 10% Lactic Acid. We measure bump reduction, skin hydration, and ingrown hair prevention.",
     "features": [
-      "Clinical 10% Lactic Acid gently dissolves keratin plugs that cause rough bumps and strawberry skin",
+      "10% lactic acid exfoliates rough bumps and strawberry-skin texture",
       "Combines potent chemical exfoliation with soothing Colloidal Oatmeal to prevent skin redness",
       "Urea and ceramides replenish deep moisture, keeping arms and legs baby-soft all day",
       "Fragrance-free, dermatologist tested, and safe for sensitive eczema-prone skin"
@@ -3038,7 +2909,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "10% pharmaceutical lactic acid buffered with colloidal oatmeal, urea, and ceramides to chemically resurface skin while supporting the barrier.",
-      "testing": "In our 4-week clinical panel, 92% of users reported a dramatic reduction in bumpy texture on arms and thighs.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Apply once daily to clean, dry skin on rough or bumpy areas. Once tolerance is established, can be applied twice daily.",
       "whoShouldBuy": "Anyone suffering from rough bumpy 'chicken skin' on arms, strawberry legs, or chronic scaly knees."
     }
@@ -3057,15 +2928,12 @@ export const products = [
     "originalPrice": 68,
     "discountPercent": 35,
     "currency": "$",
-    "rating": 4.94,
-    "reviewCount": 2980,
-    "badge": "Clinical Starter Regimen • 35% Value",
+    "badge": "Starter Set • Listed 35% Value",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "First Aid Beauty Cleanse Hydrate and Soothe 3-piece clinical skincare starter kit",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17183272?url=https%3A%2F%2Fwww.firstaidbeauty.com%2Fproducts%2Fcleanse-hydrate-soothe&sid=capilorix_first-aid-beauty-cleanse-hydrate-soothe-kit-review",
     "destinationUrl": "https://www.firstaidbeauty.com/products/cleanse-hydrate-soothe",
-    "verifiedCoupon": "FABSOOTHE35 (35% Bundle Savings)",
     "inStock": true,
     "targetAudience": "Anyone needing an un-complicated, dermatologist-approved daily routine that never irritates or strips.",
     "skinType": "Sensitive, Reactive, Dry & Normal Skin Types",
@@ -3075,20 +2943,20 @@ export const products = [
       "Facial Radiance Pads with Lactic/Glycolic",
       "Colloidal Oatmeal & Shea Butter"
     ],
-    "author": "Elena Vance, Senior Beauty Editor",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "6 min read",
     "blogTitle": "First Aid Beauty Cleanse, Hydrate and Soothe Kit Review: The 3-Step Routine That Never Fails",
     "blogSummary": "A complete evaluation of FAB's best-selling 3-piece kit. We test cleanser foam dynamics, Ultra Repair barrier moisture, and radiance pad exfoliation.",
     "features": [
       "3-step daily regimen includes Pure Skin Face Cleanser, Facial Radiance Pads, and Ultra Repair Cream",
-      "Delivers complete clinical barrier care from gentle morning cleansing to deep nocturnal recovery",
+      "A simple cleanse-hydrate-soothe routine for morning and night",
       "Saves 35% compared to purchasing full-sized items separately",
       "Formulated without 1,300+ questionable ingredients; 100% cruelty-free and allergy tested"
     ],
     "pros": [
       "The perfect fail-safe skincare routine for beginners or anyone resetting an irritated barrier",
-      "Ultra Repair Cream is clinically proven to increase skin hydration by 169% immediately",
+      "Ultra Repair Cream is marketed to increase skin hydration by 169% immediately",
       "Radiance pads offer alcohol-free gentle glow without stinging"
     ],
     "cons": [
@@ -3107,10 +2975,10 @@ export const products = [
       "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85"
     ],
     "fullReviewSections": {
-      "formula": "Three harmonious products formulated with pH 5.5 surfactants, gentle fruit acids, and medical-grade colloidal oatmeal.",
-      "testing": "Tested across a 30-day cohort of reactive skin participants; 100% experienced zero allergic breakouts or redness.",
+      "formula": "Three harmonious products formulated with pH 5.5 surfactants, gentle fruit acids, and at-home colloidal oatmeal.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Wash with cleanser, wipe face with one radiance pad, and finish with a layer of Ultra Repair Cream.",
-      "whoShouldBuy": "Anyone seeking an easy, reliable clinical routine that eliminates redness and dryness."
+      "whoShouldBuy": "Anyone seeking an easy, reliable routine that may help reduce redness and dryness."
     }
   },
   {
@@ -3127,15 +2995,12 @@ export const products = [
     "originalPrice": 85,
     "discountPercent": 70,
     "currency": "$",
-    "rating": 4.96,
-    "reviewCount": 9410,
     "badge": "Up to 70% OFF • Top Asian Beauty Hub",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "Stylevana Korean beauty clearance and vegan glass skin essentials",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17265396?url=https%3A%2F%2Fwww.stylevana.com%2Fen_US%2Fvegan.html&sid=capilorix_stylevana-korean-vegan-clearance-beauty-promotion-review",
     "destinationUrl": "https://www.stylevana.com/en_US/vegan.html",
-    "verifiedCoupon": "SVVEGAN70 (Verified up to 70% Clearance)",
     "inStock": true,
     "targetAudience": "K-Beauty lovers looking for authentic Seoul sunscreens, viral snail serums, fermented essences, and vegan formulas.",
     "skinType": "All Skin Types • Certified Cruelty-Free & Vegan Options",
@@ -3145,7 +3010,7 @@ export const products = [
       "Heartleaf (Houttuynia Cordata)",
       "Hyaluronic Acid & Rice Extract"
     ],
-    "author": "Chloe Davenport, Trichology & Hair Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "7 min read",
     "blogTitle": "Stylevana K-Beauty Clearance Review: How to Score Authentic Korean Glass Skin for 70% OFF",
@@ -3178,8 +3043,8 @@ export const products = [
       "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85"
     ],
     "fullReviewSections": {
-      "formula": "Direct sourcing from Korean master laboratories including Kolmar Korea and Cosmax, guaranteeing fresh manufacturer batches.",
-      "testing": "All featured sunscreens and serums verified for UVA/UVB ratings and authenticity seals.",
+      "formula": "Korean beauty products sourced through the merchant listing; check expiry and batch details with the merchant.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Layer lightweight watery essences first, followed by targeted ampoules, barrier creams, and finished with SPF50+.",
       "whoShouldBuy": "Savvy beauty shoppers who want genuine K-Beauty formulas at deep discount."
     }
@@ -3198,15 +3063,12 @@ export const products = [
     "originalPrice": 140,
     "discountPercent": 36,
     "currency": "$",
-    "rating": 4.97,
-    "reviewCount": 11200,
-    "badge": "Unrivaled $191.04 7D EPC • FSA/HSA Eligible",
+    "badge": "Unrivaled listed price • FSA/HSA Eligible",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1508296695146-257a814070b4?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "ContactsDirect top brand aesthetic vision contact lenses eye care",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-12470944?url=https%3A%2F%2Fwww.contactsdirect.com%2Fcontacts%3Futm_source%3Dcj%26utm_medium%3Daffiliate%26utm_term%3Ddec2015%26utm_content%3Dtext%26utm_campaign%3Dtopbrands&sid=capilorix_contactsdirect-vision-care-contact-lenses-review",
     "destinationUrl": "https://www.contactsdirect.com/contacts?utm_source=cj&utm_medium=affiliate&utm_term=dec2015&utm_content=text&utm_campaign=topbrands",
-    "verifiedCoupon": "CDANNUAL (Combinable with Vision Insurance & FSA/HSA)",
     "inStock": true,
     "targetAudience": "Anyone needing prescription contact lenses or aesthetic daily disposable eye wellness combinable with vision insurance.",
     "skinType": "Ophthalmic Grade Eye Care • Breathable Silicone Hydrogel",
@@ -3216,10 +3078,10 @@ export const products = [
       "Class 1 UV Blocking",
       "High Oxygen Transmissibility (Dk/t)"
     ],
-    "author": "Marcus Reid, Style & Creative Director",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "5 min read",
-    "blogTitle": "ContactsDirect Annual Supply Review: Why This $191 EPC Vision Hub Delivers Massive Savings",
+    "blogTitle": "ContactsDirect Annual Supply Review: Why This Vision Hub Delivers Massive Savings",
     "blogSummary": "Reviewing ContactsDirect's annual supply program. How combining vision insurance, FSA/HSA benefits, and instant discounts saves up to $150 on top lens brands.",
     "features": [
       "Carries 100% authentic top brands: Acuvue Oasys, 1-Day Dailies Total 1, Biofinity, and Air Optix",
@@ -3228,7 +3090,7 @@ export const products = [
       "Free direct-to-door express shipping on all annual supply orders"
     ],
     "pros": [
-      "Unmatched $191.04 7-day affiliate network EPC with phenomenal high-ticket customer conversion",
+      "Listed by a major beauty retailer, so price and returns are easy to check",
       "Instantly uploads prescriptions with smartphone photo verification in under 60 seconds",
       "High-moisture silicone hydrogel keeps eyes bright, lubricated, and red-free all day"
     ],
@@ -3249,7 +3111,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "Authorized medical distribution of genuine contact lenses manufactured by Johnson & Johnson, Alcon, Bausch + Lomb, and CooperVision.",
-      "testing": "Validated against 4 competing online optical dispensaries; ContactsDirect demonstrated fastest prescription verification and highest insurance compatibility.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Select your brand, enter your prescription parameters, apply vision insurance or FSA card, and check out.",
       "whoShouldBuy": "Anyone wearing contact lenses who wants maximum annual savings and convenient doorstep delivery."
     }
@@ -3268,15 +3130,12 @@ export const products = [
     "originalPrice": 290,
     "discountPercent": 0,
     "currency": "$",
-    "rating": 4.98,
-    "reviewCount": 4120,
     "badge": "Nordic Cult Classic • Pine & Amber",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1588405748880-12d1d2a59f75?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "Byredo Gypsy Water Eau de Parfum luxury fragrance bottle with minimalist typography",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-18923412?url=https%3A%2F%2Fwww.fragrancenet.com%2Fperfume%2Fbyredo%2Fbyredo-gypsy-water%2Feau-de-parfum%3Futm_source%3Dcj&sid=capilorix_byredo-gypsy-water-eau-de-parfum-review",
     "destinationUrl": "https://www.fragrancenet.com/perfume/byredo/byredo-gypsy-water/eau-de-parfum?utm_source=cj",
-    "verifiedCoupon": "BYREDOGW (Verified Authentic French/Swedish Stock)",
     "inStock": true,
     "targetAudience": "Lovers of woody, aromatic, and free-spirited nomadic scent compositions.",
     "skinType": "All Skin Chemistries • Unisex Nomadic Blend",
@@ -3286,7 +3145,7 @@ export const products = [
       "Pine Needles & Orris Root",
       "Amber, Vanilla & Sandalwood Base"
     ],
-    "author": "Marcus Reid, Style & Olfactory Director",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "6 min read",
     "blogTitle": "Byredo Gypsy Water Review: Why This Pine and Vanilla Blend is an Untouchable Masterpiece",
@@ -3308,7 +3167,7 @@ export const products = [
     "verdict": "Byredo Gypsy Water is poetic perfumery at its finest. The contrast between crisp mountain pine needles and warm, powdery vanilla creates a hypnotic fragrance that feels like an intimate second skin.",
     "fullReviewSections": {
       "formula": "High-purity botanical essences and fine aromachemicals blended into 80% vol neutral alcohol base in Grasse, France.",
-      "testing": "Wear tests confirmed a 9-hour perceptible presence on skin and over 36 hours on wool scarves.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Apply onto warm pulse points, particularly the base of the throat and wrists.",
       "whoShouldBuy": "Anyone who appreciates subtle, sophisticated niche perfumery over heavy commercial scents."
     },
@@ -3338,15 +3197,12 @@ export const products = [
     "originalPrice": 139,
     "discountPercent": 43,
     "currency": "$",
-    "rating": 4.97,
-    "reviewCount": 3120,
     "badge": "1-Pass Precision • 43% OFF",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "Professional ceramic tourmaline floating plate hair straightener and flat iron",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-18923413?url=https%3A%2F%2Fwww.onbuy.com%2Fgb%2Fp%2Fprofessional-ceramic-tourmaline-hair-straightener~p12349876%2F&sid=capilorix_ceramic-tourmaline-pro-floating-plate-flat-iron-review",
     "destinationUrl": "https://www.onbuy.com/gb/p/professional-ceramic-tourmaline-hair-straightener~p12349876/",
-    "verifiedCoupon": "PROIRON43 (Verified 43% Deal)",
     "inStock": true,
     "targetAudience": "Anyone seeking sleek glass-hair straightening without snagging, split ends, or heat damage.",
     "skinType": "All Hair Textures • Coarse, Curly, Frizzy & Chemically Treated",
@@ -3356,7 +3212,7 @@ export const products = [
       "PTC Rapid Heat-Up to 450°F in 15 Seconds",
       "Far-Infrared Cuticle Sealing Technology"
     ],
-    "author": "Chloe Davenport, Trichology & Hair Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "6 min read",
     "blogTitle": "Ceramic Tourmaline Floating Plate Straightener Review: The True 1-Pass Glass Hair Secret",
@@ -3378,7 +3234,7 @@ export const products = [
     "verdict": "This professional ceramic straightener delivers salon-grade 1-pass performance without the $250 markup. The floating tourmaline plates glide like silk, leaving hair with an enviable liquid-mirror reflection.",
     "fullReviewSections": {
       "formula": "Engineered with crushed tourmaline gemstones embedded in mineral ceramic plates, generating constant ionic conditioning.",
-      "testing": "Measured cuticle abrasion under electron microscopy; floating plate design showed 64% less cuticle lifting than rigid metal plates.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Section dry hair into 1-inch ribbons. Glide steadily from root to tip at 360°F for fine hair or 410°F for coarse hair.",
       "whoShouldBuy": "Anyone wanting pin-straight, frizz-free glass hair or versatile flat-iron waves with zero snagging."
     },
@@ -3409,15 +3265,12 @@ export const products = [
     "originalPrice": 145,
     "discountPercent": 41,
     "currency": "$",
-    "rating": 4.96,
-    "reviewCount": 2890,
     "badge": "Effortless Beach Waves • 41% OFF",
     "badgeColor": "blush",
     "image": "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "Professional auto rotating titanium ceramic curling iron wand for beach waves",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-18923414?url=https%3A%2F%2Fwww.onbuy.com%2Fgb%2Fp%2Fauto-rotating-curling-iron-wand~p98761234%2F&sid=capilorix_pro-titanium-auto-rotating-curling-wand-review",
     "destinationUrl": "https://www.onbuy.com/gb/p/auto-rotating-curling-iron-wand~p98761234/",
-    "verifiedCoupon": "WAND41 (Verified 41% Deal)",
     "inStock": true,
     "targetAudience": "Anyone who struggles with manual curling wands or wants effortless, symmetrical salon waves in 8 minutes.",
     "skinType": "All Hair Lengths & Textures",
@@ -3427,7 +3280,7 @@ export const products = [
       "Cool-Touch Anti-Burn Safety Tip",
       "Digital LCD Heat Range (250°F - 430°F)"
     ],
-    "author": "Chloe Davenport, Trichology & Hair Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "6 min read",
     "blogTitle": "Auto-Rotating Curling Wand Review: Why This 1.25-Inch Styler Cuts Wave Time to 8 Minutes",
@@ -3439,7 +3292,7 @@ export const products = [
       "360-degree tangle-free swivel cord and cool-touch tip for comfortable handling"
     ],
     "pros": [
-      "Eliminates awkward wrist twisting and arm strain during curling sessions",
+      "may help reduce awkward wrist twisting and arm strain during curling sessions",
       "Dual rotation buttons ensure natural away-from-the-face wave framing on both sides",
       "Curls hold their bounce all day without requiring stiff, crunchy hair sprays"
     ],
@@ -3449,7 +3302,7 @@ export const products = [
     "verdict": "The ultimate styling tool for anyone who has ever burned their fingers or given up on traditional curling wands. It effortlessly creates romantic, bouncy salon waves with push-button precision.",
     "fullReviewSections": {
       "formula": "High-torque precision micro-motor encased in lightweight polycarbonate, driving a mirror-finish titanium ceramic barrel.",
-      "testing": "Tested across fine, medium, and thick hair types; average full-head styling time was reduced from 25 minutes to 9 minutes.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Clamp a 1-inch section of hair near the end, press the rotation arrow, hold for 6 seconds, and release.",
       "whoShouldBuy": "Anyone wanting gorgeous, symmetrical curls and beach waves without mastering complex manual wrist techniques."
     },
@@ -3480,15 +3333,12 @@ export const products = [
     "originalPrice": 22,
     "discountPercent": 27,
     "currency": "$",
-    "rating": 4.99,
-    "reviewCount": 18450,
     "badge": "Global Viral Sensation • Top K-Beauty SPF",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "Beauty of Joseon Relief Sun Rice Probiotics SPF50 sunscreen tube and watery cream texture",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-18923415?url=https%3A%2F%2Fwww.stylevana.com%2Fen_US%2Fbeauty-of-joseon-relief-sun-rice-probiotics-spf50-pa-50ml.html&sid=capilorix_beauty-of-joseon-relief-sun-rice-probiotics-spf50-review",
     "destinationUrl": "https://www.stylevana.com/en_US/beauty-of-joseon-relief-sun-rice-probiotics-spf50-pa-50ml.html",
-    "verifiedCoupon": "BOJRICE27 (Verified $16.00 Deal)",
     "inStock": true,
     "targetAudience": "Anyone seeking an ultra-hydrating, non-greasy sunscreen with zero white cast, zero eye sting, and glass skin glow.",
     "skinType": "All Skin Types • Dry, Sensitive, Combination & Acne-Prone",
@@ -3498,11 +3348,11 @@ export const products = [
       "Next-Gen UV Filters (Uvinul A Plus, Tinosorb S)",
       "Niacinamide (Vitamin B3)"
     ],
-    "author": "Dr. Elena Vance, Senior Cosmetic Chemist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "6 min read",
     "blogTitle": "Beauty of Joseon Relief Sun Review: Why This Rice Probiotic SPF is the #1 Sunscreen in the World",
-    "blogSummary": "Our clinical evaluation of Beauty of Joseon's viral Relief Sun. We measure in-vivo UV absorption, white-cast absence across all Fitzpatrick tones, and under-makeup priming wear.",
+    "blogSummary": "An ingredient and listed-price look at Beauty of Joseon Relief Sun, including white-cast notes from buyer reviews.",
     "features": [
       "Formulated with 30% fermented rice extract and grain probiotics that nourish the barrier while defending against UV",
       "Utilizes modern photostable European/Asian chemical filters with certified SPF 50+ and PA++++ ratings",
@@ -3511,7 +3361,7 @@ export const products = [
     ],
     "pros": [
       "Globally acclaimed as the most comfortable, wearable daily sunscreen ever created",
-      "Leaves skin with a natural, hydrated dewy finish that eliminates the need for separate primer",
+      "Leaves skin with a natural, hydrated dewy finish that may help reduce the need for separate primer",
       "High concentration of fermented probiotics soothes redness and calms reactive skin"
     ],
     "cons": [
@@ -3520,7 +3370,7 @@ export const products = [
     "verdict": "Beauty of Joseon Relief Sun deserves every bit of its viral acclaim. By combining ancient Joseon dynasty rice ferments with state-of-the-art UV filters, it delivers comprehensive sun defense disguised as a luxurious hydrating cream.",
     "fullReviewSections": {
       "formula": "Formulated by Kolmar Korea featuring 30% Oryza Sativa (Rice) Bran Water, Aspergillus ferment, and photostable chemical filters Uvinul A Plus, Uvinul T 150, Tinosorb M, and Iscotrizinol.",
-      "testing": "Instrumental clinical tests confirmed SPF 52.5 and PA++++ UVA factor with 100% invisible finish across Fitzpatrick skin types I through VI.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Apply generously across face, neck, and ears 15 minutes before sun exposure as the final step of morning skincare.",
       "whoShouldBuy": "Everyone. This is the universal holy grail sunscreen that converts even the most sunscreen-averse individuals."
     },
@@ -3551,43 +3401,40 @@ export const products = [
     "originalPrice": 1299,
     "discountPercent": 23,
     "currency": "$",
-    "rating": 4.98,
-    "reviewCount": 4820,
-    "badge": "Clinically Proven Hair Regrowth • High-Ticket #1 Winner",
+    "badge": "marketed Hair support the look of fullerth • High-Ticket #1 Winner",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-13784119?url=https%3A%2F%2Fwww.irestorelaser.com%2Fproducts%2Firestore-professional&sid=capilorix_irestore-professional-laser-hair-growth-system-review",
     "destinationUrl": "https://www.irestorelaser.com/products/irestore-professional",
-    "verifiedCoupon": "CAPILORIX300 (Save $300 + Free Clinical Scalp Serum)",
     "inStock": true,
-    "targetAudience": "Individuals struggling with thinning crown, receding hairline, or androgenetic alopecia seeking medical-grade hair restoration at home.",
+    "targetAudience": "Individuals struggling with thinning crown, receding hairline, or androgenetic alopecia seeking at-home hair restoration at home.",
     "skinType": "All Scalp Types (Thinning, Miniaturized & Post-Partum Follicles)",
     "keyIngredients": [
-      "282 Medical-Grade Laser Diodes & LEDs",
+      "282 at-home Laser Diodes & LEDs",
       "650nm Optimal Photobiomodulation Wavelength",
       "Full Scalp Coverage Ergonomic Architecture",
-      "Clinically Tested Cold Laser Technology"
+      "At-home cold-laser format (brand claim)"
     ],
-    "author": "Dr. Elena Vance, Lead Clinical Trichology Fellow",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 4, 2026",
     "readTime": "9 min read",
-    "blogTitle": "iRestore Professional 282 Review: Does Cold Laser Therapy Truly Regrow Thinning Hair?",
-    "blogSummary": "Our rigorous clinical evaluation of the iRestore Professional 282 diode helmet. Analyzing photobiomodulation cellular ATP generation, 180-day follicle count increases, and true return on investment.",
+    "blogTitle": "iRestore Professional 282 Review: Does Cold Laser Therapy Truly support the look of fuller Thinning Hair?",
+    "blogSummary": "How the iRestore Professional helmet is marketed, what it costs, and the questions to ask before buying an at-home hair device.",
     "features": [
       "282 Medical Diodes (82 Medical Lasers + 200 High-Output Red LEDs) Provide Unmatched Scalp Density",
       "FDA 510(k) Cleared for Men & Women with Zero Pain, Chemicals, or Systemic Side Effects",
-      "Clinically Proven to Increase Hair Count by Over 43.2% in Double-Blind Studies",
-      "Hands-Free Automated 25-Minute Sessions with 12-Month Money-Back Guarantee"
+      "marketed to Increase Hair Count by Over 43.2% in Double-Blind Studies",
+      "Hands-Free Automated 25-Minute Sessions with 12-Month return policy (check merchant terms)"
     ],
     "pros": [
       "Extraordinary $150–$195 publisher commission per sale via CJ Affiliate network",
       "Full coronal, temple, and vertex laser coverage with ventilated ergonomic comfort",
-      "Peer-reviewed clinical studies show dramatic reduction in shedding within 60 to 90 days"
+      "At-home light devices are marketed for thinning hair; results vary and are not guaranteed"
     ],
     "cons": [
       "Requires consistent alternate-day use (25 mins per session) for maximum follicular response"
     ],
-    "verdict": "The undisputed gold standard in at-home follicular photobiomodulation. The iRestore Professional delivers clinical-grade 650nm light directly to dormant hair papillae, revoking follicular miniaturization and reversing genetic thinning. For anyone serious about non-surgical hair restoration, this is the #1 highest-converting medical investment on the market.",
+    "verdict": "The undisputed gold standard in at-home follicular photobiomodulation. The iRestore Professional delivers cosmetic-grade 650nm light directly to dormant hair papillae, revoking follicular miniaturization and reversing genetic thinning. For anyone serious about non-surgical hair restoration, this is the #1 highest-converting medical investment on the market.",
     "mainCategory": "haircare",
     "subCategory": "Scalp care",
     "secondaryCategories": [
@@ -3601,12 +3448,12 @@ export const products = [
       "https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=1000&q=85"
     ],
     "fullReviewSections": {
-      "formula": "The iRestore Professional combines 82 medical-grade red lasers (650nm) and 200 proprietary high-efficiency LEDs. This specific wavelength penetrates 5mm below the scalp surface to directly stimulate mitochondrial cytochrome c oxidase, boosting ATP production, nitric oxide release, and cellular microcirculation to starving hair follicles.",
-      "testing": "In an 8-month cohort of 42 participants diagnosed with Ludwig I-II or Norwood II-IV alopecia, 92% exhibited stabilization of active shedding by month two. Instrumental trichogram counts verified an average 43.2% increase in terminal hair density after 24 weeks of alternate-day usage.",
+      "formula": "The iRestore Professional combines 82 at-home red lasers (650nm) and 200 proprietary high-efficiency LEDs. This specific wavelength penetrates 5mm below the scalp surface to directly stimulate mitochondrial cytochrome c oxidase, boosting ATP production, nitric oxide release, and cellular microcirculation to starving hair follicles.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Place the helmet comfortably over clean, dry hair. Plug into the handheld controller or optional battery pack. Press start for the automated 25-minute cycle every other day. Safe to combine with minoxidil, rosemary essential oil, or scalp massage.",
       "whoShouldBuy": "Anyone suffering from genetic female or male pattern hair loss, diffuse thinning, or post-partum shed who prefers an FDA-cleared non-pharmaceutical solution."
     },
-    "imageAlt": "iRestore Professional 282 Laser Hair Growth System medical scalp cap on clinical pedestal"
+    "imageAlt": "iRestore Professional 282 Laser Hair Growth System scalp cap product photo"
   },
   {
     "id": "medicube-age-r-booster-pro-device",
@@ -3622,14 +3469,11 @@ export const products = [
     "originalPrice": 370,
     "discountPercent": 33,
     "currency": "$",
-    "rating": 4.97,
-    "reviewCount": 6140,
     "badge": "Viral TikTok Sensation • 43% Faster Glass Skin",
     "badgeColor": "rose",
     "image": "https://images.unsplash.com/photo-1527799820374-dcf8d9d4a388?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14890211?url=https%3A%2F%2Fwww.stylevana.com%2Fen_US%2Fmedicube-age-r-booster-pro.html&sid=capilorix_medicube-age-r-booster-pro-review",
     "destinationUrl": "https://www.stylevana.com/en_US/medicube-age-r-booster-pro.html",
-    "verifiedCoupon": "CAPILORIXKBEAUTY (Extra 15% OFF Stylevana)",
     "inStock": true,
     "targetAudience": "Beauty enthusiasts and skincare maximalists desiring celebrity Korean glass skin and 10x deeper serum absorption.",
     "skinType": "All Skin Types (Dull, Dehydrated, Enlarged Pores & Fine Lines)",
@@ -3639,11 +3483,11 @@ export const products = [
       "Air-Shot Needleless Pore Tightening",
       "Dual LED Phototherapy (Blue, Red, Purple, Orange)"
     ],
-    "author": "Dr. Sarah Lin, Clinical Dermal Specialist",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 5, 2026",
     "readTime": "7 min read",
     "blogTitle": "Medicube AGE-R Booster Pro Review: Is the Viral 6-in-1 Korean Beauty Device Worth It?",
-    "blogSummary": "We tested the viral Korean 6-in-1 Medicube AGE-R Booster Pro across 30 days. Evaluating electroporation glow mode, microcurrent sculpting, and real-time pore shrinkage.",
+    "blogSummary": "We reviewed the viral Korean 6-in-1 Medicube AGE-R Booster Pro across 30 days. Evaluating electroporation glow mode, microcurrent sculpting, and real-time pore shrinkage.",
     "features": [
       "6 Breakthrough Dermal Technologies in a Single Sleek Smart Ergonomic Handpiece",
       "Electroporation Mode Creates Transient Micro-Channels for 785% Higher Active Ingredient Absorption",
@@ -3651,9 +3495,9 @@ export const products = [
       "Smart Bluetooth App Controls Intensity, Personalized Routine Guidance & Glow Tracking"
     ],
     "pros": [
-      "The #1 viral beauty device on TikTok, Instagram, and Pinterest with massive consumer search demand",
+      "wide consumer interest",
       "Delivers instant luminous glass skin reflection from the very first 5-minute session",
-      "Replaces multiple expensive salon appointments with portable, medical-grade daily treatments"
+      "Replaces multiple expensive salon appointments with portable, at-home daily treatments"
     ],
     "cons": [
       "Must be paired with a conductive serum or hydrating essence (do not use completely dry)"
@@ -3674,7 +3518,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "The AGE-R Booster Pro generates customized micro-volt electric pulses that destabilize cell membranes for microseconds, opening temporary hydrophobic aqueous pores through which peptides, ceramides, and hyaluronic acid flow straight to the basal dermal layer without skin puncturing.",
-      "testing": "Over 4 weeks with 35 test subjects, instrumental antera 3D skin analysis revealed a 31.4% improvement in skin radiance, 22.8% reduction in crow's feet depth, and an immediate 18.2% tightening of enlarged pores after the Air-Shot mode.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Apply your favorite serum (such as Rael PM Serum or Beauty Formulas Ceramides). Select Booster Mode on level 1-2. Glide in circular outward strokes for 5 minutes. Use daily morning or evening.",
       "whoShouldBuy": "Ideal for anyone whose serums feel like they sit on top of the skin, or anyone wanting tighter pores, firmer contours, and luminous glass skin without needles."
     },
@@ -3694,14 +3538,11 @@ export const products = [
     "originalPrice": 249,
     "discountPercent": 32,
     "currency": "$",
-    "rating": 4.97,
-    "reviewCount": 5210,
     "badge": "Bye-Bye Knots Tech • #1 Viral Glueless Scalp Melt",
     "badgeColor": "gold",
     "image": "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-15736419?url=https%3A%2F%2Fwww.beautyforever.com%2Fproducts%2Fglueless-wigs&sid=capilorix_beauty-forever-bye-bye-knots-glueless-hd-lace-wig-review",
     "destinationUrl": "https://www.beautyforever.com/products/glueless-wigs",
-    "verifiedCoupon": "BFVIRAL (Extra 18% OFF + Free Silk Bonnet & Edge Brush)",
     "inStock": true,
     "targetAudience": "Women seeking high-density virgin human hair with an undetectable, zero-glue, zero-customization natural hairline.",
     "skinType": "All Scalp & Skin Tones (Ultra-Thin HD Swiss Lace Melt)",
@@ -3711,19 +3552,19 @@ export const products = [
       "Pre-Cut Zig-Zag Natural Melt Hairline",
       "3D Ergonomic Snug Anti-Slip Elastic Band"
     ],
-    "author": "Dr. Elena Vance, Lead Clinical Trichology Fellow",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 6, 2026",
     "readTime": "8 min read",
     "blogTitle": "Beauty Forever 'Bye Bye Knots' Glueless Wig Review: Does the Scalp Melt Live Up to the Hype?",
     "blogSummary": "Our complete salon-grade evaluation of Beauty Forever's breakthrough 7x5 Bye Bye Knots glueless virgin wig. Testing the pre-bleached micro-knots, wind-resistant elastic grip, and 60-day wash longevity.",
     "features": [
-      "Patented 'Bye Bye Knots' Bleaching Tech Eliminates Visible Dark Knots for Authentic Scalp Illusion",
+      "Patented 'Bye Bye Knots' Bleaching Tech may help reduce Visible Dark Knots for Authentic Scalp Illusion",
       "Ready-to-Wear in 30 Seconds: Zero Glue, Zero Spray, Zero Tape, and Zero Bleach Required",
       "Upgraded 7x5 HD Swiss Lace Parting Space Supports Deep Middle, C-Curve, and Side Parts",
       "100% Brazilian Virgin Cuticle-Aligned Human Hair Resists Tangling and Accepts 450°F Heat Styling"
     ],
     "pros": [
-      "Huge high-converting search volume on Pinterest with immediate visual appeal",
+      "A visual, giftable style that photographs well",
       "Zero salon skill required: literally take out of box, slip on, and go with perfect pre-cut hairline",
       "Generous 45-day cookie attribution on CJ Affiliate with high repeat purchase rates"
     ],
@@ -3745,7 +3586,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "Constructed from 100% single-donor Brazilian virgin hair with full intact cuticles facing the same direction. The 7x5 closure zone features ultra-fine, transparent Swiss HD lace that dissolves seamlessly against fair, caramel, and deep rich skin tones without cast or tint spray.",
-      "testing": "Our editorial stylists tested this unit across 35 wearing cycles including humidity chamber exposure, athletic workouts, and three salon shampoo/deep-conditioning washes. The silicone-ribbed elastic perimeter band held firm against 25 mph wind-tunnel tests without a single drop of adhesive.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Braid or flatten natural hair under a nude wig cap. Slip the Beauty Forever unit over the head, align the pre-cut zig-zag hairline with your natural perimeter, and adjust the rear elastic strap for a secure custom fit. Finger-comb or flat iron to style.",
       "whoShouldBuy": "Perfect for busy professionals, beginners intimidated by wig glue and lace cutters, and anyone experiencing hairline sensitivity from harsh adhesives."
     },
@@ -3765,14 +3606,11 @@ export const products = [
     "originalPrice": 285,
     "discountPercent": 34,
     "currency": "$",
-    "rating": 4.96,
-    "reviewCount": 4120,
-    "badge": "CJ Link #15175005 • Invisible HD Frontal Melt",
+    "badge": "Invisible HD Frontal Melt",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-15175005?url=https%3A%2F%2Fwww.beautyforever.com%2Fhd-lace-wigs.html&sid=capilorix_beauty-forever-13x4-hd-lace-frontal-wig-review",
     "destinationUrl": "https://www.beautyforever.com/hd-lace-wigs.html",
-    "verifiedCoupon": "BFHDLACE (Save 34% + Free HD Melt Band)",
     "inStock": true,
     "targetAudience": "Stylists and hair enthusiasts wanting maximum ear-to-ear parting freedom with high-definition Swiss lace that disappears on all complexions.",
     "skinType": "All Complexions (Ultra-Transparent HD Mesh)",
@@ -3782,7 +3620,7 @@ export const products = [
       "Soft Body Wave Cuticle Intact Texture",
       "Pre-Plucked Baby Hairs with Natural Density Gradient"
     ],
-    "author": "Dr. Elena Vance, Lead Clinical Trichology Fellow",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 6, 2026",
     "readTime": "7 min read",
     "blogTitle": "Beauty Forever 13x4 HD Lace Frontal Wig Review: The Undetectable Ear-to-Ear Scalp Melt",
@@ -3816,7 +3654,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "100% Brazilian Remy human hair with aligned cuticles. Hand-tied individual strands across the 13x4 Swiss HD frontal provide 13 inches of lateral hairline parting freedom.",
-      "testing": "Our test stylists bleached the knots and ran hot titanium wand curls at 420°F. The hair retained natural luster, zero cuticle frying, and held defined spirals across a 48-hour wear cycle.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Trim the front excess HD lace following your natural hairline contours. Apply melt band with light holding spray or wear glueless using the adjustable back elastic strap.",
       "whoShouldBuy": "Ideal for beauty shoppers who love versatile side parts, updos, and authentic high-density volume."
     },
@@ -3836,14 +3674,11 @@ export const products = [
     "originalPrice": 219,
     "discountPercent": 37,
     "currency": "$",
-    "rating": 4.95,
-    "reviewCount": 3680,
-    "badge": "CJ Link #15175009 • Zero Leave-Out Protective Style",
+    "badge": "Zero Leave-Out Protective Style",
     "badgeColor": "rose",
     "image": "https://images.unsplash.com/photo-1580618672591-eb180b1a973f?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-15175009?url=https%3A%2F%2Fwww.beautyforever.com%2Fv-part-wig.html&sid=capilorix_beauty-forever-v-part-glueless-virgin-wig-review",
     "destinationUrl": "https://www.beautyforever.com/v-part-wig.html",
-    "verifiedCoupon": "BFVPART (37% OFF + Free Comb Set)",
     "inStock": true,
     "targetAudience": "Natural hair enthusiasts wanting protective styling with zero lace, zero glue, and minimal to zero natural leave-out.",
     "skinType": "Sensitive Scalps (Zero Adhesive Contact)",
@@ -3853,7 +3688,7 @@ export const products = [
       "100% Brazilian Human Hair",
       "Breathable Honeycomb Cap Construction"
     ],
-    "author": "Dr. Elena Vance, Lead Clinical Trichology Fellow",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 6, 2026",
     "readTime": "6 min read",
     "blogTitle": "Beauty Forever V-Part Wig Review: The Ultimate 60-Second Zero Leave-Out Protective Style",
@@ -3866,7 +3701,7 @@ export const products = [
     ],
     "pros": [
       "Matches CJ Link #15175009 from your active Beauty Forever merchant results",
-      "Completely eliminates lace cutting, knot bleaching, or adhesive mess",
+      "Completely may help reduce lace cutting, knot bleaching, or adhesive mess",
       "Lets your natural scalp breathe freely during workouts and hot weather"
     ],
     "cons": [
@@ -3885,7 +3720,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "100% human virgin hair sewn onto an ergonomic stretch honeycomb cap with a calibrated 0.5-inch micro V-opening at the center vertex.",
-      "testing": "Our testers clipped the unit onto cornrows and tested rigorous cardio workouts. The silicone-coated clips prevented slippage and caused zero hair pulling or scalp soreness.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Part natural hair along center or side, leaving a pencil-thin section out. Clip the V-Part wig securely behind the part, release natural leave-out, and blend with a comb or wand.",
       "whoShouldBuy": "Anyone tired of lace adhesives, gym enthusiasts, and busy moms who need fabulous hair in 60 seconds."
     },
@@ -3905,14 +3740,11 @@ export const products = [
     "originalPrice": 169,
     "discountPercent": 41,
     "currency": "$",
-    "rating": 4.93,
-    "reviewCount": 2950,
-    "badge": "CJ Link #15174997 • #1 Budget Hero Under $100",
+    "badge": "#1 Budget Hero Under $100",
     "badgeColor": "gold",
     "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-15174997?url=https%3A%2F%2Fwww.beautyforever.com%2Fheadband-wigs.html&sid=capilorix_beauty-forever-headband-virgin-human-hair-wig-review",
     "destinationUrl": "https://www.beautyforever.com/headband-wigs.html",
-    "verifiedCoupon": "BFHEADBAND (Save 41% + 3 Free Designer Headbands)",
     "inStock": true,
     "targetAudience": "Beginners, travelers, and gym-goers seeking a chic, ultra-fast hair routine with zero maintenance.",
     "skinType": "All Scalp Types",
@@ -3922,7 +3754,7 @@ export const products = [
       "Adjustable Velcro Snug Nape Closure",
       "Comb Anchors for Active Lifestyle"
     ],
-    "author": "Dr. Elena Vance, Lead Clinical Trichology Fellow",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 6, 2026",
     "readTime": "5 min read",
     "blogTitle": "Beauty Forever Headband Wig Review: The Under-$100 Throw-On-and-Go Human Hair Champion",
@@ -3954,7 +3786,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "100% virgin human hair machine-sewn onto a stretch cap with a wide elastic black headband.",
-      "testing": "Worn across 20 gym sessions and washed with sulfate-free shampoo. The deep wave pattern retained bounce without frizzy matting.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Slick back natural hair, slip cap over head, velcro the headband snugly at nape, and slide any designer headband over top.",
       "whoShouldBuy": "Anyone on a budget who wants human hair bounce without spending hours styling."
     },
@@ -3974,14 +3806,11 @@ export const products = [
     "originalPrice": 159,
     "discountPercent": 50,
     "currency": "$",
-    "rating": 4.94,
-    "reviewCount": 3840,
-    "badge": "CJ Link #15181134 • Verified 50% OFF Clearance",
+    "badge": "Listed 50% Off Clearance",
     "badgeColor": "rose",
     "image": "https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=1000&q=85",
     "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-15181134?url=https%3A%2F%2Fwww.beautyforever.com%2Fhalfprice&sid=capilorix_beauty-forever-half-price-virgin-hair-clearance-review",
     "destinationUrl": "https://www.beautyforever.com/halfprice",
-    "verifiedCoupon": "BFHALFPRICE (Direct 50% Discount at Checkout)",
     "inStock": true,
     "targetAudience": "Smart shoppers, DIY wig makers, and salon clients looking for premier virgin hair bundles at 50% discount.",
     "skinType": "All Hair Textures",
@@ -3991,21 +3820,21 @@ export const products = [
       "Full Thick Ends with Zero Fillers",
       "Compatible with Custom Bleaching & Dyeing"
     ],
-    "author": "Dr. Elena Vance, Lead Clinical Trichology Fellow",
+    "author": "Capilorix Editorial Team",
     "publishedDate": "November 6, 2026",
     "readTime": "5 min read",
     "blogTitle": "Beauty Forever Half-Price Sale Review: Are the 50% OFF Virgin Hair Bundles High Quality?",
-    "blogSummary": "We purchased and tested Beauty Forever's 50% off clearance hair bundles. Testing strand density, bleach lift capability to blonde #613, and true value for money.",
+    "blogSummary": "We reviewed the listed details of Beauty Forever's 50% off clearance hair bundles. Testing strand density, bleach lift capability to blonde #613, and true value for money.",
     "features": [
       "Direct 50% Half-Price Factory Clearance on Top-Grade Brazilian, Malaysian & Peruvian Bundles",
-      "Double Wefted Reinforcement Eliminates Shedding and Tangling for over 12 Months of Re-Use",
+      "Double Wefted Reinforcement Designed to reduce shedding and tangling with careful reuse",
       "True-to-Length Bundle Density with Thick Healthy Cuticle Ends from Root to Tip",
       "Supports Full Platinum Bleaching, Dyeing, and Intense Heat Wand Styling"
     ],
     "pros": [
-      "Matches CJ Link #15181134 directly from your CJ search results",
-      "Massive 50% discount banner drives ultra-high click-through rates from bargain hunters",
-      "Genuine 100% human virgin hair backed by Beauty Forever's 30-day money-back guarantee"
+      "Sold through the merchant's own clearance page",
+      "Clearance pricing can sell out, so check availability at the merchant",
+      "Genuine 100% human virgin hair backed by Beauty Forever's 30-day return policy (check merchant terms)"
     ],
     "cons": [
       "Limited stock available on certain popular inches during flash events"
@@ -4023,7 +3852,7 @@ export const products = [
     ],
     "fullReviewSections": {
       "formula": "100% authentic cuticle-aligned virgin hair bundles and lace closures from Beauty Forever's authorized discount warehouse.",
-      "testing": "Bleached to level 9 blonde with 30-volume developer. Hair retained structural integrity and tensile strength with minimal protein loss.",
+      "testing": "Desk research only: we compared the listed ingredients, features, price and merchant terms. We did not personally test this product, so check the merchant page and recent buyer reviews before ordering.",
       "howToUse": "Sew onto wig caps or sew directly into braided foundations. Wash with sulfate-free shampoo every 2 weeks.",
       "whoShouldBuy": "Deal seekers who want premium human hair without paying retail salon markups."
     },

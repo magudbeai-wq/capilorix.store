@@ -184,13 +184,13 @@ export default function App() {
             <div>
               <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#8A7147] mb-3">
                 <Sparkles className="w-3.5 h-3.5 text-[#A4895C]" />
-                <span>Forensic Evaluations</span>
+                <span>ingredient Evaluations</span>
               </div>
               <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1A1A1A]">
                 Trending Product Reviews
               </h2>
               <p className="mt-2 text-sm text-[#5A5552] max-w-xl font-light">
-                Ranked by clinical active concentration, barrier biocompatibility, verified peer scores, and direct partner discounts.
+                Compared by ingredients, features and listed merchant prices. Affiliate links are disclosed; confirm the current price at the merchant.
               </p>
             </div>
 

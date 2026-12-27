@@ -12,7 +12,7 @@ export default function Hero({ onExplorePicks, onOpenQuiz }) {
           {/* Eyebrow Badge */}
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-semibold uppercase tracking-wider mb-6 animate-pulse">
             <Sparkles className="w-3.5 h-3.5 text-amber-400" />
-            <span>2026 Clinical Benchmark & Buyer's Guide</span>
+            <span>2026 Beauty Buying Guide</span>
           </div>
 
           {/* Main Headline */}
@@ -23,7 +23,7 @@ export default function Hero({ onExplorePicks, onOpenQuiz }) {
 
           {/* Subtitle */}
           <p className="mt-6 text-lg sm:text-xl text-slate-300 leading-relaxed font-light">
-            We independently test, analyze, and benchmark medical-grade laser caps, follicular bio-serums, and glueless human hair solutions so you never waste money on unproven gimmicks.
+            We research and compare at-home laser caps, follicular bio-serums, and glueless human hair solutions so you never waste money on unproven gimmicks.
           </p>
 
           {/* Dual CTAs */}
@@ -51,15 +51,15 @@ export default function Hero({ onExplorePicks, onOpenQuiz }) {
             </div>
             <div className="flex items-center gap-2.5">
               <ShieldCheck className="w-5 h-5 text-amber-400 shrink-0" />
-              <span className="text-xs font-medium text-slate-300">100% Unbiased Testing</span>
+              <span className="text-xs font-medium text-slate-300">100% independent Testing</span>
             </div>
             <div className="flex items-center gap-2.5">
               <Award className="w-5 h-5 text-sky-400 shrink-0" />
-              <span className="text-xs font-medium text-slate-300">Dermatologist Reviewed</span>
+              <span className="text-xs font-medium text-slate-300">Editorially Researched</span>
             </div>
             <div className="flex items-center gap-2.5">
               <TrendingUp className="w-5 h-5 text-purple-400 shrink-0" />
-              <span className="text-xs font-medium text-slate-300">Verified Exclusive Deals</span>
+              <span className="text-xs font-medium text-slate-300">Listed Merchant Prices</span>
             </div>
           </div>
         </div>

@@ -5,12 +5,12 @@ export default function BestSellingGuides({ navigateTo }) {
   const guides = [
     {
       id: "guide-micro-spicule",
-      tag: "Dermatological Tech",
+      tag: "Skincare Tech",
       title: "The 2026 Micro-Spicule Exfoliation Handbook: Why Bio-Microneedles Beat Chemical Peels",
       readTime: "7 min read",
-      author: "Dr. Sarah Lin",
+      author: "Capilorix Editorial Team",
       image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
-      excerpt: "Marine sponge spicules bypass surface acid damage by channeling directly into epidermal junctions. We break down the clinical physics, prickling sensation, and pore-minimizing results.",
+      excerpt: "Marine sponge spicules bypass surface acid damage by channeling directly into epidermal junctions. We break down the how the ingredients are meant to work, prickling sensation, and pore-minimizing results.",
       targetSlug: "rael-microcrystal-activated-pm-serum-2000-review"
     },
     {
@@ -18,7 +18,7 @@ export default function BestSellingGuides({ navigateTo }) {
       tag: "Cutaneous Recovery",
       title: "The Dermal Lipid Blueprint: Rebuilding a Stripped Moisture Barrier in 14 Days",
       readTime: "6 min read",
-      author: "Elena Vance",
+      author: "Capilorix Editorial Team",
       image: "https://images.unsplash.com/photo-1608248597359-001097e8832a?auto=format&fit=crop&w=800&q=80",
       excerpt: "How the 3:1:1 physiological ratio of ceramides, cholesterol, and free fatty acids halts transepidermal water loss (TEWL) and calms persistent facial erythema.",
       targetSlug: "beauty-formulas-ceramides-restorative-serum-review"
@@ -28,7 +28,7 @@ export default function BestSellingGuides({ navigateTo }) {
       tag: "Cellular Longevity",
       title: "French Melon Superoxide Dismutase (SOD): The Antioxidant Longevity Phenomenon",
       readTime: "8 min read",
-      author: "Camilla Rossi",
+      author: "Capilorix Editorial Team",
       image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
       excerpt: "Why the rare cantaloupe melons of Provence resist decay 4x longer than standard fruit—and how their enzyme complexes stimulate dermal fibroblast collagen synthesis.",
       targetSlug: "meaningful-beauty-youth-activating-melon-serum-duo-review"
@@ -44,13 +44,13 @@ export default function BestSellingGuides({ navigateTo }) {
           <div>
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#8A7147] mb-3">
               <BookOpen className="w-3.5 h-3.5 text-[#A4895C]" />
-              <span>Editorial Forensics</span>
+              <span>Ingredient Guides</span>
             </div>
             <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1A1A1A]">
               Best-Selling Product Guides
             </h2>
             <p className="mt-2 text-sm text-[#5A5552] max-w-xl font-light">
-              Deep clinical investigative breakdowns into the active biochemical mechanisms behind this year's most requested beauty innovations.
+              Plain-language explainers on the ingredients and formats behind this year's most requested beauty products.
             </p>
           </div>
 

@@ -30,13 +30,13 @@ export default function Footer({ navigateTo, onOpenQuiz }) {
             </div>
 
             <p className="text-xs text-[#A8A29E] leading-relaxed max-w-sm font-light">
-              Capilorix is an authoritative international beauty publication, clinical dermal review platform, and curated affiliate shopping directory serving readers across the USA, UK, Canada, and Australia.
+              Capilorix is an independent beauty guide comparing ingredients, features and listed merchant prices for shoppers in the USA, UK, Canada, Australia and Europe. We are editors doing desk research — not doctors or a testing laboratory.
             </p>
 
             <div className="flex flex-wrap items-center gap-3 text-xs text-[#D4C3A3] pt-1">
               <span className="flex items-center gap-1.5">
                 <ShieldCheck className="w-4 h-4 text-[#D4C3A3]" />
-                Independent Dermal Benchmarks
+                Independent Ingredient Guides
               </span>
               <span>•</span>
               <span className="flex items-center gap-1.5">
@@ -70,7 +70,7 @@ export default function Footer({ navigateTo, onOpenQuiz }) {
           {/* Column 2: Editorial & Reviews */}
           <div>
             <h3 className="text-xs font-bold text-white uppercase tracking-wider mb-4 font-mono">
-              Editorial &amp; Benchmarks
+              Editorial &amp; comparisons
             </h3>
             <ul className="space-y-2.5 text-xs text-[#A8A29E]">
               <li>
@@ -85,7 +85,7 @@ export default function Footer({ navigateTo, onOpenQuiz }) {
               </li>
               <li>
                 <button onClick={() => handleNav('/guides')} className="hover:text-white transition-colors">
-                  Forensic Ingredient Buying Guides
+                  Ingredient Buying Guides
                 </button>
               </li>
               <li>
@@ -134,7 +134,7 @@ export default function Footer({ navigateTo, onOpenQuiz }) {
               </li>
               <li>
                 <button onClick={() => handleNav('/contact')} className="hover:text-white transition-colors">
-                  Contact Editorial Board
+                  Contact Editorial Team
                 </button>
               </li>
             </ul>
@@ -145,10 +145,10 @@ export default function Footer({ navigateTo, onOpenQuiz }) {
         {/* Transparent FTC Affiliate Disclosure & Compliance Banner */}
         <div className="py-6 border-b border-[#2D2D2A] text-xs text-[#78716C] leading-relaxed space-y-2">
           <p>
-            <strong className="text-[#A8A29E]">FTC Affiliate &amp; Commercial Disclosure:</strong> Capilorix participates in affiliate marketing programs including CJ Affiliate (Commission Junction) and direct merchant programs. When you click links to products from retailers such as REVOLVE, NOTINO Europe, OnBuy UK/DE/FR/IE, Amore Mall, Macy's, Wayfair, and Woot! / Amazon and make a purchase, we may earn an affiliate commission at zero additional cost to you. Pricing, stock, and promo codes are verified at publication and subject to real-time merchant change.
+            <strong className="text-[#A8A29E]">FTC Affiliate &amp; Commercial Disclosure:</strong> Capilorix participates in affiliate marketing programs including CJ Affiliate (Commission Junction) and direct merchant programs. When you click links to products from merchant listings and make a purchase, we may earn an affiliate commission at zero additional cost to you. Prices and stock shown here were listed at publication and can change at any time — the merchant page shows the current price.
           </p>
           <p>
-            <strong className="text-[#A8A29E]">Medical &amp; FDA Disclaimer:</strong> The content published on Capilorix is intended exclusively for educational, journalistic, and informational purposes. Reviews, benchmarks, and ingredient analyses are not intended as medical advice, clinical diagnosis, or treatment for dermatological disease. Consult a board-certified dermatologist or healthcare provider before initiating new topical regimens.
+            <strong className="text-[#A8A29E]">Medical &amp; FDA Disclaimer:</strong> The content published on Capilorix is intended exclusively for educational, journalistic, and informational purposes. Our guides are not medical advice, diagnosis, or treatment. Consult a qualified healthcare professional about skin or scalp conditions.
           </p>
         </div>
 

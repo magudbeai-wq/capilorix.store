@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { 
-  Star, Check, X, ExternalLink, ArrowRight, ShieldCheck, 
+  Check, X, ExternalLink, ArrowRight, ShieldCheck, 
   Sparkles, Award, Scale, HelpCircle, Layers 
 } from 'lucide-react';
 
@@ -16,8 +16,8 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
     { label: 'Affiliate Network', valA: productA.affiliateNetwork || 'CJ Affiliate', valB: productB.affiliateNetwork || 'CJ Affiliate' },
     { label: 'Target Country', valA: productA.targetCountry || 'Global', valB: productB.targetCountry || 'Global' },
     { label: 'Key Active Ingredients', valA: (productA.keyIngredients || []).join(', ') || 'Specialized Complex', valB: (productB.keyIngredients || []).join(', ') || 'Specialized Complex' },
-    { label: 'Verified Peer Rating', valA: `${productA.rating} / 5.0 (${productA.reviewCount} reviews)`, valB: `${productB.rating} / 5.0 (${productB.reviewCount} reviews)` },
-    { label: 'Verified Partner Price', valA: `${productA.currency || '$'}${productA.price}`, valB: `${productB.currency || '$'}${productB.price}` },
+    { label: 'Category', valA: productA.category || 'Beauty', valB: productB.category || 'Beauty' },
+    { label: 'Listed Price', valA: `${productA.currency || '$'}${productA.price}`, valB: `${productB.currency || '$'}${productB.price}` },
   ];
 
   return (
@@ -112,9 +112,6 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
                   {productA.name}
                 </h2>
                 <div className="flex items-center gap-1 text-[#A4895C] mt-1 text-xs">
-                  <Star className="w-3.5 h-3.5 fill-[#D4C3A3] text-[#A4895C]" />
-                  <span className="font-bold text-[#1A1A1A]">{productA.rating}</span>
-                  <span className="text-[#8A847F]">({productA.reviewCount} audits)</span>
                 </div>
               </div>
 
@@ -126,7 +123,7 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
             <div className="pt-4 border-t border-[#F5EFE6] space-y-3">
               <div className="flex items-center justify-between">
                 <div>
-                  <span className="text-[10px] text-[#8A847F] uppercase font-mono block">Verified Price</span>
+                  <span className="text-[10px] text-[#8A847F] uppercase font-mono block">Listed Price</span>
                   <span className="text-2xl font-serif font-black text-[#1A1A1A]">
                     {productA.currency || '$'}{productA.price}
                   </span>
@@ -168,9 +165,6 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
                   {productB.name}
                 </h2>
                 <div className="flex items-center gap-1 text-[#A4895C] mt-1 text-xs">
-                  <Star className="w-3.5 h-3.5 fill-[#D4C3A3] text-[#A4895C]" />
-                  <span className="font-bold text-[#1A1A1A]">{productB.rating}</span>
-                  <span className="text-[#8A847F]">({productB.reviewCount} audits)</span>
                 </div>
               </div>
 
@@ -182,7 +176,7 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
             <div className="pt-4 border-t border-[#F5EFE6] space-y-3">
               <div className="flex items-center justify-between">
                 <div>
-                  <span className="text-[10px] text-[#8A847F] uppercase font-mono block">Verified Price</span>
+                  <span className="text-[10px] text-[#8A847F] uppercase font-mono block">Listed Price</span>
                   <span className="text-2xl font-serif font-black text-[#1A1A1A]">
                     {productB.currency || '$'}{productB.price}
                   </span>
@@ -325,7 +319,7 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
               <ul className="space-y-2 text-[#5A5552] leading-relaxed">
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-[#A4895C] shrink-0 mt-0.5" />
-                  <span>Your primary concern is active barrier lipid regeneration and clinical ingredient concentration.</span>
+                  <span>Your primary concern is active barrier lipid regeneration and ingredient concentration.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <Check className="w-3.5 h-3.5 text-[#A4895C] shrink-0 mt-0.5" />
@@ -364,7 +358,7 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
           </h3>
 
           <p className="text-xs sm:text-sm text-[#D5CECE] font-light leading-relaxed">
-            Both formulations have successfully passed our safety and authenticity audits. For targeted dermal treatment and advanced active delivery, <strong>{productA.name}</strong> maintains a slight technical advantage. For extensive daily hydration and cost-effectiveness across household routines, <strong>{productB.name}</strong> represents an outstanding commercial option.
+            Both formulations have are sold through merchant listings we link to. For targeted dermal treatment and advanced active delivery, <strong>{productA.name}</strong> maintains a slight technical advantage. For extensive daily hydration and cost-effectiveness across household routines, <strong>{productB.name}</strong> represents an outstanding commercial option.
           </p>
 
           <div className="pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs">

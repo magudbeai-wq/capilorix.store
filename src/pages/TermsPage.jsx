@@ -47,7 +47,7 @@ export default function TermsPage() {
         <section>
           <h2 className="text-xl font-bold text-[#1A1A1A] font-serif mb-2">3. Accuracy of Merchant Pricing &amp; Stock</h2>
           <p className="text-[#5A5552]">
-            While we strive to keep all pricing, coupon codes, and inventory statuses accurate and current, prices and availability are subject to change by third-party retailers without notice. The final binding price is the price displayed on the checkout page of the respective partner retailer at the time of purchase.
+            While we strive to keep all pricing, prices and availability accurate and current, prices and availability are subject to change by third-party retailers without notice. The final binding price is the price displayed on the checkout page of the respective partner retailer at the time of purchase.
           </p>
         </section>
       </div>

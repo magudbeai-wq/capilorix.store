@@ -59,8 +59,8 @@ export const productService = {
       targetCountry: p.targetCountry || (p.currency === 'GBP' ? 'UK' : p.currency === 'EUR' ? 'EU' : 'US'),
       merchantWebsite: p.merchantWebsite || this.extractDomain(p.affiliateUrl || p.buyUrl),
       affiliateNetwork: p.affiliateNetwork || (p.advertiserId ? 'CJ Affiliate' : 'Impact / Direct'),
-      commissionInfo: p.commissionInfo || (p.epc7Day ? `EPC: $${p.epc7Day}` : 'Standard Partner Tier (8%-15%)'),
-      lastVerifiedDate: p.lastVerifiedDate || '2026-11-02'
+      commissionInfo: p.commissionInfo || 'Commission terms vary by merchant',
+      lastVerifiedDate: p.lastVerifiedDate || null
     }));
 
     try {

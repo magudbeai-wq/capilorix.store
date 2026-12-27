@@ -58,7 +58,7 @@ export default function Navbar({
           </div>
 
           <div className="flex-1 text-center font-normal tracking-wide">
-            <span className="text-[#D4C3A3] font-semibold">Complimentary Editorial Guides</span> &amp; Verified Merchant Pricing Across USA, UK, Canada &amp; Australia
+            <span className="text-[#D4C3A3] font-semibold">Complimentary Editorial Guides</span> &amp; Listed Merchant Prices Across USA, UK, Canada &amp; Australia
           </div>
 
           <div className="relative hidden md:block">
@@ -196,7 +196,7 @@ export default function Navbar({
               type="text"
               value={searchTerm}
               onChange={(e) => setSearchTerm && setSearchTerm(e.target.value)}
-              placeholder="Search clinical products, articles, reviews..."
+              placeholder="Search products, articles, reviews..."
               className="w-full pl-9 pr-3 py-2 rounded-full bg-[#FFFFFF] border border-[#EFE8DA] text-xs text-[#1A1A1A] placeholder-[#8A847F] focus:outline-none focus:border-[#A4895C]"
             />
             <Search className="w-4 h-4 text-[#8A847F] absolute left-3 top-1/2 -translate-y-1/2" />

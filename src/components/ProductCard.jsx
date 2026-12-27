@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { 
-  Star, 
+  
   Check, 
   X, 
   ExternalLink, 
@@ -15,15 +15,8 @@ import {
 } from 'lucide-react';
 
 export default function ProductCard({ product, rank, navigateTo }) {
-  const [copied, setCopied] = useState(false);
   const [expanded, setExpanded] = useState(false);
   const [currentImg, setCurrentImg] = useState(product.frontImage || product.image);
-
-  const handleCopyCode = (code) => {
-    navigator.clipboard.writeText(code);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2500);
-  };
 
   return (
     <article className="bg-[#FFFFFF] rounded-2xl border border-[#EFE8DA] hover:border-[#D4C3A3] shadow-xs hover:shadow-xl transition-all duration-300 overflow-hidden text-[#1A1A1A] flex flex-col justify-between">
@@ -50,7 +43,7 @@ export default function ProductCard({ product, rank, navigateTo }) {
       <div className="p-5 sm:p-6 lg:p-7">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           
-          {/* Column A: Authentic Photography & Quick Action */}
+          {/* Column A: Listing photos & Quick Action */}
           <div className="lg:col-span-4 flex flex-col gap-3">
             <div className="relative rounded-xl overflow-hidden bg-[#FAF8F5] aspect-square w-full border border-[#EFE8DA] group">
               <img
@@ -63,13 +56,13 @@ export default function ProductCard({ product, rank, navigateTo }) {
               {/* Discount Tag */}
               {product.discountPercent > 0 && (
                 <div className="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#B85D6A] text-white font-bold text-xs shadow-xs">
-                  SAVE {product.discountPercent}%
+                  Listed {product.discountPercent}% off
                 </div>
               )}
 
               {/* In-Stock Tag */}
               <div className="absolute bottom-3 right-3 px-2 py-0.5 rounded-md bg-white/95 backdrop-blur-xs text-[10px] font-bold text-[#3D7055] border border-[#EFE8DA] shadow-xs">
-                Verified In Stock
+                Check stock at merchant
               </div>
             </div>
 
@@ -104,45 +97,22 @@ export default function ProductCard({ product, rank, navigateTo }) {
                 )}
               </div>
               <span className="text-[11px] font-bold text-[#8A7147] uppercase tracking-wider">
-                Direct Merchant Price
+                Listed price — confirm at merchant
               </span>
             </div>
-
-            {/* Coupon Code Pill */}
-            {product.verifiedCoupon && (
-              <button
-                onClick={() => handleCopyCode(product.verifiedCoupon.split(' ')[0])}
-                className="w-full py-1.5 px-3 rounded-lg border border-dashed border-[#D4C3A3] bg-[#FDFBF7] hover:bg-[#F6EAE8] text-[11px] font-mono text-[#8A7147] hover:text-[#8C3D49] flex items-center justify-between transition-colors"
-                title="Click to copy verified discount code"
-              >
-                <div className="flex items-center gap-1.5 truncate">
-                  <Tag className="w-3 h-3 text-[#A4895C]" />
-                  <span className="truncate">{product.verifiedCoupon}</span>
-                </div>
-                <span className="font-bold shrink-0">{copied ? 'COPIED!' : 'COPY'}</span>
-              </button>
-            )}
           </div>
 
           {/* Column B: Editorial Breakdown & Specs */}
           <div className="lg:col-span-8 flex flex-col justify-between h-full space-y-4">
             
-            {/* Header: Brand & Star Rating */}
+            {/* Header: Brand */}
             <div>
               <div className="flex flex-wrap items-center justify-between gap-2 mb-2 text-xs">
                 <span className="font-bold tracking-widest text-[#B85D6A] uppercase font-mono">
                   {product.brand}
                 </span>
 
-                <div className="flex items-center gap-1.5 text-xs">
-                  <div className="flex text-[#A4895C]">
-                    {[...Array(5)].map((_, i) => (
-                      <Star key={i} className="w-3.5 h-3.5 fill-[#D4C3A3] text-[#A4895C]" />
-                    ))}
-                  </div>
-                  <span className="font-bold text-[#1A1A1A]">{product.rating}</span>
-                  <span className="text-[#8A847F]">({product.reviewCount} peer ratings)</span>
-                </div>
+                <span className="text-[11px] text-[#8A847F]">Desk-researched guide</span>
               </div>
 
               <h3 className="text-xl sm:text-2xl font-serif font-bold text-[#1A1A1A] leading-snug hover:text-[#8A7147] transition-colors">
@@ -170,7 +140,7 @@ export default function ProductCard({ product, rank, navigateTo }) {
             {product.keyIngredients && (
               <div>
                 <span className="text-[11px] font-bold text-[#8A7147] uppercase tracking-wider block mb-1.5">
-                  Clinical Bio-Actives:
+                  Key ingredients:
                 </span>
                 <div className="flex flex-wrap gap-1.5">
                   {product.keyIngredients.map((ing) => (
@@ -239,10 +209,13 @@ export default function ProductCard({ product, rank, navigateTo }) {
                 rel="sponsored nofollow noopener"
                 className="w-full py-3 px-4 rounded-xl bg-[#1A1A1A] hover:bg-[#A4895C] text-[#FDFBF7] text-xs font-bold tracking-wide transition-colors flex items-center justify-center gap-2 shadow-xs"
               >
-                <span>Shop Verified Partner Deal</span>
+                <span>Check Price at Merchant</span>
                 <ExternalLink className="w-4 h-4" />
               </a>
             </div>
+            <p className="text-[11px] text-[#8A847F]">
+              Affiliate link: we may earn a commission if you buy, at no extra cost to you. Listed price can change — confirm at the merchant.
+            </p>
 
           </div>
 

@@ -1,13 +1,12 @@
 import React, { useState } from 'react';
 import { 
-  Star, Check, X, ExternalLink, Clock, ShieldCheck, 
+  Check, X, ExternalLink, Clock, ShieldCheck, 
   Share2, ArrowRight, Tag, Copy, CheckCircle2, AlertCircle,
   HelpCircle, Sparkles, Building2, Layers, Award, FileCheck
 } from 'lucide-react';
 
 export default function ProductReviewTemplate({ product, products = [], navigateTo }) {
   const [activeImage, setActiveImage] = useState(product.frontImage || product.image);
-  const [copiedCoupon, setCopiedCoupon] = useState(false);
   const [copiedLink, setCopiedLink] = useState(false);
 
   const gallery = product.galleryImages && product.galleryImages.length > 0 
@@ -28,22 +27,16 @@ export default function ProductReviewTemplate({ product, products = [], navigate
       readTime: '9 min read'
     },
     {
-      title: 'Active Ingredients Forensics: How We Benchmark Potency',
+      title: 'Active Ingredients ingredients: How We comparison Potency',
       slug: 'retinol-vs-retinal-molecular-comparison-guide',
       readTime: '7 min read'
     }
   ];
 
-  const handleCopyCode = (code) => {
-    navigator.clipboard.writeText(code);
-    setCopiedCoupon(true);
-    setTimeout(() => setCopiedCoupon(false), 2500);
-  };
-
   const handleShare = () => {
     if (navigator.share) {
       navigator.share({
-        title: `${product.name} Lab Review | Capilorix`,
+        title: `${product.name} editorial review | Capilorix`,
         url: window.location.href
       }).catch(() => {});
     } else {
@@ -84,7 +77,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
         <header className="space-y-4 border-b border-[#EFE8DA] pb-8">
           <div className="flex flex-wrap items-center gap-2 text-xs">
             <span className="px-3 py-1 rounded-full bg-[#1A1A1A] text-white font-mono font-bold uppercase tracking-wider text-[11px]">
-              Clinical Dermal Review
+              Editorial Product Guide
             </span>
             <span className="px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-[#8A7147] font-semibold uppercase tracking-wider text-[11px]">
               {product.category}
@@ -101,7 +94,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
           </div>
 
           <h1 className="text-3xl sm:text-5xl font-serif font-black text-[#1A1A1A] leading-tight">
-            {product.blogTitle || `${product.name}: Comprehensive Forensic Review & Lab Analysis`}
+            {product.blogTitle || `${product.name}: Comprehensive ingredient review & Lab Analysis`}
           </h1>
 
           <p className="text-base sm:text-lg text-[#5A5552] font-light leading-relaxed">
@@ -111,23 +104,17 @@ export default function ProductReviewTemplate({ product, products = [], navigate
           <div className="flex flex-wrap items-center justify-between gap-4 pt-4 border-t border-[#F5EFE6] text-xs">
             <div className="flex items-center gap-3">
               <img
-                src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80"
-                alt="Dr. Elena Vance"
+                src="/pinterest-avatar.jpg"
+                alt="Capilorix Editorial Team"
                 className="w-10 h-10 rounded-full object-cover border border-[#D4C3A3]"
               />
               <div>
-                <div className="font-bold text-[#1A1A1A]">{product.author || 'Dr. Elena Vance, PhD'}</div>
-                <div className="text-[11px] text-[#8A847F]">Senior Cosmetic Chemist &amp; Lead Reviewer</div>
+                <div className="font-bold text-[#1A1A1A]">{product.author || 'Capilorix Editorial Team'}</div>
+                <div className="text-[11px] text-[#8A847F]">Independent Beauty Research Editors</div>
               </div>
             </div>
 
-            <div className="flex items-center gap-2">
-              <div className="flex items-center gap-1 text-[#A4895C]">
-                <Star className="w-4 h-4 fill-[#D4C3A3] text-[#A4895C]" />
-                <span className="font-bold text-sm text-[#1A1A1A]">{product.rating}</span>
-              </div>
-              <span className="text-[#8A847F] font-mono">({product.reviewCount} verified audits)</span>
-            </div>
+            <span className="text-[11px] text-[#8A847F]">Desk research — not lab tested</span>
           </div>
         </header>
 
@@ -199,7 +186,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
         <section className="space-y-4">
           <div className="border-b border-[#EFE8DA] pb-2">
             <span className="text-xs font-bold uppercase tracking-wider text-[#A4895C] font-mono">
-              Section 04 • Clinical Highlights
+              Section 04 • Product Highlights
             </span>
             <h2 className="text-2xl font-serif font-black text-[#1A1A1A]">
               Core Formulatory &amp; Functional Features
@@ -243,7 +230,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
                 <span>Merchant &amp; Safety Compliance</span>
               </div>
               <p className="text-[#5A5552] leading-relaxed">
-                Verified through {product.merchant} under strict EU/US safety regulations with certified authenticity and direct distributor batch tracking.
+                Sold by {product.merchant}. We do not certify authenticity or safety — check the merchant listing, ingredients and return policy before ordering.
               </p>
             </div>
           </div>
@@ -255,7 +242,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
         <section className="space-y-4">
           <div className="border-b border-[#EFE8DA] pb-2">
             <span className="text-xs font-bold uppercase tracking-wider text-[#A4895C] font-mono">
-              Section 05 • INCI Forensics
+              Section 05 • Ingredient List (INCI)
             </span>
             <h2 className="text-2xl font-serif font-black text-[#1A1A1A]">
               Active Ingredients &amp; Technical Specifications
@@ -275,7 +262,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
                     </span>
                   ))
                 ) : (
-                  <span className="text-xs text-[#5A5552]">Formulation actives detailed in verified merchant documentation.</span>
+                  <span className="text-xs text-[#5A5552]">Formulation actives detailed in merchant product documentation.</span>
                 )}
               </div>
             </div>
@@ -294,7 +281,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
         <section className="space-y-4">
           <div className="border-b border-[#EFE8DA] pb-2">
             <span className="text-xs font-bold uppercase tracking-wider text-[#A4895C] font-mono">
-              Section 06 • Laboratory Matrix
+              Section 06 • Ingredient Overview
             </span>
             <h2 className="text-2xl font-serif font-black text-[#1A1A1A]">
               Independent Pros &amp; Cons Evaluation
@@ -382,7 +369,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
             <div className="border-b border-[#EFE8DA] pb-2 flex items-center justify-between">
               <div>
                 <span className="text-xs font-bold uppercase tracking-wider text-[#A4895C] font-mono">
-                  Section 09 • Head-to-Head Benchmarks
+                  Section 09 • Head-to-Head Comparison
                 </span>
                 <h2 className="text-2xl font-serif font-black text-[#1A1A1A]">
                   Tested Alternatives from Our Database
@@ -438,10 +425,10 @@ export default function ProductReviewTemplate({ product, products = [], navigate
         <section aria-label="Purchase Options" className="space-y-4">
           <div className="border-b border-[#EFE8DA] pb-2">
             <span className="text-xs font-bold uppercase tracking-wider text-[#A4895C] font-mono">
-              Section 10 &amp; 11 • Pricing &amp; Verified Stock
+              Section 10 &amp; 11 • Pricing &amp; Availability
             </span>
             <h2 className="text-2xl font-serif font-black text-[#1A1A1A]">
-              Verified Partner Pricing &amp; Direct Acquisition
+              Listed Price &amp; Where to Buy
             </h2>
           </div>
 
@@ -451,7 +438,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
               <div>
                 <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF8F5] border border-[#D4C3A3] text-[11px] font-semibold uppercase tracking-wider text-[#8A7147] mb-2 font-mono">
                   <ShieldCheck className="w-3.5 h-3.5 text-[#A4895C]" />
-                  <span>Verified Direct Merchant Link</span>
+                  <span>Merchant Link (Affiliate)</span>
                 </div>
                 <div className="text-3xl sm:text-4xl font-serif font-black text-[#1A1A1A]">
                   {product.currency || '$'}{product.price}
@@ -466,7 +453,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
                 </div>
               </div>
 
-              {/* Verified CTA Button */}
+              {/* Merchant CTA Button */}
               <a
                 href={product.affiliateUrl || product.buyUrl}
                 target="_blank"
@@ -482,21 +469,14 @@ export default function ProductReviewTemplate({ product, products = [], navigate
             {product.discountPercent && (
               <div className="p-4 rounded-2xl bg-[#FAF8F5] border border-[#EFE8DA] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs">
                 <div>
-                  <span className="font-bold text-[#1A1A1A]">Partner Exclusive Offer:</span> Save {product.discountPercent}% at checkout with code <span className="font-mono font-bold text-[#A4895C]">CAPILORIX2026</span>
+                  <span className="font-bold text-[#1A1A1A]">Listed discount:</span> the merchant listing showed {product.discountPercent}% off the original price when we published this guide. No code is needed from us — confirm the final price at checkout.
                 </div>
-                <button
-                  onClick={() => handleCopyCode('CAPILORIX2026')}
-                  className="px-3 py-1.5 rounded-lg bg-[#FFFFFF] border border-[#D4C3A3] text-[#8A7147] font-semibold flex items-center gap-1.5 hover:bg-[#F2ECE4] transition-colors shrink-0"
-                >
-                  <Copy className="w-3.5 h-3.5" />
-                  <span>{copiedCoupon ? 'Code Copied!' : 'Copy Coupon'}</span>
-                </button>
               </div>
             )}
 
             <div className="flex flex-wrap items-center justify-between gap-3 text-[11px] text-[#8A847F] font-mono">
-              <span>Last Price Audit: {product.lastVerifiedDate || '2026-11-02'}</span>
-              <span>Stock Status: In Stock &amp; Authenticity Guaranteed</span>
+              <span>Listed price shown at publication — confirm the current price at the merchant</span>
+              <span>Stock and authenticity: confirm on the merchant page before ordering</span>
             </div>
 
           </div>
@@ -562,7 +542,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
               <span>Section 13 • Editorial Independence &amp; FTC Compliance Notice</span>
             </div>
             <p>
-              Capilorix is reader-supported. We independently audit, evaluate, and benchmark beauty formulations across international markets (USA, UK, Canada, Australia). When you click our partner links to purchase products from {product.merchant} or other authorized retailers, we may earn an affiliate commission at zero additional cost to you. This commercial relationship does not influence our laboratory ratings, formulation critiques, or editorial recommendations.
+              Capilorix is reader-supported. We independently audit, evaluate, and comparison beauty formulations across international markets (USA, UK, Canada, Australia). When you click our partner links to purchase products from {product.merchant} or other merchant listings, we may earn an affiliate commission at zero additional cost to you. This commercial relationship does not influence our editorial assessments, formulation critiques, or editorial recommendations.
             </p>
           </div>
         </footer>

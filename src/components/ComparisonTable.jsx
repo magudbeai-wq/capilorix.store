@@ -1,10 +1,10 @@
 import React from 'react';
 import { products } from '../data/products';
-import { Star, Check, ExternalLink, Award, BookOpen, ArrowRight } from 'lucide-react';
+import { Check, ExternalLink, Award, BookOpen, ArrowRight } from 'lucide-react';
 
 export default function ComparisonTable({ navigateTo }) {
-  // Showcase top 8 benchmarked products for clean matrix readability
-  const benchmarkProducts = products.slice(0, 8);
+  // Showcase top 8 compared products for clean matrix readability
+  const comparisonProducts = products.slice(0, 8);
 
   return (
     <section id="compare-section" className="py-16 bg-[#FAF8F5] border-b border-[#EFE8DA] text-[#1A1A1A]">
@@ -20,7 +20,7 @@ export default function ComparisonTable({ navigateTo }) {
             Product Comparison Section
           </h2>
           <p className="mt-2 text-sm sm:text-base text-[#5A5552] font-light">
-            Compare active delivery mechanisms, clinical ratings, direct merchant pricing, and certified pros side-by-side.
+            Compare active delivery mechanisms, ingredients and features, listed merchant pricing, and honest pros and cons side-by-side.
           </p>
         </div>
 
@@ -30,15 +30,15 @@ export default function ComparisonTable({ navigateTo }) {
             <thead>
               <tr className="bg-[#FDFBF7] border-b border-[#EFE8DA] text-xs text-[#8A7147] uppercase tracking-wider">
                 <th className="py-4 px-6 font-semibold">Formula &amp; Brand</th>
-                <th className="py-4 px-4 font-semibold">Peer Rating</th>
+                <th className="py-4 px-4 font-semibold">Merchant</th>
                 <th className="py-4 px-4 font-semibold">Category</th>
                 <th className="py-4 px-4 font-semibold">Key Actives</th>
-                <th className="py-4 px-4 font-semibold">Direct Price</th>
-                <th className="py-4 px-6 text-right font-semibold">Verified Actions</th>
+                <th className="py-4 px-4 font-semibold">Listed Price</th>
+                <th className="py-4 px-6 text-right font-semibold">Merchant Link</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-[#F5EFE6] text-sm">
-              {benchmarkProducts.map((p, index) => (
+              {comparisonProducts.map((p, index) => (
                 <tr 
                   key={p.id} 
                   className={`hover:bg-[#FAF8F5] transition-colors ${
@@ -75,13 +75,8 @@ export default function ComparisonTable({ navigateTo }) {
                     </div>
                   </td>
 
-                  {/* Rating */}
                   <td className="py-4 px-4 whitespace-nowrap">
-                    <div className="flex items-center gap-1.5">
-                      <Star className="w-3.5 h-3.5 fill-[#D4C3A3] text-[#A4895C]" />
-                      <span className="font-bold text-[#1A1A1A]">{p.rating}</span>
-                      <span className="text-xs text-[#8A847F]">({p.reviewCount})</span>
-                    </div>
+                    <span className="text-xs text-[#5A5552]">{p.merchant}</span>
                   </td>
 
                   {/* Category */}
@@ -105,7 +100,7 @@ export default function ComparisonTable({ navigateTo }) {
                     </span>
                     {p.discountPercent > 0 && (
                       <span className="block text-[10px] text-[#B85D6A] font-bold">
-                        Save {p.discountPercent}%
+                        Listed {p.discountPercent}% off
                       </span>
                     )}
                   </td>

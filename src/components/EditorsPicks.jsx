@@ -1,5 +1,5 @@
 import React from 'react';
-import { Award, Star, ExternalLink, BookOpen, ArrowRight } from 'lucide-react';
+import { Award, ExternalLink, BookOpen, ArrowRight } from 'lucide-react';
 import { products } from '../data/products';
 
 export default function EditorsPicks({ navigateTo }) {
@@ -7,18 +7,18 @@ export default function EditorsPicks({ navigateTo }) {
   const topPicks = [
     {
       product: products[0], // Rael Microcrystal
-      hallOfFameTitle: "Best Innovation Award: Bio-Spicule Resurfacing",
-      editorNote: "Rael's 2,000-microcrystal delivery technology has fundamentally shifted how we approach non-acid pore refining. The slight active tingle confirms deep physical channels that traditional AHAs simply cannot achieve."
+      hallOfFameTitle: "Editor's Pick: Micro-Spicule Serum",
+      editorNote: "A micro-spicule serum marketed for resurfacing without acids. Expect tingling, patch-test first, and check recent buyer reviews."
     },
     {
       product: products[2], // Meaningful Beauty French Melon
-      hallOfFameTitle: "Best Luxury Anti-Aging Investment",
-      editorNote: "The French cantaloupe Superoxide Dismutase (SOD) stem cell technology provides an impenetrable antioxidant barrier. Exceptional for lifting facial contours and reversing photo-damage."
+      hallOfFameTitle: "Editor's Pick: Luxury Serum Duo",
+      editorNote: "A premium melon-extract serum duo. Compare the ingredient list and listed price with simpler antioxidant serums before splurging."
     },
     {
       product: products[1], // Beauty Formulas Ceramides
-      hallOfFameTitle: "Best Barrier Discovery Under €5",
-      editorNote: "Packing a complete physiological 3:1:1 lipid bilayer ratio of Ceramides NP, AP, and EOP into an ultra-accessible €4.70 serum is Europe's finest skincare feat this season."
+      hallOfFameTitle: "Editor's Pick: Budget Ceramide Serum",
+      editorNote: "A low listed price for a ceramide serum with NP, AP and EOP. Confirm the current price and shipping at the merchant."
     }
   ];
 
@@ -30,13 +30,13 @@ export default function EditorsPicks({ navigateTo }) {
         <div className="text-center max-w-2xl mx-auto mb-12">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF8F5] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#8A7147] mb-3">
             <Award className="w-3.5 h-3.5 text-[#A4895C]" />
-            <span>The Hall of Fame</span>
+            <span>Start Here</span>
           </div>
           <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1A1A1A]">
             Editor's Picks
           </h2>
           <p className="mt-2 text-sm text-[#5A5552] font-light">
-            Selected by our senior dermatological panel as the three most extraordinary formulations of 2026.
+            Three products our editorial team suggests comparing first, based on ingredients and listed price.
           </p>
         </div>
 
@@ -73,10 +73,6 @@ export default function EditorsPicks({ navigateTo }) {
                     <span className="font-bold text-[#B85D6A] uppercase tracking-wider font-mono">
                       {product.brand}
                     </span>
-                    <div className="flex items-center gap-1 text-[#A4895C]">
-                      <Star className="w-3.5 h-3.5 fill-[#D4C3A3] text-[#A4895C]" />
-                      <span className="font-bold text-[#1A1A1A]">{product.rating}</span>
-                    </div>
                   </div>
 
                   <h3 className="text-lg font-serif font-bold text-[#1A1A1A] leading-snug">

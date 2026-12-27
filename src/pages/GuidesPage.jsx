@@ -6,12 +6,12 @@ export default function GuidesPage({ navigateTo }) {
   const editorialGuides = [
     {
       id: "guide-micro-spicule",
-      tag: "Dermatological Tech",
+      tag: "Skincare Tech",
       title: "The 2026 Micro-Spicule Exfoliation Handbook: Why Bio-Microneedles Beat Chemical Peels",
       readTime: "7 min read",
-      author: "Dr. Sarah Lin",
+      author: "Capilorix Editorial Team",
       image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=800&q=80",
-      excerpt: "Marine sponge spicules bypass surface acid damage by channeling directly into epidermal junctions. We break down the clinical physics, prickling sensation, and pore-minimizing results.",
+      excerpt: "Marine sponge spicules bypass surface acid damage by channeling directly into epidermal junctions. We break down the how the ingredients are meant to work, prickling sensation, and pore-minimizing results.",
       targetSlug: "rael-microcrystal-activated-pm-serum-2000-review"
     },
     {
@@ -19,7 +19,7 @@ export default function GuidesPage({ navigateTo }) {
       tag: "Cutaneous Recovery",
       title: "The Dermal Lipid Blueprint: Rebuilding a Stripped Moisture Barrier in 14 Days",
       readTime: "6 min read",
-      author: "Elena Vance",
+      author: "Capilorix Editorial Team",
       image: "https://images.unsplash.com/photo-1608248597359-001097e8832a?auto=format&fit=crop&w=800&q=80",
       excerpt: "How the 3:1:1 physiological ratio of ceramides, cholesterol, and free fatty acids halts transepidermal water loss (TEWL) and calms persistent facial erythema.",
       targetSlug: "beauty-formulas-ceramides-restorative-serum-review"
@@ -29,7 +29,7 @@ export default function GuidesPage({ navigateTo }) {
       tag: "Cellular Longevity",
       title: "French Melon Superoxide Dismutase (SOD): The Antioxidant Longevity Phenomenon",
       readTime: "8 min read",
-      author: "Camilla Rossi",
+      author: "Capilorix Editorial Team",
       image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=800&q=80",
       excerpt: "Why the rare cantaloupe melons of Provence resist decay 4x longer than standard fruit—and how their enzyme complexes stimulate dermal fibroblast collagen synthesis.",
       targetSlug: "meaningful-beauty-youth-activating-melon-serum-duo-review"
@@ -39,7 +39,7 @@ export default function GuidesPage({ navigateTo }) {
       tag: "Cosmetic Formulation",
       title: "The Science of High-Adhesion Cushion Foundations: 24-Hour Transfer Resistance",
       readTime: "6 min read",
-      author: "Camilla Rossi",
+      author: "Capilorix Editorial Team",
       image: "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80",
       excerpt: "How Magnefit powder technology and breathable polymers eliminate mask-friction transfer while providing weightless, natural second-skin coverage.",
       targetSlug: "hera-black-cushion-foundation-duo-set-review"
@@ -49,7 +49,7 @@ export default function GuidesPage({ navigateTo }) {
       tag: "Ancestral Lipids",
       title: "Grass-Fed Beef Tallow vs. Petroleum Jelly: Which Truly Heals Severe Dermal Xerosis?",
       readTime: "7 min read",
-      author: "Elena Vance",
+      author: "Capilorix Editorial Team",
       image: "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=800&q=80",
       excerpt: "Comparing non-comedogenic biological sebum equivalence with mineral-oil based occlusives for treating chronic dry skin and winter cracked barriers.",
       targetSlug: "pure-beef-tallow-raw-honey-solid-moisturizing-balm-review"
@@ -59,7 +59,7 @@ export default function GuidesPage({ navigateTo }) {
       tag: "Sun Protection",
       title: "Next-Gen Chemical UV Filters: Why Korea's SPF50+ Sunscreens Outperform Western Formulas",
       readTime: "5 min read",
-      author: "Dr. Sarah Lin",
+      author: "Capilorix Editorial Team",
       image: "https://images.unsplash.com/photo-1556228722-d0b5de70b774?auto=format&fit=crop&w=800&q=80",
       excerpt: "Evaluating photostable Tinosorb and Uvinul molecules, PM2.5 particulate anti-pollution shields, and delicate rosy tone-up calamine finishes.",
       targetSlug: "iope-uv-shield-tone-up-sun-spf50-pa-four-plus-review"
@@ -81,13 +81,13 @@ export default function GuidesPage({ navigateTo }) {
         <header className="text-center max-w-3xl mx-auto mb-12">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#8A7147] mb-3">
             <BookOpen className="w-3.5 h-3.5 text-[#A4895C]" />
-            <span>Forensic Buyer Guides</span>
+            <span>Ingredient Buyer Guides</span>
           </div>
           <h1 className="text-3xl sm:text-5xl font-serif font-black text-[#1A1A1A]">
             Beauty &amp; Dermal Science Guides
           </h1>
           <p className="mt-2 text-sm text-[#5A5552] font-light leading-relaxed">
-            In-depth forensic explainers on active cosmetic chemistry, lipid barrier restoration, and how to make smarter beauty choices.
+            In-depth ingredient explainers on active cosmetic chemistry, lipid barrier restoration, and how to make smarter beauty choices.
           </p>
         </header>
 

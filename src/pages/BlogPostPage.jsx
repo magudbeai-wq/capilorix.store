@@ -4,7 +4,6 @@ import { productService } from '../services/productService';
 import { authors, getAuthorById } from '../data/authors';
 import ProductReviewTemplate from '../components/ProductReviewTemplate';
 import {
-  Star,
   Check,
   X,
   ExternalLink,
@@ -29,15 +28,8 @@ export default function BlogPostPage({ slug, navigateTo }) {
   const products = productService.getProducts();
   const product = productService.getProductBySlug(slug) || products[0];
 
-  const [copiedCoupon, setCopiedCoupon] = useState(false);
   const [shared, setShared] = useState(false);
   const [heroImg, setHeroImg] = useState(product ? (product.frontImage || product.image) : '');
-
-  const handleCopyCode = (code) => {
-    navigator.clipboard.writeText(code);
-    setCopiedCoupon(true);
-    setTimeout(() => setCopiedCoupon(false), 2500);
-  };
 
   const handleShare = () => {
     if (navigator.share) {
@@ -55,7 +47,7 @@ export default function BlogPostPage({ slug, navigateTo }) {
   // If this is an editorial CMS article (Roundup, Comparison, Guide)
   if (article) {
     const author = getAuthorById(article.authorId);
-    const reviewer = getAuthorById(article.reviewerId || 'dr-sarah-jenkins');
+    const reviewer = getAuthorById(article.reviewerId || 'capilorix-editorial-team');
     
     // Resolve assigned products
     const assignedProducts = (article.assignedProductIds || [])
@@ -152,7 +144,7 @@ export default function BlogPostPage({ slug, navigateTo }) {
           <div className="mb-10 p-4 rounded-2xl bg-[#FFFFFF] border border-[#D4C3A3] text-xs text-[#5A5552] flex items-start gap-3">
             <ShieldCheck className="w-5 h-5 text-[#A4895C] shrink-0 mt-0.5" />
             <div className="leading-relaxed">
-              <span className="font-bold text-[#1A1A1A]">Capilorix Reader-Supported Guarantee:</span> Our laboratory audits are 100% editorially independent. When you purchase formulas through our verified partner links, we may receive a standardized affiliate commission at zero additional cost to you.
+              <span className="font-bold text-[#1A1A1A]">Reader-supported:</span> Our editorial research is independent. When you purchase through our affiliate links, we may receive a commission at no extra cost to you.
             </div>
           </div>
 
@@ -161,10 +153,10 @@ export default function BlogPostPage({ slug, navigateTo }) {
             <section className="mb-12 space-y-6">
               <div className="border-b border-[#EFE8DA] pb-3">
                 <span className="text-xs font-bold uppercase tracking-wider text-[#A4895C] font-mono">
-                  Laboratory Selections
+                  Editorial Selections
                 </span>
                 <h2 className="text-2xl font-serif font-black text-[#1A1A1A]">
-                  Tested &amp; Benchmarked Formulas in this Report
+                  Formulas Compared in this Guide
                 </h2>
               </div>
 
@@ -247,7 +239,7 @@ export default function BlogPostPage({ slug, navigateTo }) {
           {((article.pros && article.pros.length > 0) || (article.cons && article.cons.length > 0)) && (
             <div className="my-10 p-6 rounded-3xl bg-[#FFFFFF] border border-[#EFE8DA] space-y-4">
               <h3 className="text-xl font-serif font-bold text-[#1A1A1A]">
-                Capilorix Laboratory Pros &amp; Cons Matrix
+                Capilorix Pros &amp; Cons
               </h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 text-xs">
                 <div>
@@ -288,7 +280,7 @@ export default function BlogPostPage({ slug, navigateTo }) {
             <section className="my-10 space-y-4">
               <div className="border-b border-[#EFE8DA] pb-3">
                 <span className="text-xs font-bold uppercase tracking-wider text-[#A4895C] font-mono">
-                  Clinical Q&amp;A
+                  Common Questions
                 </span>
                 <h3 className="text-2xl font-serif font-bold text-[#1A1A1A]">
                   Frequently Asked Questions
@@ -320,7 +312,7 @@ export default function BlogPostPage({ slug, navigateTo }) {
             <div className="space-y-3 text-xs">
               <div>
                 <span className="text-[10px] font-bold text-[#A4895C] uppercase tracking-wider font-mono">
-                  Lead Clinical Author
+                  Written by
                 </span>
                 <h4 className="text-lg font-serif font-bold text-[#1A1A1A]">{author.name}</h4>
                 <div className="text-xs text-[#5A5552] font-medium">{author.title}</div>
