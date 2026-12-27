@@ -4,6 +4,140 @@
 
 export const products = [
 {
+  "id": "ecosmetics-nutrafol-womens-balance-120ct",
+  "slug": "nutrafol-womens-balance-review",
+  "adId": "14096339",
+  "advertiserId": "5384937",
+  "sku": "31065651",
+  "name": "Nutrafol Women's Balance Hair Growth Nutraceutical (120 Capsules)",
+  "brand": "Nutrafol",
+  "merchant": "eCosmetics.com (CJ Affiliate)",
+  "category": "Haircare",
+  "price": 79,
+  "originalPrice": 79,
+  "discountPercent": 0,
+  "currency": "$",
+  "badge": "Women 45+ \u2022 Peri/postmenopause",
+  "badgeColor": "champagne",
+  "image": "https://www.ecosmetics.com/wp-content/uploads/2024/01/Nutrafol-Hair-Growth-Nutraceutical-120-Capsules-810102111135.jpg",
+  "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14096339?url=https%3A%2F%2Fwww.ecosmetics.com%2Fproduct%2Fwomens-balance%2F&cjsku=31065651",
+  "destinationUrl": "https://www.ecosmetics.com/product/womens-balance/",
+  "inStock": true,
+  "targetAudience": "For women 45+ in peri- or postmenopause with thinning, shedding or loss of volume who want the life-stage formula, not the 18-44 original.",
+  "skinType": "Women 45+, menopause thinning",
+  "keyIngredients": [
+    "Synergen Complex Plus (maca, saw palmetto, Sensoril ashwagandha, marine collagen, astaxanthin)",
+    "Biotin 2,500 mcg",
+    "Turmeric and tocotrienol complex"
+  ],
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 27, 2026",
+  "readTime": "5 min read",
+  "blogTitle": "Nutrafol Women's Balance Review: The 45+ Menopause Formula vs Hair Serum",
+  "blogSummary": "Women's Balance is Nutrafol for 45+ peri/postmenopause (maca + astaxanthin added); Hair Serum is the topical scalp step. Which first, what $79 buys, honest cautions. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Formulated for women 45+, including peri- and postmenopause, per the manufacturer \u2014 ages 18-44 should compare Nutrafol Women instead",
+    "Synergen Complex Plus adds organic maca and astaxanthin to saw palmetto, Sensoril ashwagandha and marine collagen",
+    "4 capsules once daily with a meal; 120 capsules listed at $79 at eCosmetics (CJ feed in stock 2026-12-27) \u2014 confirm price at the merchant",
+    "Biotin 2,500 mcg: tell your doctor/lab before blood tests, as biotin can interfere with some results"
+  ],
+  "pros": [
+    "Life-stage specific for menopause-related thinning, not a generic hair vitamin",
+    "Same $79 listed bottle price as Nutrafol Women/Postpartum, so choice is by life stage",
+    "Clear routine expectation: brand suggests at least 3-6 months of daily use"
+  ],
+  "cons": [
+    "Premium ongoing cost: $79/month listed, roughly $948/year, with no regrowth promise",
+    "Not for pregnancy, trying to conceive, or under 18; check with a doctor if on hormone therapy or thyroid medication",
+    "4 capsules daily; not vegan (marine collagen); ashwagandha/saw palmetto can upset some stomachs"
+  ],
+  "verdict": "Choose Women's Balance if you are 45+ and thinning tracks peri/postmenopause and you want inside support. Choose Nutrafol Hair Serum first if you prefer a topical, vegan, no-capsule step \u2014 or pair them only if budget allows. Ages 18-44: Nutrafol Women fits better. Confirm current price at eCosmetics before buying.",
+  "mainCategory": "haircare",
+  "subCategory": "Scalp care",
+  "secondaryCategories": [
+    "haircare"
+  ],
+  "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2024/01/Nutrafol-Hair-Growth-Nutraceutical-120-Capsules-810102111135.jpg",
+  "galleryImages": [
+    "https://www.ecosmetics.com/wp-content/uploads/2024/01/Nutrafol-Hair-Growth-Nutraceutical-120-Capsules-810102111135.jpg"
+  ],
+  "fullReviewSections": {
+    "formula": "Manufacturer label: Synergen Complex Plus (organic maca, saw palmetto extract, Sensoril ashwagandha, hydrolyzed marine collagen, turmeric, palm tocotrienols, astaxanthin) plus biotin 2,500 mcg, zinc, selenium and iodine. Maca is marketed for hormonal-balance support through menopause and astaxanthin as an antioxidant; saw palmetto/ashwagandha are the original-formula botanicals. It is a dietary supplement, not an FDA-approved drug.",
+    "testing": "Desk research only: CJ feed listing checked 2026-12-27 (in stock, $79, SKU 31065651, feed updated 10-Dec-2026), manufacturer-stated 45+ positioning and ingredients, compared with Nutrafol Women (18-44), Postpartum (first year after baby) and Hair Serum (topical). We did not personally test it. Rule out thyroid, iron and medication causes with a clinician first.",
+    "howToUse": "Take 4 capsules once daily with a meal, per the manufacturer, for at least 3-6 months. Do not use if pregnant, trying to conceive, or under 18. Mention biotin before lab tests and ask a doctor first if you take hormone therapy or thyroid medication.",
+    "whoShouldBuy": "Best for women 45+ with peri/postmenopausal thinning who will stick to a daily capsule routine. Skip if you want vegan, topical-only, or are 18-44 (Women) or nursing/postpartum (Postpartum) \u2014 see our A vs B comparison with Hair Serum.",
+    "faq": "Balance or Women? 45+ menopause: Balance. 18-44 everyday thinning: Women. Balance or Hair Serum first? Capsule inside support vs topical scalp step \u2014 see comparison; pairing is optional, not required. How long? Brand suggests 3-6 months minimum. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Nutrafol Women's Balance 120 capsules listed at eCosmetics.com"
+},
+{
+  "id": "ecosmetics-nutrafol-hair-serum-women-17oz",
+  "slug": "nutrafol-hair-serum-review",
+  "adId": "14096339",
+  "advertiserId": "5384937",
+  "sku": "31065647",
+  "name": "Nutrafol Hair Serum for Women (1.7 oz)",
+  "brand": "Nutrafol",
+  "merchant": "eCosmetics.com (CJ Affiliate)",
+  "category": "Haircare",
+  "price": 69,
+  "originalPrice": 69,
+  "discountPercent": 0,
+  "currency": "$",
+  "badge": "Topical scalp serum \u2022 Vegan, drug-free",
+  "badgeColor": "champagne",
+  "image": "https://www.ecosmetics.com/wp-content/uploads/2024/01/Nutrafol-Hair-Serum-for-Women-1.7oz-Hero.jpg",
+  "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-14096339?url=https%3A%2F%2Fwww.ecosmetics.com%2Fproduct%2Fhair-serum-4%2F&cjsku=31065647",
+  "destinationUrl": "https://www.ecosmetics.com/product/hair-serum-4/",
+  "inStock": true,
+  "targetAudience": "For women who want a topical, leave-in scalp step for visibly thicker-looking hair without capsules, or to pair with a Nutrafol nutraceutical.",
+  "skinType": "Thinning-looking scalp, topical-first",
+  "keyIngredients": [
+    "Ashwagandha exosomes (patent-pending)",
+    "Irish moss peptides",
+    "Pea sprout extract, niacinamide and panthenol"
+  ],
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 27, 2026",
+  "readTime": "5 min read",
+  "blogTitle": "Nutrafol Hair Serum Review: Topical Scalp Step vs Women's Balance Capsules",
+  "blogSummary": "Lightweight leave-in scalp serum with ashwagandha exosomes, vegan and drug-free, $69 for 1.7 oz at eCosmetics. When topical-first beats capsules, and when to pair. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Patent-pending ashwagandha exosomes with Irish moss peptides and pea sprout extract, per the manufacturer",
+    "Vegan, drug-free, silicone/sulfate/paraben-free and certified microbiome-friendly, per the brand",
+    "Apply once daily directly to scalp, massage in, no rinsing; one bottle typically lasts 1-3 months depending on coverage",
+    "1.7 oz listed at $69 at eCosmetics (CJ feed in stock 2026-12-27) \u2014 note brand site sells a smaller 1 oz at $49, so compare size/price at the merchant"
+  ],
+  "pros": [
+    "No capsules, no biotin lab-test issue, vegan \u2014 the easiest Nutrafol step to start",
+    "Targets the scalp directly where hair looks thinnest (part, crown, temples)",
+    "Brand states scalp microbiome products are suitable in pregnancy/breastfeeding when used as intended \u2014 still confirm with your doctor"
+  ],
+  "cons": [
+    "$69 for 1.7 oz is premium for a serum; whole-scalp use can finish a bottle in about a month",
+    "Topical only: it does not replace inside support or medical care for sudden shedding",
+    "Not tested for eyebrows/eyelashes; stop and consult a doctor if irritation occurs"
+  ],
+  "verdict": "Choose Hair Serum first if you want topical, vegan and capsule-free, or as the second step beside Women's Balance/Women. Choose Women's Balance first if you are 45+ and menopause thinning is the main story and you prefer inside support. Confirm size and current price at eCosmetics before buying.",
+  "mainCategory": "haircare",
+  "subCategory": "Scalp care",
+  "secondaryCategories": [
+    "haircare"
+  ],
+  "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2024/01/Nutrafol-Hair-Serum-for-Women-1.7oz-Hero.jpg",
+  "galleryImages": [
+    "https://www.ecosmetics.com/wp-content/uploads/2024/01/Nutrafol-Hair-Serum-for-Women-1.7oz-Hero.jpg"
+  ],
+  "fullReviewSections": {
+    "formula": "Manufacturer highlights ashwagandha exosomes (tiny carriers with protein/RNA/lipids), Irish moss peptides for volume-looking hair, pea sprout extract, plus niacinamide/panthenol and botanical extracts (maca, horsetail, sea buckthorn, kelp). Marketed for visibly thicker, stronger-looking hair and scalp health; no drug ingredient and no regrowth promise.",
+    "testing": "Desk research only: CJ feed checked 2026-12-27 (in stock, $69, 1.7 oz, SKU 31065647, feed updated 25-Nov-2026), manufacturer directions/ingredients, compared with Women's Balance capsules. We did not personally test it.",
+    "howToUse": "Once daily, part hair with the dropper tip, apply directly to scalp areas of concern, massage with fingertips, do not rinse. Use on dry or damp towel-dried hair. Adults only, topical only, avoid eyes.",
+    "whoShouldBuy": "Best for topical-first shoppers, vegans, and anyone who will not take 4 capsules daily. Skip as a sole plan if shedding is sudden/patchy \u2014 see a clinician \u2014 or if $69/month-ish does not fit; see A vs B with Women's Balance.",
+    "faq": "Serum or capsules first? Topical/vegan/no-capsule: serum. 45+ menopause inside support: Women's Balance. Can I pair them? Brand designs them to pair, but pairing doubles cost \u2014 start one, judge consistency first. How long does a bottle last? Brand says 1-3 months. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Nutrafol Hair Serum for Women 1.7 oz listed at eCosmetics.com"
+},
+{
   "id": "ecosmetics-skinceuticals-ce-ferulic-1oz",
   "slug": "skinceuticals-ce-ferulic-review",
   "adId": "14096339",

@@ -337,6 +337,28 @@ export const comparisons = [
       { useCase: 'Both concerns', pick: 'B', why: 'Comfort first, then add C E Ferulic once skin tolerates actives.' },
     ],
   },
+  {
+    slug: 'nutrafol-womens-balance-vs-hair-serum',
+    aSlug: 'nutrafol-womens-balance-review',
+    bSlug: 'nutrafol-hair-serum-review',
+    question: 'Nutrafol Women\'s Balance vs Hair Serum — capsules or topical first?',
+    pinHeadline: '45+ thinning: capsules or scalp serum?',
+    chooseA: [
+      'You are 45+ and thinning tracks peri- or postmenopause.',
+      'You want inside support: maca, astaxanthin, saw palmetto, ashwagandha and marine collagen.',
+      'You will take 4 capsules daily for at least 3-6 months ($79 listed).',
+    ],
+    chooseB: [
+      'You want topical, vegan and capsule-free, applied once daily to the scalp.',
+      'You want to avoid biotin lab-test interference and hormone-therapy questions.',
+      'You prefer starting at the scalp/part/crown where thinning shows ($69 listed, 1.7 oz).',
+    ],
+    verdict: [
+      { useCase: 'Menopause thinning, 45+', pick: 'A', why: 'Life-stage formula made for peri/postmenopause; check doctor if on hormone/thyroid meds.' },
+      { useCase: 'Topical-first / vegan', pick: 'B', why: 'Leave-in scalp serum, no capsules, microbiome-friendly per brand.' },
+      { useCase: 'Both concerns, budget allows', pick: 'B', why: 'Start serum for consistency, add Balance only if you will sustain both costs.' },
+    ],
+  },
 ];
 
 export function getComparison(slug) {
