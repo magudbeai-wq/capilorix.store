@@ -20,20 +20,20 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
   };
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-[#FDFBF7] via-[#FAF8F5] to-[#F5EFE6] border-b border-[#EFE8DA] py-12 lg:py-20 text-[#1A1A1A]">
+    <section className="relative overflow-hidden bg-gradient-to-b from-[#FDFBF7] via-[#FAF7F2] to-[#F3EBDD] border-b border-[#E9DFCE] py-10 sm:py-14 lg:py-20 text-[#211D19]">
       {/* Subtle Editorial Watermark & Grid Background */}
-      <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[radial-gradient(#1A1A1A_1px,transparent_1px)] [background-size:24px_24px]" />
+      <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[radial-gradient(#211D19_1px,transparent_1px)] [background-size:24px_24px]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Top Edition Badge */}
-        <div className="flex flex-wrap items-center justify-between gap-3 mb-8 pb-4 border-b border-[#EFE8DA]">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FAF8F5] border border-[#D4C3A3] text-xs font-semibold text-[#8A7147] tracking-wider uppercase">
-            <Award className="w-3.5 h-3.5 text-[#A4895C]" />
-            <span>Autumn/Winter 2026 Beauty Guide Issue</span>
+        <div className="flex flex-wrap items-center justify-between gap-3 mb-8 pb-4 border-b border-[#E9DFCE]">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FAF7F2] border border-[#D4C3A3] text-xs font-semibold text-[#75592F] tracking-wider uppercase">
+            <Award className="w-3.5 h-3.5 text-[#84683C]" />
+            <span>Winter 2026–27 beauty guides</span>
           </div>
 
-          <div className="text-xs text-[#8A847F] tracking-widest uppercase font-mono">
+          <div className="text-xs text-[#6F655B] tracking-wider uppercase font-mono">
             Audience: USA • UK • Canada • Australia • EU
           </div>
         </div>
@@ -44,25 +44,25 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
           {/* Left Column: Cover Story & Headline */}
           <div className="lg:col-span-7 space-y-6">
             
-            <div className="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-[#B85D6A] uppercase">
-              <span className="w-8 h-[1px] bg-[#B85D6A]"></span>
+            <div className="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-[#9E4455] uppercase">
+              <span className="w-8 h-[1px] bg-[#9E4455]"></span>
               <span>Independent Beauty Research</span>
             </div>
 
-            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-serif font-black tracking-tight text-[#1A1A1A] leading-[1.12]">
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif font-black tracking-tight text-[#211D19] leading-[1.12]">
               Choose by Benefit, <br className="hidden sm:inline" />
-              <span className="italic font-normal font-editorial text-[#8A7147]">
+              <span className="italic font-normal font-editorial text-[#75592F]">
                 Not by Photo.
               </span>
             </h1>
 
-            <p className="text-base sm:text-lg text-[#5A5552] leading-relaxed max-w-2xl font-light">
+            <p className="text-base sm:text-lg text-[#4F4A46] leading-relaxed max-w-2xl font-light">
               Dry hair or thinning? Barrier or breakouts? We compare hair care, skincare and beauty devices A vs B — who each product is for, what problem it addresses, ingredients and listed prices across {products.length} products — so you buy the benefit, not the picture.
             </p>
 
             {/* Author Byline */}
             <div className="flex items-center gap-4 py-2">
-              <div className="w-11 h-11 rounded-full bg-[#EFE8DA] border-2 border-white shadow-xs overflow-hidden shrink-0">
+              <div className="w-11 h-11 rounded-full bg-[#E9DFCE] border-2 border-white shadow-xs overflow-hidden shrink-0">
                 <img loading="lazy" decoding="async" width="800" height="800" 
                   src="/pinterest-avatar.jpg" 
                   alt="Capilorix Editorial Team"
@@ -70,11 +70,11 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
                 />
               </div>
               <div className="text-xs">
-                <div className="font-semibold text-[#1A1A1A] flex items-center gap-1.5">
+                <div className="font-semibold text-[#211D19] flex items-center gap-1.5">
                   <span>Curated by the Capilorix Editorial Team</span>
                   <ShieldCheck className="w-3.5 h-3.5 text-[#3D7055]" />
                 </div>
-                <div className="text-[#8A847F]">
+                <div className="text-[#6F655B]">
                   Desk research • Affiliate links disclosed • Prices change — confirm at the merchant
                 </div>
               </div>
@@ -88,7 +88,7 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
                   if (el) el.scrollIntoView({ behavior: 'smooth' });
                   else if (navigateTo) navigateTo('/products');
                 }}
-                className="px-7 py-3.5 rounded-full bg-[#1A1A1A] hover:bg-[#2D2D2A] text-[#FDFBF7] text-sm font-semibold tracking-wide transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2 group"
+                className="px-7 py-3.5 rounded-full bg-[#211D19] hover:bg-[#2D2D2A] text-[#FDFBF7] text-sm font-semibold tracking-wide transition-all shadow-md hover:shadow-lg flex items-center justify-center gap-2 group"
               >
                 <span>Explore All {products.length} Product Guides</span>
                 <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
@@ -98,24 +98,24 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
                 onClick={onOpenQuiz}
                 className="px-7 py-3.5 rounded-full bg-[#F6EAE8] hover:bg-[#EBD6D4] border border-[#E3B8B8] text-[#8C3D49] text-sm font-semibold tracking-wide transition-all flex items-center justify-center gap-2"
               >
-                <Sparkles className="w-4 h-4 text-[#B85D6A]" />
+                <Sparkles className="w-4 h-4 text-[#9E4455]" />
                 <span>Take Beauty Match Quiz</span>
               </button>
             </div>
 
             {/* Trust Highlights */}
-            <div className="pt-4 grid grid-cols-3 gap-3 border-t border-[#EFE8DA] text-center sm:text-left">
+            <div className="pt-4 grid grid-cols-3 gap-3 border-t border-[#E9DFCE] text-center sm:text-left">
               <div>
-                <span className="block text-xl sm:text-2xl font-serif font-black text-[#1A1A1A]">{products.length}</span>
-                <span className="text-[11px] text-[#8A847F] uppercase tracking-wider">Products compared</span>
+                <span className="block text-xl sm:text-2xl font-serif font-black text-[#211D19]">{products.length}</span>
+                <span className="text-xs text-[#6F655B] uppercase tracking-wider">Products compared</span>
               </div>
               <div>
-                <span className="block text-xl sm:text-2xl font-serif font-black text-[#1A1A1A]">Desk</span>
-                <span className="text-[11px] text-[#8A847F] uppercase tracking-wider">Research, not lab testing</span>
+                <span className="block text-xl sm:text-2xl font-serif font-black text-[#211D19]">Desk</span>
+                <span className="text-xs text-[#6F655B] uppercase tracking-wider">Research, not lab testing</span>
               </div>
               <div>
-                <span className="block text-xl sm:text-2xl font-serif font-black text-[#1A1A1A]">Affiliate</span>
-                <span className="text-[11px] text-[#8A847F] uppercase tracking-wider">Links disclosed</span>
+                <span className="block text-xl sm:text-2xl font-serif font-black text-[#211D19]">Affiliate</span>
+                <span className="text-xs text-[#6F655B] uppercase tracking-wider">Links disclosed</span>
               </div>
             </div>
 
@@ -123,24 +123,17 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
 
           {/* Right Column: Featured Product Cover Showcase */}
           <div className="lg:col-span-5">
-            <div className="relative bg-[#FFFFFF] rounded-2xl border border-[#EFE8DA] p-5 sm:p-6 shadow-xl overflow-hidden group">
+            <div className="relative bg-[#FFFFFF] rounded-2xl border border-[#E9DFCE] p-5 sm:p-6 shadow-xl overflow-hidden group">
               
               {/* Gold Ribbon Sticker */}
               <div className="absolute top-4 left-4 z-20">
-                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF8F5] border border-[#D4C3A3] text-[11px] font-bold text-[#8A7147] tracking-wider uppercase shadow-xs">
-                  <span>Editor's #1 Overall Pick</span>
-                </span>
-              </div>
-
-              {/* Discount Sticker */}
-              <div className="absolute top-4 right-4 z-20">
-                <span className="inline-block px-2.5 py-1 rounded-full bg-[#B85D6A] text-white text-xs font-bold shadow-xs">
-                  Listed {product.discountPercent}% off
+                <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF7F2] border border-[#D4C3A3] text-xs font-bold text-[#75592F] tracking-wider uppercase shadow-xs">
+                  <span>Featured A vs B guide</span>
                 </span>
               </div>
 
               {/* Product Image */}
-              <div className="relative h-72 sm:h-80 w-full rounded-xl overflow-hidden bg-[#FAF8F5] mb-5 border border-[#F2ECE4]">
+              <div className="relative h-72 sm:h-80 w-full rounded-xl overflow-hidden bg-[#FAF7F2] mb-5 border border-[#F2ECE4]">
                 <img loading="lazy" decoding="async" width="800" height="800"
                   src={product.image}
                   alt={product.name}
@@ -150,10 +143,10 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
                 
                 {/* Floating Image Caption */}
                 <div className="absolute bottom-3 left-3 right-3 text-white text-xs flex items-center justify-between">
-                  <span className="bg-black/60 backdrop-blur-xs px-2.5 py-1 rounded-md font-mono text-[11px]">
+                  <span className="bg-black/60 backdrop-blur-xs px-2.5 py-1 rounded-md font-mono text-xs">
                     Illustrative photo
                   </span>
-                  <span className="bg-white/90 backdrop-blur-xs text-[#1A1A1A] px-2.5 py-1 rounded-md font-bold text-[11px]">
+                  <span className="bg-white/90 backdrop-blur-xs text-[#211D19] px-2.5 py-1 rounded-md font-bold text-xs">
                     {product.merchant}
                   </span>
                 </div>
@@ -161,24 +154,24 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
 
               {/* Card Meta & Details */}
               <div className="space-y-3">
-                <div className="flex items-center justify-between text-xs text-[#8A847F]">
-                  <span className="font-semibold uppercase tracking-wider text-[#B85D6A]">{product.brand}</span>
+                <div className="flex items-center justify-between text-xs text-[#6F655B]">
+                  <span className="font-semibold uppercase tracking-wider text-[#9E4455]">{product.brand}</span>
                 </div>
 
-                <h3 className="text-xl font-serif font-bold text-[#1A1A1A] leading-snug">
+                <h3 className="text-xl font-serif font-bold text-[#211D19] leading-snug">
                   {product.name}
                 </h3>
 
-                <p className="text-xs text-[#5A5552] line-clamp-2">
-                  A micro-spicule night serum marketed for resurfacing and pore appearance. Expect a tingling sensation; patch-test first and check buyer reviews.
+                <p className="text-xs text-[#4F4A46] line-clamp-2">
+                  Our highest-ticket barrier pick, compared A vs B against a budget ceramide serum — who each one is for, and when the cheaper option wins.
                 </p>
 
                 {/* Pricing & Deals */}
                 <div className="flex items-baseline gap-2 pt-1 border-t border-[#F2ECE4]">
-                  <span className="text-2xl font-serif font-bold text-[#1A1A1A]">
+                  <span className="text-2xl font-serif font-bold text-[#211D19]">
                     {product.currency}{product.price.toFixed(2)}
                   </span>
-                  <span className="text-sm text-[#8A847F] line-through">
+                  <span className="text-sm text-[#6F655B] line-through">
                     {product.currency}{product.originalPrice.toFixed(2)}
                   </span>
                   <span className="text-xs font-semibold text-[#3D7055] ml-auto">
@@ -190,13 +183,13 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
                 <div className="grid grid-cols-2 gap-2 pt-2">
                   <button
                     onClick={() => navigateTo && navigateTo(`/blog/${product.slug}`)}
-                    className="px-3 py-2.5 rounded-xl bg-[#FAF8F5] hover:bg-[#F2ECE4] border border-[#EFE8DA] text-[#1A1A1A] text-xs font-bold tracking-wide transition-colors flex items-center justify-center gap-1.5"
+                    className="px-3 py-3 min-h-12 rounded-xl bg-[#FAF7F2] hover:bg-[#F2ECE4] border border-[#E9DFCE] text-[#211D19] text-xs font-bold tracking-wide transition-colors flex items-center justify-center gap-1.5"
                   >
-                    <BookOpen className="w-3.5 h-3.5 text-[#8A7147]" />
+                    <BookOpen className="w-3.5 h-3.5 text-[#75592F]" />
                     <span>Read Review</span>
                   </button>
 
-                  <BuyButton product={product} label="Shop Deal" className="px-3 py-2.5 rounded-xl bg-[#1A1A1A] hover:bg-[#A4895C] text-white text-xs font-bold tracking-wide transition-colors flex items-center justify-center gap-1.5 shadow-xs" />
+                  <BuyButton product={product} label="Check Price" className="px-3 py-3 min-h-12 rounded-xl bg-[#211D19] hover:bg-[#84683C] text-white text-xs font-bold tracking-wide transition-colors flex items-center justify-center gap-1.5 shadow-xs" />
                 </div>
 
               </div>

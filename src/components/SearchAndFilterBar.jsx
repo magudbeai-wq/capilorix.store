@@ -19,9 +19,9 @@ export default function SearchAndFilterBar({
   ];
 
   return (
-    <section className="py-8 bg-[#FAF8F5] border-b border-[#EFE8DA]">
+    <section className="py-8 bg-[#FAF7F2] border-b border-[#E9DFCE]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FFFFFF] p-4 sm:p-6 rounded-2xl border border-[#EFE8DA] shadow-xs space-y-4">
+        <div className="bg-[#FFFFFF] p-4 sm:p-6 rounded-2xl border border-[#E9DFCE] shadow-xs space-y-4">
           
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
             
@@ -32,13 +32,13 @@ export default function SearchAndFilterBar({
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
                 placeholder="Search products by active ingredient, brand, category, or concern..."
-                className="w-full pl-11 pr-10 py-3 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-sm text-[#1A1A1A] placeholder-[#8A847F] focus:outline-none focus:border-[#A4895C] focus:bg-[#FFFFFF] transition-all"
+                className="w-full pl-11 pr-10 py-3 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-sm text-[#211D19] placeholder-[#6F655B] focus:outline-none focus:border-[#84683C] focus:bg-[#FFFFFF] transition-all"
               />
-              <Search className="w-4 h-4 text-[#8A847F] absolute left-4 top-1/2 -translate-y-1/2" />
+              <Search className="w-4 h-4 text-[#6F655B] absolute left-4 top-1/2 -translate-y-1/2" />
               {searchTerm && (
                 <button
                   onClick={() => setSearchTerm('')}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-[#8A847F] hover:text-[#1A1A1A]"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 p-1 text-[#6F655B] hover:text-[#211D19]"
                 >
                   <X className="w-4 h-4" />
                 </button>
@@ -47,7 +47,7 @@ export default function SearchAndFilterBar({
 
             {/* Department Filter Pills */}
             <div className="flex items-center gap-1.5 overflow-x-auto pb-1 md:pb-0 scrollbar-none">
-              <span className="text-xs font-semibold text-[#8A847F] uppercase tracking-wider hidden lg:inline mr-1">
+              <span className="text-xs font-semibold text-[#6F655B] uppercase tracking-wider hidden lg:inline mr-1">
                 Filter:
               </span>
               {categories.map((cat) => (
@@ -56,8 +56,8 @@ export default function SearchAndFilterBar({
                   onClick={() => onSelectCategory(cat)}
                   className={`px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
                     selectedCategory === cat
-                      ? 'bg-[#1A1A1A] text-white shadow-xs'
-                      : 'bg-[#FAF8F5] text-[#5A5552] hover:text-[#1A1A1A] hover:bg-[#F2ECE4] border border-[#EFE8DA]'
+                      ? 'bg-[#211D19] text-white shadow-xs'
+                      : 'bg-[#FAF7F2] text-[#4F4A46] hover:text-[#211D19] hover:bg-[#F2ECE4] border border-[#E9DFCE]'
                   }`}
                 >
                   {cat}
@@ -69,15 +69,15 @@ export default function SearchAndFilterBar({
 
           {/* Quick Search Tag Pills */}
           <div className="flex items-center gap-2 overflow-x-auto pt-2 border-t border-[#F5EFE6] scrollbar-none text-xs">
-            <span className="text-[11px] font-semibold text-[#8A7147] tracking-wider uppercase shrink-0 flex items-center gap-1">
-              <Sparkles className="w-3 h-3 text-[#A4895C]" />
+            <span className="text-xs font-semibold text-[#75592F] tracking-wider uppercase shrink-0 flex items-center gap-1">
+              <Sparkles className="w-3 h-3 text-[#84683C]" />
               <span>Trending Searches:</span>
             </span>
             {quickTags.map((tag) => (
               <button
                 key={tag.label}
                 onClick={() => setSearchTerm(tag.term)}
-                className="px-2.5 py-1 rounded-md bg-[#FAF8F5] hover:bg-[#F6EAE8] hover:text-[#8C3D49] text-[#5A5552] border border-[#EFE8DA] transition-colors whitespace-nowrap"
+                className="px-2.5 py-1 rounded-md bg-[#FAF7F2] hover:bg-[#F6EAE8] hover:text-[#8C3D49] text-[#4F4A46] border border-[#E9DFCE] transition-colors whitespace-nowrap"
               >
                 {tag.label}
               </button>

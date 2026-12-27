@@ -9,27 +9,27 @@ export default function CategoryShowcase({ navigateTo }) {
   };
 
   return (
-    <section className="py-16 bg-[#FDFBF7] border-b border-[#EFE8DA]">
+    <section className="py-16 bg-[#FDFBF7] border-b border-[#E9DFCE]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
           <div>
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF8F5] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#8A7147] mb-3">
-              <Sparkles className="w-3.5 h-3.5 text-[#A4895C]" />
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF7F2] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#75592F] mb-3">
+              <Sparkles className="w-3.5 h-3.5 text-[#84683C]" />
               <span>The 8 Core Departments</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1A1A1A]">
+            <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#211D19]">
               Featured Beauty Categories
             </h2>
-            <p className="mt-2 text-sm text-[#5A5552] max-w-xl font-light">
+            <p className="mt-2 text-sm text-[#4F4A46] max-w-xl font-light">
               Explore ingredient comparisons and editorial reviews across all 8 specialized beauty and beauty categories.
             </p>
           </div>
 
           <button
             onClick={() => navigateTo && navigateTo('/products')}
-            className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#8A7147] hover:text-[#1A1A1A] transition-colors self-start md:self-auto"
+            className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#75592F] hover:text-[#211D19] transition-colors self-start md:self-auto"
           >
             <span>View Complete Directory ({products.length} Formulas)</span>
             <ArrowRight className="w-4 h-4" />
@@ -44,10 +44,10 @@ export default function CategoryShowcase({ navigateTo }) {
               <div
                 key={cat.slug}
                 onClick={() => navigateTo && navigateTo(`/${cat.slug}`)}
-                className="group cursor-pointer bg-[#FFFFFF] rounded-2xl border border-[#EFE8DA] overflow-hidden shadow-xs hover:shadow-xl hover:border-[#D4C3A3] transition-all duration-300 flex flex-col justify-between"
+                className="group cursor-pointer bg-[#FFFFFF] rounded-2xl border border-[#E9DFCE] overflow-hidden shadow-xs hover:shadow-xl hover:border-[#D4C3A3] transition-all duration-300 flex flex-col justify-between"
               >
                 {/* Category Image */}
-                <div className="relative h-44 w-full overflow-hidden bg-[#FAF8F5]">
+                <div className="relative h-44 w-full overflow-hidden bg-[#FAF7F2]">
                   <img
                     src={cat.image}
                     alt={cat.name}
@@ -58,7 +58,7 @@ export default function CategoryShowcase({ navigateTo }) {
                   
                   {/* Count Badge */}
                   <div className="absolute top-3 right-3">
-                    <span className="px-2.5 py-0.5 rounded-full bg-white/95 backdrop-blur-xs text-[#1A1A1A] text-[10px] font-bold shadow-xs">
+                    <span className="px-2.5 py-0.5 rounded-full bg-white/95 backdrop-blur-xs text-[#211D19] text-xs font-bold shadow-xs">
                       {count} Formulas
                     </span>
                   </div>
@@ -74,15 +74,15 @@ export default function CategoryShowcase({ navigateTo }) {
                 {/* Category Subtext & Arrow */}
                 <div className="p-4 flex-1 flex flex-col justify-between">
                   <div>
-                    <h4 className="text-xs font-semibold text-[#8A7147] uppercase tracking-wider mb-1 font-mono">
+                    <h4 className="text-xs font-semibold text-[#75592F] uppercase tracking-wider mb-1 font-mono">
                       {cat.headline}
                     </h4>
-                    <p className="text-xs text-[#5A5552] line-clamp-2 font-light">
+                    <p className="text-xs text-[#4F4A46] line-clamp-2 font-light">
                       {cat.description}
                     </p>
                   </div>
 
-                  <div className="pt-3 mt-3 border-t border-[#F5EFE6] flex items-center justify-between text-xs font-bold text-[#1A1A1A] group-hover:text-[#B85D6A] transition-colors">
+                  <div className="pt-3 mt-3 border-t border-[#F5EFE6] flex items-center justify-between text-xs font-bold text-[#211D19] group-hover:text-[#9E4455] transition-colors">
                     <span>Explore Department</span>
                     <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
                   </div>

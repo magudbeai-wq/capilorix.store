@@ -1,61 +1,79 @@
 @import "tailwindcss";
 
+/* Capilorix design system — warm beauty editorial, mobile-first.
+   Palette: ivory #FAF7F2 · ink #211D19 · bronze #84683C · clay #9E4455 · sage #35634A */
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: #FAF8F5;
-    color: #1A1A1A;
+    background-color: #FAF7F2;
+    color: #211D19;
+    -webkit-text-size-adjust: 100%;
   }
-  
   body {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    background-color: #FAF8F5;
-    color: #1A1A1A;
+    background-color: #FAF7F2;
+    color: #211D19;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
   }
-
   h1, h2, h3, .font-editorial {
     font-family: 'Playfair Display', Georgia, serif;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
   }
-
-  .font-subeditorial {
-    font-family: 'Cormorant Garamond', Garamond, Georgia, serif;
+  .font-subeditorial { font-family: 'Cormorant Garamond', Garamond, Georgia, serif; }
+  p { text-wrap: pretty; }
+  img, svg, video { max-width: 100%; }
+  .grid > * { min-width: 0; }
+  header, main, footer, section { max-width: 100vw; }
+  /* Accessible focus everywhere */
+  :focus-visible {
+    outline: 3px solid #84683C;
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  /* Comfortable tap targets */
+  button, [role="button"] { min-height: 2.5rem; cursor: pointer; }
+  input, select, textarea { font-size: 16px; } /* stops iOS focus zoom */
+  @media (min-width: 640px) { input, select, textarea { font-size: inherit; } }
+  /* Wide tables scroll inside their card, never the page */
+  table { display: block; max-width: 100%; overflow-x: auto; }
+  @media (min-width: 768px) { table { display: table; } }
+  ::selection { background: #EAD9C2; color: #211D19; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
   }
 }
 
-/* Luxury Editorial Accents */
 .gradient-champagne {
-  background: linear-gradient(135deg, #A4895C 0%, #D4C3A3 50%, #A4895C 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  background: linear-gradient(135deg, #84683C 0%, #B79B6B 50%, #84683C 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
 }
-
 .gradient-blush {
-  background: linear-gradient(135deg, #B85D6A 0%, #D49B9B 50%, #B85D6A 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
+  background: linear-gradient(135deg, #9E4455 0%, #C07B87 50%, #9E4455 100%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent;
 }
-
 .luxury-card {
   background-color: #FFFFFF;
-  border: 1px solid #EFE8DA;
-  box-shadow: 0 4px 20px -2px rgba(45, 43, 42, 0.05);
-  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  border: 1px solid #E9DFCE;
+  border-radius: 1.25rem;
+  box-shadow: 0 2px 14px -4px rgba(33, 29, 25, 0.08);
+  transition: border-color .25s ease, box-shadow .25s ease, transform .25s ease;
 }
-
 .luxury-card:hover {
-  border-color: #D4C3A3;
-  box-shadow: 0 12px 30px -4px rgba(184, 93, 106, 0.1);
+  border-color: #C9AF82;
+  box-shadow: 0 16px 36px -14px rgba(33, 29, 25, 0.22);
 }
-
 .luxury-pill {
-  background: #FAF8F5;
-  border: 1px solid #EFE8DA;
-  color: #5A5552;
-  transition: all 0.2s ease;
+  background: #FFFFFF; border: 1px solid #E9DFCE; color: #4F4A46;
+  transition: all .2s ease;
 }
-
 .luxury-pill:hover, .luxury-pill.active {
-  background: #1A1A1A;
-  border-color: #1A1A1A;
-  color: #FFFFFF;
+  background: #211D19; border-color: #211D19; color: #FFFFFF;
 }
+.scrollbar-none { scrollbar-width: none; }
+.scrollbar-none::-webkit-scrollbar { display: none; }

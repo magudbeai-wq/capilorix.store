@@ -29,22 +29,22 @@ export default function AdminLoginPage({ onLoginSuccess, navigateTo }) {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF8F5] flex items-center justify-center p-4">
-      <div className="max-w-md w-full bg-[#FFFFFF] rounded-3xl border border-[#EFE8DA] shadow-xl p-8 sm:p-10">
+    <div className="min-h-screen bg-[#FAF7F2] flex items-center justify-center p-4">
+      <div className="max-w-md w-full bg-[#FFFFFF] rounded-3xl border border-[#E9DFCE] shadow-xl p-8 sm:p-10">
         
         {/* Header Branding */}
         <div className="text-center mb-8">
-          <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-[#1A1A1A] text-white mb-4 shadow-md">
+          <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-[#211D19] text-white mb-4 shadow-md">
             <Lock className="w-6 h-6 text-[#D4C3A3]" />
           </div>
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF8F5] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#8A7147] mb-2">
-            <Sparkles className="w-3.5 h-3.5 text-[#A4895C]" />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF7F2] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#75592F] mb-2">
+            <Sparkles className="w-3.5 h-3.5 text-[#84683C]" />
             <span>Capilorix Editorial Management</span>
           </div>
-          <h1 className="text-2xl sm:text-3xl font-serif font-black text-[#1A1A1A]">
+          <h1 className="text-2xl sm:text-3xl font-serif font-black text-[#211D19]">
             Administrative Portal
           </h1>
-          <p className="mt-2 text-xs sm:text-sm text-[#8A847F]">
+          <p className="mt-2 text-xs sm:text-sm text-[#6F655B]">
             Sign in to manage affiliate products, track outbound conversions, and publish SEO editorial reviews.
           </p>
         </div>
@@ -58,7 +58,7 @@ export default function AdminLoginPage({ onLoginSuccess, navigateTo }) {
 
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
-            <label className="block text-xs font-bold uppercase tracking-wider text-[#5A5552] mb-1.5">
+            <label className="block text-xs font-bold uppercase tracking-wider text-[#4F4A46] mb-1.5">
               Admin Email
             </label>
             <div className="relative">
@@ -68,14 +68,14 @@ export default function AdminLoginPage({ onLoginSuccess, navigateTo }) {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="Enter administrator email"
-                className="w-full pl-10 pr-4 py-3 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-sm text-[#1A1A1A] focus:outline-none focus:border-[#A4895C] transition-colors"
+                className="w-full pl-10 pr-4 py-3 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-sm text-[#211D19] focus:outline-none focus:border-[#84683C] transition-colors"
               />
-              <Mail className="w-4 h-4 text-[#8A847F] absolute left-3.5 top-1/2 -translate-y-1/2" />
+              <Mail className="w-4 h-4 text-[#6F655B] absolute left-3.5 top-1/2 -translate-y-1/2" />
             </div>
           </div>
 
           <div>
-            <label className="block text-xs font-bold uppercase tracking-wider text-[#5A5552] mb-1.5">
+            <label className="block text-xs font-bold uppercase tracking-wider text-[#4F4A46] mb-1.5">
               Security Key / Password
             </label>
             <div className="relative">
@@ -85,9 +85,9 @@ export default function AdminLoginPage({ onLoginSuccess, navigateTo }) {
                 value={password}
                 onChange={(e) => setPassword(e.target.value)}
                 placeholder="••••••••••••"
-                className="w-full pl-10 pr-4 py-3 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-sm text-[#1A1A1A] focus:outline-none focus:border-[#A4895C] transition-colors"
+                className="w-full pl-10 pr-4 py-3 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-sm text-[#211D19] focus:outline-none focus:border-[#84683C] transition-colors"
               />
-              <Lock className="w-4 h-4 text-[#8A847F] absolute left-3.5 top-1/2 -translate-y-1/2" />
+              <Lock className="w-4 h-4 text-[#6F655B] absolute left-3.5 top-1/2 -translate-y-1/2" />
             </div>
           </div>
 
@@ -95,7 +95,7 @@ export default function AdminLoginPage({ onLoginSuccess, navigateTo }) {
             <button
               type="submit"
               disabled={isLoading}
-              className="w-full py-3.5 rounded-xl bg-[#1A1A1A] text-white text-xs sm:text-sm font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all flex items-center justify-center gap-2 shadow-md hover:shadow-lg disabled:opacity-60"
+              className="w-full py-3.5 rounded-xl bg-[#211D19] text-white text-xs sm:text-sm font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all flex items-center justify-center gap-2 shadow-md hover:shadow-lg disabled:opacity-60"
             >
               {isLoading ? (
                 <span>Authenticating...</span>
@@ -109,10 +109,10 @@ export default function AdminLoginPage({ onLoginSuccess, navigateTo }) {
           </div>
         </form>
 
-        <div className="mt-8 pt-6 border-t border-[#EFE8DA] text-center">
+        <div className="mt-8 pt-6 border-t border-[#E9DFCE] text-center">
           <button
             onClick={() => navigateTo('/')}
-            className="text-xs text-[#8A847F] hover:text-[#1A1A1A] underline transition-colors"
+            className="text-xs text-[#6F655B] hover:text-[#211D19] underline transition-colors"
           >
             &larr; Return to Public Website
           </button>

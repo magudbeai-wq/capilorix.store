@@ -126,19 +126,19 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
       )}
 
       {/* Header & Create Product Button */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#EFE8DA] pb-5">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E9DFCE] pb-5">
         <div>
-          <h2 className="text-2xl font-serif font-black text-[#1A1A1A]">
+          <h2 className="text-2xl font-serif font-black text-[#211D19]">
             Affiliate Products Directory
           </h2>
-          <p className="text-xs text-[#8A847F] mt-1">
+          <p className="text-xs text-[#6F655B] mt-1">
             Manage product specs, affiliate tracking URLs, merchant affiliations, and publication status.
           </p>
         </div>
         
         <button
           onClick={handleOpenCreate}
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#1A1A1A] text-white text-xs font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all shadow-xs shrink-0"
+          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#211D19] text-white text-xs font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all shadow-xs shrink-0"
         >
           <Plus className="w-4 h-4 text-[#D4C3A3]" />
           <span>Add New Product</span>
@@ -146,18 +146,18 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
       </div>
 
       {/* Filters Bar */}
-      <div className="bg-[#FFFFFF] p-4 rounded-2xl border border-[#EFE8DA] shadow-xs space-y-4">
+      <div className="bg-[#FFFFFF] p-4 rounded-2xl border border-[#E9DFCE] shadow-xs space-y-4">
         <div className="flex flex-col lg:flex-row gap-3">
           
           {/* Search */}
           <div className="relative flex-1">
-            <Search className="w-4 h-4 text-[#8A847F] absolute left-3.5 top-1/2 -translate-y-1/2" />
+            <Search className="w-4 h-4 text-[#6F655B] absolute left-3.5 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               placeholder="Search by product name, brand, SKU or merchant..."
-              className="w-full pl-10 pr-4 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-xs text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+              className="w-full pl-10 pr-4 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-xs text-[#211D19] focus:outline-none focus:border-[#84683C]"
             />
           </div>
 
@@ -165,7 +165,7 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
           <select
             value={categoryFilter}
             onChange={(e) => setCategoryFilter(e.target.value)}
-            className="px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-xs font-medium text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+            className="px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-xs font-medium text-[#211D19] focus:outline-none focus:border-[#84683C]"
           >
             <option value="All">All Categories ({products.length})</option>
             {mainCategories.map((c) => (
@@ -177,7 +177,7 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
           <select
             value={merchantFilter}
             onChange={(e) => setMerchantFilter(e.target.value)}
-            className="px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-xs font-medium text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+            className="px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-xs font-medium text-[#211D19] focus:outline-none focus:border-[#84683C]"
           >
             {uniqueMerchants.map((m) => (
               <option key={m} value={m}>{m === 'All' ? 'All Merchants' : m}</option>
@@ -188,7 +188,7 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
           <select
             value={countryFilter}
             onChange={(e) => setCountryFilter(e.target.value)}
-            className="px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-xs font-medium text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+            className="px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-xs font-medium text-[#211D19] focus:outline-none focus:border-[#84683C]"
           >
             {uniqueCountries.map((c) => (
               <option key={c} value={c}>{c === 'All' ? 'All Countries' : c}</option>
@@ -199,7 +199,7 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
           <select
             value={statusFilter}
             onChange={(e) => setStatusFilter(e.target.value)}
-            className="px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-xs font-medium text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+            className="px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-xs font-medium text-[#211D19] focus:outline-none focus:border-[#84683C]"
           >
             <option value="All">All Statuses</option>
             <option value="published">Published Live</option>
@@ -208,8 +208,8 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
 
         </div>
 
-        <div className="flex items-center justify-between text-xs text-[#8A847F] pt-2 border-t border-[#F5EFE6] font-mono">
-          <div>Showing <span className="font-bold text-[#1A1A1A]">{filteredProducts.length}</span> of {products.length} products</div>
+        <div className="flex items-center justify-between text-xs text-[#6F655B] pt-2 border-t border-[#F5EFE6] font-mono">
+          <div>Showing <span className="font-bold text-[#211D19]">{filteredProducts.length}</span> of {products.length} products</div>
           {(searchTerm || categoryFilter !== 'All' || merchantFilter !== 'All' || countryFilter !== 'All' || statusFilter !== 'All') && (
             <button
               onClick={() => {
@@ -219,7 +219,7 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
                 setCountryFilter('All');
                 setStatusFilter('All');
               }}
-              className="text-[#A4895C] hover:underline cursor-pointer"
+              className="text-[#84683C] hover:underline cursor-pointer"
             >
               Reset Filters
             </button>
@@ -228,11 +228,11 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
       </div>
 
       {/* Products Table */}
-      <div className="bg-[#FFFFFF] rounded-2xl border border-[#EFE8DA] shadow-xs overflow-hidden">
+      <div className="bg-[#FFFFFF] rounded-2xl border border-[#E9DFCE] shadow-xs overflow-hidden">
         <div className="overflow-x-auto">
           <table className="w-full text-left border-collapse text-xs">
             <thead>
-              <tr className="bg-[#FAF8F5] border-b border-[#EFE8DA] text-[#5A5552] font-semibold uppercase tracking-wider text-[11px]">
+              <tr className="bg-[#FAF7F2] border-b border-[#E9DFCE] text-[#4F4A46] font-semibold uppercase tracking-wider text-xs">
                 <th className="py-3 px-4">Product &amp; Brand</th>
                 <th className="py-3 px-4">Category &amp; Country</th>
                 <th className="py-3 px-4">Merchant &amp; Network</th>
@@ -251,15 +251,15 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
                       <img
                         src={p.frontImage || p.image}
                         alt={p.name}
-                        className="w-11 h-11 object-cover rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] shrink-0"
+                        className="w-11 h-11 object-cover rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] shrink-0"
                       />
                       <div className="truncate">
-                        <div className="font-bold text-[#1A1A1A] truncate" title={p.name}>
+                        <div className="font-bold text-[#211D19] truncate" title={p.name}>
                           {p.name}
                         </div>
-                        <div className="text-[11px] text-[#8A847F] flex items-center gap-2 mt-0.5">
+                        <div className="text-xs text-[#6F655B] flex items-center gap-2 mt-0.5">
                           <span>{p.brand}</span>
-                          {p.sku && <span className="font-mono text-[10px] text-[#A4895C]">SKU: {p.sku}</span>}
+                          {p.sku && <span className="font-mono text-xs text-[#84683C]">SKU: {p.sku}</span>}
                         </div>
                       </div>
                     </div>
@@ -267,28 +267,28 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
 
                   {/* Category & Country */}
                   <td className="py-3 px-4">
-                    <span className="inline-block px-2 py-0.5 rounded-md bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] font-semibold text-[11px] capitalize">
+                    <span className="inline-block px-2 py-0.5 rounded-md bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] font-semibold text-xs capitalize">
                       {p.mainCategory || p.category}
                     </span>
-                    <div className="text-[10px] text-[#8A847F] mt-1 font-mono">
-                      Target: <span className="font-bold text-[#1A1A1A]">{p.targetCountry || 'Global'}</span>
+                    <div className="text-xs text-[#6F655B] mt-1 font-mono">
+                      Target: <span className="font-bold text-[#211D19]">{p.targetCountry || 'Global'}</span>
                     </div>
                   </td>
 
                   {/* Merchant & Network */}
                   <td className="py-3 px-4">
-                    <div className="font-bold text-[#1A1A1A]">{p.merchant}</div>
-                    <div className="text-[10px] text-[#8A847F] mt-0.5">
+                    <div className="font-bold text-[#211D19]">{p.merchant}</div>
+                    <div className="text-xs text-[#6F655B] mt-0.5">
                       {p.affiliateNetwork || 'CJ Affiliate'}
                     </div>
                   </td>
 
                   {/* Price & Commission */}
                   <td className="py-3 px-4">
-                    <div className="font-bold text-[#1A1A1A]">
+                    <div className="font-bold text-[#211D19]">
                       {p.currency || '$'}{p.price}
                     </div>
-                    <div className="text-[10px] text-[#A4895C] mt-0.5 font-medium truncate max-w-[130px]" title={p.commissionInfo}>
+                    <div className="text-xs text-[#84683C] mt-0.5 font-medium truncate max-w-[130px]" title={p.commissionInfo}>
                       {p.commissionInfo || 'Standard Partner Tier'}
                     </div>
                   </td>
@@ -297,7 +297,7 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
                   <td className="py-3 px-4 text-center">
                     <button
                       onClick={() => onTogglePublish(p.id)}
-                      className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-[10px] font-bold tracking-wider uppercase transition-colors ${
+                      className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold tracking-wider uppercase transition-colors ${
                         p.status === 'published'
                           ? 'bg-green-50 text-green-700 border border-green-200 hover:bg-green-100'
                           : 'bg-amber-50 text-amber-700 border border-amber-200 hover:bg-amber-100'
@@ -326,7 +326,7 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
                         href={p.affiliateUrl || p.buyUrl}
                         target="_blank"
                         rel="sponsored nofollow noopener"
-                        className="p-1.5 rounded-lg bg-[#FAF8F5] text-[#8A847F] hover:text-[#1A1A1A] hover:bg-[#F2ECE4] border border-[#EFE8DA]"
+                        className="p-1.5 rounded-lg bg-[#FAF7F2] text-[#6F655B] hover:text-[#211D19] hover:bg-[#F2ECE4] border border-[#E9DFCE]"
                         title="Test Outbound Affiliate URL in New Tab"
                       >
                         <ExternalLink className="w-3.5 h-3.5" />
@@ -335,7 +335,7 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
                       {/* Edit */}
                       <button
                         onClick={() => handleOpenEdit(p)}
-                        className="p-1.5 rounded-lg bg-[#FAF8F5] text-[#8A847F] hover:text-[#1A1A1A] hover:bg-[#F2ECE4] border border-[#EFE8DA]"
+                        className="p-1.5 rounded-lg bg-[#FAF7F2] text-[#6F655B] hover:text-[#211D19] hover:bg-[#F2ECE4] border border-[#E9DFCE]"
                         title="Edit Product"
                       >
                         <Edit2 className="w-3.5 h-3.5" />
@@ -349,7 +349,7 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
                             showNotice('Product removed.');
                           }
                         }}
-                        className="p-1.5 rounded-lg bg-[#FAF8F5] text-red-500 hover:text-red-700 hover:bg-red-50 border border-[#EFE8DA]"
+                        className="p-1.5 rounded-lg bg-[#FAF7F2] text-red-500 hover:text-red-700 hover:bg-red-50 border border-[#E9DFCE]"
                         title="Delete Product"
                       >
                         <Trash2 className="w-3.5 h-3.5" />
@@ -366,22 +366,22 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
 
       {/* CREATE / EDIT PRODUCT MODAL */}
       {isModalOpen && (
-        <div className="fixed inset-0 z-50 bg-[#1A1A1A]/70 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
-          <div className="bg-[#FFFFFF] w-full max-w-3xl rounded-3xl border border-[#EFE8DA] shadow-2xl my-8 max-h-[90vh] flex flex-col">
+        <div className="fixed inset-0 z-50 bg-[#211D19]/70 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
+          <div className="bg-[#FFFFFF] w-full max-w-3xl rounded-3xl border border-[#E9DFCE] shadow-2xl my-8 max-h-[90vh] flex flex-col">
             
             {/* Modal Header */}
-            <div className="p-6 border-b border-[#EFE8DA] flex items-center justify-between">
+            <div className="p-6 border-b border-[#E9DFCE] flex items-center justify-between">
               <div>
-                <h3 className="text-xl font-serif font-black text-[#1A1A1A]">
+                <h3 className="text-xl font-serif font-black text-[#211D19]">
                   {editingProduct ? 'Edit Affiliate Product' : 'Create New Affiliate Product'}
                 </h3>
-                <p className="text-xs text-[#8A847F] mt-0.5">
+                <p className="text-xs text-[#6F655B] mt-0.5">
                   Configure merchant credentials, pricing, advantages, and tracking parameters.
                 </p>
               </div>
               <button
                 onClick={() => setIsModalOpen(false)}
-                className="p-2 rounded-xl text-[#8A847F] hover:text-[#1A1A1A] hover:bg-[#FAF8F5]"
+                className="p-2 rounded-xl text-[#6F655B] hover:text-[#211D19] hover:bg-[#FAF7F2]"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -393,23 +393,23 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
               {/* Product Name & Brand */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Product Name *</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Product Name *</label>
                   <input
                     type="text"
                     required
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   />
                 </div>
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Brand Name *</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Brand Name *</label>
                   <input
                     type="text"
                     required
                     value={formData.brand}
                     onChange={(e) => setFormData({ ...formData, brand: e.target.value })}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   />
                 </div>
               </div>
@@ -417,7 +417,7 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
               {/* Category & Subcategory */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Main Category</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Main Category</label>
                   <select
                     value={formData.mainCategory}
                     onChange={(e) => {
@@ -430,7 +430,7 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
                         subCategory: catObj && catObj.subcategories[0] ? catObj.subcategories[0] : 'General'
                       });
                     }}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   >
                     {mainCategories.map((c) => (
                       <option key={c.slug} value={c.slug}>{c.name}</option>
@@ -439,22 +439,22 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
                 </div>
 
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Subcategory</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Subcategory</label>
                   <input
                     type="text"
                     value={formData.subCategory || ''}
                     onChange={(e) => setFormData({ ...formData, subCategory: e.target.value })}
                     placeholder="e.g. Serums, Cleansers"
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   />
                 </div>
 
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Target Country</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Target Country</label>
                   <select
                     value={formData.targetCountry || 'US'}
                     onChange={(e) => setFormData({ ...formData, targetCountry: e.target.value })}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   >
                     <option value="US">USA (USD)</option>
                     <option value="UK">United Kingdom (GBP)</option>
@@ -469,42 +469,42 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
               {/* Pricing & Commission */}
               <div className="grid grid-cols-1 sm:grid-cols-4 gap-4">
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Sale Price</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Sale Price</label>
                   <input
                     type="number"
                     step="0.01"
                     value={formData.price}
                     onChange={(e) => setFormData({ ...formData, price: parseFloat(e.target.value) || 0 })}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   />
                 </div>
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Retail Price</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Retail Price</label>
                   <input
                     type="number"
                     step="0.01"
                     value={formData.originalPrice}
                     onChange={(e) => setFormData({ ...formData, originalPrice: parseFloat(e.target.value) || 0 })}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   />
                 </div>
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Currency</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Currency</label>
                   <input
                     type="text"
                     value={formData.currency}
                     onChange={(e) => setFormData({ ...formData, currency: e.target.value })}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   />
                 </div>
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Commission Info</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Commission Info</label>
                   <input
                     type="text"
                     value={formData.commissionInfo || ''}
                     onChange={(e) => setFormData({ ...formData, commissionInfo: e.target.value })}
                     placeholder="e.g. 10% commission"
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   />
                 </div>
               </div>
@@ -512,21 +512,21 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
               {/* Merchant & Affiliate Tracking URL */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Merchant Name *</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Merchant Name *</label>
                   <input
                     type="text"
                     required
                     value={formData.merchant}
                     onChange={(e) => setFormData({ ...formData, merchant: e.target.value })}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   />
                 </div>
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Affiliate Network</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Affiliate Network</label>
                   <select
                     value={formData.affiliateNetwork}
                     onChange={(e) => setFormData({ ...formData, affiliateNetwork: e.target.value })}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   >
                     <option value="CJ Affiliate">CJ Affiliate (Commission Junction)</option>
                     <option value="Impact.com">Impact.com</option>
@@ -534,11 +534,11 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
                   </select>
                 </div>
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Publication Status</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Publication Status</label>
                   <select
                     value={formData.status}
                     onChange={(e) => setFormData({ ...formData, status: e.target.value })}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   >
                     <option value="published">Published Live</option>
                     <option value="draft">Draft / Unpublished</option>
@@ -547,48 +547,48 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
               </div>
 
               <div>
-                <label className="block font-bold text-[#5A5552] uppercase mb-1">Affiliate Tracking URL *</label>
+                <label className="block font-bold text-[#4F4A46] uppercase mb-1">Affiliate Tracking URL *</label>
                 <input
                   type="url"
                   required
                   value={formData.affiliateUrl || formData.buyUrl || ''}
                   onChange={(e) => setFormData({ ...formData, affiliateUrl: e.target.value, buyUrl: e.target.value })}
                   placeholder="https://.../?exta=cjunct"
-                  className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] font-mono text-[11px] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                  className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] font-mono text-xs text-[#211D19] focus:outline-none focus:border-[#84683C]"
                 />
               </div>
 
               {/* Front Image URL */}
               <div>
-                <label className="block font-bold text-[#5A5552] uppercase mb-1">Front Image Packshot URL *</label>
+                <label className="block font-bold text-[#4F4A46] uppercase mb-1">Front Image Packshot URL *</label>
                 <input
                   type="url"
                   required
                   value={formData.frontImage}
                   onChange={(e) => setFormData({ ...formData, frontImage: e.target.value })}
-                  className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] font-mono text-[11px] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                  className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] font-mono text-xs text-[#211D19] focus:outline-none focus:border-[#84683C]"
                 />
               </div>
 
               {/* Description & Ingredients */}
               <div>
-                <label className="block font-bold text-[#5A5552] uppercase mb-1">Product Description</label>
+                <label className="block font-bold text-[#4F4A46] uppercase mb-1">Product Description</label>
                 <textarea
                   rows="3"
                   value={formData.description || ''}
                   onChange={(e) => setFormData({ ...formData, description: e.target.value })}
-                  className="w-full px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                  className="w-full px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                 />
               </div>
 
               <div>
-                <label className="block font-bold text-[#5A5552] uppercase mb-1">Key Ingredients / Technical Specifications (comma separated)</label>
+                <label className="block font-bold text-[#4F4A46] uppercase mb-1">Key Ingredients / Technical Specifications (comma separated)</label>
                 <input
                   type="text"
                   value={formData.ingredients || ''}
                   onChange={(e) => setFormData({ ...formData, ingredients: e.target.value })}
                   placeholder="Ceramides, Hyaluronic Acid, Niacinamide"
-                  className="w-full px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                  className="w-full px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                 />
               </div>
 
@@ -601,7 +601,7 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
                     value={formData.advantages || ''}
                     onChange={(e) => setFormData({ ...formData, advantages: e.target.value })}
                     placeholder="Fast absorption&#10;Clinically tested&#10;Non-comedogenic"
-                    className="w-full px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   />
                 </div>
                 <div>
@@ -611,23 +611,23 @@ export default function AdminProductsTab({ products, onSaveProduct, onDeleteProd
                     value={formData.disadvantages || ''}
                     onChange={(e) => setFormData({ ...formData, disadvantages: e.target.value })}
                     placeholder="Premium price tag&#10;Takes 5 mins to settle"
-                    className="w-full px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   />
                 </div>
               </div>
 
               {/* Submit Buttons */}
-              <div className="pt-4 border-t border-[#EFE8DA] flex items-center justify-end gap-3">
+              <div className="pt-4 border-t border-[#E9DFCE] flex items-center justify-end gap-3">
                 <button
                   type="button"
                   onClick={() => setIsModalOpen(false)}
-                  className="px-5 py-2.5 rounded-xl border border-[#EFE8DA] text-[#5A5552] hover:bg-[#FAF8F5] font-semibold"
+                  className="px-5 py-2.5 rounded-xl border border-[#E9DFCE] text-[#4F4A46] hover:bg-[#FAF7F2] font-semibold"
                 >
                   Cancel
                 </button>
                 <button
                   type="submit"
-                  className="px-6 py-2.5 rounded-xl bg-[#1A1A1A] text-white font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all"
+                  className="px-6 py-2.5 rounded-xl bg-[#211D19] text-white font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all"
                 >
                   {editingProduct ? 'Save Product Changes' : 'Create Product'}
                 </button>

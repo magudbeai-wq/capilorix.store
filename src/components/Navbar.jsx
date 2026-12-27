@@ -48,17 +48,17 @@ export default function Navbar({
   };
 
   return (
-    <header className="sticky top-0 z-50 bg-[#FAF8F5]/95 backdrop-blur-md border-b border-[#EFE8DA] shadow-xs text-[#1A1A1A]">
+    <header className="sticky top-0 z-50 bg-[#FAF7F2]/95 backdrop-blur-md border-b border-[#E9DFCE] shadow-xs text-[#211D19]">
       {/* 1. International Announcement Top Bar */}
-      <div className="bg-[#1A1A1A] text-[#FDFBF7] text-[11px] font-medium tracking-wider py-1.5 px-4 text-center">
+      <div className="bg-[#211D19] text-[#FDFBF7] text-xs font-medium tracking-wider py-1.5 px-4 text-center">
         <div className="max-w-7xl mx-auto flex items-center justify-between">
           <div className="hidden sm:flex items-center gap-2">
             <span className="inline-block w-1.5 h-1.5 rounded-full bg-[#D4C3A3]"></span>
-            <span>AUTUMN/WINTER 2026 BEAUTY COMPENDIUM</span>
+            <span>INDEPENDENT BEAUTY RESEARCH</span>
           </div>
 
-          <div className="flex-1 text-center font-normal tracking-wide">
-            <span className="text-[#D4C3A3] font-semibold">Complimentary Editorial Guides</span> &amp; Listed Merchant Prices Across USA, UK, Canada &amp; Australia
+          <div className="flex-1 min-w-0 text-center font-normal tracking-wide truncate sm:whitespace-normal">
+            <span className="text-[#E3D3B4] font-semibold">Choose by benefit, not by photo</span> <span className="hidden sm:inline"> — A vs B guides, disclosed affiliate links</span>
           </div>
 
           <div className="relative hidden md:block">
@@ -71,7 +71,7 @@ export default function Navbar({
             </button>
 
             {currencyDropdownOpen && (
-              <div className="absolute right-0 top-full mt-1 w-44 bg-[#FFFFFF] border border-[#EFE8DA] rounded-lg shadow-xl py-1 text-left z-50 text-[#1A1A1A]">
+              <div className="absolute right-0 top-full mt-1 w-44 bg-[#FFFFFF] border border-[#E9DFCE] rounded-lg shadow-xl py-1 text-left z-50 text-[#211D19]">
                 {currencies.map(cur => (
                   <button
                     key={cur.code}
@@ -79,8 +79,8 @@ export default function Navbar({
                       if (onSelectCurrency) onSelectCurrency(cur.code);
                       setCurrencyDropdownOpen(false);
                     }}
-                    className={`w-full text-left px-3 py-1.5 text-xs flex items-center justify-between hover:bg-[#FAF8F5] transition-colors ${
-                      selectedCurrency === cur.code ? 'font-bold text-[#A4895C] bg-[#FAF8F5]' : ''
+                    className={`w-full text-left px-3 py-1.5 text-xs flex items-center justify-between hover:bg-[#FAF7F2] transition-colors ${
+                      selectedCurrency === cur.code ? 'font-bold text-[#84683C] bg-[#FAF7F2]' : ''
                     }`}
                   >
                     <span>{cur.flag} {cur.label}</span>
@@ -95,61 +95,61 @@ export default function Navbar({
 
       {/* 2. Main Luxury Masthead */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
-        <div className="flex items-center justify-between gap-4">
+        <div className="flex items-center justify-between gap-2 sm:gap-4">
           
           {/* Mobile Menu Toggle Button */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="md:hidden p-2 rounded-lg text-[#1A1A1A] hover:bg-[#F2ECE4] transition-colors"
+            className="md:hidden p-2.5 min-h-11 min-w-11 rounded-lg text-[#211D19] hover:bg-[#F2ECE4] transition-colors"
             aria-label="Toggle navigation menu"
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
 
           {/* Left Editorial Navigation Links */}
-          <nav className="hidden md:flex items-center gap-5 lg:gap-6 text-[12px] font-medium tracking-wider uppercase text-[#5A5552]">
+          <nav className="hidden md:flex items-center gap-5 lg:gap-6 text-[12px] font-medium tracking-wider uppercase text-[#4F4A46]">
             <button
               onClick={() => handleNav('/')}
-              className={`hover:text-[#1A1A1A] transition-colors ${currentPath === '/' ? 'text-[#1A1A1A] font-semibold underline underline-offset-8 decoration-[#D4C3A3]' : ''}`}
+              className={`hover:text-[#211D19] transition-colors ${currentPath === '/' ? 'text-[#211D19] font-semibold underline underline-offset-8 decoration-[#D4C3A3]' : ''}`}
             >
               Magazine
             </button>
             <button
               onClick={() => handleNav('/products')}
-              className={`hover:text-[#1A1A1A] transition-colors ${currentPath === '/products' ? 'text-[#1A1A1A] font-semibold underline underline-offset-8 decoration-[#D4C3A3]' : ''}`}
+              className={`hover:text-[#211D19] transition-colors ${currentPath === '/products' ? 'text-[#211D19] font-semibold underline underline-offset-8 decoration-[#D4C3A3]' : ''}`}
             >
               Directory
             </button>
             <button
               onClick={() => handleNav('/reviews')}
-              className={`hover:text-[#1A1A1A] transition-colors ${currentPath.startsWith('/reviews') || currentPath.startsWith('/blog') ? 'text-[#1A1A1A] font-semibold underline underline-offset-8 decoration-[#D4C3A3]' : ''}`}
+              className={`hover:text-[#211D19] transition-colors ${currentPath.startsWith('/reviews') || currentPath.startsWith('/blog') ? 'text-[#211D19] font-semibold underline underline-offset-8 decoration-[#D4C3A3]' : ''}`}
             >
               Reviews
             </button>
             <button
               onClick={() => handleNav('/comparisons')}
-              className={`hover:text-[#1A1A1A] transition-colors ${currentPath === '/comparisons' ? 'text-[#1A1A1A] font-semibold underline underline-offset-8 decoration-[#D4C3A3]' : ''}`}
+              className={`hover:text-[#211D19] transition-colors ${currentPath === '/comparisons' ? 'text-[#211D19] font-semibold underline underline-offset-8 decoration-[#D4C3A3]' : ''}`}
             >
               Comparisons
             </button>
             <button
               onClick={() => handleNav('/guides')}
-              className={`hover:text-[#1A1A1A] transition-colors ${currentPath === '/guides' ? 'text-[#1A1A1A] font-semibold underline underline-offset-8 decoration-[#D4C3A3]' : ''}`}
+              className={`hover:text-[#211D19] transition-colors ${currentPath === '/guides' ? 'text-[#211D19] font-semibold underline underline-offset-8 decoration-[#D4C3A3]' : ''}`}
             >
               Guides
             </button>
           </nav>
 
           {/* Centered Brand Logo & Slogan */}
-          <div className="text-center">
+          <div className="text-center flex-1 min-w-0">
             <button
               onClick={() => handleNav('/')}
               className="inline-block group text-center"
             >
-              <span className="text-2xl sm:text-3xl lg:text-4xl font-serif font-black tracking-widest text-[#1A1A1A] block transition-transform group-hover:scale-[1.01]">
-                CAPILORIX<span className="text-[#A4895C]">.</span>
+              <span className="text-[22px] sm:text-3xl lg:text-4xl font-serif font-black tracking-widest text-[#211D19] block transition-transform group-hover:scale-[1.01]">
+                CAPILORIX<span className="text-[#84683C]">.</span>
               </span>
-              <span className="text-[9px] sm:text-[10px] tracking-[0.25em] text-[#8A7147] uppercase font-semibold block -mt-0.5">
+              <span className="text-[9px] sm:text-xs tracking-[0.18em] sm:tracking-[0.25em] text-[#75592F] uppercase font-semibold block -mt-0.5">
                 Discover Better Beauty. Make Smarter Choices.
               </span>
             </button>
@@ -164,24 +164,24 @@ export default function Navbar({
                 value={searchTerm}
                 onChange={(e) => setSearchTerm && setSearchTerm(e.target.value)}
                 placeholder="Search formulas, brands..."
-                className="w-full pl-8 pr-3 py-1.5 rounded-full bg-[#FFFFFF] border border-[#EFE8DA] text-xs text-[#1A1A1A] placeholder-[#8A847F] focus:outline-none focus:border-[#A4895C] focus:ring-1 focus:ring-[#A4895C] transition-all"
+                className="w-full pl-8 pr-3 py-1.5 rounded-full bg-[#FFFFFF] border border-[#E9DFCE] text-xs text-[#211D19] placeholder-[#6F655B] focus:outline-none focus:border-[#84683C] focus:ring-1 focus:ring-[#84683C] transition-all"
               />
-              <Search className="w-3.5 h-3.5 text-[#8A847F] absolute left-2.5 top-1/2 -translate-y-1/2" />
+              <Search className="w-3.5 h-3.5 text-[#6F655B] absolute left-2.5 top-1/2 -translate-y-1/2" />
             </div>
 
             {/* Diagnostic Quiz Button */}
             <button
               onClick={onOpenQuiz}
-              className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#F6EAE8] hover:bg-[#EBD6D4] border border-[#E3B8B8] text-[#8C3D49] text-xs font-semibold tracking-wide transition-all shadow-xs"
+              className="flex items-center justify-center gap-1.5 w-11 sm:w-auto px-0 sm:px-4 py-2 min-h-11 rounded-full shrink-0 bg-[#F6EAE8] hover:bg-[#EBD6D4] border border-[#E3B8B8] text-[#8C3D49] text-xs font-semibold tracking-wide transition-all shadow-xs"
             >
-              <Sparkles className="w-3.5 h-3.5 text-[#B85D6A]" />
+              <Sparkles className="w-3.5 h-3.5 text-[#9E4455]" />
               <span className="hidden sm:inline">Skin Diagnostic</span>
             </button>
 
             {/* Catalog Button */}
             <button
               onClick={() => handleNav('/products')}
-              className="p-2 rounded-full text-[#5A5552] hover:text-[#1A1A1A] hover:bg-[#F2ECE4] transition-colors relative"
+              className="hidden sm:block p-2.5 min-h-11 min-w-11 rounded-full text-[#4F4A46] hover:text-[#211D19] hover:bg-[#F2ECE4] transition-colors relative"
               title="Browse Full Product Directory"
             >
               <ShoppingBag className="w-4 h-4" />
@@ -197,24 +197,24 @@ export default function Navbar({
               value={searchTerm}
               onChange={(e) => setSearchTerm && setSearchTerm(e.target.value)}
               placeholder="Search products, articles, reviews..."
-              className="w-full pl-9 pr-3 py-2 rounded-full bg-[#FFFFFF] border border-[#EFE8DA] text-xs text-[#1A1A1A] placeholder-[#8A847F] focus:outline-none focus:border-[#A4895C]"
+              className="w-full pl-9 pr-3 py-2 rounded-full bg-[#FFFFFF] border border-[#E9DFCE] text-xs text-[#211D19] placeholder-[#6F655B] focus:outline-none focus:border-[#84683C]"
             />
-            <Search className="w-4 h-4 text-[#8A847F] absolute left-3 top-1/2 -translate-y-1/2" />
+            <Search className="w-4 h-4 text-[#6F655B] absolute left-3 top-1/2 -translate-y-1/2" />
           </div>
         </div>
       </div>
 
       {/* 3. 8 Main Categories Navigation Bar */}
-      <div className="border-t border-[#EFE8DA] bg-[#FDFBF7]">
+      <div className="border-t border-[#E9DFCE] bg-[#FDFBF7]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between overflow-x-auto py-2.5 gap-2 scrollbar-none text-xs">
             <div className="flex items-center gap-1.5 sm:gap-2">
               <button
                 onClick={() => handleNav('/products')}
-                className={`px-3 py-1 rounded-full whitespace-nowrap transition-all text-xs font-medium ${
+                className={`px-3.5 py-2 min-h-10 rounded-full whitespace-nowrap transition-all text-xs font-medium ${
                   currentPath === '/products'
-                    ? 'bg-[#1A1A1A] text-[#FDFBF7] shadow-xs'
-                    : 'text-[#5A5552] hover:text-[#1A1A1A] hover:bg-[#F2ECE4]'
+                    ? 'bg-[#211D19] text-[#FDFBF7] shadow-xs'
+                    : 'text-[#4F4A46] hover:text-[#211D19] hover:bg-[#F2ECE4]'
                 }`}
               >
                 All ({products.length})
@@ -226,10 +226,10 @@ export default function Navbar({
                   <button
                     key={cat.slug}
                     onClick={() => handleNav(`/${cat.slug}`)}
-                    className={`px-3 py-1 rounded-full whitespace-nowrap transition-all text-xs font-medium ${
+                    className={`px-3.5 py-2 min-h-10 rounded-full whitespace-nowrap transition-all text-xs font-medium ${
                       isActive
-                        ? 'bg-[#1A1A1A] text-[#FDFBF7] shadow-xs'
-                        : 'text-[#5A5552] hover:text-[#1A1A1A] hover:bg-[#F2ECE4]'
+                        ? 'bg-[#211D19] text-[#FDFBF7] shadow-xs'
+                        : 'text-[#4F4A46] hover:text-[#211D19] hover:bg-[#F2ECE4]'
                     }`}
                   >
                     {cat.name}
@@ -238,10 +238,10 @@ export default function Navbar({
               })}
             </div>
 
-            <div className="hidden xl:flex items-center gap-4 text-xs font-medium text-[#8A7147] shrink-0 pl-4 border-l border-[#EFE8DA]">
+            <div className="hidden xl:flex items-center gap-4 text-xs font-medium text-[#75592F] shrink-0 pl-4 border-l border-[#E9DFCE]">
               <button 
                 onClick={() => handleNav('/how-we-review')} 
-                className="flex items-center gap-1 hover:text-[#1A1A1A] transition-colors"
+                className="flex items-center gap-1 hover:text-[#211D19] transition-colors"
               >
                 <ShieldCheck className="w-3.5 h-3.5 text-[#3D7055]" />
                 <span>How We Review</span>
@@ -253,7 +253,7 @@ export default function Navbar({
 
       {/* Mobile Drawer Menu */}
       {mobileMenuOpen && (
-        <div className="md:hidden bg-[#FAF8F5] border-b border-[#EFE8DA] px-4 py-4 space-y-3">
+        <div className="md:hidden bg-[#FAF7F2] border-b border-[#E9DFCE] px-4 py-4 space-y-3">
           <div className="space-y-1 text-sm font-medium">
             <button
               onClick={() => handleNav('/')}
@@ -287,8 +287,8 @@ export default function Navbar({
             </button>
           </div>
 
-          <div className="pt-3 border-t border-[#EFE8DA]">
-            <span className="text-[11px] font-bold uppercase tracking-wider text-[#8A7147] block mb-2 font-mono">
+          <div className="pt-3 border-t border-[#E9DFCE]">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#75592F] block mb-2 font-mono">
               The 8 Main Departments
             </span>
             <div className="grid grid-cols-2 gap-1.5 text-xs">
@@ -296,7 +296,7 @@ export default function Navbar({
                 <button
                   key={cat.slug}
                   onClick={() => handleNav(`/${cat.slug}`)}
-                  className="p-2 rounded-lg bg-[#FFFFFF] border border-[#EFE8DA] text-left hover:border-[#A4895C]"
+                  className="p-2 rounded-lg bg-[#FFFFFF] border border-[#E9DFCE] text-left hover:border-[#84683C]"
                 >
                   {cat.name}
                 </button>
@@ -304,8 +304,8 @@ export default function Navbar({
             </div>
           </div>
 
-          <div className="pt-3 border-t border-[#EFE8DA]">
-            <span className="text-[11px] font-bold uppercase tracking-wider text-[#8A7147] block mb-2">
+          <div className="pt-3 border-t border-[#E9DFCE]">
+            <span className="text-xs font-bold uppercase tracking-wider text-[#75592F] block mb-2">
               Select Market Currency
             </span>
             <div className="grid grid-cols-2 gap-2 text-xs">
@@ -317,7 +317,7 @@ export default function Navbar({
                     setMobileMenuOpen(false);
                   }}
                   className={`p-2 rounded-lg border text-left flex items-center justify-between ${
-                    selectedCurrency === cur.code ? 'border-[#A4895C] bg-[#FFFFFF] font-bold' : 'border-[#EFE8DA] bg-[#FAF8F5]'
+                    selectedCurrency === cur.code ? 'border-[#84683C] bg-[#FFFFFF] font-bold' : 'border-[#E9DFCE] bg-[#FAF7F2]'
                   }`}
                 >
                   <span>{cur.flag} {cur.code}</span>
@@ -327,7 +327,7 @@ export default function Navbar({
             </div>
           </div>
 
-          <div className="pt-3 border-t border-[#EFE8DA] flex flex-wrap gap-3 text-xs text-[#5A5552]">
+          <div className="pt-3 border-t border-[#E9DFCE] flex flex-wrap gap-3 text-xs text-[#4F4A46]">
             <button onClick={() => handleNav('/how-we-review')} className="hover:underline">How We Review</button>
             <button onClick={() => handleNav('/editorial-policy')} className="hover:underline">Editorial Policy</button>
             <button onClick={() => handleNav('/about')} className="hover:underline">About</button>

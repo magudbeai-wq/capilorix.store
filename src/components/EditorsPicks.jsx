@@ -24,19 +24,19 @@ export default function EditorsPicks({ navigateTo }) {
   ];
 
   return (
-    <section className="py-16 bg-[#FDFBF7] border-b border-[#EFE8DA] text-[#1A1A1A]">
+    <section className="py-16 bg-[#FDFBF7] border-b border-[#E9DFCE] text-[#211D19]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="text-center max-w-2xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF8F5] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#8A7147] mb-3">
-            <Award className="w-3.5 h-3.5 text-[#A4895C]" />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FAF7F2] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#75592F] mb-3">
+            <Award className="w-3.5 h-3.5 text-[#84683C]" />
             <span>Start Here</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1A1A1A]">
+          <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#211D19]">
             Editor's Picks
           </h2>
-          <p className="mt-2 text-sm text-[#5A5552] font-light">
+          <p className="mt-2 text-sm text-[#4F4A46] font-light">
             Three products our editorial team suggests comparing first, based on ingredients and listed price.
           </p>
         </div>
@@ -46,11 +46,11 @@ export default function EditorsPicks({ navigateTo }) {
           {topPicks.map(({ product, hallOfFameTitle, editorNote }) => (
             <div
               key={product.id}
-              className="bg-[#FFFFFF] rounded-2xl border border-[#EFE8DA] hover:border-[#D4C3A3] shadow-xs hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between"
+              className="bg-[#FFFFFF] rounded-2xl border border-[#E9DFCE] hover:border-[#D4C3A3] shadow-xs hover:shadow-xl transition-all duration-300 overflow-hidden flex flex-col justify-between"
             >
               <div>
                 {/* Product Image */}
-                <div className="relative h-60 w-full overflow-hidden bg-[#FAF8F5]">
+                <div className="relative h-60 w-full overflow-hidden bg-[#FAF7F2]">
                   <img
                     src={product.image}
                     alt={product.name}
@@ -58,12 +58,12 @@ export default function EditorsPicks({ navigateTo }) {
                     loading="lazy"
                   />
                   <div className="absolute top-3 left-3">
-                    <span className="px-3 py-1 rounded-full bg-[#1A1A1A] text-white text-[11px] font-serif font-bold shadow-xs">
+                    <span className="px-3 py-1 rounded-full bg-[#211D19] text-white text-xs font-serif font-bold shadow-xs">
                       {hallOfFameTitle}
                     </span>
                   </div>
                   <div className="absolute bottom-3 right-3">
-                    <span className="px-2.5 py-1 rounded-md bg-white/95 backdrop-blur-xs text-[11px] font-bold text-[#1A1A1A] border border-[#EFE8DA]">
+                    <span className="px-2.5 py-1 rounded-md bg-white/95 backdrop-blur-xs text-xs font-bold text-[#211D19] border border-[#E9DFCE]">
                       {product.currency}{product.price.toFixed(2)}
                     </span>
                   </div>
@@ -71,26 +71,26 @@ export default function EditorsPicks({ navigateTo }) {
 
                 <div className="p-6 space-y-3">
                   <div className="flex items-center justify-between text-xs">
-                    <span className="font-bold text-[#B85D6A] uppercase tracking-wider font-mono">
+                    <span className="font-bold text-[#9E4455] uppercase tracking-wider font-mono">
                       {product.brand}
                     </span>
                   </div>
 
-                  <h3 className="text-lg font-serif font-bold text-[#1A1A1A] leading-snug">
+                  <h3 className="text-lg font-serif font-bold text-[#211D19] leading-snug">
                     <a
                       href={`/blog/${product.slug}`}
                       onClick={(e) => {
                         e.preventDefault();
                         if (navigateTo) navigateTo(`/blog/${product.slug}`);
                       }}
-                      className="hover:text-[#8A7147] transition-colors"
+                      className="hover:text-[#75592F] transition-colors"
                     >
                       {product.name}
                     </a>
                   </h3>
 
                   {/* Editor's Note Quote */}
-                  <div className="p-3.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-xs text-[#5A5552] italic leading-relaxed">
+                  <div className="p-3.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-xs text-[#4F4A46] italic leading-relaxed">
                     "{editorNote}"
                   </div>
                 </div>
@@ -100,13 +100,13 @@ export default function EditorsPicks({ navigateTo }) {
               <div className="p-6 pt-0 grid grid-cols-2 gap-2">
                 <button
                   onClick={() => navigateTo && navigateTo(`/blog/${product.slug}`)}
-                  className="py-2.5 px-3 rounded-xl bg-[#FAF8F5] hover:bg-[#F2ECE4] border border-[#EFE8DA] text-[#1A1A1A] text-xs font-bold transition-colors flex items-center justify-center gap-1.5"
+                  className="py-2.5 px-3 rounded-xl bg-[#FAF7F2] hover:bg-[#F2ECE4] border border-[#E9DFCE] text-[#211D19] text-xs font-bold transition-colors flex items-center justify-center gap-1.5"
                 >
-                  <BookOpen className="w-3.5 h-3.5 text-[#8A7147]" />
+                  <BookOpen className="w-3.5 h-3.5 text-[#75592F]" />
                   <span>Review</span>
                 </button>
 
-                <BuyButton product={product} label="Shop Deal" className="py-2.5 px-3 rounded-xl bg-[#1A1A1A] hover:bg-[#A4895C] text-white text-xs font-bold transition-colors flex items-center justify-center gap-1.5 shadow-xs" />
+                <BuyButton product={product} label="Shop Deal" className="py-2.5 px-3 rounded-xl bg-[#211D19] hover:bg-[#84683C] text-white text-xs font-bold transition-colors flex items-center justify-center gap-1.5 shadow-xs" />
               </div>
             </div>
           ))}

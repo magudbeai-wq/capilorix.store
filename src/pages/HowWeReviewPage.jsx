@@ -26,16 +26,16 @@ const stages = [
 
 export default function HowWeReviewPage({ navigateTo }) {
   return (
-    <div className="py-16 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-left bg-[#FAF8F5] text-[#1A1A1A]">
+    <div className="py-16 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-left bg-[#FAF7F2] text-[#211D19]">
       <div className="text-center mb-12">
-        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-[#8A7147] text-xs font-semibold uppercase tracking-wider mb-4">
-          <Search className="w-3.5 h-3.5 text-[#A4895C]" />
+        <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-[#75592F] text-xs font-semibold uppercase tracking-wider mb-4">
+          <Search className="w-3.5 h-3.5 text-[#84683C]" />
           <span>Our Research Method</span>
         </div>
-        <h1 className="text-4xl sm:text-5xl font-serif font-black text-[#1A1A1A] mb-4">
+        <h1 className="text-4xl sm:text-5xl font-serif font-black text-[#211D19] mb-4">
           How We Research Beauty Products
         </h1>
-        <p className="text-sm text-[#5A5552] max-w-2xl mx-auto font-light leading-relaxed">
+        <p className="text-sm text-[#4F4A46] max-w-2xl mx-auto font-light leading-relaxed">
           Capilorix is a small independent editorial site. We do desk research —
           ingredients, features, listed prices and merchant terms. We are not
           doctors, dermatologists or a testing laboratory, and we do not run
@@ -44,16 +44,16 @@ export default function HowWeReviewPage({ navigateTo }) {
       </div>
       <div className="space-y-8 text-[#2D2D2A] text-sm leading-relaxed">
         {stages.map((s) => (
-          <div key={s.n} className="p-8 rounded-3xl bg-[#FFFFFF] border border-[#EFE8DA] shadow-xs space-y-3">
-            <div className="flex items-center gap-2 text-xs font-bold text-[#A4895C] uppercase tracking-wider font-mono">
-              <span className="w-6 h-6 rounded-full bg-[#1A1A1A] text-white flex items-center justify-center">{s.n}</span>
+          <div key={s.n} className="p-8 rounded-3xl bg-[#FFFFFF] border border-[#E9DFCE] shadow-xs space-y-3">
+            <div className="flex items-center gap-2 text-xs font-bold text-[#84683C] uppercase tracking-wider font-mono">
+              <span className="w-6 h-6 rounded-full bg-[#211D19] text-white flex items-center justify-center">{s.n}</span>
               <span>{s.kicker}</span>
             </div>
-            <h2 className="text-2xl font-serif font-bold text-[#1A1A1A]">{s.title}</h2>
-            <p className="text-[#5A5552]">{s.body}</p>
+            <h2 className="text-2xl font-serif font-bold text-[#211D19]">{s.title}</h2>
+            <p className="text-[#4F4A46]">{s.body}</p>
           </div>
         ))}
-        <p className="text-xs text-[#8A847F] text-center">
+        <p className="text-xs text-[#6F655B] text-center">
           Affiliate disclosure: some links on this site are affiliate links. If you
           buy through them we may earn a commission at no extra cost to you.
         </p>

@@ -32,35 +32,35 @@ export default function ComparisonsPage({ navigateTo, slug = null }) {
     : products.filter(p => p.mainCategory === selectedCat || (p.secondaryCategories && p.secondaryCategories.includes(selectedCat)));
 
   return (
-    <div className="bg-[#FAF8F5] min-h-screen text-[#1A1A1A] py-10">
+    <div className="bg-[#FAF7F2] min-h-screen text-[#211D19] py-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-[#8A847F] mb-6">
-          <button onClick={() => navigateTo('/')} className="hover:text-[#1A1A1A]">Home</button>
+        <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-[#6F655B] mb-6">
+          <button onClick={() => navigateTo('/')} className="hover:text-[#211D19]">Home</button>
           <span>/</span>
-          <span className="text-[#1A1A1A] font-semibold">Comparisons &amp; comparisons</span>
+          <span className="text-[#211D19] font-semibold">A vs B comparisons</span>
         </nav>
 
         {/* View Mode Switcher */}
-        <div className="flex items-center justify-between mb-8 pb-4 border-b border-[#EFE8DA]">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-8 pb-4 border-b border-[#E9DFCE]">
           <div>
-            <h1 className="text-2xl sm:text-4xl font-serif font-black text-[#1A1A1A]">
+            <h1 className="text-2xl sm:text-4xl font-serif font-black text-[#211D19]">
               A vs B: Choose by Benefit
             </h1>
-            <p className="text-xs sm:text-sm text-[#5A5552] mt-1 font-light">
+            <p className="text-sm text-[#4F4A46] mt-2 max-w-2xl">
               {comparisons.length} head-to-head comparisons — who each product is for, what problem it
               addresses, ingredients, listed prices and verdict by use case. Affiliate links disclosed.
             </p>
           </div>
 
-          <div className="flex items-center gap-1.5 p-1 rounded-xl bg-[#FFFFFF] border border-[#EFE8DA]">
+          <div className="flex items-center gap-1.5 p-1 rounded-xl bg-[#FFFFFF] border border-[#E9DFCE]">
             <button
               onClick={() => setViewMode('sideBySide')}
-              className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all ${
+              className={`flex items-center gap-1.5 px-3.5 py-2 min-h-10 rounded-lg text-xs font-semibold whitespace-nowrap transition-all ${
                 viewMode === 'sideBySide'
-                  ? 'bg-[#1A1A1A] text-white shadow-xs'
-                  : 'text-[#5A5552] hover:text-[#1A1A1A]'
+                  ? 'bg-[#211D19] text-white shadow-xs'
+                  : 'text-[#4F4A46] hover:text-[#211D19]'
               }`}
             >
               <Scale className="w-3.5 h-3.5" />
@@ -69,10 +69,10 @@ export default function ComparisonsPage({ navigateTo, slug = null }) {
 
             <button
               onClick={() => setViewMode('matrix')}
-              className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-all ${
+              className={`flex items-center gap-1.5 px-3.5 py-2 min-h-10 rounded-lg text-xs font-semibold whitespace-nowrap transition-all ${
                 viewMode === 'matrix'
-                  ? 'bg-[#1A1A1A] text-white shadow-xs'
-                  : 'text-[#5A5552] hover:text-[#1A1A1A]'
+                  ? 'bg-[#211D19] text-white shadow-xs'
+                  : 'text-[#4F4A46] hover:text-[#211D19]'
               }`}
             >
               <Layers className="w-3.5 h-3.5" />
@@ -88,10 +88,10 @@ export default function ComparisonsPage({ navigateTo, slug = null }) {
             if (!a || !b) return null;
             return (
               <button key={c.slug} onClick={() => navigateTo(`/comparisons/${c.slug}`)}
-                className={`text-left p-5 rounded-2xl bg-[#FFFFFF] border transition-all hover:shadow-lg ${comparison?.slug === c.slug ? 'border-[#A4895C] ring-2 ring-[#D4C3A3]' : 'border-[#EFE8DA] hover:border-[#D4C3A3]'}`}>
-                <p className="text-[10px] font-bold uppercase tracking-widest text-[#B85D6A]">A vs B</p>
-                <p className="mt-1 font-serif font-bold text-[#1A1A1A] leading-snug">{c.question}</p>
-                <p className="mt-2 text-xs text-[#5A5552]">{a.brand} {a.currency}{a.price} · {b.brand} {b.currency}{b.price} (listed)</p>
+                className={`text-left p-5 rounded-2xl bg-[#FFFFFF] border transition-all hover:shadow-lg ${comparison?.slug === c.slug ? 'border-[#84683C] ring-2 ring-[#D4C3A3]' : 'border-[#E9DFCE] hover:border-[#D4C3A3]'}`}>
+                <p className="text-xs font-bold uppercase tracking-widest text-[#9E4455]">A vs B</p>
+                <p className="mt-1 font-serif font-bold text-[#211D19] leading-snug">{c.question}</p>
+                <p className="mt-2 text-xs text-[#4F4A46]">{a.brand} {a.currency}{a.price} · {b.brand} {b.currency}{b.price} (listed)</p>
                 <p className="mt-1 text-xs font-semibold text-[#3D7055]">{getBenefits(a).bestFor}</p>
                 <p className="text-xs font-semibold text-[#3D7055]">{getBenefits(b).bestFor}</p>
               </button>
@@ -122,8 +122,8 @@ export default function ComparisonsPage({ navigateTo, slug = null }) {
                 onClick={() => setSelectedCat('All')}
                 className={`px-4 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition-all ${
                   selectedCat === 'All'
-                    ? 'bg-[#1A1A1A] text-white shadow-xs'
-                    : 'bg-[#FFFFFF] text-[#5A5552] hover:text-[#1A1A1A] border border-[#EFE8DA]'
+                    ? 'bg-[#211D19] text-white shadow-xs'
+                    : 'bg-[#FFFFFF] text-[#4F4A46] hover:text-[#211D19] border border-[#E9DFCE]'
                 }`}
               >
                 All Departments ({products.length})
@@ -134,8 +134,8 @@ export default function ComparisonsPage({ navigateTo, slug = null }) {
                   onClick={() => setSelectedCat(c.slug)}
                   className={`px-4 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition-all ${
                     selectedCat === c.slug
-                      ? 'bg-[#1A1A1A] text-white shadow-xs'
-                      : 'bg-[#FFFFFF] text-[#5A5552] hover:text-[#1A1A1A] border border-[#EFE8DA]'
+                      ? 'bg-[#211D19] text-white shadow-xs'
+                      : 'bg-[#FFFFFF] text-[#4F4A46] hover:text-[#211D19] border border-[#E9DFCE]'
                   }`}
                 >
                   {c.name}
@@ -144,10 +144,10 @@ export default function ComparisonsPage({ navigateTo, slug = null }) {
             </div>
 
             {/* Matrix Table */}
-            <div className="overflow-x-auto rounded-3xl border border-[#EFE8DA] shadow-xs bg-[#FFFFFF]">
+            <div className="overflow-x-auto rounded-3xl border border-[#E9DFCE] shadow-xs bg-[#FFFFFF]">
               <table className="w-full text-left border-collapse min-w-[900px]">
                 <thead>
-                  <tr className="bg-[#FDFBF7] border-b border-[#EFE8DA] text-xs text-[#8A7147] uppercase tracking-wider font-mono">
+                  <tr className="bg-[#FDFBF7] border-b border-[#E9DFCE] text-xs text-[#75592F] uppercase tracking-wider font-mono">
                     <th className="py-4 px-6 font-semibold">Formula &amp; Brand</th>
                     <th className="py-4 px-4 font-semibold">Category</th>
                     <th className="py-4 px-4 font-semibold">Merchant</th>
@@ -158,22 +158,22 @@ export default function ComparisonsPage({ navigateTo, slug = null }) {
                 </thead>
                 <tbody className="divide-y divide-[#F5EFE6] text-xs">
                   {filtered.map((p) => (
-                    <tr key={p.id} className="hover:bg-[#FAF8F5] transition-colors">
+                    <tr key={p.id} className="hover:bg-[#FAF7F2] transition-colors">
                       <td className="py-4 px-6">
                         <div className="flex items-center gap-3">
                           <img loading="lazy" decoding="async" width="800" height="800"
                             src={p.frontImage || p.image}
                             alt={p.name}
-                            className="w-12 h-12 object-cover rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] shrink-0"
+                            className="w-12 h-12 object-cover rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] shrink-0"
                           />
                           <div>
-                            <span className="text-[10px] font-bold text-[#A4895C] uppercase tracking-wider font-mono block">
+                            <span className="text-xs font-bold text-[#84683C] uppercase tracking-wider font-mono block">
                               {p.brand}
                             </span>
-                            <span className="font-serif font-bold text-sm text-[#1A1A1A] block max-w-xs truncate" title={p.name}>
+                            <span className="font-serif font-bold text-sm text-[#211D19] block max-w-xs truncate" title={p.name}>
                               {p.name}
                             </span>
-                            <span className="text-[10px] text-[#8A847F] mt-0.5 block font-mono">
+                            <span className="text-xs text-[#6F655B] mt-0.5 block font-mono">
                               Merchant: {p.merchant} ({p.targetCountry || 'Global'})
                             </span>
                           </div>
@@ -181,23 +181,23 @@ export default function ComparisonsPage({ navigateTo, slug = null }) {
                       </td>
 
                       <td className="py-4 px-4 whitespace-nowrap">
-                        <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#FAF8F5] border border-[#EFE8DA] text-[#5A5552]">
+                        <span className="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#FAF7F2] border border-[#E9DFCE] text-[#4F4A46]">
                           {p.subCategory || p.category}
                         </span>
                       </td>
 
                       <td className="py-4 px-4 whitespace-nowrap">
-                        <span className="text-xs text-[#5A5552]">{p.merchant}</span>
+                        <span className="text-xs text-[#4F4A46]">{p.merchant}</span>
                       </td>
 
                       <td className="py-4 px-4">
-                        <span className="text-xs text-[#5A5552] block line-clamp-2">
+                        <span className="text-xs text-[#4F4A46] block line-clamp-2">
                           {p.keyIngredients ? p.keyIngredients.slice(0, 2).join(', ') : 'Specialized Complex'}
                         </span>
                       </td>
 
                       <td className="py-4 px-4 whitespace-nowrap">
-                        <span className="font-serif font-bold text-base text-[#1A1A1A]">
+                        <span className="font-serif font-bold text-base text-[#211D19]">
                           {p.currency}{p.price}
                         </span>
                       </td>
@@ -210,20 +210,20 @@ export default function ComparisonsPage({ navigateTo, slug = null }) {
                               setViewMode('sideBySide');
                               window.scrollTo({ top: 0, behavior: 'smooth' });
                             }}
-                            className="px-2.5 py-1.5 rounded-lg bg-[#FAF8F5] hover:bg-[#F2ECE4] border border-[#EFE8DA] text-[11px] font-semibold text-[#8A7147] transition-colors"
+                            className="px-2.5 py-1.5 rounded-lg bg-[#FAF7F2] hover:bg-[#F2ECE4] border border-[#E9DFCE] text-xs font-semibold text-[#75592F] transition-colors"
                           >
                             Compare A/B
                           </button>
 
                           <button
                             onClick={() => navigateTo && navigateTo(`/blog/${p.slug}`)}
-                            className="p-1.5 rounded-lg bg-[#FAF8F5] hover:bg-[#F2ECE4] border border-[#EFE8DA] text-[#1A1A1A] transition-colors"
+                            className="p-1.5 rounded-lg bg-[#FAF7F2] hover:bg-[#F2ECE4] border border-[#E9DFCE] text-[#211D19] transition-colors"
                             title="Read Review"
                           >
-                            <BookOpen className="w-3.5 h-3.5 text-[#8A7147]" />
+                            <BookOpen className="w-3.5 h-3.5 text-[#75592F]" />
                           </button>
 
-                          <BuyButton product={p} label="Shop" className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#1A1A1A] hover:bg-[#A4895C] text-white text-xs font-semibold transition-colors shadow-xs" />
+                          <BuyButton product={p} label="Shop" className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-[#211D19] hover:bg-[#84683C] text-white text-xs font-semibold transition-colors shadow-xs" />
                         </div>
                       </td>
                     </tr>

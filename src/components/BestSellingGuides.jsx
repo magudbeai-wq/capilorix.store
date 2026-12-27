@@ -36,27 +36,27 @@ export default function BestSellingGuides({ navigateTo }) {
   ];
 
   return (
-    <section className="py-16 bg-[#FAF8F5] border-b border-[#EFE8DA]">
+    <section className="py-16 bg-[#FAF7F2] border-b border-[#E9DFCE]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
           <div>
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#8A7147] mb-3">
-              <BookOpen className="w-3.5 h-3.5 text-[#A4895C]" />
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#75592F] mb-3">
+              <BookOpen className="w-3.5 h-3.5 text-[#84683C]" />
               <span>Ingredient Guides</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1A1A1A]">
+            <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#211D19]">
               Best-Selling Product Guides
             </h2>
-            <p className="mt-2 text-sm text-[#5A5552] max-w-xl font-light">
+            <p className="mt-2 text-sm text-[#4F4A46] max-w-xl font-light">
               Plain-language explainers on the ingredients and formats behind this year's most requested beauty products.
             </p>
           </div>
 
           <button
             onClick={() => navigateTo && navigateTo('/blog')}
-            className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#8A7147] hover:text-[#1A1A1A] transition-colors self-start md:self-auto"
+            className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#75592F] hover:text-[#211D19] transition-colors self-start md:self-auto"
           >
             <span>Explore All Editorial Articles</span>
             <ArrowRight className="w-4 h-4" />
@@ -69,24 +69,24 @@ export default function BestSellingGuides({ navigateTo }) {
             <article
               key={guide.id}
               onClick={() => navigateTo && navigateTo(`/blog/${guide.targetSlug}`)}
-              className="group cursor-pointer bg-[#FFFFFF] rounded-2xl border border-[#EFE8DA] overflow-hidden shadow-xs hover:shadow-xl hover:border-[#D4C3A3] transition-all duration-300 flex flex-col justify-between"
+              className="group cursor-pointer bg-[#FFFFFF] rounded-2xl border border-[#E9DFCE] overflow-hidden shadow-xs hover:shadow-xl hover:border-[#D4C3A3] transition-all duration-300 flex flex-col justify-between"
             >
               <div>
-                <div className="relative h-52 w-full overflow-hidden bg-[#FAF8F5]">
+                <div className="relative h-52 w-full overflow-hidden bg-[#FAF7F2]">
                   <img loading="lazy" decoding="async" width="800" height="800"
                     src={guide.image}
                     alt={guide.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute top-3 left-3">
-                    <span className="px-2.5 py-1 rounded-full bg-white/95 backdrop-blur-xs text-[10px] font-bold text-[#B85D6A] uppercase tracking-wider shadow-xs">
+                    <span className="px-2.5 py-1 rounded-full bg-white/95 backdrop-blur-xs text-xs font-bold text-[#9E4455] uppercase tracking-wider shadow-xs">
                       {guide.tag}
                     </span>
                   </div>
                 </div>
 
                 <div className="p-6 space-y-3">
-                  <div className="flex items-center justify-between text-xs text-[#8A847F]">
+                  <div className="flex items-center justify-between text-xs text-[#6F655B]">
                     <div className="flex items-center gap-1">
                       <Clock className="w-3.5 h-3.5" />
                       <span>{guide.readTime}</span>
@@ -94,18 +94,18 @@ export default function BestSellingGuides({ navigateTo }) {
                     <span>{guide.author}</span>
                   </div>
 
-                  <h3 className="text-lg font-serif font-bold text-[#1A1A1A] leading-snug group-hover:text-[#8A7147] transition-colors">
+                  <h3 className="text-lg font-serif font-bold text-[#211D19] leading-snug group-hover:text-[#75592F] transition-colors">
                     {guide.title}
                   </h3>
 
-                  <p className="text-xs text-[#5A5552] leading-relaxed line-clamp-3 font-light">
+                  <p className="text-xs text-[#4F4A46] leading-relaxed line-clamp-3 font-light">
                     {guide.excerpt}
                   </p>
                 </div>
               </div>
 
               <div className="p-6 pt-0">
-                <div className="pt-3 border-t border-[#F5EFE6] flex items-center justify-between text-xs font-bold text-[#1A1A1A] group-hover:text-[#B85D6A] transition-colors">
+                <div className="pt-3 border-t border-[#F5EFE6] flex items-center justify-between text-xs font-bold text-[#211D19] group-hover:text-[#9E4455] transition-colors">
                   <span>Read Full Investigation</span>
                   <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
                 </div>

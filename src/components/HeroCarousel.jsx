@@ -130,13 +130,13 @@ export default function HeroCarousel({ onOpenQuiz }) {
                     alt={active.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
-                  <div className="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-md bg-amber-500 text-slate-950 font-extrabold text-[11px] shadow">
+                  <div className="absolute top-2.5 right-2.5 px-2.5 py-1 rounded-md bg-amber-500 text-slate-950 font-extrabold text-xs shadow">
                     Featured Partner
                   </div>
                 </div>
 
                 <div className="space-y-1.5">
-                  <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 block">
+                  <span className="text-xs font-bold uppercase tracking-wider text-amber-400 block">
                     Merchant Offer
                   </span>
                   <h3 className="text-base font-bold text-white group-hover:text-amber-300 transition-colors">

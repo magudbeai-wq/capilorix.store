@@ -50,12 +50,12 @@ export default function AdminClicksTab({ metrics, onClearClicks }) {
     <div className="space-y-6">
       
       {/* Header & Controls */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#EFE8DA] pb-5">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E9DFCE] pb-5">
         <div>
-          <h2 className="text-2xl font-serif font-black text-[#1A1A1A]">
+          <h2 className="text-2xl font-serif font-black text-[#211D19]">
             Affiliate Outbound Click Telemetry
           </h2>
-          <p className="text-xs text-[#8A847F] mt-1">
+          <p className="text-xs text-[#6F655B] mt-1">
             Real-time tracking of visitor exits to CJ Affiliate and partner merchant checkouts with sub-IDs.
           </p>
         </div>
@@ -63,9 +63,9 @@ export default function AdminClicksTab({ metrics, onClearClicks }) {
         <div className="flex items-center gap-3">
           <button
             onClick={exportCSV}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] hover:bg-[#F2ECE4] text-xs font-semibold"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] hover:bg-[#F2ECE4] text-xs font-semibold"
           >
-            <Download className="w-4 h-4 text-[#A4895C]" />
+            <Download className="w-4 h-4 text-[#84683C]" />
             <span>Export CSV</span>
           </button>
           
@@ -84,22 +84,22 @@ export default function AdminClicksTab({ metrics, onClearClicks }) {
       </div>
 
       {/* Filter Bar */}
-      <div className="bg-[#FFFFFF] p-4 rounded-2xl border border-[#EFE8DA] shadow-xs flex flex-col sm:flex-row gap-3">
+      <div className="bg-[#FFFFFF] p-4 rounded-2xl border border-[#E9DFCE] shadow-xs flex flex-col sm:flex-row gap-3">
         <div className="relative flex-1">
-          <Search className="w-4 h-4 text-[#8A847F] absolute left-3.5 top-1/2 -translate-y-1/2" />
+          <Search className="w-4 h-4 text-[#6F655B] absolute left-3.5 top-1/2 -translate-y-1/2" />
           <input
             type="text"
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
             placeholder="Search by product, merchant, or sub-ID..."
-            className="w-full pl-10 pr-4 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-xs text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+            className="w-full pl-10 pr-4 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-xs text-[#211D19] focus:outline-none focus:border-[#84683C]"
           />
         </div>
 
         <select
           value={merchantFilter}
           onChange={(e) => setMerchantFilter(e.target.value)}
-          className="px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-xs text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+          className="px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-xs text-[#211D19] focus:outline-none focus:border-[#84683C]"
         >
           {uniqueMerchants.map((m) => (
             <option key={m} value={m}>{m === 'All' ? 'All Merchants' : m}</option>
@@ -109,7 +109,7 @@ export default function AdminClicksTab({ metrics, onClearClicks }) {
         <select
           value={countryFilter}
           onChange={(e) => setCountryFilter(e.target.value)}
-          className="px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-xs text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+          className="px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-xs text-[#211D19] focus:outline-none focus:border-[#84683C]"
         >
           {uniqueCountries.map((c) => (
             <option key={c} value={c}>{c === 'All' ? 'All Countries' : c}</option>
@@ -118,11 +118,11 @@ export default function AdminClicksTab({ metrics, onClearClicks }) {
       </div>
 
       {/* Clicks Table */}
-      <div className="bg-[#FFFFFF] rounded-2xl border border-[#EFE8DA] shadow-xs overflow-hidden">
+      <div className="bg-[#FFFFFF] rounded-2xl border border-[#E9DFCE] shadow-xs overflow-hidden">
         <div className="overflow-x-auto">
           <table className="w-full text-left border-collapse text-xs">
             <thead>
-              <tr className="bg-[#FAF8F5] border-b border-[#EFE8DA] text-[#5A5552] font-semibold uppercase tracking-wider text-[11px]">
+              <tr className="bg-[#FAF7F2] border-b border-[#E9DFCE] text-[#4F4A46] font-semibold uppercase tracking-wider text-xs">
                 <th className="py-3 px-4">Date / Time</th>
                 <th className="py-3 px-4">Product Name</th>
                 <th className="py-3 px-4">Merchant &amp; Network</th>
@@ -134,18 +134,18 @@ export default function AdminClicksTab({ metrics, onClearClicks }) {
               {filteredClicks.length > 0 ? (
                 filteredClicks.map((c) => (
                   <tr key={c.id} className="hover:bg-[#FCFAF7] transition-colors">
-                    <td className="py-3 px-4 font-mono text-[11px] text-[#8A847F] whitespace-nowrap">
+                    <td className="py-3 px-4 font-mono text-xs text-[#6F655B] whitespace-nowrap">
                       {new Date(c.timestamp).toLocaleString()}
                     </td>
-                    <td className="py-3 px-4 font-bold text-[#1A1A1A]">
+                    <td className="py-3 px-4 font-bold text-[#211D19]">
                       {c.productName}
                     </td>
                     <td className="py-3 px-4">
-                      <div className="font-semibold text-[#1A1A1A]">{c.merchant}</div>
-                      <div className="text-[10px] text-[#8A847F]">{c.network}</div>
+                      <div className="font-semibold text-[#211D19]">{c.merchant}</div>
+                      <div className="text-xs text-[#6F655B]">{c.network}</div>
                     </td>
                     <td className="py-3 px-4">
-                      <span className="px-2 py-0.5 rounded bg-[#FAF8F5] border border-[#EFE8DA] font-mono text-[10px] text-[#8A7147] font-semibold">
+                      <span className="px-2 py-0.5 rounded bg-[#FAF7F2] border border-[#E9DFCE] font-mono text-xs text-[#75592F] font-semibold">
                         {c.subId}
                       </span>
                     </td>
@@ -154,7 +154,7 @@ export default function AdminClicksTab({ metrics, onClearClicks }) {
                         href={c.targetUrl}
                         target="_blank"
                         rel="sponsored nofollow noopener"
-                        className="inline-flex items-center gap-1 font-mono text-[10px] text-[#A4895C] hover:underline truncate max-w-full"
+                        className="inline-flex items-center gap-1 font-mono text-xs text-[#84683C] hover:underline truncate max-w-full"
                         title={c.targetUrl}
                       >
                         <span className="truncate">{c.targetUrl}</span>
@@ -165,7 +165,7 @@ export default function AdminClicksTab({ metrics, onClearClicks }) {
                 ))
               ) : (
                 <tr>
-                  <td colSpan="5" className="py-12 text-center text-xs text-[#8A847F]">
+                  <td colSpan="5" className="py-12 text-center text-xs text-[#6F655B]">
                     No outbound clicks matching current filter.
                   </td>
                 </tr>

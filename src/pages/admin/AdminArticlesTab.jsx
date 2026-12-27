@@ -181,19 +181,19 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
       )}
 
       {/* Header & Create Button */}
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#EFE8DA] pb-5">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E9DFCE] pb-5">
         <div>
-          <h2 className="text-2xl font-serif font-black text-[#1A1A1A]">
+          <h2 className="text-2xl font-serif font-black text-[#211D19]">
             SEO Editorial Publishing CMS
           </h2>
-          <p className="text-xs text-[#8A847F] mt-1">
+          <p className="text-xs text-[#6F655B] mt-1">
             Author, review, and manage roundups, single-product reviews, comparisons, and E-E-A-T guides.
           </p>
         </div>
 
         <button
           onClick={handleOpenCreate}
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#1A1A1A] text-white text-xs font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all shadow-xs shrink-0"
+          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#211D19] text-white text-xs font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all shadow-xs shrink-0"
         >
           <Plus className="w-4 h-4 text-[#D4C3A3]" />
           <span>Create New Article</span>
@@ -201,24 +201,24 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
       </div>
 
       {/* Filter Bar */}
-      <div className="bg-[#FFFFFF] p-4 rounded-2xl border border-[#EFE8DA] shadow-xs space-y-4">
+      <div className="bg-[#FFFFFF] p-4 rounded-2xl border border-[#E9DFCE] shadow-xs space-y-4">
         <div className="flex flex-col lg:flex-row gap-3">
           
           <div className="relative flex-1">
-            <Search className="w-4 h-4 text-[#8A847F] absolute left-3.5 top-1/2 -translate-y-1/2" />
+            <Search className="w-4 h-4 text-[#6F655B] absolute left-3.5 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
               placeholder="Search articles by title, slug, or keywords..."
-              className="w-full pl-10 pr-4 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-xs text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+              className="w-full pl-10 pr-4 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-xs text-[#211D19] focus:outline-none focus:border-[#84683C]"
             />
           </div>
 
           <select
             value={typeFilter}
             onChange={(e) => setTypeFilter(e.target.value)}
-            className="px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-xs font-medium text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+            className="px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-xs font-medium text-[#211D19] focus:outline-none focus:border-[#84683C]"
           >
             <option value="All">All Formats</option>
             <option value="roundup">Best Product Roundup</option>
@@ -230,7 +230,7 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
           <select
             value={statusFilter}
             onChange={(e) => setStatusFilter(e.target.value)}
-            className="px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-xs font-medium text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+            className="px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-xs font-medium text-[#211D19] focus:outline-none focus:border-[#84683C]"
           >
             <option value="All">All Editorial States</option>
             <option value="published">Published</option>
@@ -242,7 +242,7 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
           <select
             value={categoryFilter}
             onChange={(e) => setCategoryFilter(e.target.value)}
-            className="px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-xs font-medium text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+            className="px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-xs font-medium text-[#211D19] focus:outline-none focus:border-[#84683C]"
           >
             <option value="All">All Categories</option>
             {mainCategories.map((c) => (
@@ -254,11 +254,11 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
       </div>
 
       {/* Articles Table */}
-      <div className="bg-[#FFFFFF] rounded-2xl border border-[#EFE8DA] shadow-xs overflow-hidden">
+      <div className="bg-[#FFFFFF] rounded-2xl border border-[#E9DFCE] shadow-xs overflow-hidden">
         <div className="overflow-x-auto">
           <table className="w-full text-left border-collapse text-xs">
             <thead>
-              <tr className="bg-[#FAF8F5] border-b border-[#EFE8DA] text-[#5A5552] font-semibold uppercase tracking-wider text-[11px]">
+              <tr className="bg-[#FAF7F2] border-b border-[#E9DFCE] text-[#4F4A46] font-semibold uppercase tracking-wider text-xs">
                 <th className="py-3 px-4">Article Title &amp; Slug</th>
                 <th className="py-3 px-4">Type &amp; Department</th>
                 <th className="py-3 px-4">E-E-A-T Author</th>
@@ -275,20 +275,20 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                     
                     {/* Title & Slug */}
                     <td className="py-3 px-4 max-w-sm">
-                      <div className="font-bold text-[#1A1A1A] line-clamp-1" title={art.title}>
+                      <div className="font-bold text-[#211D19] line-clamp-1" title={art.title}>
                         {art.title}
                       </div>
-                      <div className="text-[11px] text-[#8A847F] font-mono mt-0.5 truncate">
+                      <div className="text-xs text-[#6F655B] font-mono mt-0.5 truncate">
                         /blog/{art.slug}
                       </div>
                     </td>
 
                     {/* Type & Category */}
                     <td className="py-3 px-4">
-                      <span className="inline-block px-2 py-0.5 rounded bg-[#FAF8F5] border border-[#EFE8DA] text-[#8A7147] font-semibold uppercase text-[10px]">
+                      <span className="inline-block px-2 py-0.5 rounded bg-[#FAF7F2] border border-[#E9DFCE] text-[#75592F] font-semibold uppercase text-xs">
                         {art.articleType}
                       </span>
-                      <div className="text-[11px] text-[#5A5552] capitalize mt-0.5">
+                      <div className="text-xs text-[#4F4A46] capitalize mt-0.5">
                         {art.category}
                       </div>
                     </td>
@@ -299,21 +299,21 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                         <img
                           src={authorObj.avatar}
                           alt={authorObj.name}
-                          className="w-7 h-7 rounded-full object-cover border border-[#EFE8DA]"
+                          className="w-7 h-7 rounded-full object-cover border border-[#E9DFCE]"
                         />
                         <div>
-                          <div className="font-semibold text-[#1A1A1A]">{authorObj.name}</div>
-                          <div className="text-[10px] text-[#8A847F] truncate max-w-[120px]">{authorObj.title}</div>
+                          <div className="font-semibold text-[#211D19]">{authorObj.name}</div>
+                          <div className="text-xs text-[#6F655B] truncate max-w-[120px]">{authorObj.title}</div>
                         </div>
                       </div>
                     </td>
 
                     {/* Assigned Products */}
                     <td className="py-3 px-4">
-                      <span className="font-semibold text-[#1A1A1A]">
+                      <span className="font-semibold text-[#211D19]">
                         {art.assignedProductIds ? art.assignedProductIds.length : 0} Products
                       </span>
-                      <div className="text-[10px] text-[#8A847F]">
+                      <div className="text-xs text-[#6F655B]">
                         {art.readTime || '8 min read'}
                       </div>
                     </td>
@@ -323,7 +323,7 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                       <select
                         value={art.status}
                         onChange={(e) => onUpdateStatus(art.id, e.target.value)}
-                        className={`px-2 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider border cursor-pointer ${
+                        className={`px-2 py-1 rounded-full text-xs font-bold uppercase tracking-wider border cursor-pointer ${
                           art.status === 'published'
                             ? 'bg-green-50 text-green-700 border-green-200'
                             : art.status === 'under-review'
@@ -347,7 +347,7 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                         {/* Public Link */}
                         <button
                           onClick={() => navigateTo(`/blog/${art.slug}`)}
-                          className="p-1.5 rounded-lg bg-[#FAF8F5] text-[#8A847F] hover:text-[#1A1A1A] hover:bg-[#F2ECE4] border border-[#EFE8DA]"
+                          className="p-1.5 rounded-lg bg-[#FAF7F2] text-[#6F655B] hover:text-[#211D19] hover:bg-[#F2ECE4] border border-[#E9DFCE]"
                           title="View on Live Website"
                         >
                           <Eye className="w-3.5 h-3.5" />
@@ -356,7 +356,7 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                         {/* Edit */}
                         <button
                           onClick={() => handleOpenEdit(art)}
-                          className="p-1.5 rounded-lg bg-[#FAF8F5] text-[#8A847F] hover:text-[#1A1A1A] hover:bg-[#F2ECE4] border border-[#EFE8DA]"
+                          className="p-1.5 rounded-lg bg-[#FAF7F2] text-[#6F655B] hover:text-[#211D19] hover:bg-[#F2ECE4] border border-[#E9DFCE]"
                           title="Edit Article"
                         >
                           <Edit2 className="w-3.5 h-3.5" />
@@ -370,7 +370,7 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                               showNotice('Article deleted.');
                             }
                           }}
-                          className="p-1.5 rounded-lg bg-[#FAF8F5] text-red-500 hover:text-red-700 hover:bg-red-50 border border-[#EFE8DA]"
+                          className="p-1.5 rounded-lg bg-[#FAF7F2] text-red-500 hover:text-red-700 hover:bg-red-50 border border-[#E9DFCE]"
                           title="Delete Article"
                         >
                           <Trash2 className="w-3.5 h-3.5" />
@@ -389,22 +389,22 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
 
       {/* CREATE / EDIT ARTICLE MODAL */}
       {isModalOpen && (
-        <div className="fixed inset-0 z-50 bg-[#1A1A1A]/70 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
-          <div className="bg-[#FFFFFF] w-full max-w-4xl rounded-3xl border border-[#EFE8DA] shadow-2xl my-8 max-h-[92vh] flex flex-col">
+        <div className="fixed inset-0 z-50 bg-[#211D19]/70 backdrop-blur-xs flex items-center justify-center p-4 overflow-y-auto">
+          <div className="bg-[#FFFFFF] w-full max-w-4xl rounded-3xl border border-[#E9DFCE] shadow-2xl my-8 max-h-[92vh] flex flex-col">
             
             {/* Modal Header */}
-            <div className="p-6 border-b border-[#EFE8DA] flex items-center justify-between">
+            <div className="p-6 border-b border-[#E9DFCE] flex items-center justify-between">
               <div>
-                <h3 className="text-xl font-serif font-black text-[#1A1A1A]">
+                <h3 className="text-xl font-serif font-black text-[#211D19]">
                   {editingArticle ? 'Edit Editorial Article & CMS' : 'Create New Editorial Article'}
                 </h3>
-                <p className="text-xs text-[#8A847F] mt-0.5">
+                <p className="text-xs text-[#6F655B] mt-0.5">
                   Configure SEO metadata, assign tested products, and preview Google SERP rendering.
                 </p>
               </div>
               <button
                 onClick={() => setIsModalOpen(false)}
-                className="p-2 rounded-xl text-[#8A847F] hover:text-[#1A1A1A] hover:bg-[#FAF8F5]"
+                className="p-2 rounded-xl text-[#6F655B] hover:text-[#211D19] hover:bg-[#FAF7F2]"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -415,22 +415,22 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
               
               {/* Title & Subtitle */}
               <div>
-                <label className="block font-bold text-[#5A5552] uppercase mb-1">Article Headline (H1) *</label>
+                <label className="block font-bold text-[#4F4A46] uppercase mb-1">Article Headline (H1) *</label>
                 <input
                   type="text"
                   required
                   value={formData.title}
                   onChange={(e) => handleTitleChange(e.target.value)}
                   placeholder="e.g. The 5 Best Moisturizers for Dry Skin (2026 desk review)"
-                  className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-sm text-[#1A1A1A] font-serif font-bold focus:outline-none focus:border-[#A4895C]"
+                  className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-sm text-[#211D19] font-serif font-bold focus:outline-none focus:border-[#84683C]"
                 />
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">URL Slug *</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">URL Slug *</label>
                   <div className="flex items-center">
-                    <span className="px-3 py-2.5 rounded-l-xl bg-[#EFE8DA] text-[#5A5552] font-mono text-[11px] border border-r-0 border-[#EFE8DA]">
+                    <span className="px-3 py-2.5 rounded-l-xl bg-[#E9DFCE] text-[#4F4A46] font-mono text-xs border border-r-0 border-[#E9DFCE]">
                       /blog/
                     </span>
                     <input
@@ -438,19 +438,19 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                       required
                       value={formData.slug}
                       onChange={(e) => setFormData({ ...formData, slug: e.target.value })}
-                      className="w-full px-3 py-2.5 rounded-r-xl bg-[#FAF8F5] border border-[#EFE8DA] font-mono text-[11px] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                      className="w-full px-3 py-2.5 rounded-r-xl bg-[#FAF7F2] border border-[#E9DFCE] font-mono text-xs text-[#211D19] focus:outline-none focus:border-[#84683C]"
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Article Subtitle / Deck</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Article Subtitle / Deck</label>
                   <input
                     type="text"
                     value={formData.subtitle || ''}
                     onChange={(e) => setFormData({ ...formData, subtitle: e.target.value })}
                     placeholder="Independent laboratory evaluation of physiological lipid ratios..."
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   />
                 </div>
               </div>
@@ -458,11 +458,11 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
               {/* Format, Category, Status, Author */}
               <div className="grid grid-cols-1 sm:grid-cols-4 gap-4">
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Article Format</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Article Format</label>
                   <select
                     value={formData.articleType}
                     onChange={(e) => setFormData({ ...formData, articleType: e.target.value })}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   >
                     <option value="roundup">Best Product Roundup</option>
                     <option value="review">Individual Review</option>
@@ -472,11 +472,11 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                 </div>
 
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Main Department</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Main Department</label>
                   <select
                     value={formData.category}
                     onChange={(e) => setFormData({ ...formData, category: e.target.value })}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   >
                     {mainCategories.map((c) => (
                       <option key={c.slug} value={c.slug}>{c.name}</option>
@@ -485,11 +485,11 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                 </div>
 
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Editorial Status</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Editorial Status</label>
                   <select
                     value={formData.status}
                     onChange={(e) => setFormData({ ...formData, status: e.target.value })}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   >
                     <option value="draft">Draft</option>
                     <option value="under-review">Under Review</option>
@@ -499,11 +499,11 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                 </div>
 
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">E-E-A-T Author</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">E-E-A-T Author</label>
                   <select
                     value={formData.authorId}
                     onChange={(e) => setFormData({ ...formData, authorId: e.target.value })}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   >
                     {authors.map((a) => (
                       <option key={a.id} value={a.id}>{a.name} ({a.title.split(' ')[0]})</option>
@@ -515,45 +515,45 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
               {/* Cover Image & Excerpt */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Cover Image URL *</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Cover Image URL *</label>
                   <input
                     type="url"
                     required
                     value={formData.coverImage}
                     onChange={(e) => setFormData({ ...formData, coverImage: e.target.value })}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] font-mono text-[11px] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] font-mono text-xs text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   />
                 </div>
                 <div>
-                  <label className="block font-bold text-[#5A5552] uppercase mb-1">Read Time Estimate</label>
+                  <label className="block font-bold text-[#4F4A46] uppercase mb-1">Read Time Estimate</label>
                   <input
                     type="text"
                     value={formData.readTime || '8 min read'}
                     onChange={(e) => setFormData({ ...formData, readTime: e.target.value })}
-                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   />
                 </div>
               </div>
 
               <div>
-                <label className="block font-bold text-[#5A5552] uppercase mb-1">Article Excerpt / Lead Paragraph</label>
+                <label className="block font-bold text-[#4F4A46] uppercase mb-1">Article Excerpt / Lead Paragraph</label>
                 <textarea
                   rows="2"
                   value={formData.excerpt || ''}
                   onChange={(e) => setFormData({ ...formData, excerpt: e.target.value })}
                   placeholder="Summary displayed on category hubs, search cards, and meta tags..."
-                  className="w-full px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                  className="w-full px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                 />
               </div>
 
               {/* SEO & SERP PREVIEW BOX */}
               <div className="p-4 rounded-2xl bg-[#FDFBF7] border border-[#D4C3A3] space-y-3">
                 <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-1.5 text-xs font-bold text-[#8A7147] uppercase tracking-wider">
-                    <Globe className="w-4 h-4 text-[#A4895C]" />
+                  <div className="flex items-center gap-1.5 text-xs font-bold text-[#75592F] uppercase tracking-wider">
+                    <Globe className="w-4 h-4 text-[#84683C]" />
                     <span>Google SERP Snippet Preview (Search Engine Simulation)</span>
                   </div>
-                  <span className="text-[10px] text-[#8A847F] font-mono">Real-time character audit</span>
+                  <span className="text-xs text-[#6F655B] font-mono">Real-time character audit</span>
                 </div>
 
                 {/* Simulated Google Search Result */}
@@ -574,8 +574,8 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                   <div>
                     <div className="flex items-center justify-between mb-1">
-                      <span className="font-bold text-[#5A5552] uppercase">Custom Meta Title</span>
-                      <span className={`text-[10px] font-mono ${(formData.metaTitle?.length || 0) > 60 ? 'text-red-500 font-bold' : 'text-[#8A847F]'}`}>
+                      <span className="font-bold text-[#4F4A46] uppercase">Custom Meta Title</span>
+                      <span className={`text-xs font-mono ${(formData.metaTitle?.length || 0) > 60 ? 'text-red-500 font-bold' : 'text-[#6F655B]'}`}>
                         {formData.metaTitle?.length || 0} / 60 chars
                       </span>
                     </div>
@@ -584,14 +584,14 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                       value={formData.metaTitle}
                       onChange={(e) => setFormData({ ...formData, metaTitle: e.target.value })}
                       placeholder="Title displayed on Google search..."
-                      className="w-full px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                      className="w-full px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                     />
                   </div>
 
                   <div>
                     <div className="flex items-center justify-between mb-1">
-                      <span className="font-bold text-[#5A5552] uppercase">Custom Meta Description</span>
-                      <span className={`text-[10px] font-mono ${(formData.metaDescription?.length || 0) > 160 ? 'text-red-500 font-bold' : 'text-[#8A847F]'}`}>
+                      <span className="font-bold text-[#4F4A46] uppercase">Custom Meta Description</span>
+                      <span className={`text-xs font-mono ${(formData.metaDescription?.length || 0) > 160 ? 'text-red-500 font-bold' : 'text-[#6F655B]'}`}>
                         {formData.metaDescription?.length || 0} / 160 chars
                       </span>
                     </div>
@@ -600,7 +600,7 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                       value={formData.metaDescription}
                       onChange={(e) => setFormData({ ...formData, metaDescription: e.target.value })}
                       placeholder="Description displayed on Google search..."
-                      className="w-full px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                      className="w-full px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                     />
                   </div>
                 </div>
@@ -608,13 +608,13 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
 
               {/* Assigned Products (Catalog Multi-Select) */}
               <div>
-                <label className="block font-bold text-[#5A5552] uppercase mb-1">
+                <label className="block font-bold text-[#4F4A46] uppercase mb-1">
                   Assign Affiliate Products from Catalog ({formData.assignedProductIds.length} Selected)
                 </label>
-                <p className="text-[11px] text-[#8A847F] mb-2">
+                <p className="text-xs text-[#6F655B] mb-2">
                   Selected products will render interactive review cards with live prices, verified buy buttons, and affiliate tracking.
                 </p>
-                <div className="max-h-40 overflow-y-auto p-3 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] grid grid-cols-1 sm:grid-cols-2 gap-2">
+                <div className="max-h-40 overflow-y-auto p-3 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] grid grid-cols-1 sm:grid-cols-2 gap-2">
                   {products.map((p) => {
                     const isSelected = formData.assignedProductIds.includes(p.id);
                     return (
@@ -622,10 +622,10 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                         key={p.id}
                         type="button"
                         onClick={() => handleToggleProductAssignment(p.id)}
-                        className={`text-left p-2 rounded-lg border text-[11px] flex items-center justify-between transition-all ${
+                        className={`text-left p-2 rounded-lg border text-xs flex items-center justify-between transition-all ${
                           isSelected
-                            ? 'bg-[#1A1A1A] text-white border-[#1A1A1A]'
-                            : 'bg-white text-[#1A1A1A] border-[#EFE8DA] hover:border-[#A4895C]'
+                            ? 'bg-[#211D19] text-white border-[#211D19]'
+                            : 'bg-white text-[#211D19] border-[#E9DFCE] hover:border-[#84683C]'
                         }`}
                       >
                         <span className="truncate mr-2 font-medium">{p.name}</span>
@@ -639,17 +639,17 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
               {/* Body Content Sections (Markdown / Headings) */}
               <div>
                 <div className="flex items-center justify-between mb-1">
-                  <label className="font-bold text-[#5A5552] uppercase">
+                  <label className="font-bold text-[#4F4A46] uppercase">
                     Article Body Sections (Markdown)
                   </label>
-                  <span className="text-[10px] text-[#8A847F] font-mono">Use ### for section headings</span>
+                  <span className="text-xs text-[#6F655B] font-mono">Use ### for section headings</span>
                 </div>
                 <textarea
                   rows="7"
                   value={formData.bodyContent}
                   onChange={(e) => setFormData({ ...formData, bodyContent: e.target.value })}
                   placeholder="### Why Most Barrier Creams Fail&#10;&#10;Standard commercial lotions rely on...&#10;&#10;### How We Compared Them&#10;&#10;We compared ingredients, size and listed price..."
-                  className="w-full px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] font-mono text-xs focus:outline-none focus:border-[#A4895C]"
+                  className="w-full px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] font-mono text-xs focus:outline-none focus:border-[#84683C]"
                 />
               </div>
 
@@ -662,7 +662,7 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                     value={formData.prosText}
                     onChange={(e) => setFormData({ ...formData, prosText: e.target.value })}
                     placeholder="Clinically verified 3:1:1 lipid ratio&#10;Zero fragrance"
-                    className="w-full px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   />
                 </div>
                 <div>
@@ -672,7 +672,7 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                     value={formData.consText}
                     onChange={(e) => setFormData({ ...formData, consText: e.target.value })}
                     placeholder="Heavier texture takes 3 mins to absorb"
-                    className="w-full px-3 py-2 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] focus:outline-none focus:border-[#A4895C]"
+                    className="w-full px-3 py-2 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] focus:outline-none focus:border-[#84683C]"
                   />
                 </div>
               </div>
@@ -681,13 +681,13 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <div>
-                    <span className="font-bold text-[#5A5552] uppercase">FAQ Builder (Structured Schema Support)</span>
-                    <p className="text-[10px] text-[#8A847F]">Generates FAQPage JSON-LD schema for Google rich snippet display.</p>
+                    <span className="font-bold text-[#4F4A46] uppercase">FAQ Builder (Structured Schema Support)</span>
+                    <p className="text-xs text-[#6F655B]">Generates FAQPage JSON-LD schema for Google rich snippet display.</p>
                   </div>
                   <button
                     type="button"
                     onClick={handleAddFaq}
-                    className="px-3 py-1 rounded-lg bg-[#FAF8F5] border border-[#EFE8DA] text-[#8A7147] hover:text-[#1A1A1A] font-bold text-[11px]"
+                    className="px-3 py-1 rounded-lg bg-[#FAF7F2] border border-[#E9DFCE] text-[#75592F] hover:text-[#211D19] font-bold text-xs"
                   >
                     + Add FAQ
                   </button>
@@ -695,14 +695,14 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
 
                 <div className="space-y-2">
                   {formData.faqs.map((faq, idx) => (
-                    <div key={idx} className="p-3 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] space-y-2 relative">
+                    <div key={idx} className="p-3 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] space-y-2 relative">
                       <div className="flex items-center justify-between">
-                        <span className="font-bold text-[#8A7147] text-[10px]">FAQ #{idx + 1}</span>
+                        <span className="font-bold text-[#75592F] text-xs">FAQ #{idx + 1}</span>
                         {formData.faqs.length > 1 && (
                           <button
                             type="button"
                             onClick={() => handleRemoveFaq(idx)}
-                            className="text-red-500 hover:text-red-700 text-[10px]"
+                            className="text-red-500 hover:text-red-700 text-xs"
                           >
                             Remove
                           </button>
@@ -713,14 +713,14 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
                         value={faq.question}
                         onChange={(e) => handleUpdateFaq(idx, 'question', e.target.value)}
                         placeholder="e.g. How long does it take to repair a barrier?"
-                        className="w-full px-3 py-1.5 rounded-lg bg-white border border-[#EFE8DA] text-[#1A1A1A]"
+                        className="w-full px-3 py-1.5 rounded-lg bg-white border border-[#E9DFCE] text-[#211D19]"
                       />
                       <textarea
                         rows="2"
                         value={faq.answer}
                         onChange={(e) => handleUpdateFaq(idx, 'answer', e.target.value)}
                         placeholder="Answer with clinical evidence..."
-                        className="w-full px-3 py-1.5 rounded-lg bg-white border border-[#EFE8DA] text-[#1A1A1A]"
+                        className="w-full px-3 py-1.5 rounded-lg bg-white border border-[#E9DFCE] text-[#211D19]"
                       />
                     </div>
                   ))}
@@ -728,17 +728,17 @@ export default function AdminArticlesTab({ articles, products, onSaveArticle, on
               </div>
 
               {/* Submit Controls */}
-              <div className="pt-4 border-t border-[#EFE8DA] flex items-center justify-end gap-3">
+              <div className="pt-4 border-t border-[#E9DFCE] flex items-center justify-end gap-3">
                 <button
                   type="button"
                   onClick={() => setIsModalOpen(false)}
-                  className="px-5 py-2.5 rounded-xl border border-[#EFE8DA] text-[#5A5552] hover:bg-[#FAF8F5] font-semibold"
+                  className="px-5 py-2.5 rounded-xl border border-[#E9DFCE] text-[#4F4A46] hover:bg-[#FAF7F2] font-semibold"
                 >
                   Cancel
                 </button>
                 <button
                   type="submit"
-                  className="px-6 py-2.5 rounded-xl bg-[#1A1A1A] text-white font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all"
+                  className="px-6 py-2.5 rounded-xl bg-[#211D19] text-white font-semibold tracking-wider uppercase hover:bg-[#2C2926] transition-all"
                 >
                   {editingArticle ? 'Save Article & Publish Settings' : 'Create Article'}
                 </button>

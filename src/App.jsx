@@ -4,10 +4,7 @@ import HeroEditorial from './components/HeroEditorial';
 import SearchAndFilterBar from './components/SearchAndFilterBar';
 import CategoryShowcase from './components/CategoryShowcase';
 import ProductCard from './components/ProductCard';
-import BestSellingGuides from './components/BestSellingGuides';
 import LatestBeautyArticles from './components/LatestBeautyArticles';
-import ComparisonTable from './components/ComparisonTable';
-import EditorsPicks from './components/EditorsPicks';
 import NewsletterSection from './components/NewsletterSection';
 import Footer from './components/Footer';
 import QuizModal from './components/QuizModal';
@@ -163,17 +160,17 @@ export default function App() {
     if (normPath !== '/' && normPath !== '') {
       return (
         <section className="py-20 max-w-3xl mx-auto px-4 text-center">
-          <p className="text-xs font-bold uppercase tracking-wider text-[#8A7147] mb-3">404</p>
-          <h1 className="text-3xl sm:text-4xl font-serif font-bold text-[#1A1A1A] mb-4">Page not found</h1>
-          <p className="text-sm text-[#5A5552] font-light mb-8">
+          <p className="text-xs font-bold uppercase tracking-wider text-[#75592F] mb-3">404</p>
+          <h1 className="text-3xl sm:text-4xl font-serif font-bold text-[#211D19] mb-4">Page not found</h1>
+          <p className="text-sm text-[#4F4A46] font-light mb-8">
             That page does not exist or has moved. Browse our hair care, skincare and beauty-device guides instead.
           </p>
           <div className="flex flex-wrap justify-center gap-3 text-xs font-bold">
-            <button onClick={() => navigateTo('/')} className="px-5 py-2.5 rounded-full bg-[#1A1A1A] text-white">Home</button>
-            <button onClick={() => navigateTo('/products')} className="px-5 py-2.5 rounded-full bg-white border border-[#D4C3A3]">Products</button>
-            <button onClick={() => navigateTo('/haircare')} className="px-5 py-2.5 rounded-full bg-white border border-[#D4C3A3]">Haircare</button>
-            <button onClick={() => navigateTo('/skincare')} className="px-5 py-2.5 rounded-full bg-white border border-[#D4C3A3]">Skincare</button>
-            <button onClick={() => navigateTo('/guides')} className="px-5 py-2.5 rounded-full bg-white border border-[#D4C3A3]">Guides</button>
+            <button onClick={() => navigateTo('/')} className="px-5 py-3 min-h-11 rounded-full bg-[#211D19] text-white">Home</button>
+            <button onClick={() => navigateTo('/products')} className="px-5 py-3 min-h-11 rounded-full bg-white border border-[#D4C3A3]">Products</button>
+            <button onClick={() => navigateTo('/haircare')} className="px-5 py-3 min-h-11 rounded-full bg-white border border-[#D4C3A3]">Haircare</button>
+            <button onClick={() => navigateTo('/skincare')} className="px-5 py-3 min-h-11 rounded-full bg-white border border-[#D4C3A3]">Skincare</button>
+            <button onClick={() => navigateTo('/guides')} className="px-5 py-3 min-h-11 rounded-full bg-white border border-[#D4C3A3]">Guides</button>
           </div>
         </section>
       );
@@ -207,18 +204,18 @@ export default function App() {
           navigateTo={navigateTo}
         />
 
-        {/* Section 5: Trending Product Reviews */}
+        {/* Section 5: Start with these product guides */}
         <section id="trending-reviews-section" className="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
             <div>
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#8A7147] mb-3">
-                <Sparkles className="w-3.5 h-3.5 text-[#A4895C]" />
-                <span>ingredient Evaluations</span>
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#75592F] mb-3">
+                <Sparkles className="w-3.5 h-3.5 text-[#84683C]" />
+                <span>Ingredient guides</span>
               </div>
-              <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#1A1A1A]">
-                Trending Product Reviews
+              <h2 className="text-3xl sm:text-4xl font-serif font-bold text-[#211D19]">
+                Start with these product guides
               </h2>
-              <p className="mt-2 text-sm text-[#5A5552] max-w-xl font-light">
+              <p className="mt-2 text-sm text-[#4F4A46] max-w-xl font-light">
                 Compared by ingredients, features and listed merchant prices. Affiliate links are disclosed; confirm the current price at the merchant.
               </p>
             </div>
@@ -228,10 +225,10 @@ export default function App() {
                 <button
                   key={cat}
                   onClick={() => setSelectedCategory(cat)}
-                  className={`px-3.5 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
+                  className={`px-4 py-2 min-h-10 rounded-full text-xs font-semibold whitespace-nowrap transition-all ${
                     selectedCategory === cat
-                      ? 'bg-[#1A1A1A] text-white shadow-xs'
-                      : 'bg-[#FFFFFF] text-[#5A5552] hover:text-[#1A1A1A] hover:bg-[#F2ECE4] border border-[#EFE8DA]'
+                      ? 'bg-[#211D19] text-white shadow-xs'
+                      : 'bg-[#FFFFFF] text-[#4F4A46] hover:text-[#211D19] hover:bg-[#F2ECE4] border border-[#E9DFCE]'
                   }`}
                 >
                   {cat}
@@ -254,10 +251,10 @@ export default function App() {
             </div>
           ) : (
             <div className="p-12 rounded-3xl bg-[#FFFFFF] border border-dashed border-[#D4C3A3] text-center max-w-2xl mx-auto">
-              <h3 className="text-xl font-serif font-bold text-[#1A1A1A] mb-2">
+              <h3 className="text-xl font-serif font-bold text-[#211D19] mb-2">
                 No Matching Beauty Formulas
               </h3>
-              <p className="text-xs text-[#5A5552] leading-relaxed mb-6">
+              <p className="text-xs text-[#4F4A46] leading-relaxed mb-6">
                 No products match the filter criteria for "{searchTerm}". Clear search to view all {products.length} formulas.
               </p>
               <button
@@ -265,7 +262,7 @@ export default function App() {
                   setSearchTerm('');
                   setSelectedCategory('All');
                 }}
-                className="px-6 py-2.5 rounded-full bg-[#1A1A1A] text-white text-xs font-bold"
+                className="px-6 py-2.5 rounded-full bg-[#211D19] text-white text-xs font-bold"
               >
                 Reset All Filters
               </button>
@@ -275,29 +272,17 @@ export default function App() {
           <div className="mt-10 text-center">
             <button
               onClick={() => navigateTo('/products')}
-              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-[#FAF8F5] hover:bg-[#F2ECE4] border border-[#D4C3A3] text-xs font-bold uppercase tracking-wider text-[#1A1A1A] transition-all shadow-xs"
+              className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-[#FAF7F2] hover:bg-[#F2ECE4] border border-[#D4C3A3] text-xs font-bold uppercase tracking-wider text-[#211D19] transition-all shadow-xs"
             >
               <span>Explore All {products.length} Formulas in Products Directory</span>
-              <ArrowRight className="w-4 h-4 text-[#8A7147]" />
+              <ArrowRight className="w-4 h-4 text-[#75592F]" />
             </button>
           </div>
-        </section>
-
-        {/* Section 6: Best-Selling Product Guides */}
-        <section id="guides">
-          <BestSellingGuides navigateTo={navigateTo} />
         </section>
 
         {/* Section 7: Latest Beauty Articles */}
         <LatestBeautyArticles navigateTo={navigateTo} />
 
-        {/* Section 8: Product Comparison Section */}
-        <section id="compare">
-          <ComparisonTable navigateTo={navigateTo} />
-        </section>
-
-        {/* Section 9: Editor's Picks */}
-        <EditorsPicks navigateTo={navigateTo} />
 
         <HomeFaq navigateTo={navigateTo} />
 
@@ -314,15 +299,15 @@ export default function App() {
 
   if (isDedicatedLayout) {
     return (
-      <div className="min-h-screen bg-[#FAF8F5] text-[#1A1A1A]">
+      <div className="min-h-screen bg-[#FAF7F2] text-[#211D19]">
         <SEOHead currentPath={currentPath} />
-        <Suspense fallback={<div className="p-10 text-center text-sm text-[#8A847F]">Loading…</div>}>{renderCurrentView()}</Suspense>
+        <Suspense fallback={<div className="p-10 text-center text-sm text-[#6F655B]">Loading…</div>}>{renderCurrentView()}</Suspense>
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FAF8F5] text-[#1A1A1A] selection:bg-[#F6EAE8] selection:text-[#B85D6A]">
+    <div className="min-h-screen flex flex-col bg-[#FAF7F2] text-[#211D19] selection:bg-[#F6EAE8] selection:text-[#9E4455]">
       <SEOHead currentPath={currentPath} />
       {/* Section 1: Premium Navigation Bar */}
       <Navbar
@@ -339,7 +324,7 @@ export default function App() {
 
       {/* Dynamic Content Region */}
       <main className="flex-grow">
-        <Suspense fallback={<div className="p-10 text-center text-sm text-[#8A847F]">Loading…</div>}>{renderCurrentView()}</Suspense>
+        <Suspense fallback={<div className="p-10 text-center text-sm text-[#6F655B]">Loading…</div>}>{renderCurrentView()}</Suspense>
       </main>
 
       {/* Section 11: Editorial Footer with Legal & Trust Links */}

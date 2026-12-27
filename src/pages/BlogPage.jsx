@@ -77,33 +77,33 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
   const leadStory = formattedCmsArticles[0] || allEditorial[0];
 
   return (
-    <div className="bg-[#FAF8F5] min-h-screen text-[#1A1A1A] py-10">
+    <div className="bg-[#FAF7F2] min-h-screen text-[#211D19] py-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumb & Header */}
-        <div className="mb-8 border-b border-[#EFE8DA] pb-6">
-          <div className="flex items-center gap-2 text-xs text-[#8A847F] mb-3">
-            <button onClick={() => navigateTo('/')} className="hover:text-[#1A1A1A]">Home</button>
+        <div className="mb-8 border-b border-[#E9DFCE] pb-6">
+          <div className="flex items-center gap-2 text-xs text-[#6F655B] mb-3">
+            <button onClick={() => navigateTo('/')} className="hover:text-[#211D19]">Home</button>
             <span>/</span>
-            <span className="text-[#1A1A1A] font-semibold">Editorial Reviews &amp; CMS Hub</span>
+            <span className="text-[#211D19] font-semibold">Editorial Reviews &amp; CMS Hub</span>
           </div>
 
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div>
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#8A7147] mb-2">
-                <BookOpen className="w-3.5 h-3.5 text-[#A4895C]" />
+              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#75592F] mb-2">
+                <BookOpen className="w-3.5 h-3.5 text-[#84683C]" />
                 <span>The Capilorix Beauty Dispatch</span>
               </div>
-              <h1 className="text-3xl sm:text-5xl font-serif font-black text-[#1A1A1A]">
+              <h1 className="text-3xl sm:text-5xl font-serif font-black text-[#211D19]">
                 product guides &amp; ingredient guides
               </h1>
-              <p className="mt-2 text-sm text-[#5A5552] max-w-2xl font-light">
+              <p className="mt-2 text-sm text-[#4F4A46] max-w-2xl font-light">
                 Every formula evaluated by our editorial team, using published ingredient lists and merchant information. Explore {allEditorial.length} ingredient reviews and guides below.
               </p>
             </div>
 
-            <div className="text-xs text-[#8A847F] font-mono">
-              Archive: <span className="font-bold text-[#1A1A1A]">{filtered.length}</span> Published Stories
+            <div className="text-xs text-[#6F655B] font-mono">
+              Archive: <span className="font-bold text-[#211D19]">{filtered.length}</span> Published Stories
             </div>
           </div>
         </div>
@@ -112,19 +112,19 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
         {!searchTerm && selectedCategory === 'All' && selectedFormat === 'All' && leadStory && (
           <div 
             onClick={() => navigateTo(`/blog/${leadStory.slug}`)}
-            className="group cursor-pointer bg-[#FFFFFF] rounded-3xl border border-[#EFE8DA] hover:border-[#D4C3A3] shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden mb-12 grid grid-cols-1 lg:grid-cols-12"
+            className="group cursor-pointer bg-[#FFFFFF] rounded-3xl border border-[#E9DFCE] hover:border-[#D4C3A3] shadow-md hover:shadow-xl transition-all duration-300 overflow-hidden mb-12 grid grid-cols-1 lg:grid-cols-12"
           >
-            <div className="lg:col-span-7 relative h-72 sm:h-96 lg:h-auto overflow-hidden bg-[#FAF8F5]">
+            <div className="lg:col-span-7 relative h-72 sm:h-96 lg:h-auto overflow-hidden bg-[#FAF7F2]">
               <img loading="lazy" decoding="async" width="800" height="800"
                 src={leadStory.coverImage}
                 alt={leadStory.title}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute top-4 left-4 flex gap-2">
-                <span className="px-3 py-1 rounded-full bg-[#1A1A1A] text-white text-xs font-serif font-bold">
+                <span className="px-3 py-1 rounded-full bg-[#211D19] text-white text-xs font-serif font-bold">
                   Lead Story • Editorial Roundup
                 </span>
-                <span className="px-2.5 py-1 rounded-full bg-white/90 backdrop-blur-xs text-[#8A7147] text-xs font-bold uppercase tracking-wider font-mono">
+                <span className="px-2.5 py-1 rounded-full bg-white/90 backdrop-blur-xs text-[#75592F] text-xs font-bold uppercase tracking-wider font-mono">
                   {leadStory.category}
                 </span>
               </div>
@@ -132,38 +132,38 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
 
             <div className="lg:col-span-5 p-6 sm:p-8 lg:p-10 flex flex-col justify-between space-y-4">
               <div className="space-y-3">
-                <div className="flex items-center justify-between text-xs text-[#8A847F]">
-                  <span className="font-bold text-[#A4895C] uppercase tracking-wider font-mono">
+                <div className="flex items-center justify-between text-xs text-[#6F655B]">
+                  <span className="font-bold text-[#84683C] uppercase tracking-wider font-mono">
                     Editorial Guide
                   </span>
                 </div>
 
-                <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#1A1A1A] leading-snug group-hover:text-[#8A7147] transition-colors">
+                <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#211D19] leading-snug group-hover:text-[#75592F] transition-colors">
                   {leadStory.title}
                 </h2>
 
-                <p className="text-xs sm:text-sm text-[#5A5552] leading-relaxed font-light line-clamp-3">
+                <p className="text-xs sm:text-sm text-[#4F4A46] leading-relaxed font-light line-clamp-3">
                   {leadStory.excerpt}
                 </p>
               </div>
 
               <div className="pt-4 border-t border-[#F5EFE6]">
-                <div className="flex items-center justify-between text-xs text-[#8A847F] mb-3">
+                <div className="flex items-center justify-between text-xs text-[#6F655B] mb-3">
                   <div className="flex items-center gap-2">
                     <img loading="lazy" decoding="async" width="800" height="800"
                       src={leadStory.authorAvatar}
                       alt={leadStory.author}
                       className="w-6 h-6 rounded-full object-cover border border-[#D4C3A3]"
                     />
-                    <span className="font-medium text-[#1A1A1A]">{leadStory.author}</span>
+                    <span className="font-medium text-[#211D19]">{leadStory.author}</span>
                   </div>
-                  <span className="flex items-center gap-1 font-mono text-[11px]">
+                  <span className="flex items-center gap-1 font-mono text-xs">
                     <Clock className="w-3.5 h-3.5" />
                     {leadStory.readTime}
                   </span>
                 </div>
 
-                <div className="inline-flex items-center gap-2 text-xs font-bold text-[#1A1A1A] group-hover:text-[#A4895C] transition-colors">
+                <div className="inline-flex items-center gap-2 text-xs font-bold text-[#211D19] group-hover:text-[#84683C] transition-colors">
                   <span>Read Complete Investigation &amp; Product Breakdown</span>
                   <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
                 </div>
@@ -173,7 +173,7 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
         )}
 
         {/* Filter and Format Controls */}
-        <div className="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#EFE8DA] shadow-xs mb-8 space-y-4">
+        <div className="bg-[#FFFFFF] p-4 sm:p-5 rounded-2xl border border-[#E9DFCE] shadow-xs mb-8 space-y-4">
           <div className="flex flex-col lg:flex-row items-center justify-between gap-4">
             
             {/* Search */}
@@ -183,14 +183,14 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
                 placeholder="Search reviews by active ingredient, topic, or author..."
-                className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-xs sm:text-sm text-[#1A1A1A] placeholder-[#8A847F] focus:outline-none focus:border-[#A4895C]"
+                className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-xs sm:text-sm text-[#211D19] placeholder-[#6F655B] focus:outline-none focus:border-[#84683C]"
               />
-              <Search className="w-4 h-4 text-[#8A847F] absolute left-3.5 top-1/2 -translate-y-1/2" />
+              <Search className="w-4 h-4 text-[#6F655B] absolute left-3.5 top-1/2 -translate-y-1/2" />
             </div>
 
             {/* Format Pills */}
             <div className="flex items-center gap-1.5 overflow-x-auto w-full lg:w-auto pb-1 lg:pb-0 scrollbar-none">
-              <span className="text-xs font-semibold text-[#8A847F] mr-1 hidden sm:inline">Format:</span>
+              <span className="text-xs font-semibold text-[#6F655B] mr-1 hidden sm:inline">Format:</span>
               {[
                 { id: 'All', label: 'All Stories' },
                 { id: 'roundup', label: 'Best Roundups' },
@@ -203,8 +203,8 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
                   onClick={() => setSelectedFormat(fmt.id)}
                   className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
                     selectedFormat === fmt.id
-                      ? 'bg-[#1A1A1A] text-white shadow-xs'
-                      : 'bg-[#FAF8F5] text-[#5A5552] hover:text-[#1A1A1A] border border-[#EFE8DA]'
+                      ? 'bg-[#211D19] text-white shadow-xs'
+                      : 'bg-[#FAF7F2] text-[#4F4A46] hover:text-[#211D19] border border-[#E9DFCE]'
                   }`}
                 >
                   {fmt.label}
@@ -216,15 +216,15 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
 
           {/* Department Pills */}
           <div className="flex items-center gap-1.5 overflow-x-auto pt-3 border-t border-[#F5EFE6] scrollbar-none">
-            <span className="text-xs font-semibold text-[#8A847F] mr-1 hidden sm:inline">Department:</span>
+            <span className="text-xs font-semibold text-[#6F655B] mr-1 hidden sm:inline">Department:</span>
             {['All', ...mainCategories.map((c) => c.name)].map((cat) => (
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
                 className={`px-3 py-1 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
                   selectedCategory === cat
-                    ? 'bg-[#A4895C] text-white shadow-xs'
-                    : 'bg-[#FAF8F5] text-[#5A5552] hover:text-[#1A1A1A] border border-[#EFE8DA]'
+                    ? 'bg-[#84683C] text-white shadow-xs'
+                    : 'bg-[#FAF7F2] text-[#4F4A46] hover:text-[#211D19] border border-[#E9DFCE]'
                 }`}
               >
                 {cat}
@@ -239,53 +239,53 @@ export default function BlogPage({ navigateTo, initialCategory = 'All' }) {
             <div
               key={item.id}
               onClick={() => navigateTo(`/blog/${item.slug}`)}
-              className="group cursor-pointer bg-[#FFFFFF] rounded-2xl border border-[#EFE8DA] hover:border-[#D4C3A3] shadow-xs hover:shadow-lg transition-all duration-300 overflow-hidden flex flex-col justify-between"
+              className="group cursor-pointer bg-[#FFFFFF] rounded-2xl border border-[#E9DFCE] hover:border-[#D4C3A3] shadow-xs hover:shadow-lg transition-all duration-300 overflow-hidden flex flex-col justify-between"
             >
               <div>
-                <div className="relative h-48 sm:h-52 overflow-hidden bg-[#FAF8F5]">
+                <div className="relative h-48 sm:h-52 overflow-hidden bg-[#FAF7F2]">
                   <img loading="lazy" decoding="async" width="800" height="800"
                     src={item.coverImage}
                     alt={item.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute top-3 left-3 flex gap-1.5">
-                    <span className="px-2.5 py-0.5 rounded-full bg-[#1A1A1A]/90 backdrop-blur-xs text-white text-[10px] font-bold uppercase tracking-wider font-mono">
+                    <span className="px-2.5 py-0.5 rounded-full bg-[#211D19]/90 backdrop-blur-xs text-white text-xs font-bold uppercase tracking-wider font-mono">
                       {item.format}
                     </span>
-                    <span className="px-2.5 py-0.5 rounded-full bg-white/90 backdrop-blur-xs text-[#8A7147] text-[10px] font-bold uppercase tracking-wider capitalize font-mono">
+                    <span className="px-2.5 py-0.5 rounded-full bg-white/90 backdrop-blur-xs text-[#75592F] text-xs font-bold uppercase tracking-wider capitalize font-mono">
                       {item.category}
                     </span>
                   </div>
                 </div>
 
                 <div className="p-5 sm:p-6 space-y-3">
-                  <div className="flex items-center justify-between text-xs text-[#8A847F]">
+                  <div className="flex items-center justify-between text-xs text-[#6F655B]">
                     <div className="flex items-center gap-1.5">
                       <img loading="lazy" decoding="async" width="800" height="800"
                         src={item.authorAvatar}
                         alt={item.author}
-                        className="w-5 h-5 rounded-full object-cover border border-[#EFE8DA]"
+                        className="w-5 h-5 rounded-full object-cover border border-[#E9DFCE]"
                       />
-                      <span className="font-semibold text-[#1A1A1A]">{item.author}</span>
+                      <span className="font-semibold text-[#211D19]">{item.author}</span>
                     </div>
-                    <span className="font-mono text-[10px]">{item.readTime}</span>
+                    <span className="font-mono text-xs">{item.readTime}</span>
                   </div>
 
-                  <h3 className="text-lg font-serif font-bold text-[#1A1A1A] group-hover:text-[#A4895C] transition-colors leading-snug line-clamp-2">
+                  <h3 className="text-lg font-serif font-bold text-[#211D19] group-hover:text-[#84683C] transition-colors leading-snug line-clamp-2">
                     {item.title}
                   </h3>
 
-                  <p className="text-xs text-[#5A5552] font-light leading-relaxed line-clamp-3">
+                  <p className="text-xs text-[#4F4A46] font-light leading-relaxed line-clamp-3">
                     {item.excerpt}
                   </p>
                 </div>
               </div>
 
               <div className="p-5 sm:p-6 pt-0 border-t border-[#F5EFE6] mt-4 flex items-center justify-between text-xs">
-                <span className="font-mono text-[10px] text-[#8A847F] pt-3">
+                <span className="font-mono text-xs text-[#6F655B] pt-3">
                   Published: {item.date}
                 </span>
-                <span className="inline-flex items-center gap-1 font-bold text-[#1A1A1A] group-hover:text-[#A4895C] transition-colors pt-3">
+                <span className="inline-flex items-center gap-1 font-bold text-[#211D19] group-hover:text-[#84683C] transition-colors pt-3">
                   <span>Read Article</span>
                   <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
                 </span>

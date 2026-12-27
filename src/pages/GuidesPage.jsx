@@ -67,26 +67,26 @@ export default function GuidesPage({ navigateTo }) {
   ];
 
   return (
-    <div className="bg-[#FAF8F5] min-h-screen text-[#1A1A1A] py-10">
+    <div className="bg-[#FAF7F2] min-h-screen text-[#211D19] py-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-[#8A847F] mb-6">
-          <button onClick={() => navigateTo('/')} className="hover:text-[#1A1A1A]">Home</button>
+        <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs text-[#6F655B] mb-6">
+          <button onClick={() => navigateTo('/')} className="hover:text-[#211D19]">Home</button>
           <span>/</span>
-          <span className="text-[#1A1A1A] font-semibold">Editorial Guides</span>
+          <span className="text-[#211D19] font-semibold">Editorial Guides</span>
         </nav>
 
         {/* Header */}
         <header className="text-center max-w-3xl mx-auto mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#8A7147] mb-3">
-            <BookOpen className="w-3.5 h-3.5 text-[#A4895C]" />
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#75592F] mb-3">
+            <BookOpen className="w-3.5 h-3.5 text-[#84683C]" />
             <span>Ingredient Buyer Guides</span>
           </div>
-          <h1 className="text-3xl sm:text-5xl font-serif font-black text-[#1A1A1A]">
+          <h1 className="text-3xl sm:text-5xl font-serif font-black text-[#211D19]">
             Beauty &amp; Dermal Science Guides
           </h1>
-          <p className="mt-2 text-sm text-[#5A5552] font-light leading-relaxed">
+          <p className="mt-2 text-sm text-[#4F4A46] font-light leading-relaxed">
             In-depth ingredient explainers on active cosmetic chemistry, lipid barrier restoration, and how to make smarter beauty choices.
           </p>
         </header>
@@ -97,10 +97,10 @@ export default function GuidesPage({ navigateTo }) {
             <article
               key={guide.id}
               onClick={() => navigateTo(`/blog/${guide.targetSlug}`)}
-              className="group cursor-pointer bg-[#FFFFFF] rounded-3xl border border-[#EFE8DA] overflow-hidden shadow-xs hover:shadow-xl hover:border-[#D4C3A3] transition-all duration-300 flex flex-col justify-between"
+              className="group cursor-pointer bg-[#FFFFFF] rounded-3xl border border-[#E9DFCE] overflow-hidden shadow-xs hover:shadow-xl hover:border-[#D4C3A3] transition-all duration-300 flex flex-col justify-between"
             >
               <div>
-                <div className="relative h-56 w-full overflow-hidden bg-[#FAF8F5]">
+                <div className="relative h-56 w-full overflow-hidden bg-[#FAF7F2]">
                   <img
                     src={guide.image}
                     alt={guide.title}
@@ -108,14 +108,14 @@ export default function GuidesPage({ navigateTo }) {
                     loading="lazy"
                   />
                   <div className="absolute top-3 left-3">
-                    <span className="px-2.5 py-1 rounded-full bg-white/95 backdrop-blur-xs text-[10px] font-bold text-[#B85D6A] uppercase tracking-wider shadow-xs">
+                    <span className="px-2.5 py-1 rounded-full bg-white/95 backdrop-blur-xs text-xs font-bold text-[#9E4455] uppercase tracking-wider shadow-xs">
                       {guide.tag}
                     </span>
                   </div>
                 </div>
 
                 <div className="p-6 space-y-3">
-                  <div className="flex items-center justify-between text-xs text-[#8A847F]">
+                  <div className="flex items-center justify-between text-xs text-[#6F655B]">
                     <span>{guide.author}</span>
                     <span className="flex items-center gap-1 font-mono">
                       <Clock className="w-3.5 h-3.5" />
@@ -123,18 +123,18 @@ export default function GuidesPage({ navigateTo }) {
                     </span>
                   </div>
 
-                  <h2 className="text-lg font-serif font-bold text-[#1A1A1A] leading-snug group-hover:text-[#8A7147] transition-colors">
+                  <h2 className="text-lg font-serif font-bold text-[#211D19] leading-snug group-hover:text-[#75592F] transition-colors">
                     {guide.title}
                   </h2>
 
-                  <p className="text-xs text-[#5A5552] leading-relaxed line-clamp-3 font-light">
+                  <p className="text-xs text-[#4F4A46] leading-relaxed line-clamp-3 font-light">
                     {guide.excerpt}
                   </p>
                 </div>
               </div>
 
               <div className="p-6 pt-0">
-                <div className="pt-3 border-t border-[#F5EFE6] flex items-center justify-between text-xs font-bold text-[#1A1A1A] group-hover:text-[#B85D6A] transition-colors">
+                <div className="pt-3 border-t border-[#F5EFE6] flex items-center justify-between text-xs font-bold text-[#211D19] group-hover:text-[#9E4455] transition-colors">
                   <span>Read Full Guide</span>
                   <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
                 </div>

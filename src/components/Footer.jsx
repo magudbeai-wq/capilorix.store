@@ -12,7 +12,7 @@ export default function Footer({ navigateTo, onOpenQuiz }) {
   };
 
   return (
-    <footer className="bg-[#1A1A1A] text-[#FAF8F5] border-t border-[#2D2D2A] text-left">
+    <footer className="bg-[#211D19] text-[#FAF7F2] border-t border-[#2D2D2A] text-left">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         
         {/* Top 4-Column Grid */}
@@ -24,12 +24,12 @@ export default function Footer({ navigateTo, onOpenQuiz }) {
               <span className="text-3xl font-serif font-black tracking-widest text-white block">
                 CAPILORIX<span className="text-[#D4C3A3]">.</span>
               </span>
-              <span className="text-[10px] tracking-[0.25em] text-[#D4C3A3] uppercase font-semibold block mt-1">
+              <span className="text-xs tracking-[0.25em] text-[#D4C3A3] uppercase font-semibold block mt-1">
                 Discover Better Beauty. Make Smarter Choices.
               </span>
             </div>
 
-            <p className="text-xs text-[#A8A29E] leading-relaxed max-w-sm font-light">
+            <p className="text-sm text-[#CFC6B8] leading-relaxed max-w-sm">
               Capilorix is an independent beauty guide comparing ingredients, features and listed merchant prices for shoppers in the USA, UK, Canada, Australia and Europe. We are editors doing desk research — not doctors or a testing laboratory.
             </p>
 
@@ -49,12 +49,12 @@ export default function Footer({ navigateTo, onOpenQuiz }) {
           {/* Column 1: The 8 Main Departments */}
           <div>
             <h3 className="text-xs font-bold text-white uppercase tracking-wider mb-4 font-mono">
-              The 8 Departments
+              Shop by concern
             </h3>
-            <ul className="space-y-2 text-xs text-[#A8A29E]">
+            <ul className="space-y-1 text-sm text-[#CFC6B8]">
               {mainCategories.map((c) => (
                 <li key={c.slug}>
-                  <button onClick={() => handleNav(`/${c.slug}`)} className="hover:text-white transition-colors">
+                  <button onClick={() => handleNav(`/${c.slug}`)} className="hover:text-white transition-colors py-1.5 inline-block">
                     {c.name}
                   </button>
                 </li>
@@ -72,29 +72,29 @@ export default function Footer({ navigateTo, onOpenQuiz }) {
             <h3 className="text-xs font-bold text-white uppercase tracking-wider mb-4 font-mono">
               Editorial &amp; comparisons
             </h3>
-            <ul className="space-y-2.5 text-xs text-[#A8A29E]">
+            <ul className="space-y-1 text-sm text-[#CFC6B8]">
               <li>
-                <button onClick={() => handleNav('/reviews')} className="hover:text-white transition-colors">
+                <button onClick={() => handleNav('/reviews')} className="hover:text-white transition-colors py-1.5 inline-block">
                   Editorial Review Archive ({products.length} Posts)
                 </button>
               </li>
               <li>
-                <button onClick={() => handleNav('/comparisons')} className="hover:text-white transition-colors">
+                <button onClick={() => handleNav('/comparisons')} className="hover:text-white transition-colors py-1.5 inline-block">
                   Side-by-Side Comparison Matrix
                 </button>
               </li>
               <li>
-                <button onClick={() => handleNav('/guides')} className="hover:text-white transition-colors">
+                <button onClick={() => handleNav('/guides')} className="hover:text-white transition-colors py-1.5 inline-block">
                   Ingredient Buying Guides
                 </button>
               </li>
               <li>
-                <button onClick={() => handleNav('/how-we-review')} className="hover:text-white transition-colors">
-                  How We Review &amp; Test
+                <button onClick={() => handleNav('/how-we-review')} className="hover:text-white transition-colors py-1.5 inline-block">
+                  How We Review
                 </button>
               </li>
               <li>
-                <button onClick={() => handleNav('/editorial-policy')} className="hover:text-white transition-colors">
+                <button onClick={() => handleNav('/editorial-policy')} className="hover:text-white transition-colors py-1.5 inline-block">
                   Editorial &amp; Corrections Policy
                 </button>
               </li>
@@ -111,29 +111,29 @@ export default function Footer({ navigateTo, onOpenQuiz }) {
             <h3 className="text-xs font-bold text-white uppercase tracking-wider mb-4 font-mono">
               Trust &amp; Legal
             </h3>
-            <ul className="space-y-2.5 text-xs text-[#A8A29E]">
+            <ul className="space-y-1 text-sm text-[#CFC6B8]">
               <li>
-                <button onClick={() => handleNav('/about')} className="hover:text-white transition-colors">
+                <button onClick={() => handleNav('/about')} className="hover:text-white transition-colors py-1.5 inline-block">
                   About Capilorix
                 </button>
               </li>
               <li>
-                <button onClick={() => handleNav('/affiliate-disclosure')} className="hover:text-white transition-colors">
+                <button onClick={() => handleNav('/affiliate-disclosure')} className="hover:text-white transition-colors py-1.5 inline-block">
                   FTC Affiliate Disclosure
                 </button>
               </li>
               <li>
-                <button onClick={() => handleNav('/privacy-policy')} className="hover:text-white transition-colors">
+                <button onClick={() => handleNav('/privacy-policy')} className="hover:text-white transition-colors py-1.5 inline-block">
                   Privacy Policy (GDPR/CCPA)
                 </button>
               </li>
               <li>
-                <button onClick={() => handleNav('/terms')} className="hover:text-white transition-colors">
+                <button onClick={() => handleNav('/terms')} className="hover:text-white transition-colors py-1.5 inline-block">
                   Terms of Service &amp; Disclaimer
                 </button>
               </li>
               <li>
-                <button onClick={() => handleNav('/contact')} className="hover:text-white transition-colors">
+                <button onClick={() => handleNav('/contact')} className="hover:text-white transition-colors py-1.5 inline-block">
                   Contact Editorial Team
                 </button>
               </li>
@@ -143,25 +143,25 @@ export default function Footer({ navigateTo, onOpenQuiz }) {
         </div>
 
         {/* Transparent FTC Affiliate Disclosure & Compliance Banner */}
-        <div className="py-6 border-b border-[#2D2D2A] text-xs text-[#78716C] leading-relaxed space-y-2">
+        <div className="py-6 border-b border-[#2D2D2A] text-xs text-[#B9AEA0] leading-relaxed space-y-2">
           <p>
-            <strong className="text-[#A8A29E]">FTC Affiliate &amp; Commercial Disclosure:</strong> Capilorix participates in affiliate marketing programs including CJ Affiliate (Commission Junction) and direct merchant programs. When you click links to products from merchant listings and make a purchase, we may earn an affiliate commission at zero additional cost to you. Prices and stock shown here were listed at publication and can change at any time — the merchant page shows the current price.
+            <strong className="text-[#CFC6B8]">FTC Affiliate &amp; Commercial Disclosure:</strong> Capilorix participates in affiliate marketing programs including CJ Affiliate (Commission Junction) and direct merchant programs. When you click links to products from merchant listings and make a purchase, we may earn an affiliate commission at zero additional cost to you. Prices and stock shown here were listed at publication and can change at any time — the merchant page shows the current price.
           </p>
           <p>
-            <strong className="text-[#A8A29E]">Medical &amp; FDA Disclaimer:</strong> The content published on Capilorix is intended exclusively for educational, journalistic, and informational purposes. Our guides are not medical advice, diagnosis, or treatment. Consult a qualified healthcare professional about skin or scalp conditions.
+            <strong className="text-[#CFC6B8]">Medical &amp; FDA Disclaimer:</strong> The content published on Capilorix is intended exclusively for educational, journalistic, and informational purposes. Our guides are not medical advice, diagnosis, or treatment. Consult a qualified healthcare professional about skin or scalp conditions.
           </p>
         </div>
 
         {/* Bottom Copyright & Masthead */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#78716C]">
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#B9AEA0]">
           <div>
             © {new Date().getFullYear()} Capilorix Inc. All rights reserved. Discover Better Beauty. Make Smarter Choices.
           </div>
           <div className="flex items-center gap-6">
-            <button onClick={() => handleNav('/privacy-policy')} className="hover:text-[#A8A29E] transition-colors">Privacy</button>
-            <button onClick={() => handleNav('/terms')} className="hover:text-[#A8A29E] transition-colors">Terms</button>
-            <button onClick={() => handleNav('/affiliate-disclosure')} className="hover:text-[#A8A29E] transition-colors">Disclosures</button>
-            <button onClick={() => handleNav('/contact')} className="hover:text-[#A8A29E] transition-colors">Contact</button>
+            <button onClick={() => handleNav('/privacy-policy')} className="hover:text-[#CFC6B8] transition-colors">Privacy</button>
+            <button onClick={() => handleNav('/terms')} className="hover:text-[#CFC6B8] transition-colors">Terms</button>
+            <button onClick={() => handleNav('/affiliate-disclosure')} className="hover:text-[#CFC6B8] transition-colors">Disclosures</button>
+            <button onClick={() => handleNav('/contact')} className="hover:text-[#CFC6B8] transition-colors">Contact</button>
           </div>
         </div>
 

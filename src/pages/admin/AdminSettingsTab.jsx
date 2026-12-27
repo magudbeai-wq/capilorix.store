@@ -85,29 +85,29 @@ export default function AdminSettingsTab({ onDataReload }) {
       )}
 
       {/* Database Backup & Restore */}
-      <div className="bg-[#FFFFFF] p-6 rounded-2xl border border-[#EFE8DA] shadow-xs space-y-4">
-        <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#A4895C]">
-          <Database className="w-4 h-4 text-[#A4895C]" />
+      <div className="bg-[#FFFFFF] p-6 rounded-2xl border border-[#E9DFCE] shadow-xs space-y-4">
+        <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#84683C]">
+          <Database className="w-4 h-4 text-[#84683C]" />
           <span>Data Storage &amp; Disaster Recovery</span>
         </div>
-        <h3 className="text-xl font-serif font-black text-[#1A1A1A]">
+        <h3 className="text-xl font-serif font-black text-[#211D19]">
           Backup &amp; Restore Catalog
         </h3>
-        <p className="text-xs text-[#8A847F] max-w-2xl">
+        <p className="text-xs text-[#6F655B] max-w-2xl">
           Export your entire verified product catalog, editorial reviews, and outbound links as a single JSON file. You can restore this backup at any time or commit it to your repository.
         </p>
 
         <div className="flex flex-wrap items-center gap-3 pt-2">
           <button
             onClick={handleExportAll}
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#1A1A1A] text-white text-xs font-semibold hover:bg-[#2C2926] transition-all"
+            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#211D19] text-white text-xs font-semibold hover:bg-[#2C2926] transition-all"
           >
             <Download className="w-4 h-4 text-[#D4C3A3]" />
             <span>Export Complete JSON Backup</span>
           </button>
 
-          <label className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] text-[#1A1A1A] text-xs font-semibold hover:bg-[#F2ECE4] cursor-pointer transition-all">
-            <Upload className="w-4 h-4 text-[#A4895C]" />
+          <label className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] text-[#211D19] text-xs font-semibold hover:bg-[#F2ECE4] cursor-pointer transition-all">
+            <Upload className="w-4 h-4 text-[#84683C]" />
             <span>Restore from JSON File</span>
             <input
               type="file"
@@ -128,67 +128,67 @@ export default function AdminSettingsTab({ onDataReload }) {
       </div>
 
       {/* Affiliate Network API Hooks */}
-      <div className="bg-[#FFFFFF] p-6 rounded-2xl border border-[#EFE8DA] shadow-xs space-y-4">
-        <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#A4895C]">
-          <Key className="w-4 h-4 text-[#A4895C]" />
+      <div className="bg-[#FFFFFF] p-6 rounded-2xl border border-[#E9DFCE] shadow-xs space-y-4">
+        <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#84683C]">
+          <Key className="w-4 h-4 text-[#84683C]" />
           <span>Affiliate Network API Hooks (CJ Affiliate &amp; Impact.com)</span>
         </div>
-        <h3 className="text-xl font-serif font-black text-[#1A1A1A]">
+        <h3 className="text-xl font-serif font-black text-[#211D19]">
           Network Credentials &amp; Automatic Feed Sync
         </h3>
-        <p className="text-xs text-[#8A847F] max-w-2xl">
+        <p className="text-xs text-[#6F655B] max-w-2xl">
           All catalog products currently use verified manual tracking links with sub-IDs. When your developer API tokens are issued by CJ or Impact, configure them below for automated price and stock synchronization.
         </p>
 
         <form onSubmit={handleSaveApiKeys} className="space-y-4 pt-2 text-xs">
           
-          <div className="p-4 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] space-y-3">
-            <h4 className="font-bold text-[#1A1A1A] text-sm">Commission Junction (CJ Affiliate) API</h4>
+          <div className="p-4 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] space-y-3">
+            <h4 className="font-bold text-[#211D19] text-sm">Commission Junction (CJ Affiliate) API</h4>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
-                <label className="block text-[11px] font-bold text-[#5A5552] uppercase mb-1">Publisher ID (PID)</label>
+                <label className="block text-xs font-bold text-[#4F4A46] uppercase mb-1">Publisher ID (PID)</label>
                 <input
                   type="text"
                   value={cjPublisherId}
                   onChange={(e) => setCjPublisherId(e.target.value)}
                   placeholder="e.g. 7819130"
-                  className="w-full px-3 py-2 rounded-xl bg-white border border-[#EFE8DA] text-[#1A1A1A] font-mono text-[11px]"
+                  className="w-full px-3 py-2 rounded-xl bg-white border border-[#E9DFCE] text-[#211D19] font-mono text-xs"
                 />
               </div>
               <div>
-                <label className="block text-[11px] font-bold text-[#5A5552] uppercase mb-1">Personal Access Token (Key)</label>
+                <label className="block text-xs font-bold text-[#4F4A46] uppercase mb-1">Personal Access Token (Key)</label>
                 <input
                   type="password"
                   value={cjApiKey}
                   onChange={(e) => setCjApiKey(e.target.value)}
                   placeholder="••••••••••••••••••••••••"
-                  className="w-full px-3 py-2 rounded-xl bg-white border border-[#EFE8DA] text-[#1A1A1A] font-mono text-[11px]"
+                  className="w-full px-3 py-2 rounded-xl bg-white border border-[#E9DFCE] text-[#211D19] font-mono text-xs"
                 />
               </div>
             </div>
           </div>
 
-          <div className="p-4 rounded-xl bg-[#FAF8F5] border border-[#EFE8DA] space-y-3">
-            <h4 className="font-bold text-[#1A1A1A] text-sm">Impact.com REST API</h4>
+          <div className="p-4 rounded-xl bg-[#FAF7F2] border border-[#E9DFCE] space-y-3">
+            <h4 className="font-bold text-[#211D19] text-sm">Impact.com REST API</h4>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <div>
-                <label className="block text-[11px] font-bold text-[#5A5552] uppercase mb-1">Account SID</label>
+                <label className="block text-xs font-bold text-[#4F4A46] uppercase mb-1">Account SID</label>
                 <input
                   type="text"
                   value={impactSid}
                   onChange={(e) => setImpactSid(e.target.value)}
                   placeholder="e.g. IRxxxxxxxx"
-                  className="w-full px-3 py-2 rounded-xl bg-white border border-[#EFE8DA] text-[#1A1A1A] font-mono text-[11px]"
+                  className="w-full px-3 py-2 rounded-xl bg-white border border-[#E9DFCE] text-[#211D19] font-mono text-xs"
                 />
               </div>
               <div>
-                <label className="block text-[11px] font-bold text-[#5A5552] uppercase mb-1">Auth Token</label>
+                <label className="block text-xs font-bold text-[#4F4A46] uppercase mb-1">Auth Token</label>
                 <input
                   type="password"
                   value={impactToken}
                   onChange={(e) => setImpactToken(e.target.value)}
                   placeholder="••••••••••••••••••••••••"
-                  className="w-full px-3 py-2 rounded-xl bg-white border border-[#EFE8DA] text-[#1A1A1A] font-mono text-[11px]"
+                  className="w-full px-3 py-2 rounded-xl bg-white border border-[#E9DFCE] text-[#211D19] font-mono text-xs"
                 />
               </div>
             </div>
@@ -197,7 +197,7 @@ export default function AdminSettingsTab({ onDataReload }) {
           <div className="flex justify-end pt-2">
             <button
               type="submit"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#1A1A1A] text-white font-semibold text-xs uppercase tracking-wider hover:bg-[#2C2926]"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#211D19] text-white font-semibold text-xs uppercase tracking-wider hover:bg-[#2C2926]"
             >
               <Save className="w-3.5 h-3.5 text-[#D4C3A3]" />
               <span>Save Network Configuration</span>

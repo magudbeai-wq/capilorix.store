@@ -83,10 +83,10 @@ export default function AdminLayout({ navigateTo, onLogout }) {
   ];
 
   return (
-    <div className="min-h-screen bg-[#FAF8F5] text-[#1A1A1A] flex flex-col">
+    <div className="min-h-screen bg-[#FAF7F2] text-[#211D19] flex flex-col">
       
       {/* Top Admin Masthead */}
-      <header className="bg-[#1A1A1A] text-white border-b border-[#2C2926] sticky top-0 z-40">
+      <header className="bg-[#211D19] text-white border-b border-[#2C2926] sticky top-0 z-40">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             
@@ -105,7 +105,7 @@ export default function AdminLayout({ navigateTo, onLogout }) {
 
               <div className="flex items-center gap-2">
                 <span className="font-serif font-black tracking-wider text-base text-white">CAPILORIX</span>
-                <span className="px-2 py-0.5 rounded-full bg-[#A4895C]/20 border border-[#A4895C]/40 text-[#D4C3A3] text-[10px] font-semibold uppercase tracking-wider">
+                <span className="px-2 py-0.5 rounded-full bg-[#84683C]/20 border border-[#84683C]/40 text-[#D4C3A3] text-xs font-semibold uppercase tracking-wider">
                   Admin Console
                 </span>
               </div>
@@ -116,7 +116,7 @@ export default function AdminLayout({ navigateTo, onLogout }) {
               <div className="hidden md:flex items-center gap-2.5 text-xs text-right">
                 <div>
                   <div className="font-bold text-white">{currentUser?.name || 'Administrator'}</div>
-                  <div className="text-[10px] text-[#D4C3A3] font-mono">{currentUser?.email || 'magudbeai@gmail.com'}</div>
+                  <div className="text-xs text-[#D4C3A3] font-mono">{currentUser?.email || 'magudbeai@gmail.com'}</div>
                 </div>
                 <img
                   src={currentUser?.avatar}
@@ -148,11 +148,11 @@ export default function AdminLayout({ navigateTo, onLogout }) {
                   onClick={() => setActiveTab(item.id)}
                   className={`flex items-center gap-2 px-3.5 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
                     isActive
-                      ? 'bg-[#FFFFFF] text-[#1A1A1A] shadow-xs'
+                      ? 'bg-[#FFFFFF] text-[#211D19] shadow-xs'
                       : 'text-white/70 hover:text-white hover:bg-white/10'
                   }`}
                 >
-                  <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-[#A4895C]' : 'text-white/60'}`} />
+                  <Icon className={`w-3.5 h-3.5 ${isActive ? 'text-[#84683C]' : 'text-white/60'}`} />
                   <span>{item.label}</span>
                 </button>
               );
@@ -215,10 +215,10 @@ export default function AdminLayout({ navigateTo, onLogout }) {
       </main>
 
       {/* Admin Footer */}
-      <footer className="border-t border-[#EFE8DA] bg-white py-4 text-center text-xs text-[#8A847F]">
+      <footer className="border-t border-[#E9DFCE] bg-white py-4 text-center text-xs text-[#6F655B]">
         <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2">
           <span>Capilorix Beauty Editorial Architecture • Internal Management Mode</span>
-          <span className="font-mono text-[11px]">System Status: All {products.length} Commercial Links Operational</span>
+          <span className="font-mono text-xs">System Status: All {products.length} Commercial Links Operational</span>
         </div>
       </footer>
 
