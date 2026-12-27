@@ -3,6 +3,140 @@
 // Target Markets: USA, UK, Canada, Australia & Europe
 
 export const products = [
+{
+  "id": "ecosmetics-skinceuticals-ce-ferulic-1oz",
+  "slug": "skinceuticals-ce-ferulic-review",
+  "adId": "14096339",
+  "advertiserId": "5384937",
+  "sku": "11042322",
+  "name": "SkinCeuticals C E Ferulic (1 oz)",
+  "brand": "SkinCeuticals",
+  "merchant": "eCosmetics.com (CJ Affiliate)",
+  "category": "Skincare",
+  "price": 185,
+  "originalPrice": 185,
+  "discountPercent": 0,
+  "currency": "$",
+  "badge": "15% Vitamin C \u2022 Morning antioxidant",
+  "badgeColor": "champagne",
+  "image": "https://www.ecosmetics.com/wp-content/uploads/2023/01/SkinCeuticals-C-E-Ferulic-1oz-635494363210-3.jpg",
+  "affiliateUrl": "https://www.dpbolvw.net/click-101917646-14096339?url=https%3A%2F%2Fwww.ecosmetics.com%2Fproduct%2Fc-e-ferulic-high-potency-2%2F%3Fattribute_pa_skinceuticals_size%3Dskinceuticals_1oz",
+  "destinationUrl": "https://www.ecosmetics.com/product/c-e-ferulic-high-potency-2/?attribute_pa_skinceuticals_size=skinceuticals_1oz",
+  "inStock": true,
+  "targetAudience": "For normal, dry or sensitive skin with dullness and uneven tone who want a premium morning vitamin C step under moisturizer and SPF.",
+  "skinType": "Dull, uneven tone; normal to dry skin",
+  "keyIngredients": [
+    "15% pure vitamin C (L-ascorbic acid)",
+    "1% vitamin E",
+    "0.5% ferulic acid"
+  ],
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 27, 2026",
+  "readTime": "5 min read",
+  "blogTitle": "SkinCeuticals C E Ferulic Review: Is the $185 Vitamin C Serum Worth It?",
+  "blogSummary": "15% pure vitamin C with 1% vitamin E and 0.5% ferulic acid \u2014 the prestige morning antioxidant, honestly weighed against Triple Lipid Restore. Who should buy it first, who should fix dryness first. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "15% pure vitamin C, 1% vitamin E and 0.5% ferulic acid, per the merchant/manufacturer description",
+    "Morning antioxidant step designed to sit under moisturizer and daily SPF",
+    "Made for normal, dry and sensitive skin types, per the listing; 0.5 oz ($82) and 1 oz ($185) sizes listed \u2014 confirm price at the merchant",
+    "In stock in the CJ product feed checked 2026-12-27; merchant page price/stock to confirm before ordering"
+  ],
+  "pros": [
+    "Clear, published percentages (15/1/0.5) instead of a vague vitamin C claim",
+    "One morning step targets dullness and uneven tone without adding a night active",
+    "Smaller 0.5 oz size listed at $82 lets you test tolerance before the $185 bottle"
+  ],
+  "cons": [
+    "Premium price: $185 for 1 oz \u2014 compare Triple Lipid Restore first if dryness is your main problem",
+    "Pure vitamin C can tingle on sensitive skin; patch-test and introduce slowly",
+    "It does not replace moisturizer or SPF, and listed price/stock must be confirmed at eCosmetics"
+  ],
+  "verdict": "Choose C E Ferulic if dullness and uneven tone are your main concern, your barrier feels comfortable, and you will wear SPF daily. Choose Triple Lipid Restore first if your skin is dry, tight or mature-feeling \u2014 comfort first, brightening second. Confirm the current price at eCosmetics before buying.",
+  "mainCategory": "skincare",
+  "subCategory": "Serums",
+  "secondaryCategories": [
+    "skincare"
+  ],
+  "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2023/01/SkinCeuticals-C-E-Ferulic-1oz-635494363210-3.jpg",
+  "galleryImages": [
+    "https://www.ecosmetics.com/wp-content/uploads/2023/01/SkinCeuticals-C-E-Ferulic-1oz-635494363210-3.jpg"
+  ],
+  "fullReviewSections": {
+    "formula": "The listing states 15% pure vitamin C, 1% vitamin E and 0.5% ferulic acid. Vitamin C is commonly used for dullness and uneven tone; vitamin E and ferulic acid are included as supporting antioxidants in the manufacturer's tri-antioxidant blend. Percentages are published, which makes comparison easier than blends that hide strength.",
+    "testing": "Desk research only: we compared the CJ feed listing (in stock, $185 for 1 oz, $82 for 0.5 oz), the stated percentages, and our closest alternative, Triple Lipid Restore 2:4:2. We did not personally test this product.",
+    "howToUse": "Use in the morning on clean, dry skin, then moisturizer and SPF, following the manufacturer's directions. Patch-test first; if it tingles strongly or your barrier is irritated, pause and fix dryness first.",
+    "whoShouldBuy": "Best for normal to dry skin with dullness and uneven tone and a comfortable barrier. Skip or delay if skin is currently irritated, very dry and tight, or if $185 does not fit \u2014 our A vs B comparison shows when Triple Lipid comes first.",
+    "faq": "C E Ferulic or Triple Lipid first? Brightening concern with comfortable skin: C E Ferulic. Dry, tight, mature-feeling skin: Triple Lipid first. Which size? 0.5 oz listed $82 to test tolerance; 1 oz listed $185. Does it replace SPF? No \u2014 wear SPF daily. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "SkinCeuticals C E Ferulic 1 oz bottle listed at eCosmetics.com"
+},
+{
+  "id": "ecosmetics-skinceuticals-triple-lipid-restore-16oz",
+  "slug": "skinceuticals-triple-lipid-restore-review",
+  "adId": "14096339",
+  "advertiserId": "5384937",
+  "sku": "11043078",
+  "name": "SkinCeuticals Triple Lipid Restore 2:4:2 (1.6 oz)",
+  "brand": "SkinCeuticals",
+  "merchant": "eCosmetics.com (CJ Affiliate)",
+  "category": "Skincare",
+  "price": 155,
+  "originalPrice": 155,
+  "discountPercent": 0,
+  "currency": "$",
+  "badge": "2:4:2 lipids \u2022 Dry mature skin",
+  "badgeColor": "champagne",
+  "image": "https://www.ecosmetics.com/wp-content/uploads/2024/01/SkinCeuticals-Triple-Lipid-Restore-242-1.6oz-3606000435087.jpg",
+  "affiliateUrl": "https://www.jdoqocy.com/click-101917646-14096339?url=https%3A%2F%2Fwww.ecosmetics.com%2Fproduct%2Ftriple-lipid-restore-242-3%2F%3Fattribute_pa_skinceuticals_size%3D1-6oz",
+  "destinationUrl": "https://www.ecosmetics.com/product/triple-lipid-restore-242-3/?attribute_pa_skinceuticals_size=1-6oz",
+  "inStock": true,
+  "targetAudience": "For dry, tight, mature-feeling skin that needs lipid-rich moisturizer comfort before adding brightening actives.",
+  "skinType": "Dry, tight, mature-feeling skin",
+  "keyIngredients": [
+    "2% pure ceramides",
+    "4% natural cholesterol",
+    "2% fatty acids"
+  ],
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 27, 2026",
+  "readTime": "5 min read",
+  "blogTitle": "SkinCeuticals Triple Lipid Restore 2:4:2 Review: Dry Skin First, Actives Second",
+  "blogSummary": "2% ceramides, 4% cholesterol, 2% fatty acids in a light cream for dry, mature-feeling skin \u2014 when this $155 moisturizer should come before C E Ferulic. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "2% pure ceramides, 4% natural cholesterol and 2% fatty acids \u2014 the 2:4:2 ratio in the name, per the listing",
+    "Light, quick-absorbing cream texture described by the manufacturer, not a heavy balm",
+    "Sizes listed: 0.5 oz $65, 1.6 oz $155, 4 oz $260 \u2014 confirm price at the merchant",
+    "In stock in the CJ product feed checked 2026-12-27"
+  ],
+  "pros": [
+    "Published lipid percentages make the formula easy to compare",
+    "Comfort-first step for dry, tight skin that stings with actives",
+    "Smaller 0.5 oz size listed at $65 to test before the $155 jar"
+  ],
+  "cons": [
+    "Premium moisturizer price: $155 for 1.6 oz",
+    "No vitamin C or retinoid \u2014 it will not do the brightening step",
+    "Confirm listed price/stock at eCosmetics before ordering"
+  ],
+  "verdict": "Choose Triple Lipid Restore first if your skin is dry, tight or mature-feeling and actives sting. Add C E Ferulic later for dullness once skin feels comfortable. Confirm the current price at eCosmetics before buying.",
+  "mainCategory": "skincare",
+  "subCategory": "Moisturizers",
+  "secondaryCategories": [
+    "skincare"
+  ],
+  "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2024/01/SkinCeuticals-Triple-Lipid-Restore-242-1.6oz-3606000435087.jpg",
+  "galleryImages": [
+    "https://www.ecosmetics.com/wp-content/uploads/2024/01/SkinCeuticals-Triple-Lipid-Restore-242-1.6oz-3606000435087.jpg"
+  ],
+  "fullReviewSections": {
+    "formula": "The listing states 2% pure ceramides, 4% natural cholesterol and 2% fatty acids. Ceramides are commonly used to support a dry, tight-feeling skin barrier; cholesterol and fatty acids are skin-identical lipids included to replenish what dry, mature-feeling skin lacks.",
+    "testing": "Desk research only: we compared the CJ feed listing (in stock, $155 for 1.6 oz), the stated 2:4:2 percentages, and C E Ferulic as the alternative first purchase. We did not personally test this product.",
+    "howToUse": "Apply as your moisturizer step, morning and/or night, following the manufacturer's directions. In the morning, finish with SPF. Introduce one new product at a time.",
+    "whoShouldBuy": "Best for dry, tight, mature-feeling skin, especially in winter or when actives sting. Skip if you mainly want brightening and your skin already feels comfortable \u2014 C E Ferulic fits that goal; see our A vs B comparison.",
+    "faq": "Triple Lipid or C E Ferulic first? Dry/tight skin: Triple Lipid first. Dullness with comfortable skin: C E Ferulic. Which size? 0.5 oz listed $65 to test; 1.6 oz listed $155. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "SkinCeuticals Triple Lipid Restore 2:4:2 1.6 oz jar listed at eCosmetics.com"
+},
   {
     "id": "ecosmetics-nutrafol-postpartum-3pack",
     "slug": "nutrafol-postpartum-review",

@@ -315,6 +315,28 @@ export const comparisons = [
       { useCase: 'Lowest commitment start', pick: 'B', why: 'Single bottle listed at $79; Postpartum single bottle is also $79, 3-pack $209 — confirm at eCosmetics.' },
     ],
   },
+  {
+    slug: 'skinceuticals-ce-ferulic-vs-triple-lipid-restore',
+    aSlug: 'skinceuticals-ce-ferulic-review',
+    bSlug: 'skinceuticals-triple-lipid-restore-review',
+    question: 'SkinCeuticals C E Ferulic vs Triple Lipid Restore — which first?',
+    pinHeadline: 'Dull or dry? SkinCeuticals first pick',
+    chooseA: [
+      'Dullness and uneven tone are your main concern and your barrier feels comfortable.',
+      'You want 15% pure vitamin C with 1% vitamin E and 0.5% ferulic acid each morning.',
+      'You will wear SPF daily — vitamin C never replaces it.',
+    ],
+    chooseB: [
+      'Your skin is dry, tight or mature-feeling and actives sting.',
+      'You want 2% ceramides, 4% cholesterol and 2% fatty acids for comfort first.',
+      'Winter dryness is the problem to solve before brightening.',
+    ],
+    verdict: [
+      { useCase: 'Dull, uneven tone, comfortable skin', pick: 'A', why: 'Morning antioxidant step; 1 oz listed $185, 0.5 oz $82 to test.' },
+      { useCase: 'Dry, tight, mature-feeling skin', pick: 'B', why: 'Lipid moisturizer first; 1.6 oz listed $155, 0.5 oz $65 to test.' },
+      { useCase: 'Both concerns', pick: 'B', why: 'Comfort first, then add C E Ferulic once skin tolerates actives.' },
+    ],
+  },
 ];
 
 export function getComparison(slug) {
