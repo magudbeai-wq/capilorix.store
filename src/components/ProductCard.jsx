@@ -22,7 +22,7 @@ export default function ProductCard({ product, rank, navigateTo }) {
   const [currentImg, setCurrentImg] = useState(product.frontImage || product.image);
 
   return (
-    <article className="bg-[#FFFFFF] rounded-3xl border border-[#E9DFCE] hover:border-[#C9AF82] shadow-[0_2px_14px_-4px_rgba(33,29,25,0.08)] hover:shadow-[0_16px_36px_-14px_rgba(33,29,25,0.22)] transition-all duration-300 overflow-hidden text-[#211D19] flex flex-col justify-between">
+    <article className="bg-[#FFFFFF] rounded-2xl border border-[#E9DFCE] hover:border-[#C9AF82] shadow-[0_2px_14px_-4px_rgba(33,29,25,0.08)] hover:shadow-[0_16px_36px_-14px_rgba(33,29,25,0.22)] transition-all duration-300 overflow-hidden text-[#211D19] flex flex-col justify-between">
       
       {/* 1. Card Top Ribbon */}
       <div className="flex flex-wrap items-center justify-between gap-2 px-5 sm:px-6 py-3 bg-[#FDFBF7] border-b border-[#E9DFCE]">

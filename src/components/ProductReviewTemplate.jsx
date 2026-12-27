@@ -97,7 +97,7 @@ export default function ProductReviewTemplate({ product, products = [], navigate
             </span>
           </div>
 
-          <h1 className="text-3xl sm:text-5xl font-serif font-black text-[#211D19] leading-tight">
+          <h1 className="text-3xl sm:text-5xl font-serif font-semibold text-[#211D19] leading-tight">
             {product.blogTitle || `${product.name}: Comprehensive ingredient review & Lab Analysis`}
           </h1>
 
@@ -123,7 +123,12 @@ export default function ProductReviewTemplate({ product, products = [], navigate
         </header>
 
         {/* Benefit-first summary: who it is for, why choose it, A/B links */}
-        <section aria-label="Who this is for" className="p-5 sm:p-6 rounded-3xl bg-[#FFFFFF] border border-[#D4C3A3] space-y-3">
+        <section aria-label="Quick answer" className="quick-answer space-y-3">
+          <h2>Quick answer</h2>
+          <p className="text-base text-[#211D19] leading-relaxed">
+            <strong>{product.brand} {product.name}</strong> — {getBenefits(product).bestFor.replace('Best for: ', 'best for ')}.
+            Listed at {product.currency}{product.price} from {product.merchant}; confirm the current price before ordering.
+          </p>
           <p className="text-sm font-bold text-[#3D7055]">{getBenefits(product).bestFor}</p>
           <ul className="space-y-1.5 text-sm text-[#4F4A46]">
             {getBenefits(product).bullets.map((line, i) => (

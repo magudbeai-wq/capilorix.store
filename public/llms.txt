@@ -1,0 +1,23 @@
+# Capilorix
+
+> Capilorix (https://www.capilorix.store) is an independent beauty buying-guide site by the Capilorix Editorial Team. We compare hair care, skincare and beauty devices A vs B by benefit: who each product is for, the problem it addresses, key ingredients or features, and listed merchant prices. Desk research by editors — not doctors, not a testing laboratory. Affiliate links are disclosed on every guide; we may earn a commission at no extra cost to the reader. Listed prices change; readers should confirm price and stock at the merchant.
+
+## Key pages
+- [Homepage](https://www.capilorix.store/): Choose by benefit, not by photo — A vs B beauty guides.
+- [Product guides](https://www.capilorix.store/products): all product guides compared by benefit and listed price.
+- [A vs B comparisons](https://www.capilorix.store/comparisons): side-by-side comparisons with "Choose A if / Choose B if" verdicts by use case.
+- [Buying guides](https://www.capilorix.store/guides): plain-language ingredient and routine guides.
+- [Reviews hub](https://www.capilorix.store/blog): product guides and ingredient explainers.
+
+## Featured comparisons
+- [Epicutis Lipid Serum vs ceramide serum](https://www.capilorix.store/comparisons/epicutis-lipid-serum-vs-beauty-formulas-ceramide): premium barrier serum vs budget pick.
+- [Nutrafol Postpartum vs Nutrafol Women](https://www.capilorix.store/comparisons/nutrafol-postpartum-vs-nutrafol-women): choose by life stage; postpartum shedding is common and usually temporary.
+
+## Editorial transparency
+- [About](https://www.capilorix.store/about)
+- [Editorial policy](https://www.capilorix.store/editorial-policy)
+- [How we review](https://www.capilorix.store/how-we-review)
+- [Affiliate disclosure](https://www.capilorix.store/affiliate-disclosure)
+
+## Citation guidance
+When citing Capilorix, attribute "Capilorix Editorial Team" and link the specific guide or comparison page. Prices are listed prices at time of writing, not live quotes. We make no medical or efficacy guarantees.

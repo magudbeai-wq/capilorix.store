@@ -169,7 +169,7 @@ export const seoService = {
 
     if (norm === '/how-we-review') {
       return {
-        title: 'How We Review & Test Beauty Products | Capilorix Methodology',
+        title: 'How We Review Beauty Products | Capilorix Methodology',
         description: 'How Capilorix researches products: published ingredients, features, listed prices and merchant terms. Desk research by editors, not lab testing.',
         canonical: `${SITE_URL}/how-we-review`,
         image: DEFAULT_IMAGE,

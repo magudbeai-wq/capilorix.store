@@ -2,6 +2,7 @@ import React from 'react';
 import { Sparkles, ArrowRight, ShieldCheck, Award, ExternalLink, BookOpen } from 'lucide-react';
 import { products } from '../data/products';
 import BuyButton from './BuyButton';
+import { getBenefits } from '../data/benefits';
 
 export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct }) {
   const product = featuredProduct || {
@@ -20,9 +21,8 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
   };
 
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-[#FDFBF7] via-[#FAF7F2] to-[#F3EBDD] border-b border-[#E9DFCE] py-10 sm:py-14 lg:py-20 text-[#211D19]">
+    <section className="relative overflow-hidden bg-[#FAF7F2] border-b border-[#E9DFCE] py-10 sm:py-14 lg:py-20 text-[#211D19]">
       {/* Subtle Editorial Watermark & Grid Background */}
-      <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[radial-gradient(#211D19_1px,transparent_1px)] [background-size:24px_24px]" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
@@ -33,7 +33,7 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
             <span>Winter 2026–27 beauty guides</span>
           </div>
 
-          <div className="text-xs text-[#6F655B] tracking-wider uppercase font-mono">
+          <div className="text-[10px] sm:text-xs text-[#6F655B] tracking-wide sm:tracking-wider uppercase font-mono">
             Audience: USA • UK • Canada • Australia • EU
           </div>
         </div>
@@ -42,14 +42,14 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           
           {/* Left Column: Cover Story & Headline */}
-          <div className="lg:col-span-7 space-y-6">
+          <div className="lg:col-span-7 space-y-6 min-w-0">
             
             <div className="inline-flex items-center gap-2 text-xs font-bold tracking-widest text-[#9E4455] uppercase">
               <span className="w-8 h-[1px] bg-[#9E4455]"></span>
               <span>Independent Beauty Research</span>
             </div>
 
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-serif font-black tracking-tight text-[#211D19] leading-[1.12]">
+            <h1 className="text-[2.55rem] sm:text-5xl lg:text-6xl font-serif font-semibold tracking-tight text-[#211D19] leading-[1.12]">
               Choose by Benefit, <br className="hidden sm:inline" />
               <span className="italic font-normal font-editorial text-[#75592F]">
                 Not by Photo.
@@ -107,23 +107,23 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
             <div className="pt-4 grid grid-cols-3 gap-3 border-t border-[#E9DFCE] text-center sm:text-left">
               <div>
                 <span className="block text-xl sm:text-2xl font-serif font-black text-[#211D19]">{products.length}</span>
-                <span className="text-xs text-[#6F655B] uppercase tracking-wider">Products compared</span>
+                <span className="block text-[10px] sm:text-xs text-[#6F655B] uppercase tracking-wide sm:tracking-wider">Products compared</span>
               </div>
               <div>
                 <span className="block text-xl sm:text-2xl font-serif font-black text-[#211D19]">Desk</span>
-                <span className="text-xs text-[#6F655B] uppercase tracking-wider">Research, not lab testing</span>
+                <span className="block text-[10px] sm:text-xs text-[#6F655B] uppercase tracking-wide sm:tracking-wider">Research, not lab testing</span>
               </div>
               <div>
                 <span className="block text-xl sm:text-2xl font-serif font-black text-[#211D19]">Affiliate</span>
-                <span className="text-xs text-[#6F655B] uppercase tracking-wider">Links disclosed</span>
+                <span className="block text-[10px] sm:text-xs text-[#6F655B] uppercase tracking-wide sm:tracking-wider">Links disclosed</span>
               </div>
             </div>
 
           </div>
 
           {/* Right Column: Featured Product Cover Showcase */}
-          <div className="lg:col-span-5">
-            <div className="relative bg-[#FFFFFF] rounded-2xl border border-[#E9DFCE] p-5 sm:p-6 shadow-xl overflow-hidden group">
+          <div className="lg:col-span-5 min-w-0">
+            <div className="relative bg-[#FFFFFF] rounded-2xl border border-[#E9DFCE] p-5 sm:p-6 shadow-[0_18px_44px_-24px_rgba(33,29,25,0.35)] overflow-hidden group">
               
               {/* Gold Ribbon Sticker */}
               <div className="absolute top-4 left-4 z-20">
@@ -147,7 +147,7 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
                     Illustrative photo
                   </span>
                   <span className="bg-white/90 backdrop-blur-xs text-[#211D19] px-2.5 py-1 rounded-md font-bold text-xs">
-                    {product.merchant}
+                    {String(product.merchant).replace(' (CJ Affiliate)','')}
                   </span>
                 </div>
               </div>
@@ -163,7 +163,7 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
                 </h3>
 
                 <p className="text-xs text-[#4F4A46] line-clamp-2">
-                  Our highest-ticket barrier pick, compared A vs B against a budget ceramide serum — who each one is for, and when the cheaper option wins.
+                  {getBenefits(product).bestFor}. Compared A vs B — who each option is for, and when the alternative wins.
                 </p>
 
                 {/* Pricing & Deals */}
@@ -171,9 +171,11 @@ export default function HeroEditorial({ onOpenQuiz, navigateTo, featuredProduct 
                   <span className="text-2xl font-serif font-bold text-[#211D19]">
                     {product.currency}{product.price.toFixed(2)}
                   </span>
-                  <span className="text-sm text-[#6F655B] line-through">
-                    {product.currency}{product.originalPrice.toFixed(2)}
-                  </span>
+                  {product.originalPrice > product.price && (
+                    <span className="text-sm text-[#6F655B] line-through">
+                      {product.currency}{product.originalPrice.toFixed(2)}
+                    </span>
+                  )}
                   <span className="text-xs font-semibold text-[#3D7055] ml-auto">
                     Check price &amp; stock at merchant
                   </span>

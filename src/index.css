@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Capilorix design system — warm beauty editorial, mobile-first.
+/* Capilorix design system — classic pure professional editorial, mobile-first.
    Palette: ivory #FAF7F2 · ink #211D19 · bronze #84683C · clay #9E4455 · sage #35634A */
 @layer base {
   html {
@@ -77,3 +77,33 @@
 }
 .scrollbar-none { scrollbar-width: none; }
 .scrollbar-none::-webkit-scrollbar { display: none; }
+
+/* ===== Classic pure professional layer (2026-12-27) =====
+   Timeless editorial: serif display, clean sans, ivory/ink/bronze,
+   hairline rules, generous whitespace, no gimmicks. */
+:root{
+  --ivory:#FAF7F2; --paper:#FFFFFF; --ink:#211D19; --ink-soft:#4F4A46;
+  --muted:#6F655B; --bronze:#84683C; --bronze-deep:#75592F;
+  --hairline:#E9DFCE; --hairline-soft:#F2ECE4;
+}
+h1,h2,h3{font-weight:600}
+.font-serif{font-family:'Playfair Display',Georgia,'Times New Roman',serif}
+.eyebrow{font-size:.72rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--bronze-deep)}
+.classic-rule{border:0;border-top:1px solid var(--hairline)}
+.classic-card{background:var(--paper);border:1px solid var(--hairline);border-radius:1rem;
+  box-shadow:0 1px 3px rgba(33,29,25,.05);transition:border-color .25s ease,box-shadow .25s ease}
+.classic-card:hover{border-color:#D4C3A3;box-shadow:0 12px 32px -16px rgba(33,29,25,.20)}
+.quick-answer{background:var(--paper);border:1px solid #D4C3A3;border-left:4px solid var(--bronze);
+  border-radius:1rem;padding:1.25rem 1.5rem}
+.quick-answer h2{font-size:.78rem;font-family:'Inter',sans-serif;font-weight:700;
+  letter-spacing:.16em;text-transform:uppercase;color:var(--bronze-deep);margin-bottom:.5rem}
+a{text-underline-offset:3px}
+::selection{background:#EAD9C2;color:var(--ink)}
+/* Beautiful mobile: readable measure, thumb targets, no crowding */
+@media (max-width:640px){
+  body{font-size:16px;line-height:1.65}
+  .quick-answer{padding:1.1rem 1.15rem;border-radius:.9rem}
+  button,a[role="button"]{min-height:2.75rem}
+}
+
+html,body{overflow-x:clip;max-width:100%}

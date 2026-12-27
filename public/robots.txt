@@ -1,37 +1,75 @@
 # robots.txt for Capilorix (https://www.capilorix.store/)
-# Optimized for Google, Bing, and Next-Gen AI Search Engines (Perplexity, Copilot, ChatGPT)
+# Search engines and AI answer engines are welcome to read and cite our guides.
+# /admin and /go/ (affiliate redirects) are disallowed for every crawler.
 
 User-agent: *
 Allow: /
-Disallow: /admin/
 Disallow: /admin
+Disallow: /admin/
 Disallow: /go/
 
-# Explicitly welcome major Search Engine & AI Search Bots
 User-agent: Googlebot
 Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /go/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /go/
 
 User-agent: Bingbot
 Allow: /
-
-User-agent: BingPreview
-Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /go/
 
 User-agent: GPTBot
 Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /go/
 
-User-agent: PerplexityBot
+User-agent: OAI-SearchBot
 Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /go/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /go/
 
 User-agent: ClaudeBot
 Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /go/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /go/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /go/
 
 User-agent: Applebot
 Allow: /
+Disallow: /admin
+Disallow: /admin/
+Disallow: /go/
 
-# Direct verification and sitemap declarations
 Allow: /BingSiteAuth.xml
 Allow: /sitemap.xml
+Allow: /llms.txt
 
-# Sitemap location
 Sitemap: https://www.capilorix.store/sitemap.xml

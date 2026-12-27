@@ -45,10 +45,10 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
         <header className="text-center space-y-4 max-w-3xl mx-auto">
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FFFFFF] border border-[#D4C3A3] text-xs font-semibold uppercase tracking-wider text-[#75592F]">
             <Scale className="w-3.5 h-3.5 text-[#84683C]" />
-            <span>Side-by-Side Formulation Audit</span>
+            <span>Side-by-Side Comparison</span>
           </div>
           
-          <h1 className="text-3xl sm:text-5xl font-serif font-black text-[#211D19] leading-tight">
+          <h1 className="text-3xl sm:text-5xl font-serif font-semibold text-[#211D19] leading-tight">
             {productA.name} <br className="hidden sm:inline" />
             <span className="text-[#84683C] font-sans font-light text-2xl sm:text-3xl">vs.</span> {productB.name}
           </h1>
@@ -98,6 +98,17 @@ export default function ProductComparisonTemplate({ productA, productB, allProdu
             </div>
           )}
         </header>
+
+        {/* Answer-first summary for readers and answer engines */}
+        <section aria-label="Quick answer" className="quick-answer max-w-3xl mx-auto space-y-2">
+          <h2>Quick answer</h2>
+          <p className="text-base text-[#211D19] leading-relaxed">
+            {comparison?.question || 'Which one should you choose?'}{' '}
+            Choose <strong>{productA.brand} {productA.name}</strong> if you want {benefitsA.bestFor.replace('Best for: ', '').toLowerCase()} ({productA.currency || '$'}{productA.price} listed at {productA.merchant}).
+            Choose <strong>{productB.brand} {productB.name}</strong> if you want {benefitsB.bestFor.replace('Best for: ', '').toLowerCase()} ({productB.currency || '$'}{productB.price} listed at {productB.merchant}).
+            There is no single winner — the right pick depends on your problem, routine and budget.
+          </p>
+        </section>
 
         {/* Side-by-Side Product Presentation Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
