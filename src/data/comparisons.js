@@ -359,6 +359,28 @@ export const comparisons = [
       { useCase: 'Both concerns, budget allows', pick: 'B', why: 'Start serum for consistency, add Balance only if you will sustain both costs.' },
     ],
   },
+  {
+    slug: 'isee-water-wave-vs-kinky-straight-half-wig',
+    aSlug: 'isee-highlight-water-wave-half-wig-review',
+    bSlug: 'isee-kinky-straight-half-wig-review',
+    question: 'ISEE Highlight Water Wave vs Kinky Straight half wig — which blend?',
+    pinHeadline: 'Half wig: waves or natural blend?',
+    chooseA: [
+      'You want highlighted water-wave volume and dimension without dyeing your hair.',
+      'You like a styled, wavy finish straight from the box (listed $124.55).',
+      'Your front hair can blend over a flip-over half-wig seam.',
+    ],
+    chooseB: [
+      'Your own hair is textured/straightened and you want the most natural blend.',
+      'You prefer invisible-hairline kinky straight at the lower listed price ($115.42).',
+      'You want everyday wear that reads as your own hair, not a styled wave.',
+    ],
+    verdict: [
+      { useCase: 'Highlighted wavy volume', pick: 'A', why: 'Water wave + highlight; confirm length/density/composition at ISEE.' },
+      { useCase: 'Natural textured blend', pick: 'B', why: 'Kinky straight, invisible hairline, about $9 less listed.' },
+      { useCase: 'Very little front hair', pick: 'B', why: 'Neither half wig blends well; consider a full lace wig instead.' },
+    ],
+  },
 ];
 
 export function getComparison(slug) {

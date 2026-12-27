@@ -4,6 +4,142 @@
 
 export const products = [
 {
+  "id": "isee-highlight-water-wave-half-wig",
+  "slug": "isee-highlight-water-wave-half-wig-review",
+  "adId": "17198406",
+  "advertiserId": "7721121",
+  "sku": "143635",
+  "name": "ISEE Wear Go Highlight Water Wave Half Wig \u2014 InvisiFit Strap Flip Over Wig",
+  "brand": "ISEE Hair",
+  "merchant": "ISEE Hair (CJ Affiliate)",
+  "category": "Haircare",
+  "price": 124.55,
+  "originalPrice": 124.55,
+  "discountPercent": 0,
+  "currency": "$",
+  "badge": "Half wig \u2022 Water wave highlight",
+  "badgeColor": "champagne",
+  "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
+  "affiliateUrl": "https://www.jdoqocy.com/click-101917646-17198406?url=https%3A%2F%2Fm.iseehair.com%2Fisee-wear-go-highlight-water-wave-half-wig-invisifit-strap-flip-over-wig.html%3Futm_source%3Daffiliate%26utm_medium%3Dcj-datafeed&cjsku=143635",
+  "destinationUrl": "https://m.iseehair.com/isee-wear-go-highlight-water-wave-half-wig-invisifit-strap-flip-over-wig.html?utm_source=affiliate&utm_medium=cj-datafeed",
+  "inStock": true,
+  "targetAudience": "For wig beginners who want highlighted water-wave volume with a flip-over half-wig fit and no lace-front install.",
+  "skinType": "Water-wave volume, beginner half wig",
+  "keyIngredients": [
+    "Wear Go half-wig construction",
+    "InvisiFit strap (per CJ listing name)",
+    "Flip-over style \u2014 your own front hairline shows",
+    "Highlight water-wave texture"
+  ],
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 27, 2026",
+  "readTime": "5 min read",
+  "blogTitle": "ISEE Highlight Water Wave Half Wig Review: Flip-Over Volume vs Kinky Straight",
+  "blogSummary": "Highlighted water-wave half wig with InvisiFit strap, listed $124.55 at ISEE Hair via CJ (in stock 2026-12-27). Who it suits, what to check on length/density/returns, and how it compares with the kinky-straight half wig. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Half-wig flip-over design: blend your own front hairline instead of melting lace, per the listing name",
+    "InvisiFit strap construction marketed for a secure glueless fit \u2014 confirm cap size on the merchant page",
+    "Highlight water-wave texture for volume and dimension without dyeing your own hair",
+    "Listed $124.55 at ISEE Hair (CJ feed in stock 2026-12-27) \u2014 confirm price, length and density at the merchant"
+  ],
+  "pros": [
+    "Beginner route: no glue or lace cutting in the half-wig format",
+    "Highlight + water wave gives a styled look straight from the box, per listing",
+    "Earning merchant: ISEE Hair is active in our CJ account (5-6%)"
+  ],
+  "cons": [
+    "CJ listing did not state hair composition, length or density \u2014 verify all three before ordering",
+    "Half wigs need enough of your own front hair to blend; very short/thin fronts may show the seam",
+    "Shipping and returns terms vary by country \u2014 check ISEE policy for US/UK/CA/AU/EU before buying"
+  ],
+  "verdict": "Choose the Highlight Water Wave if you want highlighted, wavy volume and a flip-over beginner fit. Choose the Kinky Straight half wig if your own hair is straighter/textured and you want a natural-hairline blend at a lower listed price. Confirm composition, length, density and returns at ISEE before buying.",
+  "mainCategory": "haircare",
+  "subCategory": "Wigs",
+  "secondaryCategories": [
+    "haircare"
+  ],
+  "frontImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85"
+  ],
+  "fullReviewSections": {
+    "formula": "Construction per CJ listing name: Wear Go half wig, InvisiFit strap, flip-over style, highlight water-wave texture. The CJ feed entry checked 2026-12-27 did not state hair composition, length or density, so we make no human-hair claim here \u2014 read those specs on the ISEE product page before ordering.",
+    "testing": "Desk research only: CJ product search 2026-12-27 (RSE-ISEE HAIR advertiser 7721121, SKU 143635, in stock, $124.55), merchant image verified loading in browser. We did not personally test or wear this wig.",
+    "howToUse": "Half-wig basics: cornrow or slick back the back section, leave your front hairline out, secure the wig with its strap/combs per ISEE instructions, then flip/blend your front hair over the seam. Follow the merchant's cap-size and care guidance for the exact unit you order.",
+    "whoShouldBuy": "Best for beginners wanting highlighted wavy volume without lace glue. Skip if you have very little front hair to blend, or if composition/length specs on the merchant page do not match your needs \u2014 see our A vs B with the Kinky Straight half wig.",
+    "faq": "Water wave or kinky straight? Highlighted waves/volume: this one. Straighter natural blend, lower price: Kinky Straight. Is it human hair? CJ listing did not say \u2014 confirm on ISEE page. Glue needed? Half-wig strap format is marketed glueless; confirm fit instructions. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Salon hair styling (illustrative image) for ISEE Highlight Water Wave Half Wig review"
+},
+{
+  "id": "isee-kinky-straight-half-wig",
+  "slug": "isee-kinky-straight-half-wig-review",
+  "adId": "17198406",
+  "advertiserId": "7721121",
+  "sku": "143509",
+  "name": "ISEE Wear Go Invisible Hairline Kinky Straight Half Wig \u2014 InvisiFit Strap Flip Over Wig",
+  "brand": "ISEE Hair",
+  "merchant": "ISEE Hair (CJ Affiliate)",
+  "category": "Haircare",
+  "price": 115.42,
+  "originalPrice": 115.42,
+  "discountPercent": 0,
+  "currency": "$",
+  "badge": "Half wig \u2022 Kinky straight",
+  "badgeColor": "champagne",
+  "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=85",
+  "affiliateUrl": "https://www.jdoqocy.com/click-101917646-17198406?url=https%3A%2F%2Fm.iseehair.com%2Fisee-wear-go-invisible-hairline-kinky-straight-half-wig-invisifit-strap-flip-over-wig.html%3Futm_source%3Daffiliate%26utm_medium%3Dcj-datafeed&cjsku=143509",
+  "destinationUrl": "https://m.iseehair.com/isee-wear-go-invisible-hairline-kinky-straight-half-wig-invisifit-strap-flip-over-wig.html?utm_source=affiliate&utm_medium=cj-datafeed",
+  "inStock": true,
+  "targetAudience": "For a natural, textured-straight blend with your own front hairline, in a beginner flip-over half-wig format.",
+  "skinType": "Kinky-straight natural blend, beginner half wig",
+  "keyIngredients": [
+    "Wear Go half-wig construction",
+    "InvisiFit strap (per CJ listing name)",
+    "Invisible-hairline flip-over style",
+    "Kinky-straight texture"
+  ],
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 27, 2026",
+  "readTime": "5 min read",
+  "blogTitle": "ISEE Kinky Straight Half Wig Review: Natural Blend vs Highlight Water Wave",
+  "blogSummary": "Kinky-straight invisible-hairline half wig with InvisiFit strap, listed $115.42 at ISEE Hair via CJ (in stock 2026-12-27). Best for a natural textured blend; what to verify before ordering. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Kinky-straight texture made to blend with textured natural hair, per listing name",
+    "Invisible-hairline flip-over half-wig format: your own front hairline stays visible",
+    "InvisiFit strap marketed for secure glueless wear \u2014 confirm cap size at merchant",
+    "Listed $115.42 at ISEE Hair (CJ feed in stock 2026-12-27), about $9 less than the Highlight Water Wave \u2014 confirm current price"
+  ],
+  "pros": [
+    "Most natural-blend option of the pair for textured/straightened hair",
+    "Lower listed price of the two ISEE half wigs compared here",
+    "No lace-front install in the half-wig format"
+  ],
+  "cons": [
+    "CJ listing did not state hair composition, length or density \u2014 verify before ordering",
+    "Needs front hair to blend; a mismatched texture/colour will show at the seam",
+    "Check shipping, duties and returns for your country on ISEE before buying"
+  ],
+  "verdict": "Choose Kinky Straight if you want the most natural textured blend and the lower listed price. Choose Highlight Water Wave if you want highlighted wavy volume and dimension. Confirm composition, length, density and returns at ISEE before buying.",
+  "mainCategory": "haircare",
+  "subCategory": "Wigs",
+  "secondaryCategories": [
+    "haircare"
+  ],
+  "frontImage": "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=85",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1000&q=85"
+  ],
+  "fullReviewSections": {
+    "formula": "Construction per CJ listing name: Wear Go half wig, invisible hairline, InvisiFit strap, flip-over style, kinky-straight texture. CJ feed checked 2026-12-27 did not state composition, length or density, so no human-hair claim is made \u2014 verify specs on the ISEE page.",
+    "testing": "Desk research only: CJ product search 2026-12-27 (RSE-ISEE HAIR 7721121, SKU 143509, in stock, $115.42), merchant image verified loading in browser. We did not personally test or wear this wig.",
+    "howToUse": "Leave your front hairline out, secure the back section, fit the half wig with strap/combs per ISEE instructions, blend your front hair over the seam and match texture with heat only if the merchant confirms the fibre allows it.",
+    "whoShouldBuy": "Best for a natural kinky-straight blend at the lower listed price. Skip if you want curls/highlights (Water Wave) or have too little front hair to blend \u2014 see A vs B comparison.",
+    "faq": "Kinky straight or water wave? Natural blend: kinky straight. Highlighted volume: water wave. Human hair? Not stated in CJ listing \u2014 confirm at ISEE. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Hair salon styling (illustrative image) for ISEE Kinky Straight Half Wig review"
+},
+{
   "id": "ecosmetics-nutrafol-womens-balance-120ct",
   "slug": "nutrafol-womens-balance-review",
   "adId": "14096339",
