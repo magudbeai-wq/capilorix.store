@@ -2,6 +2,72 @@
 // Satisfies Step 5 Article Types: Roundups, Product Reviews, Comparisons, and In-Depth Guides
 
 export const seedArticles = [
+{
+  "id": "art-medicube-x2-vs-mini-plus-2026",
+  "slug": "medicube-age-r-booster-pro-x2-vs-mini-plus-guide",
+  "title": "Medicube Age-R Booster Pro X2 vs Mini Plus: Which Should You Buy?",
+  "subtitle": "Flagship or mini? Choose by how often you will really use a device, your budget, and travel needs \u2014 not by hype.",
+  "articleType": "comparison",
+  "category": "beauty-tools",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min read",
+  "coverImage": "https://sv9-cdn.stylevana.com/media/catalog/product/m/e/medicube-age-r-booster-pro-x2-pink-230g-179.jpg",
+  "excerpt": "Medicube Age-R Booster Pro X2 ($258.90) vs Mini Plus ($109) at Stylevana: who each device suits, what to confirm before buying, and the honest budget rule.",
+  "metaTitle": "Medicube Age-R Booster Pro X2 vs Mini Plus | Capilorix",
+  "metaDescription": "Medicube Age-R Booster Pro X2 vs Mini Plus compared: listed prices, size, who should buy each, and safety checks. Affiliate disclosed, not personally tested.",
+  "canonicalUrl": "https://www.capilorix.store/blog/medicube-age-r-booster-pro-x2-vs-mini-plus-guide",
+  "assignedProductIds": [
+    "stylevana-medicube-age-r-booster-pro-x2-pink",
+    "stylevana-medicube-age-r-booster-pro-mini-plus-pink",
+    "stylevana-medicube-age-r-booster-glow-pink"
+  ],
+  "featuredProductId": "stylevana-medicube-age-r-booster-pro-mini-plus-pink",
+  "pros": [
+    "Mini Plus lowers the first-device risk to a listed $109",
+    "X2 flagship suits committed weekly users who want one lasting tool",
+    "Both listed in stock at Stylevana via CJ, checked 2026-12-28"
+  ],
+  "cons": [
+    "Confirm modes, charging and warnings at the merchant; listings change",
+    "Devices need consistent use \u2014 occasional use wastes either price"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: buy by habit, not by model name",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either device. If you know you will use a device every week for months, the Medicube Age-R Booster Pro X2 Pink (listed $258.90, was $299, at Stylevana, checked 2026-12-28) is the flagship buy. If this is your first device, or you travel, the Age-R Booster Pro Mini Plus Pink (listed $109, was $155) limits the risk. Full reviews: /reviews/medicube-age-r-booster-pro-x2-pink-review and /reviews/medicube-age-r-booster-pro-mini-plus-pink-review."
+    },
+    {
+      "heading": "What the price gap really buys",
+      "body": "The X2 is the full-size 230g flagship tier; the Mini Plus is a compact 135g format at less than half the listed price. Confirm the exact modes, intensity levels, charging and warranty on the merchant page for each, because device listings change and the mini may not include every flagship mode. Side by side: /comparisons/medicube-age-r-booster-pro-x2-vs-mini-plus."
+    },
+    {
+      "heading": "Safety and routine checks before ordering",
+      "body": "Follow the device manual, start on the lowest setting, and avoid broken or irritated skin. If you are pregnant, have a pacemaker or metal implants, or use prescription skin treatment, check with a clinician before using any home device. Pair it with serums you already own only if the manual allows."
+    },
+    {
+      "heading": "Still deciding? Start smaller",
+      "body": "Most abandoned devices fail on habit, not technology. A mini you use weekly beats a flagship in a drawer. Already own a device and want a night routine instead? See /comparisons/medicube-age-r-booster-glow-vs-pdrn-night-trio and our hub /skincare-guide."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the Medicube Age-R Booster Pro X2 worth it over the Mini Plus?",
+      "answer": "Only for committed weekly users who want the flagship tier. First-time or occasional users get better value from the Mini Plus listed $109."
+    },
+    {
+      "question": "Can beginners use these devices?",
+      "answer": "Start on the lowest setting and follow the manual. Avoid broken or irritated skin, and check with a clinician if you have implants, are pregnant, or use prescription treatment."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes: it contains affiliate links and Capilorix may earn a commission at no extra cost to you. Prices were checked 2026-12-28 and can change."
+    }
+  ]
+},
   {
     id: 'art-korean-sunscreen-duo-2026',
     slug: 'korean-sunscreen-duo-daily-sensitive-skin-guide',

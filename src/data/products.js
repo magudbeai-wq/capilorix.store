@@ -13,6 +13,146 @@ export const products = [
   "author": "Capilorix Editorial Team",
   "publishedDate": "December 28, 2026",
   "readTime": "5 min read",
+  "category": "Beauty Tools",
+  "mainCategory": "beauty-tools",
+  "secondaryCategories": [
+    "beauty-tools",
+    "skincare",
+    "k-beauty"
+  ],
+  "brand": "Medicube",
+  "discountPercent": 13,
+  "id": "stylevana-medicube-age-r-booster-pro-x2-pink",
+  "slug": "medicube-age-r-booster-pro-x2-pink-review",
+  "sku": "112173",
+  "name": "Medicube Age-R Booster Pro X2 Pink",
+  "price": 258.9,
+  "originalPrice": 299,
+  "badge": "Flagship device \u2022 Full-size glow routine",
+  "image": "https://sv9-cdn.stylevana.com/media/catalog/product/m/e/medicube-age-r-booster-pro-x2-pink-230g-179.jpg",
+  "affiliateUrl": "https://www.jdoqocy.com/click-101917646-17312874?url=https%3A%2F%2Fwww.stylevana.com%2Fen_US%2Fmedicube-age-r-booster-pro-x2-pink-230g112181.html%3Futm_source%3Dcj%26utm_medium%3Daffiliate%26utm_campaign%3DCJ_Affiliate%26sonid%3D112173%26___store%3Dbwsvxxb_en&cjsku=112173",
+  "destinationUrl": "https://www.stylevana.com/en_US/medicube-age-r-booster-pro-x2-pink-230g112181.html",
+  "targetAudience": "For committed skincare users who already own serums and want the full-size flagship Medicube device step at home instead of paying for clinic visits.",
+  "skinType": "All skin types; follow device manual and warnings",
+  "keyIngredients": [
+    "Age-R Booster Pro X2 flagship device, per listing name",
+    "230g full-size format",
+    "Pink edition",
+    "Medicube Korean beauty device"
+  ],
+  "blogTitle": "Medicube Age-R Booster Pro X2 Review: Is the Flagship Worth It?",
+  "blogSummary": "Medicube Age-R Booster Pro X2 Pink listed $258.90 (was $299) at Stylevana via CJ, checked 2026-12-28. Flagship vs Mini Plus: choose by budget and how often you will use it. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Flagship device listed $258.90 at Stylevana (CJ feed in stock 2026-12-28) \u2014 confirm specs, modes and price at the merchant",
+    "Reusable device step that pairs with serums you already own",
+    "Full-size 230g format, Pink edition",
+    "Stylevana is an active Capilorix merchant (approved 2026-12-28)"
+  ],
+  "pros": [
+    "One lasting tool instead of products that run out",
+    "Flagship tier for consistent weekly users",
+    "Merchant image verified loading 2026-12-28"
+  ],
+  "cons": [
+    "Highest price in this comparison \u2014 only worth it if you use it weekly",
+    "Confirm modes, voltage/charging and warnings at Stylevana before ordering",
+    "Device results are cosmetic and gradual; no clinic-result promise"
+  ],
+  "verdict": "Choose the Age-R Booster Pro X2 if you will use a device consistently and want the flagship. Choose the Mini Plus if budget or travel size matters more. Confirm specs and price at Stylevana before buying.",
+  "subCategory": "Beauty Devices",
+  "frontImage": "https://sv9-cdn.stylevana.com/media/catalog/product/m/e/medicube-age-r-booster-pro-x2-pink-230g-179.jpg",
+  "galleryImages": [
+    "https://sv9-cdn.stylevana.com/media/catalog/product/m/e/medicube-age-r-booster-pro-x2-pink-230g-179.jpg"
+  ],
+  "fullReviewSections": {
+    "formula": "Medicube Age-R Booster Pro X2 Pink 230g, per the CJ/Stylevana listing checked 2026-12-28. Read the full specifications, modes and safety warnings on the merchant page before ordering.",
+    "testing": "Desk research only: CJ product feed 2026-12-28 (Stylevana advertiser 7819130, SKU 112173, $258.90 sale / $299 list, in stock), merchant image verified 200. We did not personally test this device.",
+    "howToUse": "Use exactly as the device manual directs, on clean skin with your usual serum step if the manual allows. Start on the lowest setting, avoid broken or irritated skin, and stop if discomfort appears.",
+    "whoShouldBuy": "Best for consistent device users wanting the flagship. Prefer a lower price or travel size? See our A vs B with the Age-R Booster Pro Mini Plus.",
+    "faq": "Is the X2 worth $258.90? Only if you will use it weekly for months; occasional users should pick the Mini Plus. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Medicube Age-R Booster Pro X2 Pink"
+},
+{
+  "adId": "17312874",
+  "advertiserId": "7819130",
+  "merchant": "Stylevana (CJ Affiliate)",
+  "currency": "$",
+  "badgeColor": "champagne",
+  "inStock": true,
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
+  "category": "Beauty Tools",
+  "mainCategory": "beauty-tools",
+  "secondaryCategories": [
+    "beauty-tools",
+    "skincare",
+    "k-beauty"
+  ],
+  "brand": "Medicube",
+  "discountPercent": 30,
+  "id": "stylevana-medicube-age-r-booster-pro-mini-plus-pink",
+  "slug": "medicube-age-r-booster-pro-mini-plus-pink-review",
+  "sku": "107065",
+  "name": "Medicube Age-R Booster Pro Mini Plus Pink",
+  "price": 109,
+  "originalPrice": 155,
+  "badge": "Mini device \u2022 Budget and travel friendly",
+  "image": "https://sv9-cdn.stylevana.com/media/catalog/product/m/e/medicube-age-r-booster-pro-mini-plus-pink-135g-225.jpg",
+  "affiliateUrl": "https://www.jdoqocy.com/click-101917646-17312874?url=https%3A%2F%2Fwww.stylevana.com%2Fen_US%2Fmedicube-age-r-booster-pro-mini-plus-pink-135g107084.html%3Futm_source%3Dcj%26utm_medium%3Daffiliate%26utm_campaign%3DCJ_Affiliate%26sonid%3D107065%26___store%3Dbwsvxxb_en&cjsku=107065",
+  "destinationUrl": "https://www.stylevana.com/en_US/medicube-age-r-booster-pro-mini-plus-pink-135g107084.html",
+  "targetAudience": "For first-time device buyers who want the Medicube glow-routine step at a lower price, in a smaller travel-friendly format.",
+  "skinType": "All skin types; follow device manual and warnings",
+  "keyIngredients": [
+    "Age-R Booster Pro Mini Plus device, per listing name",
+    "135g compact format",
+    "Pink edition",
+    "Medicube Korean beauty device"
+  ],
+  "blogTitle": "Medicube Age-R Booster Pro Mini Plus Review: Smart First Device?",
+  "blogSummary": "Medicube Age-R Booster Pro Mini Plus Pink listed $109 (was $155) at Stylevana via CJ, checked 2026-12-28. Mini vs flagship X2: choose by budget and routine. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Compact device listed $109 at Stylevana (CJ feed in stock 2026-12-28) \u2014 confirm specs, modes and price at the merchant",
+    "Lower entry price into the Age-R device routine",
+    "135g mini format suits travel and small shelves",
+    "Stylevana is an active Capilorix merchant (approved 2026-12-28)"
+  ],
+  "pros": [
+    "Less than half the flagship listed price",
+    "Easier first device to commit to",
+    "Merchant image verified loading 2026-12-28"
+  ],
+  "cons": [
+    "Mini format may offer fewer modes than the flagship \u2014 confirm at Stylevana",
+    "Confirm charging, voltage and warnings before ordering",
+    "Cosmetic, gradual expectations only; consistency decides value"
+  ],
+  "verdict": "Choose the Mini Plus if budget, travel or first-device caution comes first. Choose the X2 flagship if you know you will use a device weekly and want the full-size tier. Confirm specs and price at Stylevana before buying.",
+  "subCategory": "Beauty Devices",
+  "frontImage": "https://sv9-cdn.stylevana.com/media/catalog/product/m/e/medicube-age-r-booster-pro-mini-plus-pink-135g-225.jpg",
+  "galleryImages": [
+    "https://sv9-cdn.stylevana.com/media/catalog/product/m/e/medicube-age-r-booster-pro-mini-plus-pink-135g-225.jpg"
+  ],
+  "fullReviewSections": {
+    "formula": "Medicube Age-R Booster Pro Mini Plus Pink 135g, per the CJ/Stylevana listing checked 2026-12-28. Read the full specifications, modes and safety warnings on the merchant page before ordering.",
+    "testing": "Desk research only: CJ product feed 2026-12-28 (Stylevana advertiser 7819130, SKU 107065, $109 sale / $155 list, in stock), merchant image verified 200. We did not personally test this device.",
+    "howToUse": "Use exactly as the device manual directs, starting on the lowest setting. Avoid broken or irritated skin and stop if discomfort appears.",
+    "whoShouldBuy": "Best for first-time or budget device buyers. Want the flagship instead? See our A vs B with the Age-R Booster Pro X2.",
+    "faq": "Mini or flagship? Mini for budget and travel, X2 for committed weekly use. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Medicube Age-R Booster Pro Mini Plus Pink"
+},
+{
+  "adId": "17312874",
+  "advertiserId": "7819130",
+  "merchant": "Stylevana (CJ Affiliate)",
+  "currency": "$",
+  "badgeColor": "champagne",
+  "inStock": true,
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
   "category": "Skincare",
   "mainCategory": "skincare",
   "secondaryCategories": [

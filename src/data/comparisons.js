@@ -535,8 +535,29 @@ export const comparisons = [
       { useCase: 'Tightest budget', pick: 'A', why: 'Listed $27 duo vs $64.69 set.' },
     ],
   },
+  {
+    slug: 'medicube-age-r-booster-pro-x2-vs-mini-plus',
+    aSlug: 'medicube-age-r-booster-pro-x2-pink-review',
+    bSlug: 'medicube-age-r-booster-pro-mini-plus-pink-review',
+    question: 'Medicube Age-R Booster Pro X2 vs Mini Plus — flagship or mini?',
+    pinHeadline: 'Medicube device: flagship X2 or Mini Plus?',
+    chooseA: [
+      'You will use a device consistently every week and want the flagship tier (listed $258.90).',
+      'You already own serums and want one lasting full-size tool.',
+      'Budget is secondary to getting the top model first time.',
+    ],
+    chooseB: [
+      'This is your first beauty device and you want a lower entry price (listed $109).',
+      'Travel size and a small shelf matter more than flagship features.',
+      'You are unsure you will keep a device routine, so you limit the spend.',
+    ],
+    verdict: [
+      { useCase: 'Committed weekly user', pick: 'A', why: 'Flagship full-size device; confirm modes and warnings at Stylevana.' },
+      { useCase: 'First device / travel', pick: 'B', why: 'Compact Mini Plus at less than half the flagship listed price.' },
+      { useCase: 'Tightest budget', pick: 'B', why: 'Listed $109 vs $258.90 for the X2.' },
+    ],
+  },
 ];
-
 export function getComparison(slug) {
   return comparisons.find((c) => c.slug === slug) || null;
 }
