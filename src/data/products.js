@@ -18,6 +18,138 @@ export const products = [
   "secondaryCategories": [
     "skincare"
   ],
+  "brand": "Obagi",
+  "discountPercent": 0,
+  "id": "ecosmetics-obagi-nu-derm-fx-normal-dry-kit",
+  "slug": "obagi-nu-derm-fx-normal-dry-kit-review",
+  "sku": "11053261",
+  "name": "Obagi Nu-Derm Fx Skin Transformation Kit For Normal To Dry Skin 8Pc",
+  "price": 525,
+  "originalPrice": 525,
+  "badge": "8-piece system kit \u2022 Normal to dry skin",
+  "image": "https://www.ecosmetics.com/wp-content/uploads/2022/01/Obagi-Nu-Derm-FX-Starter-System-Kit-Normal-Dry.jpg",
+  "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2022/01/Obagi-Nu-Derm-FX-Starter-System-Kit-Normal-Dry.jpg",
+  "galleryImages": [
+    "https://www.ecosmetics.com/wp-content/uploads/2022/01/Obagi-Nu-Derm-FX-Starter-System-Kit-Normal-Dry.jpg"
+  ],
+  "affiliateUrl": "https://www.kqzyfj.com/click-101917646-14096339?url=https%3A%2F%2Fwww.ecosmetics.com%2Fproduct%2Fnuderm-fx-starter-system-nd%2F&cjsku=11053261",
+  "destinationUrl": "https://www.ecosmetics.com/product/nuderm-fx-starter-system-nd/",
+  "targetAudience": "For normal to dry skin that wants a complete 8-piece Obagi Nu-Derm Fx system in one box instead of buying steps separately, and can justify a $525 kit.",
+  "skinType": "Normal to dry; confirm suitability and full contents at merchant",
+  "keyIngredients": [
+    "Obagi Nu-Derm Fx 8-piece kit for normal to dry skin, per listing",
+    "Confirm every step, size and ingredient list at merchant"
+  ],
+  "blogTitle": "Obagi Nu-Derm Fx Kit (Normal to Dry) Review: Worth $525?",
+  "blogSummary": "Obagi Nu-Derm Fx Skin Transformation Kit for Normal To Dry Skin 8Pc listed $525 at eCosmetics via CJ, checked 2026-12-28. Dry vs oily kit: choose by skin type. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Listed $525 for the 8-piece normal-to-dry kit at eCosmetics (CJ feed in stock 2026-12-28) \u2014 confirm price and contents at merchant",
+    "Complete system format: steps designed to be used together",
+    "Dry-skin version of the Nu-Derm Fx line; oily version listed separately",
+    "eCosmetics is an active Capilorix merchant"
+  ],
+  "pros": [
+    "One-box system removes guesswork about which steps pair together",
+    "Normal-to-dry version matches skin that feels tight after cleansing",
+    "Merchant image verified loading 2026-12-28"
+  ],
+  "cons": [
+    "$525 is a major spend \u2014 confirm contents and expiry/return terms first",
+    "Strong system routines can irritate; patch test and follow directions exactly",
+    "Cosmetic kit only; no medical or skin-transformation result promise"
+  ],
+  "verdict": "Choose the Normal To Dry kit if dryness and tightness describe your skin. Choose the Normal To Oily kit ($540 listed) if shine and congestion are your main complaints. Confirm contents, ingredients and price at eCosmetics before buying.",
+  "subCategory": "Skincare Kits",
+  "fullReviewSections": {
+    "formula": "Obagi Nu-Derm Fx 8-piece kit for normal to dry skin, per the CJ/eCosmetics listing checked 2026-12-28. Read every step, size, ingredient list and direction on the merchant page before ordering.",
+    "testing": "Desk research only: CJ product feed 2026-12-28 (eCosmetics, SKU 11053261, $525, in stock), merchant image verified 200. We did not personally test this kit.",
+    "howToUse": "Follow the merchant/brand system directions exactly, introduce as directed, patch test first, and use daily sunscreen. Stop and seek clinician advice if irritation is severe or persistent.",
+    "whoShouldBuy": "Best for normal to dry skin wanting a complete premium system. Oily or combination skin? See our A vs B with the Normal To Oily kit before spending $525.",
+    "faq": "Dry or oily kit? Dry/tight skin: this Normal To Dry kit at $525 listed. Shiny/congested skin: Normal To Oily at $540 listed. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Obagi Nu-Derm Fx Skin Transformation Kit for Normal To Dry Skin 8Pc listed at eCosmetics.com"
+},
+{
+  "adId": "14096339",
+  "advertiserId": "5384937",
+  "merchant": "eCosmetics.com (CJ Affiliate)",
+  "currency": "$",
+  "badgeColor": "champagne",
+  "inStock": true,
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
+  "category": "Skincare",
+  "mainCategory": "skincare",
+  "secondaryCategories": [
+    "skincare"
+  ],
+  "brand": "Obagi",
+  "discountPercent": 0,
+  "id": "ecosmetics-obagi-nu-derm-fx-normal-oily-kit",
+  "slug": "obagi-nu-derm-fx-normal-oily-kit-review",
+  "sku": "11053262",
+  "name": "Obagi Nu-Derm Fx Starter System Kit For Normal To Oily Skin 8Pc",
+  "price": 540,
+  "originalPrice": 540,
+  "badge": "8-piece system kit \u2022 Normal to oily skin",
+  "image": "https://www.ecosmetics.com/wp-content/uploads/2022/01/362032531014-Obagi-Nu-Derm-FX-Starter-System-Kit-for-Normal-to-Oily-Skin-8pc.jpg",
+  "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2022/01/362032531014-Obagi-Nu-Derm-FX-Starter-System-Kit-for-Normal-to-Oily-Skin-8pc.jpg",
+  "galleryImages": [
+    "https://www.ecosmetics.com/wp-content/uploads/2022/01/362032531014-Obagi-Nu-Derm-FX-Starter-System-Kit-for-Normal-to-Oily-Skin-8pc.jpg"
+  ],
+  "affiliateUrl": "https://www.tkqlhce.com/click-101917646-14096339?url=https%3A%2F%2Fwww.ecosmetics.com%2Fproduct%2Fnuderm-fx-starter-system-no%2F&cjsku=11053262",
+  "destinationUrl": "https://www.ecosmetics.com/product/nuderm-fx-starter-system-no/",
+  "targetAudience": "For normal to oily skin that wants a complete 8-piece Obagi Nu-Derm Fx system in one box, and can justify a $540 kit.",
+  "skinType": "Normal to oily; confirm suitability and full contents at merchant",
+  "keyIngredients": [
+    "Obagi Nu-Derm Fx 8-piece kit for normal to oily skin, per listing",
+    "Confirm every step, size and ingredient list at merchant"
+  ],
+  "blogTitle": "Obagi Nu-Derm Fx Kit (Normal to Oily) Review: Worth $540?",
+  "blogSummary": "Obagi Nu-Derm Fx Starter System Kit for Normal To Oily Skin 8Pc listed $540 at eCosmetics via CJ, checked 2026-12-28. Oily vs dry kit: choose by skin type. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Listed $540 for the 8-piece normal-to-oily kit at eCosmetics (CJ feed in stock 2026-12-28) \u2014 confirm price and contents at merchant",
+    "Complete system format: steps designed to be used together",
+    "Oily-skin version of the Nu-Derm Fx line; dry version listed $525",
+    "eCosmetics is an active Capilorix merchant"
+  ],
+  "pros": [
+    "One-box system removes guesswork about which steps pair together",
+    "Normal-to-oily version matches skin with shine and congestion",
+    "Merchant image verified loading 2026-12-28"
+  ],
+  "cons": [
+    "$540 is a major spend \u2014 confirm contents and return terms first",
+    "Strong system routines can irritate or dry; patch test and follow directions",
+    "Cosmetic kit only; no medical result promise"
+  ],
+  "verdict": "Choose the Normal To Oily kit if shine and congestion describe your skin. Choose the Normal To Dry kit ($525 listed) if tightness and dryness dominate. Confirm contents, ingredients and price at eCosmetics before buying.",
+  "subCategory": "Skincare Kits",
+  "fullReviewSections": {
+    "formula": "Obagi Nu-Derm Fx 8-piece kit for normal to oily skin, per the CJ/eCosmetics listing checked 2026-12-28. Read every step, size, ingredient list and direction on the merchant page before ordering.",
+    "testing": "Desk research only: CJ product feed 2026-12-28 (eCosmetics, SKU 11053262, $540, in stock), merchant image verified 200. We did not personally test this kit.",
+    "howToUse": "Follow the merchant/brand system directions exactly, patch test first, and use daily sunscreen. Stop and seek clinician advice if irritation is severe or persistent.",
+    "whoShouldBuy": "Best for normal to oily skin wanting a complete premium system. Dry skin? See our A vs B with the Normal To Dry kit before spending $540.",
+    "faq": "Oily or dry kit? Shiny/congested skin: this Normal To Oily kit at $540 listed. Dry/tight skin: Normal To Dry at $525 listed. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Obagi Nu-Derm Fx Starter System Kit for Normal To Oily Skin 8Pc listed at eCosmetics.com"
+},
+{
+  "adId": "14096339",
+  "advertiserId": "5384937",
+  "merchant": "eCosmetics.com (CJ Affiliate)",
+  "currency": "$",
+  "badgeColor": "champagne",
+  "inStock": true,
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
+  "category": "Skincare",
+  "mainCategory": "skincare",
+  "secondaryCategories": [
+    "skincare"
+  ],
   "brand": "Augustinus Bader",
   "discountPercent": 0,
   "id": "ecosmetics-augustinus-bader-the-cream-17oz",
