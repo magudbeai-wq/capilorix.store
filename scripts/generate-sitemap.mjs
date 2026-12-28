@@ -1,7 +1,7 @@
 // Regenerates public/sitemap.xml from the live data files.
 // Canonical URLs only: www host, no trailing slash (except home),
 // product guides under /reviews/, articles under /blog/ (no duplicates).
-import { writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync } from 'node:fs';
 import { products } from '../src/data/products.js';
 import { seedArticles } from '../src/data/articles.js';
 import { mainCategories } from '../src/data/categories.js';
@@ -91,3 +91,43 @@ ${urls
 
 writeFileSync(new URL('../public/sitemap.xml', import.meta.url), xml);
 console.log(`sitemap.xml written: ${urls.length} URLs`);
+
+// Legacy URL redirects (GSC "Not found" 2026-12-28): an old sitemap listed
+// product reviews under /blog/<slug> and Google still tests those URLs,
+// e.g. /blog/bgmgirl-natural-texture-crochet-hair-extensions-review (real
+// page: /reviews/...). Product and article slugs never overlap, so explicit
+// per-slug 308s are safe and cannot shadow a real page. Regenerated here so
+// new products/articles are covered automatically; commit vercel.json with
+// the sitemap. Two one-off dead slugs with no same-slug page redirect to the
+// closest equivalent/hub instead of inventing a product page.
+const articleSlugs = new Set(seedArticles.map((a) => a.slug));
+const legacyRedirects = [
+  ...products
+    .filter((p) => !articleSlugs.has(p.slug))
+    .map((p) => ({ source: `/blog/${p.slug}`, destination: `/reviews/${p.slug}`, permanent: true })),
+  ...seedArticles.map((a) => ({
+    source: `/reviews/${a.slug}`,
+    destination: `/blog/${a.slug}`,
+    permanent: true,
+  })),
+  {
+    source: '/blog/biologique-recherche-lotion-p50-exfoliating-toner-review',
+    destination: '/reviews/biologique-recherche-lotion-p50-1970-review',
+    permanent: true,
+  },
+  {
+    source: '/reviews/byredo-hair-perfume-review',
+    destination: '/haircare',
+    permanent: true,
+  },
+];
+const isGeneratedLegacy = (r) =>
+  (r.source.startsWith('/blog/') && r.destination.startsWith('/reviews/')) ||
+  (r.source.startsWith('/reviews/') && r.destination.startsWith('/blog/')) ||
+  r.source === '/reviews/byredo-hair-perfume-review';
+const vercelPath = new URL('../vercel.json', import.meta.url);
+const vercel = JSON.parse(readFileSync(vercelPath, 'utf8'));
+const kept = (vercel.redirects || []).filter((r) => !isGeneratedLegacy(r));
+vercel.redirects = [...kept, ...legacyRedirects];
+writeFileSync(vercelPath, `${JSON.stringify(vercel, null, 2)}\n`);
+console.log(`vercel.json legacy redirects: ${legacyRedirects.length} generated, ${kept.length} kept`);
