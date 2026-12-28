@@ -312,11 +312,12 @@ export const seoService = {
       };
     }
 
-    // Unknown route: real 404 view in App, noindex so soft-404s stay out.
+    // Unknown route: real 404 view in App, noindex, and NO canonical —
+    // canonicalising a 404 to the homepage confuses indexing (GSC live test).
     return {
       title: 'Page not found | Capilorix',
       description: 'This page could not be found. Browse hair care, skincare and beauty-device guides on Capilorix.',
-      canonical: `${SITE_URL}/`,
+      canonical: null,
       image: DEFAULT_IMAGE,
       type: 'website',
       robots: 'noindex, follow',
@@ -353,7 +354,11 @@ export const seoService = {
       canonicalEl.rel = 'canonical';
       document.head.appendChild(canonicalEl);
     }
-    canonicalEl.setAttribute('href', meta.canonical);
+    if (meta.canonical) {
+      canonicalEl.setAttribute('href', meta.canonical);
+    } else {
+      canonicalEl.remove();
+    }
 
     // 3b. Robots
     let robotsEl = document.querySelector('meta[name="robots"]');
@@ -367,7 +372,7 @@ export const seoService = {
     // 4. Open Graph
     this.setMetaProperty('og:title', meta.title);
     this.setMetaProperty('og:description', safeDesc);
-    this.setMetaProperty('og:url', meta.canonical);
+    this.setMetaProperty('og:url', meta.canonical || '');
     this.setMetaProperty('og:image', meta.image);
     this.setMetaProperty('og:type', meta.type);
     this.setMetaProperty('og:site_name', 'Capilorix');

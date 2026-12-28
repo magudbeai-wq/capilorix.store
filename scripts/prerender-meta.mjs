@@ -52,8 +52,8 @@ const faqSchema = (faqs = []) =>
     : null;
 
 const routes = [];
-const add = (path, title, description, image, type, graph) =>
-  routes.push({ path, title, description: trimDesc(description), image: image || DEFAULT_IMAGE, type, graph });
+const add = (path, title, description, image, type, graph, opts = {}) =>
+  routes.push({ path, title, description: trimDesc(description), image: image || DEFAULT_IMAGE, type, graph, ...opts });
 
 add('/', 'Capilorix | Hair Care, Skincare & Beauty Device Guides',
   'Hair care, skincare and beauty-device buying guides for US, UK, CA, AU and EU shoppers. Desk research, listed prices, disclosed affiliate links.',
@@ -64,6 +64,9 @@ add('/products', 'Beauty Products Directory | Capilorix',
 add('/blog', 'Product Guides & Ingredient Explainers | Capilorix',
   'Independent product guides and ingredient explainers, with listed merchant prices and disclosed affiliate links.',
   DEFAULT_IMAGE, 'website', [breadcrumb([{ name: 'Home', url: SITE }, { name: 'Guides', url: `${SITE}/blog` }])]);
+add('/reviews', 'Product Reviews & Guides | Capilorix',
+  'Hair care, skincare and beauty-device product guides compared by benefit, ingredients, features and listed merchant prices.',
+  DEFAULT_IMAGE, 'website', [breadcrumb([{ name: 'Home', url: SITE }, { name: 'Reviews', url: `${SITE}/reviews` }])]);
 add('/guides', 'Beauty Buying Guides | Capilorix Editorial',
   'Plain-language hair care, skincare and beauty-device buying guides from the Capilorix Editorial Team.',
   DEFAULT_IMAGE, 'website', [breadcrumb([{ name: 'Home', url: SITE }, { name: 'Guides', url: `${SITE}/guides` }])]);
@@ -94,6 +97,15 @@ for (const c of mainCategories) {
   const faq = faqSchema(c.faqs || []);
   if (faq) graph.push(faq);
   add(`/${c.slug}`, c.seoTitle, c.seoDescription, c.image, 'website', graph);
+}
+
+const slugify = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+for (const c of mainCategories) {
+  for (const sub of c.subcategories || []) {
+    add(`/${c.slug}/${slugify(sub)}`, `${sub} | ${c.name} Guides | Capilorix`,
+      `${sub} guides within ${c.name.toLowerCase()} at Capilorix: benefit-first comparisons, ingredients and listed merchant prices.`,
+      c.image, 'website', null, { canonicalPath: `/${c.slug}` });
+  }
 }
 
 for (const p of products) {
@@ -189,12 +201,15 @@ for (const [path, title, description] of staticPages) {
 }
 
 function render(route) {
-  const canonical = route.path === '/' ? `${SITE}/` : `${SITE}${route.path}`;
+  const canonical = route.canonicalPath ? `${SITE}${route.canonicalPath}`
+    : route.path === '/' ? `${SITE}/` : `${SITE}${route.path}`;
   let html = shell;
   html = html.replace(/<title>[^<]*<\/title>/, `<title>${esc(route.title)}</title>`);
   html = html.replace(/(<meta name="title" content=")[^"]*(")/, `$1${esc(route.title)}$2`);
   html = html.replace(/(<meta name="description"\s+content=")[^"]*(")/, `$1${esc(route.description)}$2`);
   html = html.replace(/(<link rel="canonical" href=")[^"]*(")/, `$1${canonical}$2`);
+  html = html.replace(/(<meta name="robots" content=")[^"]*(")/,
+    '$1index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1$2');
   html = html.replace(/(<meta property="og:type" content=")[^"]*(")/, `$1${route.type}$2`);
   html = html.replace(/(<meta property="og:url" content=")[^"]*(")/, `$1${canonical}$2`);
   html = html.replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${esc(route.title)}$2`);
@@ -222,4 +237,14 @@ for (const route of routes) {
   }
   written += 1;
 }
-console.log(`prerender-meta: wrote ${written} route HTML files`);
+// True 404: Vercel serves dist/404.html with a 404 status for unknown routes
+// (vercel.json no longer rewrites everything to the homepage shell).
+let notFound = shell;
+notFound = notFound.replace(/<title>[^<]*<\/title>/, '<title>Page not found | Capilorix</title>');
+notFound = notFound.replace(/(<meta name="robots" content=")[^"]*(")/, '$1noindex, follow$2');
+notFound = notFound.replace(/\s*<link rel="canonical"[^>]*>/, '');
+notFound = notFound.replace(/(<meta property="og:url" content=")[^"]*(")/, '$1$2');
+notFound = notFound.replace(/(<meta property="twitter:url" content=")[^"]*(")/, '$1$2');
+writeFileSync(join(dist, '404.html'), notFound);
+
+console.log(`prerender-meta: wrote ${written} route HTML files + 404.html`);

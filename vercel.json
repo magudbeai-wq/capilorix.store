@@ -1,9 +1,48 @@
 {
+  "redirects": [
+    {
+      "source": "/tools",
+      "destination": "/beauty-tools",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/moroccanoil-intense-hydrating-mask-review",
+      "destination": "/haircare",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/redken-acidic-bonding-concentrate-review",
+      "destination": "/haircare",
+      "permanent": true
+    },
+    {
+      "source": "/disclosure",
+      "destination": "/affiliate-disclosure",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/authors",
+      "destination": "/authors/capilorix-editorial-team",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/admin",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/admin/(.*)",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/go/(.*)",
       "destination": "/index.html"
     }
   ]
 }
-
