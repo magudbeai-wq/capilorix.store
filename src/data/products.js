@@ -6,6 +6,144 @@ export const products = [
 {
   "adId": "17312874",
   "advertiserId": "7819130",
+  "merchant": "Stylevana (CJ Affiliate)",
+  "currency": "$",
+  "badgeColor": "champagne",
+  "inStock": true,
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
+  "category": "Skincare",
+  "mainCategory": "skincare",
+  "secondaryCategories": [
+    "skincare",
+    "k-beauty"
+  ],
+  "brand": "Anua",
+  "discountPercent": 15,
+  "id": "stylevana-anua-heartleaf-skincare-hero-set",
+  "slug": "anua-heartleaf-skincare-hero-set-review",
+  "sku": "48630",
+  "name": "Anua Heartleaf Skincare Hero Set",
+  "price": 53.49,
+  "originalPrice": 63,
+  "badge": "Calming set • Sensitive, blemish-prone skin",
+  "image": "https://sv9-cdn.stylevana.com/media/catalog/product/s/k/skitanu00024-1.jpg",
+  "affiliateUrl": "https://www.anrdoezrs.net/click-101917646-17312874?url=https%3A%2F%2Fwww.stylevana.com%2Fen_US%2Fanua-heartleaf-skincare-hero-set.html%3Futm_source%3Dcj%26utm_medium%3Daffiliate%26utm_campaign%3DCJ_Affiliate%26___store%3Dbwsvxxb_en&cjsku=48630",
+  "destinationUrl": "https://www.stylevana.com/en_US/anua-heartleaf-skincare-hero-set.html",
+  "targetAudience": "For sensitive, blemish-prone or redness-prone skin that wants a ready-made calming Korean routine instead of guessing which toner and serum to pair.",
+  "skinType": "Sensitive, blemish-prone, redness-prone skin",
+  "keyIngredients": [
+    "Heartleaf (Houttuynia cordata) line, per listing name",
+    "Multi-step hero set format",
+    "Calming routine focus",
+    "Anua Korean skincare"
+  ],
+  "blogTitle": "Anua Heartleaf Hero Set Review: Calming Routine for Sensitive Skin?",
+  "blogSummary": "Anua Heartleaf Skincare Hero Set listed $53.49 (was $63) at Stylevana via CJ, checked 2026-12-28. Heartleaf set vs COSRX Snail 96: choose by your skin problem. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Heartleaf hero set listed $53.49 at Stylevana (CJ feed in stock 2026-12-28) — confirm contents and price at the merchant",
+    "Ready-made calming routine if your skin reacts to strong actives",
+    "Set format removes guesswork for Korean skincare beginners",
+    "Stylevana is an active Capilorix merchant (approved 2026-12-28)"
+  ],
+  "pros": [
+    "Built around heartleaf, a popular calming ingredient for sensitive skin",
+    "One order gives a matched routine instead of single steps",
+    "Merchant image verified loading 2026-12-28"
+  ],
+  "cons": [
+    "Confirm exact contents, sizes and ingredient lists at Stylevana before ordering",
+    "Cosmetic care, not acne medicine; patch test and see a clinician for persistent acne",
+    "Set costs more upfront than a single essence"
+  ],
+  "verdict": "Choose the Anua Heartleaf Hero Set if sensitive, blemish-prone skin and redness are your main problem and you want a matched calming routine. Choose COSRX Snail 96 if dry, dehydrated skin wanting one hydrating essence step is the problem. Confirm contents and price at Stylevana before buying.",
+  "subCategory": "Skincare Sets",
+  "frontImage": "https://sv9-cdn.stylevana.com/media/catalog/product/s/k/skitanu00024-1.jpg",
+  "galleryImages": [
+    "https://sv9-cdn.stylevana.com/media/catalog/product/s/k/skitanu00024-1.jpg"
+  ],
+  "fullReviewSections": {
+    "formula": "Anua Heartleaf Skincare Hero Set, per the CJ/Stylevana listing checked 2026-12-28. Read the full contents and ingredient lists on the merchant page before ordering.",
+    "testing": "Desk research only: CJ product feed 2026-12-28 (Stylevana advertiser 7819130, SKU 48630, $53.49 sale / $63 list, in stock), merchant image verified 200. We did not personally test this set.",
+    "howToUse": "Use in the order the set directions give, after cleansing, morning and/or evening. Introduce one new step at a time if sensitive, patch test first, and use SPF in the morning.",
+    "whoShouldBuy": "Best for sensitive, blemish-prone, redness-prone skin wanting a calming routine in one order. Prefer a single hydrating essence? See our A vs B with COSRX Snail 96.",
+    "faq": "Heartleaf or snail mucin? Heartleaf sets suit calming/redness-prone routines; snail essence suits hydration and texture. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Anua Heartleaf Skincare Hero Set"
+},
+{
+  "adId": "17312874",
+  "advertiserId": "7819130",
+  "merchant": "Stylevana (CJ Affiliate)",
+  "currency": "$",
+  "badgeColor": "champagne",
+  "inStock": true,
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
+  "category": "Skincare",
+  "mainCategory": "skincare",
+  "secondaryCategories": [
+    "skincare",
+    "k-beauty"
+  ],
+  "brand": "COSRX",
+  "discountPercent": 36,
+  "id": "stylevana-cosrx-advanced-snail-96-essence-2ea-set",
+  "slug": "cosrx-advanced-snail-96-essence-review",
+  "sku": "49780",
+  "name": "COSRX Advanced Snail 96 Mucin Power Essence (2ea) Set",
+  "price": 32.09,
+  "originalPrice": 50,
+  "badge": "Hydrating essence • Dry, dehydrated skin",
+  "image": "https://sv9-cdn.stylevana.com/media/catalog/product/c/o/cosrx-advanced-snail-96-mucin-power-essence-100ml-2ea-set.jpg",
+  "affiliateUrl": "https://www.kqzyfj.com/click-101917646-17312874?url=https%3A%2F%2Fwww.stylevana.com%2Fen_US%2Fcosrx-advanced-snail-96-mucin-power-essence-2ea-set.html%3Futm_source%3Dcj%26utm_medium%3Daffiliate%26utm_campaign%3DCJ_Affiliate%26___store%3Dbwsvxxb_en&cjsku=49780",
+  "destinationUrl": "https://www.stylevana.com/en_US/cosrx-advanced-snail-96-mucin-power-essence-2ea-set.html",
+  "targetAudience": "For dry, dehydrated or rough-textured skin that wants one simple hydrating essence step, with a spare bottle in the set.",
+  "skinType": "Dry, dehydrated, rough-textured skin",
+  "keyIngredients": [
+    "Snail secretion filtrate essence (96 line, per listing name)",
+    "Two-bottle (2ea) set format",
+    "Hydrating essence step",
+    "COSRX Korean skincare"
+  ],
+  "blogTitle": "COSRX Snail 96 Essence Review: Hydration Step Worth It?",
+  "blogSummary": "COSRX Advanced Snail 96 Essence 2ea set listed $32.09 (was $50) at Stylevana via CJ, checked 2026-12-28. Snail essence vs Anua Heartleaf set: choose by your skin problem. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Two-bottle snail essence set listed $32.09 at Stylevana (CJ feed in stock 2026-12-28) — confirm size and price at the merchant",
+    "One hydrating step that layers under moisturizer",
+    "Spare bottle means fewer reorders",
+    "Stylevana is an active Capilorix merchant (approved 2026-12-28)"
+  ],
+  "pros": [
+    "Lower listed price than a full set, with two bottles",
+    "Simple single-step addition to a routine you already have",
+    "Merchant image verified loading 2026-12-28"
+  ],
+  "cons": [
+    "Avoid if you have a dust-mite or shellfish sensitivity concern — check ingredients and patch test",
+    "Essence alone is not a moisturizer or SPF; you still need both",
+    "Confirm bottle size and expiry at Stylevana"
+  ],
+  "verdict": "Choose COSRX Snail 96 if dry, dehydrated skin wanting one hydrating essence step is your problem. Choose the Anua Heartleaf Hero Set if sensitive, blemish-prone skin wanting a full calming routine is the problem. Confirm details and price at Stylevana before buying.",
+  "subCategory": "Essences",
+  "frontImage": "https://sv9-cdn.stylevana.com/media/catalog/product/c/o/cosrx-advanced-snail-96-mucin-power-essence-100ml-2ea-set.jpg",
+  "galleryImages": [
+    "https://sv9-cdn.stylevana.com/media/catalog/product/c/o/cosrx-advanced-snail-96-mucin-power-essence-100ml-2ea-set.jpg"
+  ],
+  "fullReviewSections": {
+    "formula": "COSRX Advanced Snail 96 Mucin Power Essence, two-bottle set per the CJ/Stylevana listing checked 2026-12-28. Read the full ingredient list on the merchant page before ordering.",
+    "testing": "Desk research only: CJ product feed 2026-12-28 (Stylevana advertiser 7819130, SKU 49780, $32.09 sale / $50 list, in stock), merchant image verified 200. We did not personally test this essence.",
+    "howToUse": "After cleansing and toner, pat a small amount over face, then moisturizer. Use morning and/or evening, patch test first, and keep SPF as the last morning step.",
+    "whoShouldBuy": "Best for dry, dehydrated, rough-textured skin wanting one hydrating step. Prefer a full calming set? See our A vs B with the Anua Heartleaf Hero Set.",
+    "faq": "Snail mucin or heartleaf? Snail essence suits hydration/texture; heartleaf suits calming routines. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "COSRX Advanced Snail 96 Mucin Power Essence two bottle set"
+},
+{
+  "adId": "17312874",
+  "advertiserId": "7819130",
   "brand": "Medicube",
   "merchant": "Stylevana (CJ Affiliate)",
   "currency": "$",

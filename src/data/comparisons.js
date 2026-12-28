@@ -491,6 +491,28 @@ export const comparisons = [
       { useCase: 'Tightest budget', pick: 'B', why: 'Listed $66.99 vs $209 for the device.' },
     ],
   },
+  {
+    slug: 'anua-heartleaf-vs-cosrx-snail-96',
+    aSlug: 'anua-heartleaf-skincare-hero-set-review',
+    bSlug: 'cosrx-advanced-snail-96-essence-review',
+    question: 'Anua Heartleaf Hero Set vs COSRX Snail 96 — calming set or hydrating essence?',
+    pinHeadline: 'Sensitive skin: heartleaf set or snail essence?',
+    chooseA: [
+      'Your skin is sensitive, blemish-prone or redness-prone and you want a matched calming routine (listed $53.49).',
+      'You are starting Korean skincare and do not want to guess which steps pair together.',
+      'You prefer a set in one order over building step by step.',
+    ],
+    chooseB: [
+      'Your skin is dry and dehydrated and you want one hydrating essence step (2 bottles, listed $32.09).',
+      'You already have cleanser and moisturizer and only need the middle step.',
+      'Budget matters most and a spare bottle appeals.',
+    ],
+    verdict: [
+      { useCase: 'Sensitive, redness-prone skin', pick: 'A', why: 'Heartleaf set is built as a calming routine; confirm contents at Stylevana.' },
+      { useCase: 'Dry, dehydrated skin', pick: 'B', why: 'Snail 96 essence is one hydrating step that layers under moisturizer.' },
+      { useCase: 'Tightest budget', pick: 'B', why: 'Listed $32.09 for two bottles vs $53.49 for the set.' },
+    ],
+  },
 ];
 
 export function getComparison(slug) {

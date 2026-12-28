@@ -3,6 +3,76 @@
 
 export const seedArticles = [
   {
+    id: 'art-heartleaf-vs-snail-mucin-2026',
+    slug: 'heartleaf-vs-snail-mucin-sensitive-acne-prone-skin-guide',
+    title: 'Heartleaf vs Snail Mucin: Which Is Better for Sensitive, Acne-Prone Skin?',
+    subtitle: 'A beginner buying guide: choose a calming heartleaf set or a hydrating snail essence by your main skin problem, not by trend.',
+    articleType: 'comparison',
+    category: 'k-beauty',
+    status: 'published',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
+    publishedAt: '2026-12-28',
+    updatedAt: '2026-12-28',
+    readTime: '6 min read',
+    coverImage: 'https://sv9-cdn.stylevana.com/media/catalog/product/s/k/skitanu00024-1.jpg',
+    excerpt: 'Heartleaf vs snail mucin for sensitive, acne-prone skin: what each ingredient is for, who should skip which, listed prices, and our honest A vs B pick.',
+    metaTitle: 'Heartleaf vs Snail Mucin for Sensitive Acne-Prone Skin | Capilorix',
+    metaDescription: 'Heartleaf or snail mucin? Compare Anua Heartleaf Hero Set vs COSRX Snail 96 by skin problem, listed price and routine fit. Desk review, affiliate disclosed.',
+    canonicalUrl: 'https://www.capilorix.store/blog/heartleaf-vs-snail-mucin-sensitive-acne-prone-skin-guide',
+    assignedProductIds: [
+      'stylevana-anua-heartleaf-skincare-hero-set',
+      'stylevana-cosrx-advanced-snail-96-essence-2ea-set',
+      'stylevana-medicube-pdrn-night-care-trio-set'
+    ],
+    featuredProductId: 'stylevana-anua-heartleaf-skincare-hero-set',
+    pros: [
+      'Heartleaf sets suit calming routines for redness-prone, sensitive skin',
+      'Snail mucin essence is one simple hydrating step for dry, dehydrated skin',
+      'Both picks are from Stylevana, an active Capilorix merchant checked 2026-12-28'
+    ],
+    cons: [
+      'Neither is acne medicine; persistent acne needs a clinician',
+      'Confirm contents, sizes and ingredient lists at the merchant before ordering'
+    ],
+    contentSections: [
+      {
+        heading: 'Quick answer: choose by your main problem',
+        body: `If your skin is sensitive, blemish-prone and often looks red or reactive, start with a heartleaf routine such as the Anua Heartleaf Skincare Hero Set (listed $53.49 at Stylevana, checked 2026-12-28). If your skin is mainly dry, dehydrated and rough-textured, one hydrating step such as COSRX Advanced Snail 96 Essence (two bottles listed $32.09) is the simpler buy. Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product.`
+      },
+      {
+        heading: 'What heartleaf is for',
+        body: `Heartleaf (Houttuynia cordata) is a plant extract used in Korean skincare marketed for calming, redness-prone and blemish-prone skin. A set format helps beginners because the steps are matched for you. Read our full review at /reviews/anua-heartleaf-skincare-hero-set-review and confirm the exact contents at Stylevana, since set contents can change.`
+      },
+      {
+        heading: 'What snail mucin is for',
+        body: `Snail secretion filtrate essences are used as hydrating, texture-smoothing layers under moisturizer. The COSRX Snail 96 two-bottle set suits people who already own a cleanser and moisturizer and only need the middle step. Skip or patch test carefully if dust-mite or shellfish sensitivity is a concern for you. Full review: /reviews/cosrx-advanced-snail-96-essence-review.`
+      },
+      {
+        heading: 'Our A vs B verdict',
+        body: `Sensitive, redness-prone, starting from zero: choose the Anua Heartleaf Hero Set. Dry, dehydrated, tightest budget: choose COSRX Snail 96. See the side-by-side verdict table at /comparisons/anua-heartleaf-vs-cosrx-snail-96, then confirm price and stock at Stylevana before ordering. Prices were checked 2026-12-28 and can change.`
+      },
+      {
+        heading: 'How to start without wrecking your barrier',
+        body: `Introduce one new product at a time for a week, patch test first, keep your cleanser gentle, and use SPF every morning. Do not layer a new set on top of strong acids or prescription topicals in the same week without clinician guidance. More routine help: /skincare-guide and /blog/korean-skin-care-routine-products-guide-2026.`
+      }
+    ],
+    faqs: [
+      {
+        question: 'Can I use heartleaf and snail mucin together?',
+        answer: 'Many routines layer a hydrating essence under a calming cream, but introduce one at a time so you know what your skin tolerates. Patch test first and stop if irritation appears.'
+      },
+      {
+        question: 'Which is better for acne-prone skin, heartleaf or snail mucin?',
+        answer: 'Heartleaf routines are marketed for blemish-prone, redness-prone skin; snail mucin is mainly a hydration step. Neither treats acne medically, so see a clinician for persistent or painful acne.'
+      },
+      {
+        question: 'Is this guide an ad?',
+        answer: 'Yes, in part: links to Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices were checked 2026-12-28; confirm at the merchant.'
+      }
+    ]
+  },
+  {
     id: 'art-moisturizers-dry-skin-2026',
     slug: 'best-moisturizers-for-dry-skin-barrier-repair-2026',
     title: 'The 5 Best Moisturizers for Dry Skin & Compromised Barriers (2026 desk review)',
