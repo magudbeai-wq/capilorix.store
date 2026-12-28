@@ -3,6 +3,72 @@
 
 export const seedArticles = [
 {
+  "id": "art-augustinus-bader-cream-vs-rich-2026",
+  "slug": "augustinus-bader-the-cream-vs-the-rich-cream-guide",
+  "title": "Augustinus Bader The Cream vs The Rich Cream: Which to Buy?",
+  "subtitle": "Same listed $315, same 1.7oz \u2014 the choice is texture and skin type, not price. Here is the honest rule.",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min read",
+  "coverImage": "https://www.ecosmetics.com/wp-content/uploads/2024/10/5060552900802-1.jpg",
+  "excerpt": "Augustinus Bader The Cream vs The Rich Cream (both listed $315, 1.7oz, eCosmetics): who each suits, what to confirm, and when to skip both.",
+  "metaTitle": "Augustinus Bader The Cream vs Rich Cream | Capilorix",
+  "metaDescription": "Augustinus Bader The Cream vs The Rich Cream compared: same listed $315 price, texture, skin type fit, and safety checks. Affiliate disclosed, not personally tested.",
+  "canonicalUrl": "https://www.capilorix.store/blog/augustinus-bader-the-cream-vs-the-rich-cream-guide",
+  "assignedProductIds": [
+    "ecosmetics-augustinus-bader-the-cream-17oz",
+    "ecosmetics-augustinus-bader-the-rich-cream-17oz",
+    "ecosmetics-epicutis-lipid-serum-1oz"
+  ],
+  "featuredProductId": "ecosmetics-augustinus-bader-the-cream-17oz",
+  "pros": [
+    "Same listed price removes the price guesswork \u2014 buy by skin type",
+    "Lighter vs richer texture is a clear, honest split",
+    "Both listed in stock at eCosmetics via CJ, checked 2026-12-28"
+  ],
+  "cons": [
+    "$315 either way \u2014 sample first if you can",
+    "Confirm ingredients, fragrance and directions at the merchant"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: buy by skin type, not by name",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either cream. Augustinus Bader The Cream 1.7oz and The Rich Cream 1.7oz were both listed $315 at eCosmetics, checked 2026-12-28. Normal to combination skin: start with The Cream for a lighter daily texture. Dry, tight, winter-stressed skin: The Rich Cream. Full reviews: /reviews/augustinus-bader-the-cream-review and /reviews/augustinus-bader-the-rich-cream-review."
+    },
+    {
+      "heading": "What $315 does and does not buy",
+      "body": "It buys a premium moisturizer jar and a simpler routine. It does not buy a medical result, and no cream replaces sunscreen, sleep, or treatment for a skin condition. If $315 strains your budget, a good mid-price moisturizer used daily beats a luxury jar used sparingly. Side by side: /comparisons/augustinus-bader-the-cream-vs-the-rich-cream."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Read the full ingredient list on the merchant page, patch test, and introduce one new premium product at a time. If you use prescription skin treatment or have eczema or rosacea, check with a clinician before adding a rich fragranced cream. Confirm the size is 1.7oz and the price still $315 at checkout."
+    },
+    {
+      "heading": "Barrier first, luxury second",
+      "body": "If your barrier is irritated, fix that before luxury cream. See our hub /skincare-guide and the barrier comparison /comparisons/epicutis-lipid-serum-vs-beauty-formulas-ceramide for a premium-vs-budget angle."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is Augustinus Bader The Rich Cream better than The Cream?",
+      "answer": "Neither is better overall. The Rich Cream suits dry skin; The Cream suits normal to combination skin wanting a lighter texture. Both were listed $315 for 1.7oz on 2026-12-28."
+    },
+    {
+      "question": "Can I use either cream every day?",
+      "answer": "Follow merchant directions and patch test first. Introduce one new product at a time so you can judge tolerance."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes: it contains affiliate links and Capilorix may earn a commission at no extra cost to you. Prices were checked 2026-12-28 and can change."
+    }
+  ]
+},
+{
   "id": "art-medicube-x2-vs-mini-plus-2026",
   "slug": "medicube-age-r-booster-pro-x2-vs-mini-plus-guide",
   "title": "Medicube Age-R Booster Pro X2 vs Mini Plus: Which Should You Buy?",

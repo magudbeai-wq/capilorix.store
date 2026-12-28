@@ -205,6 +205,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.capilorix.store/comparisons/augustinus-bader-the-cream-vs-the-rich-cream</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.capilorix.store/makeup</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -227,6 +233,18 @@
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.capilorix.store/reviews/augustinus-bader-the-cream-review</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.capilorix.store/reviews/augustinus-bader-the-rich-cream-review</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.capilorix.store/reviews/medicube-age-r-booster-pro-x2-pink-review</loc>
@@ -711,6 +729,12 @@
   <url>
     <loc>https://www.capilorix.store/reviews/beauty-forever-half-price-virgin-hair-clearance-review</loc>
     <lastmod>2026-11-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.capilorix.store/blog/augustinus-bader-the-cream-vs-the-rich-cream-guide</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>

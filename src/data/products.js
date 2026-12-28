@@ -4,6 +4,140 @@
 
 export const products = [
 {
+  "adId": "14096339",
+  "advertiserId": "5384937",
+  "merchant": "eCosmetics.com (CJ Affiliate)",
+  "currency": "$",
+  "badgeColor": "champagne",
+  "inStock": true,
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
+  "category": "Skincare",
+  "mainCategory": "skincare",
+  "secondaryCategories": [
+    "skincare"
+  ],
+  "brand": "Augustinus Bader",
+  "discountPercent": 0,
+  "id": "ecosmetics-augustinus-bader-the-cream-17oz",
+  "slug": "augustinus-bader-the-cream-review",
+  "sku": "11054564",
+  "name": "Augustinus Bader The Cream 1.7oz",
+  "price": 315,
+  "originalPrice": 315,
+  "badge": "Premium daily cream \u2022 Lighter texture",
+  "image": "https://www.ecosmetics.com/wp-content/uploads/2024/10/5060552900802-1.jpg",
+  "affiliateUrl": "https://www.jdoqocy.com/click-101917646-14096339?url=https%3A%2F%2Fwww.ecosmetics.com%2Fproduct%2Fthe-cream-2-2%2F%3Fattribute_pa_augustinus-bader_size%3Daugustinus-bader_17oz&cjsku=11054564",
+  "destinationUrl": "https://www.ecosmetics.com/product/the-cream-2-2/?attribute_pa_augustinus-bader_size=augustinus-bader_17oz",
+  "targetAudience": "For normal to combination skin that wants a premium daily moisturizer with a lighter feel than a rich balm cream, and can justify a $315 jar.",
+  "skinType": "Normal to combination; confirm suitability at merchant",
+  "keyIngredients": [
+    "Augustinus Bader The Cream, 1.7oz size per listing",
+    "Premium daily moisturizer format",
+    "Confirm full ingredient list at merchant"
+  ],
+  "blogTitle": "Augustinus Bader The Cream Review: Worth $315?",
+  "blogSummary": "Augustinus Bader The Cream 1.7oz listed $315 at eCosmetics via CJ, checked 2026-12-28. The Cream vs The Rich Cream: choose by skin type and texture, not hype. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Listed $315 for 1.7oz at eCosmetics (CJ feed in stock 2026-12-28) \u2014 confirm price at merchant",
+    "Lighter daily-cream texture in the Augustinus Bader line",
+    "Same listed price and size as The Rich Cream, so texture decides",
+    "eCosmetics is an active Capilorix merchant"
+  ],
+  "pros": [
+    "Lighter feel suits normal/combination skin and daytime layering",
+    "Premium one-jar routine instead of many steps",
+    "Merchant image verified loading 2026-12-28"
+  ],
+  "cons": [
+    "$315 is a major spend \u2014 sample first if you can",
+    "No discount shown in CJ listing checked 2026-12-28",
+    "Cosmetic moisturizer only; no medical or anti-aging result promise"
+  ],
+  "verdict": "Choose The Cream if your skin is normal to combination and you prefer a lighter daily texture. Choose The Rich Cream if dryness is your main complaint. Confirm ingredients and price at eCosmetics before buying.",
+  "subCategory": "Moisturizers",
+  "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2024/10/5060552900802-1.jpg",
+  "galleryImages": [
+    "https://www.ecosmetics.com/wp-content/uploads/2024/10/5060552900802-1.jpg"
+  ],
+  "fullReviewSections": {
+    "formula": "Augustinus Bader The Cream, 1.7oz, per the CJ/eCosmetics listing checked 2026-12-28. Read the full ingredient list and directions on the merchant page before ordering, especially if you are sensitive to fragrance or active ingredients.",
+    "testing": "Desk research only: CJ product feed 2026-12-28 (eCosmetics, SKU 11054564, $315, in stock), merchant image verified 200. We did not personally test this cream.",
+    "howToUse": "Apply as the merchant directions state, typically after cleansing and serum, morning and/or evening. Patch test first and introduce one new premium product at a time so you can judge it.",
+    "whoShouldBuy": "Best for normal to combination skin wanting a lighter premium cream. Very dry skin? See our A vs B with The Rich Cream before spending $315.",
+    "faq": "The Cream or The Rich Cream? Lighter texture for normal/combination, richer for dry skin \u2014 same listed $315. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Augustinus Bader The Cream 1.7oz listed at eCosmetics.com"
+},
+{
+  "adId": "14096339",
+  "advertiserId": "5384937",
+  "merchant": "eCosmetics.com (CJ Affiliate)",
+  "currency": "$",
+  "badgeColor": "champagne",
+  "inStock": true,
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
+  "category": "Skincare",
+  "mainCategory": "skincare",
+  "secondaryCategories": [
+    "skincare"
+  ],
+  "brand": "Augustinus Bader",
+  "discountPercent": 0,
+  "id": "ecosmetics-augustinus-bader-the-rich-cream-17oz",
+  "slug": "augustinus-bader-the-rich-cream-review",
+  "sku": "11054568",
+  "name": "Augustinus Bader The Rich Cream 1.7oz",
+  "price": 315,
+  "originalPrice": 315,
+  "badge": "Premium rich cream \u2022 Dry skin comfort",
+  "image": "https://www.ecosmetics.com/wp-content/uploads/2024/10/5060552901892.jpg",
+  "affiliateUrl": "https://www.jdoqocy.com/click-101917646-14096339?url=https%3A%2F%2Fwww.ecosmetics.com%2Fproduct%2Fthe-rich-cream-3%2F%3Fattribute_pa_augustinus-bader_size%3Daugustinus-bader_17oz&cjsku=11054568",
+  "destinationUrl": "https://www.ecosmetics.com/product/the-rich-cream-3/?attribute_pa_augustinus-bader_size=augustinus-bader_17oz",
+  "targetAudience": "For dry skin that wants a richer premium moisturizer, especially in winter, and can justify a $315 jar.",
+  "skinType": "Dry skin; confirm suitability at merchant",
+  "keyIngredients": [
+    "Augustinus Bader The Rich Cream, 1.7oz size per listing",
+    "Richer moisturizer format",
+    "Confirm full ingredient list at merchant"
+  ],
+  "blogTitle": "Augustinus Bader The Rich Cream Review: Dry-Skin Pick?",
+  "blogSummary": "Augustinus Bader The Rich Cream 1.7oz listed $315 at eCosmetics via CJ, checked 2026-12-28. Rich Cream vs The Cream: choose by dryness and texture. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Listed $315 for 1.7oz at eCosmetics (CJ feed in stock 2026-12-28) \u2014 confirm price at merchant",
+    "Richer texture aimed at dry-skin comfort",
+    "Same listed price and size as The Cream, so skin type decides",
+    "eCosmetics is an active Capilorix merchant"
+  ],
+  "pros": [
+    "Richer feel suits dry and winter-stressed skin",
+    "Premium one-jar night or day routine",
+    "Merchant image verified loading 2026-12-28"
+  ],
+  "cons": [
+    "$315 is a major spend \u2014 sample first if you can",
+    "Rich texture may feel heavy on oily/combination skin",
+    "Cosmetic moisturizer only; no medical result promise"
+  ],
+  "verdict": "Choose The Rich Cream if dryness and tightness are your main complaints. Choose The Cream for a lighter daily feel. Confirm ingredients and price at eCosmetics before buying.",
+  "subCategory": "Moisturizers",
+  "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2024/10/5060552901892.jpg",
+  "galleryImages": [
+    "https://www.ecosmetics.com/wp-content/uploads/2024/10/5060552901892.jpg"
+  ],
+  "fullReviewSections": {
+    "formula": "Augustinus Bader The Rich Cream, 1.7oz, per the CJ/eCosmetics listing checked 2026-12-28. Read the full ingredient list and directions on the merchant page before ordering.",
+    "testing": "Desk research only: CJ product feed 2026-12-28 (eCosmetics, SKU 11054568, $315, in stock), merchant image verified 200. We did not personally test this cream.",
+    "howToUse": "Apply as the merchant directions state, typically after cleansing and serum. Patch test first; rich creams suit evening use if daytime layering feels heavy.",
+    "whoShouldBuy": "Best for dry skin wanting richer comfort. Normal/combination skin? See our A vs B with The Cream before spending $315.",
+    "faq": "Rich Cream or The Cream? Rich for dry skin, The Cream for lighter daily wear \u2014 same listed $315. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Augustinus Bader The Rich Cream 1.7oz listed at eCosmetics.com"
+},
+{
   "adId": "17312874",
   "advertiserId": "7819130",
   "merchant": "Stylevana (CJ Affiliate)",

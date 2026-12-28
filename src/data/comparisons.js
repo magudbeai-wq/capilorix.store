@@ -557,8 +557,29 @@ export const comparisons = [
       { useCase: 'Tightest budget', pick: 'B', why: 'Listed $109 vs $258.90 for the X2.' },
     ],
   },
-];
-export function getComparison(slug) {
+  {
+    slug: 'augustinus-bader-the-cream-vs-the-rich-cream',
+    aSlug: 'augustinus-bader-the-cream-review',
+    bSlug: 'augustinus-bader-the-rich-cream-review',
+    question: 'Augustinus Bader The Cream vs The Rich Cream — which texture?',
+    pinHeadline: 'Augustinus Bader: The Cream or Rich Cream?',
+    chooseA: [
+      'Your skin is normal to combination and rich balms feel heavy (listed $315).',
+      'You want a lighter premium cream for daytime layering.',
+      'You prefer one jar you can use morning and evening.',
+    ],
+    chooseB: [
+      'Dryness and tightness are your main skin complaints (listed $315).',
+      'Winter weather leaves your skin uncomfortable with light creams.',
+      'You like a richer evening moisturizer feel.',
+    ],
+    verdict: [
+      { useCase: 'Normal / combination skin', pick: 'A', why: 'Lighter daily texture; confirm ingredients at eCosmetics.' },
+      { useCase: 'Dry skin / winter', pick: 'B', why: 'Richer comfort format at the same listed price.' },
+      { useCase: 'Unsure', pick: 'A', why: 'Same $315 — start lighter, sample first if possible.' },
+    ],
+  },
+];export function getComparison(slug) {
   return comparisons.find((c) => c.slug === slug) || null;
 }
 
