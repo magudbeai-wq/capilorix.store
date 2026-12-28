@@ -210,7 +210,7 @@ export default function ProductCard({ product, rank, navigateTo }) {
               <BuyButton product={product} label="Check Price at Merchant" className="w-full py-3.5 min-h-12 px-4 rounded-full bg-[#211D19] hover:bg-[#84683C] text-white text-sm font-bold tracking-wide transition-colors flex items-center justify-center gap-2 shadow-md" />
             </div>
             <p className="text-xs text-[#6F655B]">
-              {getMerchantStatus(product.merchant) === 'unavailable' ? 'Merchant link currently unavailable — guide kept for reference. Listed price may be out of date.' : 'Affiliate link: we may earn a commission if you buy, at no extra cost to you. Listed price can change — confirm at the merchant.'}
+              {getMerchantStatus(product.merchant) !== 'earning' ? 'Merchant link currently unavailable — guide kept for reference. Listed price may be out of date.' : 'Affiliate link: we may earn a commission if you buy, at no extra cost to you. Listed price can change — confirm at the merchant.'}
             </p>
 
           </div>

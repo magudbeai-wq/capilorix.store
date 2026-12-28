@@ -10,7 +10,7 @@ export default function BuyButton({ product, label = 'Check Price at Merchant', 
   const status = getMerchantStatus(product?.merchant);
   const url = product?.affiliateUrl || product?.buyUrl;
 
-  if (status === 'unavailable' || !url) {
+  if (status !== 'earning' || !url) {
     return (
       <span
         aria-disabled="true"

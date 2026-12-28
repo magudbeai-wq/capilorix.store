@@ -6,7 +6,7 @@ import { getMerchantStatus } from '../data/merchantStatus';
 
 export default function AffiliateRedirectPage({ productId, navigateTo }) {
   const product = productService.getProductById(productId) || productService.getProductBySlug(productId);
-  const unavailable = product ? getMerchantStatus(product.merchant) === 'unavailable' : false;
+  const unavailable = product ? getMerchantStatus(product.merchant) !== 'earning' : false;
   const targetUrl = product && !unavailable ? (product.affiliateUrl || product.buyUrl) : null;
 
   useEffect(() => {

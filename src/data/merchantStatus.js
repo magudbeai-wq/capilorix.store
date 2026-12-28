@@ -3,7 +3,7 @@
 //
 // - "earning":     advertiser is active in CJ, clicks can earn commission.
 // - "pending":     application submitted / awaiting advertiser approval.
-//                  Buy buttons stay live, but clicks may not earn yet.
+//                  Buy buttons are hidden until approval lands; clicks before approval earn $0.
 // - "unavailable": advertiser declined us or is not in CJ at all.
 //                  Buy buttons are disabled so visitors are never sent to
 //                  a merchant link that earns $0; the guide page stays
@@ -55,7 +55,7 @@ export function getMerchantStatus(merchant = '') {
 }
 
 export function isBuyable(product) {
-  return getMerchantStatus(product?.merchant) !== 'unavailable';
+  return getMerchantStatus(product?.merchant) === 'earning';
 }
 
 // Sort helper: earning first, then pending, unavailable last;
