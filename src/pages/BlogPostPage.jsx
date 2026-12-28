@@ -238,7 +238,7 @@ export default function BlogPostPage({ slug, navigateTo }) {
                 <div>
                   <h4 className="font-bold text-[#2A6E3B] uppercase tracking-wider mb-2 flex items-center gap-1.5">
                     <Check className="w-4 h-4 text-[#2A6E3B]" />
-                    <span>Tested Advantages</span>
+                    <span>Advantages</span>
                   </h4>
                   <ul className="space-y-2">
                     {article.pros.map((pro, i) => (
@@ -253,7 +253,7 @@ export default function BlogPostPage({ slug, navigateTo }) {
                 <div>
                   <h4 className="font-bold text-[#9C3A3A] uppercase tracking-wider mb-2 flex items-center gap-1.5">
                     <X className="w-4 h-4 text-[#9C3A3A]" />
-                    <span>Tested Considerations</span>
+                    <span>Points to Consider</span>
                   </h4>
                   <ul className="space-y-2">
                     {article.cons.map((con, i) => (
