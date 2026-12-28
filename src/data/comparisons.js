@@ -447,6 +447,28 @@ export const comparisons = [
       { useCase: 'Tightest budget', pick: 'A', why: 'Listed $85 vs $104.50 for the set.' },
     ],
   },
+  {
+    slug: 'ryo-hair-pack-vs-kerastase-masquintense',
+    aSlug: 'ryo-hair-strengthen-volume-care-hair-pack-review',
+    bSlug: 'kerastase-masquintense-riche-review',
+    question: 'Ryo Hair Pack vs Kerastase Masquintense — budget volume or rich moisture?',
+    pinHeadline: 'Hair treatment: budget pack or rich mask?',
+    chooseA: [
+      'Your hair feels weak and flat and you want a weekly pack step (200ml, listed $12.83).',
+      'Budget matters most and you are trying Korean hair care first.',
+      'You avoid heavy masks that weigh fine hair down.',
+    ],
+    chooseB: [
+      'Your hair is very dry and thick and needs rich moisture (listed $67).',
+      'You prefer a salon-brand mask and a smaller, richer jar.',
+      'Dryness, not flatness, is your main problem.',
+    ],
+    verdict: [
+      { useCase: 'Flat, weak-feeling hair', pick: 'A', why: 'Ryo pack targets strength/volume feel at a budget listed price; confirm ingredients at Stylevana.' },
+      { useCase: 'Very dry thick hair', pick: 'B', why: 'Kerastase Masquintense Riche is the richer moisture mask.' },
+      { useCase: 'Tightest budget', pick: 'A', why: 'Listed $12.83 vs $67.' },
+    ],
+  },
 ];
 
 export function getComparison(slug) {
