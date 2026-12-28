@@ -40,7 +40,7 @@ export const products = [
     "Face-cream format for dry winter skin that feels tight after cleansing",
     "1.7 oz listed $195 at eCosmetics (CJ feed in stock 2026-12-28) \u2014 confirm price at the merchant",
     "Pairs as the cream step after a barrier serum in a simple routine",
-    "Earning merchant: eCosmetics.com is active in our CJ account (8%)"
+    "Listed at eCosmetics — confirm current price and stock before ordering"
   ],
   "pros": [
     "Clearest fit in this pair for facial dryness",
@@ -108,7 +108,7 @@ export const products = [
     "Body-treatment format for dry arms, legs and rough patches",
     "7.4 oz listed $225 at eCosmetics (CJ feed in stock 2026-12-28) \u2014 confirm price at the merchant",
     "Larger size than the face cream, made for body coverage",
-    "Earning merchant: eCosmetics.com is active in our CJ account (8%)"
+    "Listed at eCosmetics — confirm current price and stock before ordering"
   ],
   "pros": [
     "Clearest fit in this pair for body dryness",
@@ -168,7 +168,7 @@ export const products = [
   "blogTitle": "Kerastase Masquintense Riche Review: Best Mask for Very Dry Thick Hair?",
   "blogSummary": "Rich Nutritive mask listed $67 at eCosmetics via CJ (in stock 2026-12-27) for very dry to thick hair. Who it suits, who should skip the rich version, and mask vs bond-repair vs Olaplex No. 3 Plus. Ad: affiliate link disclosed; we did not personally test it.",
   "features": ["Made for very dry to thick hair, per the listing name \u2014 the Riche version is the richer of the Masquintense options", "Deep-nutrition, ultra-concentrated mask positioning for hair that conditioner alone leaves rough", "6.8 oz jar listed $67 at eCosmetics (CJ feed in stock 2026-12-27) \u2014 confirm price at the merchant", "Weekly rinse-out step that fits a January hair-reset routine"],
-  "pros": ["Clearest fit in this pair for dryness/roughness on thick hair", "Salon-mask format: one jar, weekly use, no daily commitment", "Earning merchant: eCosmetics.com is active in our CJ account (8%)"],
+  "pros": ["Clearest fit in this pair for dryness/roughness on thick hair", "Salon-mask format: one jar, weekly use, no daily commitment", "Listed at eCosmetics — confirm current price and stock before ordering"],
   "cons": ["Rich texture can weigh down fine or thin hair \u2014 fine hair should look at lighter masks", "A mask conditions; it is not a bond-repair treatment for bleach/heat damage", "Premium price per jar \u2014 confirm current price and shipping at eCosmetics"],
   "verdict": "Choose Masquintense Riche if your thick hair is very dry, rough and winter-thirsty and you want softness and manageability. Choose Olaplex No. 3 Plus instead if the main problem is damage/breakage from bleach or heat. Confirm ingredients and price at eCosmetics before buying.",
   "mainCategory": "haircare",
@@ -214,7 +214,7 @@ export const products = [
   "blogTitle": "Olaplex No. 3 Plus Review: Repair Treatment vs a Rich Hair Mask",
   "blogSummary": "No. 3 Plus Complete Repair Treatment listed $34 at eCosmetics via CJ (in stock 2026-12-27). Who needs repair vs moisture, and how it compares with Kerastase Masquintense Riche. Ad: affiliate link disclosed; we did not personally test it.",
   "features": ["Repair-treatment positioning for damaged, breakage-prone hair, per the listing name", "Plus version of the well-known No. 3 step \u2014 confirm how it differs on the merchant page", "3.3 oz listed $34 at eCosmetics (CJ feed in stock 2026-12-27); the original No. 3 3.3 oz was listed $30 in the same feed", "Fits a January reset for hair stressed by holiday heat styling and colour"],
-  "pros": ["Clearest fit in this pair when breakage/damage, not just dryness, is the problem", "Lower listed price than the Kerastase mask ($34 vs $67)", "Earning merchant: eCosmetics.com is active in our CJ account (8%)"],
+  "pros": ["Clearest fit in this pair when breakage/damage, not just dryness, is the problem", "Lower listed price than the Kerastase mask ($34 vs $67)", "Listed at eCosmetics — confirm current price and stock before ordering"],
   "cons": ["Repair treatments do not replace conditioning \u2014 very dry hair may still need a mask", "Small 3.3 oz size; long/thick hair will use it faster", "No treatment reverses severe damage instantly; severely compromised hair needs a trim and a professional opinion"],
   "verdict": "Choose No. 3 Plus if bleach, colour or heat has left hair fragile and breaking. Choose Kerastase Masquintense Riche if thick hair is mainly very dry and rough. Confirm ingredients, directions and price at eCosmetics before buying.",
   "mainCategory": "haircare",
@@ -273,7 +273,7 @@ export const products = [
   "pros": [
     "Beginner route: no glue or lace cutting in the half-wig format",
     "Highlight + water wave gives a styled look straight from the box, per listing",
-    "Earning merchant: ISEE Hair is active in our CJ account (5-6%)"
+    "Listed at ISEE Hair — confirm current price and stock before ordering"
   ],
   "cons": [
     "CJ listing did not state hair composition, length or density \u2014 verify all three before ordering",
@@ -2817,7 +2817,7 @@ export const products = [
     "originalPrice": 185,
     "discountPercent": 52,
     "currency": "$",
-    "badge": "Top Selling Half Wig",
+    "badge": "Half Wig",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "ISEE Hair Wear and Go Glueless 3-in-1 Human Hair Half Wig with natural hairline",
@@ -2952,7 +2952,7 @@ export const products = [
     "originalPrice": 198,
     "discountPercent": 40,
     "currency": "$",
-    "badge": "Pre-Cut HD Lace • Extra 10% OFF",
+    "badge": "Pre-Cut HD Lace",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "ISEE Hair M-Cap 9x6 wear and go glueless pre-cut HD melted lace wig",
@@ -3222,7 +3222,7 @@ export const products = [
     "originalPrice": 315,
     "discountPercent": 57,
     "currency": "$",
-    "badge": "Editor's pick Earner",
+    "badge": "Editor's pick",
     "badgeColor": "champagne",
     "image": "https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=1000&q=85",
     "imageAlt": "ISEE Hair luxury balayage honey blonde colored glueless human hair lace wig",
@@ -3249,7 +3249,7 @@ export const products = [
       "100% virgin human hair maintains its silky sheen through multiple clarifying washes"
     ],
     "pros": [
-      "One of the highest earning affiliate offers on CJ with tremendous customer satisfaction",
+      "Compare the listed size, price and return policy before ordering",
       "Flattering warm tones brighten facial complexions across all ethnicities",
       "Comes pre-plucked and pre-styled with loose, flowing body waves"
     ],
