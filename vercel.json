@@ -29,6 +29,546 @@
       "source": "/authors",
       "destination": "/authors/capilorix-editorial-team",
       "permanent": true
+    },
+    {
+      "source": "/blog/obagi-nu-derm-fx-normal-dry-kit-review",
+      "destination": "/reviews/obagi-nu-derm-fx-normal-dry-kit-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/obagi-nu-derm-fx-normal-oily-kit-review",
+      "destination": "/reviews/obagi-nu-derm-fx-normal-oily-kit-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/augustinus-bader-the-cream-review",
+      "destination": "/reviews/augustinus-bader-the-cream-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/augustinus-bader-the-rich-cream-review",
+      "destination": "/reviews/augustinus-bader-the-rich-cream-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/medicube-age-r-booster-pro-x2-pink-review",
+      "destination": "/reviews/medicube-age-r-booster-pro-x2-pink-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/medicube-age-r-booster-pro-mini-plus-pink-review",
+      "destination": "/reviews/medicube-age-r-booster-pro-mini-plus-pink-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/beauty-of-joseon-relief-sun-duo-set-review",
+      "destination": "/reviews/beauty-of-joseon-relief-sun-duo-set-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/medicube-no-1-hair-loss-care-set-review",
+      "destination": "/reviews/medicube-no-1-hair-loss-care-set-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/anua-heartleaf-skincare-hero-set-review",
+      "destination": "/reviews/anua-heartleaf-skincare-hero-set-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cosrx-advanced-snail-96-essence-review",
+      "destination": "/reviews/cosrx-advanced-snail-96-essence-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/medicube-age-r-booster-glow-pink-review",
+      "destination": "/reviews/medicube-age-r-booster-glow-pink-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/medicube-pdrn-night-care-trio-set-review",
+      "destination": "/reviews/medicube-pdrn-night-care-trio-set-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ryo-hair-strengthen-volume-care-hair-pack-review",
+      "destination": "/reviews/ryo-hair-strengthen-volume-care-hair-pack-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/epicutis-oil-cleanser-review",
+      "destination": "/reviews/epicutis-oil-cleanser-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/epicutis-cleansing-essential-set-review",
+      "destination": "/reviews/epicutis-cleansing-essential-set-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/epicutis-hyvia-creme-review",
+      "destination": "/reviews/epicutis-hyvia-creme-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/epicutis-lipid-body-treatment-review",
+      "destination": "/reviews/epicutis-lipid-body-treatment-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/kerastase-masquintense-riche-review",
+      "destination": "/reviews/kerastase-masquintense-riche-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/olaplex-no-3-plus-review",
+      "destination": "/reviews/olaplex-no-3-plus-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/isee-highlight-water-wave-half-wig-review",
+      "destination": "/reviews/isee-highlight-water-wave-half-wig-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/isee-kinky-straight-half-wig-review",
+      "destination": "/reviews/isee-kinky-straight-half-wig-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nutrafol-womens-balance-review",
+      "destination": "/reviews/nutrafol-womens-balance-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nutrafol-hair-serum-review",
+      "destination": "/reviews/nutrafol-hair-serum-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/skinceuticals-ce-ferulic-review",
+      "destination": "/reviews/skinceuticals-ce-ferulic-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/skinceuticals-triple-lipid-restore-review",
+      "destination": "/reviews/skinceuticals-triple-lipid-restore-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nutrafol-postpartum-review",
+      "destination": "/reviews/nutrafol-postpartum-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/nutrafol-women-review",
+      "destination": "/reviews/nutrafol-women-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/epicutis-lipid-serum-review",
+      "destination": "/reviews/epicutis-lipid-serum-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/rael-microcrystal-activated-pm-serum-2000-review",
+      "destination": "/reviews/rael-microcrystal-activated-pm-serum-2000-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/beauty-formulas-ceramides-restorative-serum-review",
+      "destination": "/reviews/beauty-formulas-ceramides-restorative-serum-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/meaningful-beauty-youth-activating-melon-serum-duo-review",
+      "destination": "/reviews/meaningful-beauty-youth-activating-melon-serum-duo-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/skin-care-cleansing-and-repairing-mousse-review",
+      "destination": "/reviews/skin-care-cleansing-and-repairing-mousse-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/chronus-complete-anti-aging-skincare-kit-review",
+      "destination": "/reviews/chronus-complete-anti-aging-skincare-kit-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/universal-dermal-cleansing-smoothing-rejuvenation-cream-review",
+      "destination": "/reviews/universal-dermal-cleansing-smoothing-rejuvenation-cream-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/french-luxury-firming-anti-aging-gift-box-duo-review",
+      "destination": "/reviews/french-luxury-firming-anti-aging-gift-box-duo-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/vorvita-ultra-thin-hydrocolloid-facial-acne-blemish-patches-review",
+      "destination": "/reviews/vorvita-ultra-thin-hydrocolloid-facial-acne-blemish-patches-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/targeted-intensive-urea-moisturizing-anti-itch-barrier-cream-review",
+      "destination": "/reviews/targeted-intensive-urea-moisturizing-anti-itch-barrier-cream-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/targeted-external-skin-care-barrier-rescue-cream-review",
+      "destination": "/reviews/targeted-external-skin-care-barrier-rescue-cream-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/skin-purifying-herbal-health-cream-review",
+      "destination": "/reviews/skin-purifying-herbal-health-cream-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/organic-thermal-anti-cellulite-firming-hot-cream-review",
+      "destination": "/reviews/organic-thermal-anti-cellulite-firming-hot-cream-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/targeted-intensive-soothing-herbal-relief-ointment-review",
+      "destination": "/reviews/targeted-intensive-soothing-herbal-relief-ointment-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/universal-facial-herbal-acne-clarifying-care-cream-review",
+      "destination": "/reviews/universal-facial-herbal-acne-clarifying-care-cream-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/targeted-acne-scar-tissue-repair-dermal-cream-review",
+      "destination": "/reviews/targeted-acne-scar-tissue-repair-dermal-cream-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/targeted-herbal-antifungal-ringworm-dermal-barrier-cream-review",
+      "destination": "/reviews/targeted-herbal-antifungal-ringworm-dermal-barrier-cream-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/maison-francis-kurkdjian-baccarat-rouge-540-review",
+      "destination": "/reviews/maison-francis-kurkdjian-baccarat-rouge-540-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/jiekang-fast-acting-herbal-soothing-care-cream-review",
+      "destination": "/reviews/jiekang-fast-acting-herbal-soothing-care-cream-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ergonomic-long-reach-back-cream-lotion-applicator-review",
+      "destination": "/reviews/ergonomic-long-reach-back-cream-lotion-applicator-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/abreva-docosanol-10-percent-rapid-healing-cold-sore-cream-review",
+      "destination": "/reviews/abreva-docosanol-10-percent-rapid-healing-cold-sore-cream-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pure-beef-tallow-raw-honey-solid-moisturizing-balm-review",
+      "destination": "/reviews/pure-beef-tallow-raw-honey-solid-moisturizing-balm-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/diptyque-paris-eau-rose-hair-mist-review",
+      "destination": "/reviews/diptyque-paris-eau-rose-hair-mist-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/longtake-blacktea-and-fig-softening-scalp-shampoo-review",
+      "destination": "/reviews/longtake-blacktea-and-fig-softening-scalp-shampoo-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/anion-constant-temperature-ionic-hair-dryer-review",
+      "destination": "/reviews/anion-constant-temperature-ionic-hair-dryer-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hera-black-cushion-foundation-duo-set-review",
+      "destination": "/reviews/hera-black-cushion-foundation-duo-set-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/alternativestereo-soap-nude-milky-tone-up-base-review",
+      "destination": "/reviews/alternativestereo-soap-nude-milky-tone-up-base-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/etude-glow-fixing-tint-pure-coral-review",
+      "destination": "/reviews/etude-glow-fixing-tint-pure-coral-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/tonework-vegan-foundation-to-go-cushion-airy-matte-review",
+      "destination": "/reviews/tonework-vegan-foundation-to-go-cushion-airy-matte-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/iope-uv-shield-tone-up-sun-spf50-pa-four-plus-review",
+      "destination": "/reviews/iope-uv-shield-tone-up-sun-spf50-pa-four-plus-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/isee-hair-wear-go-3-in-1-glueless-half-wig-review",
+      "destination": "/reviews/isee-hair-wear-go-3-in-1-glueless-half-wig-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/bgmgirl-burmese-curly-3-in-1-half-wig-review",
+      "destination": "/reviews/bgmgirl-burmese-curly-3-in-1-half-wig-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/isee-hair-m-cap-9x6-wear-go-lace-wig-review",
+      "destination": "/reviews/isee-hair-m-cap-9x6-wear-go-lace-wig-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/isee-hair-crochet-human-hair-braiding-bundles-review",
+      "destination": "/reviews/isee-hair-crochet-human-hair-braiding-bundles-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/isee-hair-raw-virgin-human-hair-bundles-review",
+      "destination": "/reviews/isee-hair-raw-virgin-human-hair-bundles-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/bgmgirl-wear-go-pre-plucked-hd-lace-wig-review",
+      "destination": "/reviews/bgmgirl-wear-go-pre-plucked-hd-lace-wig-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/isee-hair-balayage-highlight-colored-wigs-review",
+      "destination": "/reviews/isee-hair-balayage-highlight-colored-wigs-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/bgmgirl-natural-texture-crochet-hair-extensions-review",
+      "destination": "/reviews/bgmgirl-natural-texture-crochet-hair-extensions-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/wigfever-salon-grade-glueless-hd-lace-wig-review",
+      "destination": "/reviews/wigfever-salon-grade-glueless-hd-lace-wig-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/biologique-recherche-lotion-p50-1970-review",
+      "destination": "/reviews/biologique-recherche-lotion-p50-1970-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/biologique-recherche-serum-placenta-review",
+      "destination": "/reviews/biologique-recherche-serum-placenta-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/revitalash-advanced-eyelash-conditioner-review",
+      "destination": "/reviews/revitalash-advanced-eyelash-conditioner-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/first-aid-beauty-ultra-repair-rescue-barrier-balm-review",
+      "destination": "/reviews/first-aid-beauty-ultra-repair-rescue-barrier-balm-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/first-aid-beauty-kp-smoothing-body-lotion-review",
+      "destination": "/reviews/first-aid-beauty-kp-smoothing-body-lotion-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/first-aid-beauty-cleanse-hydrate-soothe-kit-review",
+      "destination": "/reviews/first-aid-beauty-cleanse-hydrate-soothe-kit-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/stylevana-korean-vegan-clearance-beauty-promotion-review",
+      "destination": "/reviews/stylevana-korean-vegan-clearance-beauty-promotion-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/contactsdirect-vision-care-contact-lenses-review",
+      "destination": "/reviews/contactsdirect-vision-care-contact-lenses-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/byredo-gypsy-water-eau-de-parfum-review",
+      "destination": "/reviews/byredo-gypsy-water-eau-de-parfum-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/ceramic-tourmaline-pro-floating-plate-flat-iron-review",
+      "destination": "/reviews/ceramic-tourmaline-pro-floating-plate-flat-iron-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/pro-titanium-auto-rotating-curling-wand-review",
+      "destination": "/reviews/pro-titanium-auto-rotating-curling-wand-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/beauty-of-joseon-relief-sun-rice-probiotics-spf50-review",
+      "destination": "/reviews/beauty-of-joseon-relief-sun-rice-probiotics-spf50-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/irestore-professional-laser-hair-growth-system-review",
+      "destination": "/reviews/irestore-professional-laser-hair-growth-system-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/medicube-age-r-booster-pro-review",
+      "destination": "/reviews/medicube-age-r-booster-pro-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/beauty-forever-bye-bye-knots-glueless-hd-lace-wig-review",
+      "destination": "/reviews/beauty-forever-bye-bye-knots-glueless-hd-lace-wig-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/beauty-forever-13x4-hd-lace-frontal-wig-review",
+      "destination": "/reviews/beauty-forever-13x4-hd-lace-frontal-wig-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/beauty-forever-v-part-glueless-virgin-wig-review",
+      "destination": "/reviews/beauty-forever-v-part-glueless-virgin-wig-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/beauty-forever-headband-virgin-human-hair-wig-review",
+      "destination": "/reviews/beauty-forever-headband-virgin-human-hair-wig-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/beauty-forever-half-price-virgin-hair-clearance-review",
+      "destination": "/reviews/beauty-forever-half-price-virgin-hair-clearance-review",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/obagi-nu-derm-fx-normal-dry-vs-normal-oily-guide",
+      "destination": "/blog/obagi-nu-derm-fx-normal-dry-vs-normal-oily-guide",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/augustinus-bader-the-cream-vs-the-rich-cream-guide",
+      "destination": "/blog/augustinus-bader-the-cream-vs-the-rich-cream-guide",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/medicube-age-r-booster-pro-x2-vs-mini-plus-guide",
+      "destination": "/blog/medicube-age-r-booster-pro-x2-vs-mini-plus-guide",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/korean-sunscreen-duo-daily-sensitive-skin-guide",
+      "destination": "/blog/korean-sunscreen-duo-daily-sensitive-skin-guide",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/heartleaf-vs-snail-mucin-sensitive-acne-prone-skin-guide",
+      "destination": "/blog/heartleaf-vs-snail-mucin-sensitive-acne-prone-skin-guide",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/best-moisturizers-for-dry-skin-barrier-repair-2026",
+      "destination": "/blog/best-moisturizers-for-dry-skin-barrier-repair-2026",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/retinol-vs-retinal-molecular-comparison-guide",
+      "destination": "/blog/retinol-vs-retinal-molecular-comparison-guide",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/best-korean-sunscreens-spf-guide-2026",
+      "destination": "/blog/best-korean-sunscreens-spf-guide-2026",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/scalp-health-follicular-density-guide",
+      "destination": "/blog/scalp-health-follicular-density-guide",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/micro-spicule-technology-skincare-microneedling-alternative",
+      "destination": "/blog/micro-spicule-technology-skincare-microneedling-alternative",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/beauty-formulas-ceramides-serum-clinical-review",
+      "destination": "/blog/beauty-formulas-ceramides-serum-clinical-review",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/anion-constant-temperature-hair-dryers-heat-damage-analysis",
+      "destination": "/blog/anion-constant-temperature-hair-dryers-heat-damage-analysis",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/best-korean-cushion-foundations-longevity-test",
+      "destination": "/blog/best-korean-cushion-foundations-longevity-test",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/body-oil-vs-body-lotion-dry-skin-guide",
+      "destination": "/blog/body-oil-vs-body-lotion-dry-skin-guide",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/ultrasonic-facial-cleansing-devices-pore-extraction-guide",
+      "destination": "/blog/ultrasonic-facial-cleansing-devices-pore-extraction-guide",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/niche-fragrance-layering-sillage-longevity-guide",
+      "destination": "/blog/niche-fragrance-layering-sillage-longevity-guide",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/bleached-damaged-hair-repair-ceramides-amino-acids",
+      "destination": "/blog/bleached-damaged-hair-repair-ceramides-amino-acids",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/korean-skin-care-routine-products-guide-2026",
+      "destination": "/blog/korean-skin-care-routine-products-guide-2026",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/medicube-skin-care-devices-clinical-review",
+      "destination": "/blog/medicube-skin-care-devices-clinical-review",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/zo-skin-care-vs-clinical-alternatives",
+      "destination": "/blog/zo-skin-care-vs-clinical-alternatives",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/eminence-skin-care-vs-tropic-skin-care-organic-review",
+      "destination": "/blog/eminence-skin-care-vs-tropic-skin-care-organic-review",
+      "permanent": true
+    },
+    {
+      "source": "/blog/biologique-recherche-lotion-p50-exfoliating-toner-review",
+      "destination": "/reviews/biologique-recherche-lotion-p50-1970-review",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/byredo-hair-perfume-review",
+      "destination": "/haircare",
+      "permanent": true
     }
   ],
   "rewrites": [
