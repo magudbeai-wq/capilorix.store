@@ -403,6 +403,28 @@ export const comparisons = [
       { useCase: 'Both dry and damaged', pick: 'B', why: 'Start with repair for breakage, add the rich mask on alternate weeks if budget allows.' },
     ],
   },
+  {
+    slug: 'epicutis-hyvia-creme-vs-lipid-body-treatment',
+    aSlug: 'epicutis-hyvia-creme-review',
+    bSlug: 'epicutis-lipid-body-treatment-review',
+    question: 'Epicutis Hyvia Creme vs Lipid Body Treatment — face or body first?',
+    pinHeadline: 'Dry winter skin: face cream or body treatment?',
+    chooseA: [
+      'Your face feels dry, tight and sensitive in winter.',
+      'You want a rich cream step after serum (1.7 oz, listed $195).',
+      'Body lotion already handles your arms and legs.',
+    ],
+    chooseB: [
+      'Dryness is mainly on arms, legs, elbows and rough patches.',
+      'You want body coverage in a larger size (7.4 oz, listed $225).',
+      'Basic lotion leaves body skin tight again within hours.',
+    ],
+    verdict: [
+      { useCase: 'Dry tight face', pick: 'A', why: 'Hyvia Creme is the facial cream step; follow with SPF in the morning.' },
+      { useCase: 'Dry rough body skin', pick: 'B', why: 'Lipid Body Treatment is made for body coverage, not the face.' },
+      { useCase: 'Both face and body dry', pick: 'A', why: 'Start where discomfort is worst; add the second only if budget allows.' },
+    ],
+  },
 ];
 
 export function getComparison(slug) {

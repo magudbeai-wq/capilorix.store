@@ -4,6 +4,142 @@
 
 export const products = [
 {
+  "id": "ecosmetics-epicutis-hyvia-creme-17oz",
+  "slug": "epicutis-hyvia-creme-review",
+  "adId": "14096339",
+  "advertiserId": "5384937",
+  "sku": "11073471",
+  "name": "Epicutis Hyvia Creme 1.7 oz",
+  "brand": "Epicutis",
+  "merchant": "eCosmetics.com (CJ Affiliate)",
+  "category": "Skincare",
+  "price": 195,
+  "originalPrice": 195,
+  "discountPercent": 0,
+  "currency": "$",
+  "badge": "Face cream \u2022 Dry sensitive skin",
+  "badgeColor": "champagne",
+  "image": "https://www.ecosmetics.com/wp-content/uploads/2026/04/Epicutis-Hyvia-Creme-1.7oz-860005311217.jpg",
+  "affiliateUrl": "https://www.tkqlhce.com/click-101917646-14096339?url=https%3A%2F%2Fwww.ecosmetics.com%2Fproduct%2Fhyvia-creme-3%2F%3Fattribute_pa_epicutis_size%3Depicutis_17oz&cjsku=11073471",
+  "destinationUrl": "https://www.ecosmetics.com/product/hyvia-creme-3/?attribute_pa_epicutis_size=epicutis_17oz",
+  "inStock": true,
+  "targetAudience": "For dry, sensitive-feeling facial skin in winter that wants a rich cream step after serum, not another active.",
+  "skinType": "Dry, sensitive-feeling facial skin, winter barrier care",
+  "keyIngredients": [
+    "Hyvia Creme face-cream format (per listing name)",
+    "1.7 oz size",
+    "Cream step after serum",
+    "Epicutis barrier-care line"
+  ],
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
+  "blogTitle": "Epicutis Hyvia Creme Review: Rich Face Cream for Dry Winter Skin?",
+  "blogSummary": "Hyvia Creme 1.7 oz listed $195 at eCosmetics via CJ (in stock 2026-12-28) for dry, sensitive-feeling facial skin. Face cream vs Lipid Body Treatment: choose by where skin is dry. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Face-cream format for dry winter skin that feels tight after cleansing",
+    "1.7 oz listed $195 at eCosmetics (CJ feed in stock 2026-12-28) \u2014 confirm price at the merchant",
+    "Pairs as the cream step after a barrier serum in a simple routine",
+    "Earning merchant: eCosmetics.com is active in our CJ account (8%)"
+  ],
+  "pros": [
+    "Clearest fit in this pair for facial dryness",
+    "One jar, daily cream step, no new active to tolerate",
+    "Merchant image verified loading 2026-12-28"
+  ],
+  "cons": [
+    "Premium price \u2014 confirm current price and shipping at eCosmetics",
+    "Rich creams can feel heavy on oily/combination skin",
+    "Not a body product; dry arms/legs need the body treatment instead"
+  ],
+  "verdict": "Choose Hyvia Creme if your face is the dry, tight, sensitive-feeling area this winter. Choose Lipid Body Treatment if dryness is mainly on arms, legs and body. Confirm ingredients and price at eCosmetics before buying.",
+  "mainCategory": "skincare",
+  "subCategory": "Face moisturizers",
+  "secondaryCategories": [
+    "skincare"
+  ],
+  "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2026/04/Epicutis-Hyvia-Creme-1.7oz-860005311217.jpg",
+  "galleryImages": [
+    "https://www.ecosmetics.com/wp-content/uploads/2026/04/Epicutis-Hyvia-Creme-1.7oz-860005311217.jpg"
+  ],
+  "fullReviewSections": {
+    "formula": "Hyvia Creme face cream, per the CJ/eCosmetics listing checked 2026-12-28. Read the full ingredient list on the merchant page before ordering, especially if you avoid fragrance or specific botanicals.",
+    "testing": "Desk research only: CJ product search 2026-12-28 (eCosmetics.com advertiser 5384937, SKU 11073471, in stock, $195), merchant image verified 200. We did not personally test this cream.",
+    "howToUse": "Apply as the cream step after serum, morning and/or night per the jar directions. In the morning, follow with SPF \u2014 moisturizer does not replace sun protection.",
+    "whoShouldBuy": "Best for dry, sensitive-feeling facial skin in winter. Skip if your skin is oily and rich creams break you out, or if the dry area is your body \u2014 see our A vs B with Lipid Body Treatment.",
+    "faq": "Face or body? Hyvia Creme is the face step; Lipid Body Treatment is for body skin. Oily skin? A rich cream may be too much. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Epicutis Hyvia Creme jar"
+},
+{
+  "id": "ecosmetics-epicutis-lipid-body-treatment-74oz",
+  "slug": "epicutis-lipid-body-treatment-review",
+  "adId": "14096339",
+  "advertiserId": "5384937",
+  "sku": "41056965",
+  "name": "Epicutis Lipid Body Treatment 7.4 oz",
+  "brand": "Epicutis",
+  "merchant": "eCosmetics.com (CJ Affiliate)",
+  "category": "Skincare",
+  "price": 225,
+  "originalPrice": 225,
+  "discountPercent": 0,
+  "currency": "$",
+  "badge": "Body treatment \u2022 Dry body skin",
+  "badgeColor": "champagne",
+  "image": "https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=1000&q=85",
+  "affiliateUrl": "https://www.jdoqocy.com/click-101917646-14096339?url=https%3A%2F%2Fwww.ecosmetics.com%2Fproduct%2Flipid-body-treatment%2F%3Fattribute_pa_epicutis_size%3Depicutis_74oz&cjsku=41056965",
+  "destinationUrl": "https://www.ecosmetics.com/product/lipid-body-treatment/?attribute_pa_epicutis_size=epicutis_74oz",
+  "inStock": true,
+  "targetAudience": "For dry, rough-feeling body skin \u2014 arms, legs, elbows \u2014 in winter that basic lotion leaves tight again within hours.",
+  "skinType": "Dry, rough body skin, winter care",
+  "keyIngredients": [
+    "Lipid Body Treatment format (per listing name)",
+    "7.4 oz size",
+    "Body step, not a face cream",
+    "Epicutis barrier-care line"
+  ],
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
+  "blogTitle": "Epicutis Lipid Body Treatment Review: For Dry Winter Body Skin?",
+  "blogSummary": "Lipid Body Treatment 7.4 oz listed $225 at eCosmetics via CJ (in stock 2026-12-28) for dry body skin. Body treatment vs Hyvia face cream: choose by where skin is dry. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Body-treatment format for dry arms, legs and rough patches",
+    "7.4 oz listed $225 at eCosmetics (CJ feed in stock 2026-12-28) \u2014 confirm price at the merchant",
+    "Larger size than the face cream, made for body coverage",
+    "Earning merchant: eCosmetics.com is active in our CJ account (8%)"
+  ],
+  "pros": [
+    "Clearest fit in this pair for body dryness",
+    "7.4 oz covers body areas a 1.7 oz face jar cannot",
+    "One evening step after showering"
+  ],
+  "cons": [
+    "Highest price in this pair ($225 listed) \u2014 confirm at eCosmetics",
+    "Merchant image URL returned 404 to our check, so an illustrative image is used",
+    "Not made as a facial moisturizer; face dryness fits Hyvia Creme"
+  ],
+  "verdict": "Choose Lipid Body Treatment if winter dryness is mainly on your body. Choose Hyvia Creme if your face is the dry, tight area. Confirm ingredients and price at eCosmetics before buying.",
+  "mainCategory": "skincare",
+  "subCategory": "Body moisturizers",
+  "secondaryCategories": [
+    "skincare"
+  ],
+  "frontImage": "https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=1000&q=85",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=1000&q=85"
+  ],
+  "fullReviewSections": {
+    "formula": "Lipid Body Treatment, per the CJ/eCosmetics listing checked 2026-12-28. Read the full ingredient list on the merchant page before ordering.",
+    "testing": "Desk research only: CJ product search 2026-12-28 (eCosmetics.com advertiser 5384937, SKU 41056965, in stock, $225), merchant image URL returned 404 to our check, so an illustrative image is used. We did not personally test this treatment.",
+    "howToUse": "Apply to body skin after showering, per the product directions. For face dryness use a face cream instead.",
+    "whoShouldBuy": "Best for dry, rough body skin in winter. Skip if only your face is dry \u2014 Hyvia Creme fits better; see our A vs B comparison.",
+    "faq": "Body or face? This is the body step; Hyvia Creme is the face step. Why $225? It is the listed price for 7.4 oz \u2014 confirm at eCosmetics. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Body care ritual (illustrative image) for Epicutis Lipid Body Treatment review"
+},
+{
   "id": "ecosmetics-kerastase-masquintense-riche-68oz",
   "slug": "kerastase-masquintense-riche-review",
   "adId": "14096339",
