@@ -513,6 +513,28 @@ export const comparisons = [
       { useCase: 'Tightest budget', pick: 'B', why: 'Listed $32.09 for two bottles vs $53.49 for the set.' },
     ],
   },
+  {
+    slug: 'relief-sun-duo-vs-medicube-hair-loss-set',
+    aSlug: 'beauty-of-joseon-relief-sun-duo-set-review',
+    bSlug: 'medicube-no-1-hair-loss-care-set-review',
+    question: 'Beauty of Joseon Relief Sun Duo vs Medicube Hair Loss Set — SPF first or hair first?',
+    pinHeadline: 'First buy: daily SPF duo or hair care set?',
+    chooseA: [
+      'Your skincare routine has no daily SPF step yet (duo listed $27).',
+      'You want a spare tube ready so protection never gaps.',
+      'Budget matters most this order.',
+    ],
+    chooseB: [
+      'Thinning-looking hair or shedding worry is your first problem (set listed $64.69).',
+      'You want a matched Korean hair-care routine in one order.',
+      'You will use it consistently for weeks and confirm contents at Stylevana.',
+    ],
+    verdict: [
+      { useCase: 'No daily SPF yet', pick: 'A', why: 'Daily sunscreen protects every other skincare step; confirm SPF rating at Stylevana.' },
+      { useCase: 'Thinning-looking hair', pick: 'B', why: 'Matched hair-loss care set; cosmetic care only, clinician for sudden loss.' },
+      { useCase: 'Tightest budget', pick: 'A', why: 'Listed $27 duo vs $64.69 set.' },
+    ],
+  },
 ];
 
 export function getComparison(slug) {

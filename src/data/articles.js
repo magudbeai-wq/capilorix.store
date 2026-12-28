@@ -3,6 +3,72 @@
 
 export const seedArticles = [
   {
+    id: 'art-korean-sunscreen-duo-2026',
+    slug: 'korean-sunscreen-duo-daily-sensitive-skin-guide',
+    title: 'Korean Sunscreen Duo for Daily Use: How to Choose Without Wasting Money',
+    subtitle: 'Why a two-tube SPF set beats one fancy tube you ration, what to check on the label, and our honest budget pick.',
+    articleType: 'guide',
+    category: 'k-beauty',
+    status: 'published',
+    authorId: 'capilorix-editorial-team',
+    reviewerId: 'capilorix-editorial-team',
+    publishedAt: '2026-12-28',
+    updatedAt: '2026-12-28',
+    readTime: '6 min read',
+    coverImage: 'https://sv9-cdn.stylevana.com/media/catalog/product/s/k/skitboj00093-1.jpg',
+    excerpt: 'Choosing a Korean sunscreen duo for daily sensitive-skin routines: SPF rating checks, how much to apply, reapplication, and the Beauty of Joseon Relief Sun Duo listed $27.',
+    metaTitle: 'Korean Sunscreen Duo for Daily Use | Capilorix Guide',
+    metaDescription: 'How to choose a Korean sunscreen duo for daily use: label checks, amount, reapplication, and Beauty of Joseon Relief Sun Duo vs spending on hair care first. Affiliate disclosed.',
+    canonicalUrl: 'https://www.capilorix.store/blog/korean-sunscreen-duo-daily-sensitive-skin-guide',
+    assignedProductIds: [
+      'stylevana-beauty-of-joseon-relief-sun-duo-set',
+      'stylevana-medicube-no-1-hair-loss-care-set',
+      'stylevana-anua-heartleaf-skincare-hero-set'
+    ],
+    featuredProductId: 'stylevana-beauty-of-joseon-relief-sun-duo-set',
+    pros: [
+      'A duo set prevents the gap when tube one runs out',
+      'Daily SPF protects the results of every other skincare step',
+      'Listed $27 for two at Stylevana, checked 2026-12-28'
+    ],
+    cons: [
+      'Confirm SPF/PA rating, size and filters at the merchant before ordering',
+      'Texture and white-cast vary by skin tone; check recent buyer reviews'
+    ],
+    contentSections: [
+      {
+        heading: 'Quick answer: stock the step you must never skip',
+        body: `Sunscreen only protects at the amount tested, used every morning. That is why a duo set such as the Beauty of Joseon Relief Sun Duo (listed $27, was $36, at Stylevana, checked 2026-12-28) often beats one premium tube people ration. Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test it. Full review: /reviews/beauty-of-joseon-relief-sun-duo-set-review.`
+      },
+      {
+        heading: 'What to check on the label before you buy',
+        body: `Confirm the SPF number and PA rating, tube size, expiry date and filter list on the merchant page, since listings change. If your skin is sensitive, patch test along the jaw for a few days and introduce it as the only new step that week. Sensitive, redness-prone routines can pair it with a calming set; see /comparisons/anua-heartleaf-vs-cosrx-snail-96.`
+      },
+      {
+        heading: 'How much, and when to reapply',
+        body: `Use a generous amount as the last morning step, before makeup, and let it set. Reapply every two hours outdoors and after sweating or swimming, following the product directions. A morning layer alone is not all-day protection at the beach or on a long walk.`
+      },
+      {
+        heading: 'SPF duo or hair care set first?',
+        body: `If you have no daily SPF, buy that first: it protects everything else. If SPF is already covered and thinning-looking hair is your worry, a matched set such as the Medicube No.1 Hair Loss Care Set (listed $64.69) is the spend to consider, with cosmetic-care expectations only. Side by side: /comparisons/relief-sun-duo-vs-medicube-hair-loss-set. More routine help: /skincare-guide and /hair-care-guide.`
+      }
+    ],
+    faqs: [
+      {
+        question: 'Is a sunscreen duo set good value?',
+        answer: 'Yes if you use SPF daily: the second tube prevents gaps and usually lowers cost per tube. Confirm size and expiry at the merchant so both tubes get used in date.'
+      },
+      {
+        question: 'Can sensitive skin use Korean sunscreen?',
+        answer: 'Many formulas are made for daily comfort, but sensitivity is individual. Patch test first, introduce one new product at a time, and stop if irritation appears.'
+      },
+      {
+        question: 'Is this guide an ad?',
+        answer: 'Yes: it contains affiliate links and Capilorix may earn a commission at no extra cost to you. Prices were checked 2026-12-28 and can change.'
+      }
+    ]
+  },
+  {
     id: 'art-heartleaf-vs-snail-mucin-2026',
     slug: 'heartleaf-vs-snail-mucin-sensitive-acne-prone-skin-guide',
     title: 'Heartleaf vs Snail Mucin: Which Is Better for Sensitive, Acne-Prone Skin?',

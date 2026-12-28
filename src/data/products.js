@@ -19,6 +19,144 @@ export const products = [
     "skincare",
     "k-beauty"
   ],
+  "brand": "Beauty of Joseon",
+  "discountPercent": 25,
+  "id": "stylevana-beauty-of-joseon-relief-sun-duo-set",
+  "slug": "beauty-of-joseon-relief-sun-duo-set-review",
+  "sku": "49498",
+  "name": "Beauty of Joseon Relief Sun Duo Set",
+  "price": 27,
+  "originalPrice": 36,
+  "badge": "Daily SPF duo \u2022 Sensitive, dry skin routines",
+  "image": "https://sv9-cdn.stylevana.com/media/catalog/product/s/k/skitboj00093-1.jpg",
+  "affiliateUrl": "https://www.kqzyfj.com/click-101917646-17312874?url=https%3A%2F%2Fwww.stylevana.com%2Fen_US%2Fbeauty-of-joseon-relief-sun-duo-set.html%3Futm_source%3Dcj%26utm_medium%3Daffiliate%26utm_campaign%3DCJ_Affiliate%26___store%3Dbwsvxxb_en&cjsku=49498",
+  "destinationUrl": "https://www.stylevana.com/en_US/beauty-of-joseon-relief-sun-duo-set.html",
+  "targetAudience": "For anyone building a daily Korean skincare routine who needs the SPF step covered for weeks, with a spare tube ready.",
+  "skinType": "All skin types; patch test if sensitive",
+  "keyIngredients": [
+    "Relief Sun sunscreen line, per listing name",
+    "Two-piece duo set format",
+    "Daily UV protection step",
+    "Beauty of Joseon Korean skincare"
+  ],
+  "blogTitle": "Beauty of Joseon Relief Sun Duo Review: Daily SPF Worth Stocking?",
+  "blogSummary": "Beauty of Joseon Relief Sun Duo Set listed $27 (was $36) at Stylevana via CJ, checked 2026-12-28. Daily SPF duo vs a hair-loss care set: choose by your first problem. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Duo set listed $27 at Stylevana (CJ feed in stock 2026-12-28) \u2014 confirm size, SPF rating and price at the merchant",
+    "Covers the daily SPF step, the one that protects every other skincare step",
+    "Spare tube means no gap when the first runs out",
+    "Stylevana is an active Capilorix merchant (approved 2026-12-28)"
+  ],
+  "pros": [
+    "Lower listed price per routine than buying singles",
+    "Simple daily habit: last step every morning",
+    "Merchant image verified loading 2026-12-28"
+  ],
+  "cons": [
+    "Confirm SPF/PA rating, size and filters at Stylevana before ordering",
+    "Sunscreen texture and white-cast vary by skin tone \u2014 check recent buyer reviews",
+    "Reapply outdoors; one morning layer is not all-day protection"
+  ],
+  "verdict": "Choose the Relief Sun Duo if your first problem is daily sun protection and you want the SPF step stocked. Choose the Medicube hair set if thinning-looking hair is the problem you want to spend on first. Confirm rating, size and price at Stylevana before buying.",
+  "subCategory": "Sunscreen",
+  "frontImage": "https://sv9-cdn.stylevana.com/media/catalog/product/s/k/skitboj00093-1.jpg",
+  "galleryImages": [
+    "https://sv9-cdn.stylevana.com/media/catalog/product/s/k/skitboj00093-1.jpg"
+  ],
+  "fullReviewSections": {
+    "formula": "Beauty of Joseon Relief Sun Duo Set, per the CJ/Stylevana listing checked 2026-12-28. Read the full ingredient list and SPF/PA rating on the merchant page before ordering.",
+    "testing": "Desk research only: CJ product feed 2026-12-28 (Stylevana advertiser 7819130, SKU 49498, $27 sale / $36 list, in stock), merchant image verified 200. We did not personally test this sunscreen.",
+    "howToUse": "Apply as the last morning skincare step, generously, before makeup. Reapply every two hours outdoors and after sweating or swimming, per the product directions.",
+    "whoShouldBuy": "Best for daily SPF users who want a spare tube ready. Prefer spending on hair care first? See our A vs B with the Medicube No.1 Hair Loss Care Set.",
+    "faq": "Why a duo? Sunscreen only works if you use enough every day; a spare prevents gaps. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Beauty of Joseon Relief Sun Duo Set"
+},
+{
+  "adId": "17312874",
+  "advertiserId": "7819130",
+  "merchant": "Stylevana (CJ Affiliate)",
+  "currency": "$",
+  "badgeColor": "champagne",
+  "inStock": true,
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
+  "category": "Hair Care",
+  "mainCategory": "haircare",
+  "secondaryCategories": [
+    "haircare",
+    "k-beauty"
+  ],
+  "brand": "Medicube",
+  "discountPercent": 28,
+  "id": "stylevana-medicube-no-1-hair-loss-care-set",
+  "slug": "medicube-no-1-hair-loss-care-set-review",
+  "sku": "102640",
+  "name": "Medicube No.1 Hair Loss Care Set",
+  "price": 64.69,
+  "originalPrice": 90,
+  "badge": "Hair-loss care set \u2022 Thinning-looking hair routines",
+  "image": "https://sv9-cdn.stylevana.com/media/catalog/product/x/k/xkitmec00112-1.jpg",
+  "affiliateUrl": "https://www.jdoqocy.com/click-101917646-17312874?url=https%3A%2F%2Fwww.stylevana.com%2Fen_US%2Fmedicube-no-1-hair-loss-care-set.html%3Futm_source%3Dcj%26utm_medium%3Daffiliate%26utm_campaign%3DCJ_Affiliate%26___store%3Dbwsvxxb_en&cjsku=102640",
+  "destinationUrl": "https://www.stylevana.com/en_US/medicube-no-1-hair-loss-care-set.html",
+  "targetAudience": "For people worried about thinning-looking hair or more shedding in the brush who want a ready-made Korean hair-care set instead of guessing products.",
+  "skinType": "Scalp and hair care; patch test if sensitive scalp",
+  "keyIngredients": [
+    "No.1 Hair Loss Care line, per listing name",
+    "Multi-piece set format",
+    "Scalp and hair routine focus",
+    "Medicube Korean beauty"
+  ],
+  "blogTitle": "Medicube No.1 Hair Loss Care Set Review: Who Should Buy It?",
+  "blogSummary": "Medicube No.1 Hair Loss Care Set listed $64.69 (was $90) at Stylevana via CJ, checked 2026-12-28. Hair set vs daily SPF duo: choose by your first problem. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Hair-loss care set listed $64.69 at Stylevana (CJ feed in stock 2026-12-28) \u2014 confirm contents and price at the merchant",
+    "Ready-made set removes guesswork for a scalp/hair routine",
+    "Korean hair-care format from Medicube",
+    "Stylevana is an active Capilorix merchant (approved 2026-12-28)"
+  ],
+  "pros": [
+    "One order gives a matched hair routine",
+    "Lower listed price than the $90 list price",
+    "Merchant image verified loading 2026-12-28"
+  ],
+  "cons": [
+    "Cosmetic care, not a hair-loss treatment; sudden or patchy loss needs a clinician",
+    "Confirm exact contents, sizes and directions at Stylevana before ordering",
+    "Results, if any, take consistent use over weeks \u2014 no regrowth promise"
+  ],
+  "verdict": "Choose the Medicube No.1 Hair Loss Care Set if thinning-looking hair is your first problem and you want a matched routine. Choose the Relief Sun Duo if daily SPF is the gap in your routine. Confirm contents and price at Stylevana before buying.",
+  "subCategory": "Hair Care Sets",
+  "frontImage": "https://sv9-cdn.stylevana.com/media/catalog/product/x/k/xkitmec00112-1.jpg",
+  "galleryImages": [
+    "https://sv9-cdn.stylevana.com/media/catalog/product/x/k/xkitmec00112-1.jpg"
+  ],
+  "fullReviewSections": {
+    "formula": "Medicube No.1 Hair Loss Care Set, per the CJ/Stylevana listing checked 2026-12-28. Read the full contents and ingredient lists on the merchant page before ordering.",
+    "testing": "Desk research only: CJ product feed 2026-12-28 (Stylevana advertiser 7819130, SKU 102640, $64.69 sale / $90 list, in stock), merchant image verified 200. We did not personally test this set.",
+    "howToUse": "Use in the order the set directions give. Patch test scalp products first, introduce one new step at a time, and stop if irritation appears.",
+    "whoShouldBuy": "Best for thinning-looking hair routines wanting a matched set. Prefer covering daily SPF first? See our A vs B with the Beauty of Joseon Relief Sun Duo.",
+    "faq": "Will it regrow hair? No cosmetic set can promise that; see a clinician for sudden, patchy or rapid loss. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Medicube No.1 Hair Loss Care Set"
+},
+{
+  "adId": "17312874",
+  "advertiserId": "7819130",
+  "merchant": "Stylevana (CJ Affiliate)",
+  "currency": "$",
+  "badgeColor": "champagne",
+  "inStock": true,
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
+  "category": "Skincare",
+  "mainCategory": "skincare",
+  "secondaryCategories": [
+    "skincare",
+    "k-beauty"
+  ],
   "brand": "Anua",
   "discountPercent": 15,
   "id": "stylevana-anua-heartleaf-skincare-hero-set",
