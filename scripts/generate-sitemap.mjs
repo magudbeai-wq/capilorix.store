@@ -11,6 +11,20 @@ import { hubs, checklists } from '../src/data/hubs.js';
 const SITE = 'https://www.capilorix.store';
 const today = new Date().toISOString().slice(0, 10);
 
+// Sitemap lastmod must be ISO YYYY-MM-DD. Data sources mix ISO dates with
+// human dates like "December 2, 2026" — normalize everything, fall back to today.
+function isoDate(value) {
+  if (!value) return today;
+  const s = String(value).trim();
+  if (/^\d{4}-\d{2}-\d{2}/.test(s)) return s.slice(0, 10);
+  const d = new Date(s);
+  if (Number.isNaN(d.getTime())) return today;
+  // Local components, not toISOString: "December 2, 2026" must stay 2026-12-02
+  // in every timezone, not shift to the previous UTC day.
+  const pad = (n) => String(n).padStart(2, '0');
+  return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+}
+
 const entries = [
   { path: '/', priority: '1.0', changefreq: 'daily' },
   { path: '/products', priority: '0.9', changefreq: 'daily' },
@@ -33,13 +47,13 @@ const entries = [
     path: `/reviews/${p.slug}`,
     priority: '0.8',
     changefreq: 'weekly',
-    lastmod: (p.publishedDate || today).slice(0, 10),
+    lastmod: isoDate(p.publishedDate),
   })),
   ...seedArticles.map((a) => ({
     path: `/blog/${a.slug}`,
     priority: '0.8',
     changefreq: 'weekly',
-    lastmod: (a.updatedAt || a.publishedAt || today).slice(0, 10),
+    lastmod: isoDate(a.updatedAt || a.publishedAt),
   })),
   ...hubs.map((h) => ({ path: h.path, priority: '0.9', changefreq: 'weekly' })),
   ...checklists.map((c) => ({ path: c.path, priority: '0.8', changefreq: 'monthly' })),
