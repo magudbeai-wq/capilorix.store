@@ -4,6 +4,142 @@
 
 export const products = [
 {
+  "adId": "14096339",
+  "advertiserId": "5384937",
+  "brand": "Epicutis",
+  "merchant": "eCosmetics.com (CJ Affiliate)",
+  "category": "Skincare",
+  "discountPercent": 0,
+  "currency": "$",
+  "badgeColor": "champagne",
+  "inStock": true,
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
+  "mainCategory": "skincare",
+  "secondaryCategories": [
+    "skincare"
+  ],
+  "id": "ecosmetics-epicutis-oil-cleanser-4oz",
+  "slug": "epicutis-oil-cleanser-review",
+  "sku": "11073469",
+  "name": "Epicutis Oil Cleanser 4 oz",
+  "price": 85,
+  "originalPrice": 85,
+  "badge": "Oil cleanser • Makeup + SPF removal",
+  "image": "https://www.ecosmetics.com/wp-content/uploads/2026/04/Epicutis-Oil-Cleanser-4oz-8500462722233.jpg",
+  "affiliateUrl": "https://www.tkqlhce.com/click-101917646-14096339?url=https%3A%2F%2Fwww.ecosmetics.com%2Fproduct%2Foil-cleanser-3%2F%3Fattribute_pa_size%3Depicutis_4oz&cjsku=11073469",
+  "destinationUrl": "https://www.ecosmetics.com/product/oil-cleanser-3/?attribute_pa_size=epicutis_4oz",
+  "targetAudience": "For dry or sensitive-feeling skin that wears makeup or SPF and wants a gentle first cleanse that does not leave skin tight.",
+  "skinType": "Dry, sensitive-feeling skin, makeup/SPF wearers",
+  "keyIngredients": [
+    "Oil-cleanser format (per listing name)",
+    "4 oz size",
+    "First step of a double cleanse",
+    "Epicutis barrier-care line"
+  ],
+  "blogTitle": "Epicutis Oil Cleanser Review: Gentle First Cleanse for Dry Skin?",
+  "blogSummary": "Oil Cleanser 4 oz listed $85 at eCosmetics via CJ (in stock 2026-12-28) for makeup/SPF removal on dry, sensitive-feeling skin. Single bottle vs Cleansing Essential Set: choose by routine. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Oil first-cleanse format to lift makeup, SPF and the day without scrubbing",
+    "4 oz listed $85 at eCosmetics (CJ feed in stock 2026-12-28) — confirm price at the merchant",
+    "Fits a simple double-cleanse: oil first, gentle second cleanse only if needed",
+    "Smaller commitment than the 2-piece set if you already own a second cleanser"
+  ],
+  "pros": [
+    "Clearest fit if you only need the oil-cleanser step",
+    "Lower listed price than the set ($85 vs $104.50)",
+    "Merchant image verified loading 2026-12-28"
+  ],
+  "cons": [
+    "Premium price for a cleanser — confirm current price and shipping at eCosmetics",
+    "Oil cleansers can feel heavy if your skin is very oily",
+    "Not a moisturizer; dry skin still needs a cream step after"
+  ],
+  "verdict": "Choose the Oil Cleanser alone if makeup/SPF removal is the problem and you already have the rest of your routine. Choose the Cleansing Essential Set if you want the paired 2-piece routine in one order. Confirm ingredients and price at eCosmetics before buying.",
+  "subCategory": "Cleansers",
+  "frontImage": "https://www.ecosmetics.com/wp-content/uploads/2026/04/Epicutis-Oil-Cleanser-4oz-8500462722233.jpg",
+  "galleryImages": [
+    "https://www.ecosmetics.com/wp-content/uploads/2026/04/Epicutis-Oil-Cleanser-4oz-8500462722233.jpg"
+  ],
+  "fullReviewSections": {
+    "formula": "Oil Cleanser, per the CJ/eCosmetics listing checked 2026-12-28. Read the full ingredient list on the merchant page before ordering, especially if you avoid fragrance or specific botanicals.",
+    "testing": "Desk research only: CJ product search 2026-12-28 (eCosmetics.com advertiser 5384937, SKU 11073469, in stock, $85), merchant image verified 200. We did not personally test this cleanser.",
+    "howToUse": "Massage onto dry skin to lift makeup/SPF, emulsify with water and rinse per the bottle directions. Follow with a gentle second cleanse only if your skin tolerates it, then moisturizer.",
+    "whoShouldBuy": "Best for dry, sensitive-feeling skin that wears makeup or SPF. Skip if you prefer a foaming gel cleanser only — see our A vs B with the Cleansing Essential Set.",
+    "faq": "Oil or gel? Oil first lifts makeup/SPF with less rubbing. Set or single? Single if you own a second step; set for the paired routine. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Epicutis Oil Cleanser bottle"
+},
+{
+  "adId": "14096339",
+  "advertiserId": "5384937",
+  "brand": "Epicutis",
+  "merchant": "eCosmetics.com (CJ Affiliate)",
+  "category": "Skincare",
+  "discountPercent": 0,
+  "currency": "$",
+  "badgeColor": "champagne",
+  "inStock": true,
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
+  "mainCategory": "skincare",
+  "secondaryCategories": [
+    "skincare"
+  ],
+  "id": "ecosmetics-epicutis-cleansing-essential-set-2pc",
+  "slug": "epicutis-cleansing-essential-set-review",
+  "sku": "11073601",
+  "name": "Epicutis Cleansing Essential Set 2-Piece",
+  "price": 104.5,
+  "originalPrice": 104.5,
+  "badge": "Cleansing set • Paired routine",
+  "image": "https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=1000&q=85",
+  "affiliateUrl": "https://www.dpbolvw.net/click-101917646-14096339?url=https%3A%2F%2Fwww.ecosmetics.com%2Fproduct%2Fcleansing-essential-sets%2F&cjsku=11073601",
+  "destinationUrl": "https://www.ecosmetics.com/product/cleansing-essential-sets/",
+  "targetAudience": "For dry or sensitive-feeling skin that wants the paired Epicutis cleansing routine in one order instead of building it piece by piece.",
+  "skinType": "Dry, sensitive-feeling skin, simple routines",
+  "keyIngredients": [
+    "2-piece cleansing set (per listing name)",
+    "Paired routine format",
+    "First-cleanse + companion step",
+    "Epicutis barrier-care line"
+  ],
+  "blogTitle": "Epicutis Cleansing Essential Set Review: Paired Routine Worth It?",
+  "blogSummary": "Cleansing Essential Set 2-piece listed $104.50 at eCosmetics via CJ (checked 2026-12-28) for a paired gentle cleansing routine. Set vs Oil Cleanser alone: choose by what you already own. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "2-piece set for a paired cleansing routine in one order",
+    "Listed $104.50 at eCosmetics (CJ feed checked 2026-12-28) — confirm price, contents and stock at the merchant",
+    "Suits shoppers who do not want to match cleansers themselves",
+    "One merchant, one shipment for both steps"
+  ],
+  "pros": [
+    "Simplest start if you own no gentle cleanser yet",
+    "Paired routine removes guesswork",
+    "Only $19.50 more listed than the Oil Cleanser alone"
+  ],
+  "cons": [
+    "Higher listed price than the single Oil Cleanser",
+    "Merchant image URL returned 404 to our check, so an illustrative image is used",
+    "Confirm exact set contents at eCosmetics before ordering"
+  ],
+  "verdict": "Choose the Cleansing Essential Set if you want the paired routine in one order. Choose the Oil Cleanser alone if you already own a second step you like. Confirm contents, ingredients and price at eCosmetics before buying.",
+  "subCategory": "Cleansers",
+  "frontImage": "https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=1000&q=85",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=1000&q=85"
+  ],
+  "fullReviewSections": {
+    "formula": "Cleansing Essential Set 2-piece, per the CJ/eCosmetics listing checked 2026-12-28. Confirm exact contents and ingredients on the merchant page before ordering.",
+    "testing": "Desk research only: CJ product search 2026-12-28 (eCosmetics.com advertiser 5384937, SKU 11073601, $104.50), merchant image URL returned 404 to our check, so an illustrative image is used. We did not personally test this set.",
+    "howToUse": "Use the two steps in the order directed on the packaging, typically oil first to lift makeup/SPF, then the companion step. Follow with moisturizer; SPF in the morning.",
+    "whoShouldBuy": "Best for dry, sensitive-feeling skin starting a gentle routine from zero. Skip if you already own both steps — the Oil Cleanser alone fits better; see our A vs B comparison.",
+    "faq": "Set or single? Set for the paired routine; single if you own step two. What is inside? Confirm contents at eCosmetics. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Gentle cleansing ritual (illustrative image) for Epicutis Cleansing Essential Set review"
+},
+{
   "id": "ecosmetics-epicutis-hyvia-creme-17oz",
   "slug": "epicutis-hyvia-creme-review",
   "adId": "14096339",

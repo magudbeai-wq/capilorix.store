@@ -425,6 +425,28 @@ export const comparisons = [
       { useCase: 'Both face and body dry', pick: 'A', why: 'Start where discomfort is worst; add the second only if budget allows.' },
     ],
   },
+  {
+    slug: 'epicutis-oil-cleanser-vs-cleansing-essential-set',
+    aSlug: 'epicutis-oil-cleanser-review',
+    bSlug: 'epicutis-cleansing-essential-set-review',
+    question: 'Epicutis Oil Cleanser vs Cleansing Essential Set — single or set?',
+    pinHeadline: 'Gentle cleanse: single bottle or set?',
+    chooseA: [
+      'You wear makeup/SPF and only need the oil first-cleanse step.',
+      'You already own a gentle second cleanser you like (4 oz, listed $85).',
+      'You want the lower listed price to try the line first.',
+    ],
+    chooseB: [
+      'You own no gentle cleanser and want the paired routine in one order.',
+      'You prefer not to match cleansing steps yourself (2-piece, listed $104.50).',
+      'One shipment for both steps matters more than saving $19.50 listed.',
+    ],
+    verdict: [
+      { useCase: 'Makeup/SPF removal only', pick: 'A', why: 'Oil Cleanser alone covers the first cleanse; confirm ingredients at eCosmetics.' },
+      { useCase: 'Starting from zero', pick: 'B', why: 'Paired 2-piece set removes guesswork; confirm exact contents at the merchant.' },
+      { useCase: 'Tightest budget', pick: 'A', why: 'Listed $85 vs $104.50 for the set.' },
+    ],
+  },
 ];
 
 export function getComparison(slug) {

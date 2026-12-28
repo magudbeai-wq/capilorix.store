@@ -16,12 +16,12 @@ const EARNING = [
   'isee hair', // RSE-ISEE HAIR, 5-6%
   'ecosmetics', // eCosmetics.com, 8% (Epicutis Lipid Serum added 2026-12-27)
   'coofandy', // Coofandy, 10% (no products yet, menswear - use sparingly)
+  'stylevana', // Stylevana, 5%/30d, approved 2026-12-28 (CJ advertiser 7819130)
 ];
 
 const PENDING = [
   'beauty forever hair', // application submitted 2026-12-27
   'first aid beauty', // application submitted 2026-12-27
-  'stylevana', // application submitted 2026-12-27
   'revolve', // application submitted 2026-12-27
   'notino', // application submitted 2026-12-27
   'aida bicaj', // pending since before 2026-12-27
