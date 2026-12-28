@@ -3,6 +3,72 @@
 
 export const seedArticles = [
 {
+  "id": "art-obagi-nu-derm-fx-dry-vs-oily-2026",
+  "slug": "obagi-nu-derm-fx-normal-dry-vs-normal-oily-guide",
+  "title": "Obagi Nu-Derm Fx Normal To Dry vs Normal To Oily: Which Kit?",
+  "subtitle": "Two 8-piece kits, $525 vs $540 listed \u2014 the choice is your skin type, not the $15 difference. Here is the honest rule.",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-28",
+  "updatedAt": "2026-12-28",
+  "readTime": "6 min read",
+  "coverImage": "https://www.ecosmetics.com/wp-content/uploads/2022/01/Obagi-Nu-Derm-FX-Starter-System-Kit-Normal-Dry.jpg",
+  "excerpt": "Obagi Nu-Derm Fx Normal To Dry ($525) vs Normal To Oily ($540) 8-piece kits at eCosmetics: who each suits, what to confirm, and when to skip both.",
+  "metaTitle": "Obagi Nu-Derm Fx Dry vs Oily Kit | Capilorix",
+  "metaDescription": "Obagi Nu-Derm Fx Normal To Dry vs Normal To Oily compared: listed prices, skin type fit, contents checks and safety. Affiliate disclosed, not personally tested.",
+  "canonicalUrl": "https://www.capilorix.store/blog/obagi-nu-derm-fx-normal-dry-vs-normal-oily-guide",
+  "assignedProductIds": [
+    "ecosmetics-obagi-nu-derm-fx-normal-dry-kit",
+    "ecosmetics-obagi-nu-derm-fx-normal-oily-kit",
+    "ecosmetics-epicutis-lipid-serum-1oz"
+  ],
+  "featuredProductId": "ecosmetics-obagi-nu-derm-fx-normal-dry-kit",
+  "pros": [
+    "Skin-type split is clear: dry/tight vs oily/shiny",
+    "Complete 8-piece system in one box",
+    "Both listed in stock at eCosmetics via CJ, checked 2026-12-28"
+  ],
+  "cons": [
+    "$525-$540 either way \u2014 confirm contents, sizes and return terms first",
+    "Strong routines can irritate; patch test and follow directions exactly"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: buy by skin type",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either kit. Obagi Nu-Derm Fx Normal To Dry 8Pc was listed $525 and Normal To Oily 8Pc $540 at eCosmetics, checked 2026-12-28. Dry, tight skin: Normal To Dry. Shiny, congested skin: Normal To Oily. Full reviews: /reviews/obagi-nu-derm-fx-normal-dry-kit-review and /reviews/obagi-nu-derm-fx-normal-oily-kit-review."
+    },
+    {
+      "heading": "What $525+ does and does not buy",
+      "body": "It buys a complete premium system with steps designed to work together. It does not buy a medical result, and no kit replaces sunscreen or treatment for a skin condition. If the price strains your budget, a simpler routine used daily beats a luxury system abandoned after irritation. Side by side: /comparisons/obagi-nu-derm-fx-normal-dry-vs-normal-oily."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Confirm every step and size in the box, read ingredient lists, patch test, and introduce exactly as directed. If you use prescription skin treatment, are pregnant, or have eczema or rosacea, check with a clinician first. Confirm the kit version and price at checkout."
+    },
+    {
+      "heading": "Barrier first, system second",
+      "body": "If your barrier is irritated, fix that before a strong system. See our hub /skincare-guide and the barrier comparison /comparisons/epicutis-lipid-serum-vs-beauty-formulas-ceramide for a premium-vs-budget angle."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is Obagi Nu-Derm Fx Normal To Oily better than Normal To Dry?",
+      "answer": "Neither is better overall. Normal To Oily suits shiny, congested skin; Normal To Dry suits dry, tight skin. They were listed $540 and $525 on 2026-12-28."
+    },
+    {
+      "question": "Can I use the kit every day?",
+      "answer": "Follow merchant/brand directions exactly and patch test first. Use daily sunscreen and stop for clinician advice if irritation is severe."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes: it contains affiliate links and Capilorix may earn a commission at no extra cost to you. Prices were checked 2026-12-28 and can change."
+    }
+  ]
+},
+{
   "id": "art-augustinus-bader-cream-vs-rich-2026",
   "slug": "augustinus-bader-the-cream-vs-the-rich-cream-guide",
   "title": "Augustinus Bader The Cream vs The Rich Cream: Which to Buy?",

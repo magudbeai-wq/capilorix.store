@@ -579,6 +579,20 @@ export const comparisons = [
       { useCase: 'Unsure', pick: 'A', why: 'Same $315 — start lighter, sample first if possible.' },
     ],
   },
+  {
+    slug: 'obagi-nu-derm-fx-normal-dry-vs-normal-oily',
+    aSlug: 'obagi-nu-derm-fx-normal-dry-kit-review',
+    bSlug: 'obagi-nu-derm-fx-normal-oily-kit-review',
+    question: 'Obagi Nu-Derm Fx Normal To Dry vs Normal To Oily — which kit?',
+    pinHeadline: 'Obagi Nu-Derm Fx: Dry or Oily Kit?',
+    chooseA: ['Your skin is normal to dry and feels tight after cleansing (listed $525).','Dryness, not shine, is your main complaint.','You want the complete 8-piece system matched to dry skin.'],
+    chooseB: ['Your skin is normal to oily with shine and congestion (listed $540).','Rich creams make your skin feel heavy.','You want the complete 8-piece system matched to oily skin.'],
+    verdict: [
+      { useCase: 'Normal / dry skin', pick: 'A', why: 'Dry-skin system version; confirm contents at eCosmetics.' },
+      { useCase: 'Normal / oily skin', pick: 'B', why: 'Oily-skin system version at $540 listed.' },
+      { useCase: 'Unsure / sensitive', pick: 'A', why: 'Start gentler and patch test; sample or clinician advice first at this price.' },
+    ],
+  },
 ];export function getComparison(slug) {
   return comparisons.find((c) => c.slug === slug) || null;
 }

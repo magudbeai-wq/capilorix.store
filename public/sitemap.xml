@@ -211,6 +211,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://www.capilorix.store/comparisons/obagi-nu-derm-fx-normal-dry-vs-normal-oily</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.capilorix.store/makeup</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
@@ -233,6 +239,18 @@
     <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.capilorix.store/reviews/obagi-nu-derm-fx-normal-dry-kit-review</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.capilorix.store/reviews/obagi-nu-derm-fx-normal-oily-kit-review</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.capilorix.store/reviews/augustinus-bader-the-cream-review</loc>
@@ -729,6 +747,12 @@
   <url>
     <loc>https://www.capilorix.store/reviews/beauty-forever-half-price-virgin-hair-clearance-review</loc>
     <lastmod>2026-11-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.capilorix.store/blog/obagi-nu-derm-fx-normal-dry-vs-normal-oily-guide</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
