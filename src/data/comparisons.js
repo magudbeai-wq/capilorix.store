@@ -469,6 +469,28 @@ export const comparisons = [
       { useCase: 'Tightest budget', pick: 'A', why: 'Listed $12.83 vs $67.' },
     ],
   },
+  {
+    slug: 'medicube-age-r-booster-glow-vs-pdrn-night-trio',
+    aSlug: 'medicube-age-r-booster-glow-pink-review',
+    bSlug: 'medicube-pdrn-night-care-trio-set-review',
+    question: 'Medicube Age-R Booster Glow vs PDRN Night Trio — device or night set?',
+    pinHeadline: 'Medicube glow: device or night set?',
+    chooseA: [
+      'You already own serums and want a reusable device step (listed $209).',
+      'You will use a device consistently each week, following the manual.',
+      'You prefer one lasting tool over products that run out.',
+    ],
+    chooseB: [
+      'You want a ready-made night routine in one set (listed $66.99).',
+      'Budget matters most and you do not want to learn a device.',
+      'Your skin feels dry and tired-looking at night.',
+    ],
+    verdict: [
+      { useCase: 'Consistent device user', pick: 'A', why: 'Reusable glow-routine step; confirm specs and warnings at Stylevana.' },
+      { useCase: 'Simple night routine', pick: 'B', why: 'Trio set removes guesswork; confirm exact contents at the merchant.' },
+      { useCase: 'Tightest budget', pick: 'B', why: 'Listed $66.99 vs $209 for the device.' },
+    ],
+  },
 ];
 
 export function getComparison(slug) {

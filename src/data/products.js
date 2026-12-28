@@ -6,6 +6,144 @@ export const products = [
 {
   "adId": "17312874",
   "advertiserId": "7819130",
+  "brand": "Medicube",
+  "merchant": "Stylevana (CJ Affiliate)",
+  "currency": "$",
+  "badgeColor": "champagne",
+  "inStock": true,
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
+  "category": "Beauty Tools",
+  "discountPercent": 25,
+  "mainCategory": "beauty-tools",
+  "secondaryCategories": [
+    "beauty-tools",
+    "skincare"
+  ],
+  "id": "stylevana-medicube-age-r-booster-glow-pink",
+  "slug": "medicube-age-r-booster-glow-pink-review",
+  "sku": "118088",
+  "name": "Medicube Age-R Booster Glow Pink",
+  "price": 209,
+  "originalPrice": 279,
+  "badge": "Beauty device \u2022 Glow routine at home",
+  "image": "https://sv9-cdn.stylevana.com/media/catalog/product/m/e/medicube-age-r-booster-glow-pink-170g-178.jpeg",
+  "affiliateUrl": "https://www.dpbolvw.net/click-101917646-17312874?url=https%3A%2F%2Fwww.stylevana.com%2Fen_US%2Fmedicube-age-r-booster-glow-pink-170g118097.html%3Futm_source%3Dcj%26utm_medium%3Daffiliate%26utm_campaign%3DCJ_Affiliate%26sonid%3D118088%26___store%3Dbwsvxxb_en&cjsku=118088",
+  "destinationUrl": "https://www.stylevana.com/en_US/medicube-age-r-booster-glow-pink-170g118097.html",
+  "targetAudience": "For skincare lovers who already use serums and want a reusable at-home device step for a glow-focused routine, instead of buying another cream.",
+  "skinType": "Dull, uneven-looking skin; device-curious routine builders",
+  "keyIngredients": [
+    "Age-R Booster device format (per listing name)",
+    "Glow-focused routine step",
+    "Reusable device, no refill per use",
+    "Medicube Korean beauty tech"
+  ],
+  "blogTitle": "Medicube Age-R Booster Glow Pink Review: Device or Night Set?",
+  "blogSummary": "Age-R Booster Glow Pink listed $209 (was $279) at Stylevana via CJ, checked 2026-12-28. Device vs PDRN Night Care Trio: choose by budget and routine. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "Reusable glow-routine device listed $209 at Stylevana (CJ feed in stock 2026-12-28) \u2014 confirm price at the merchant",
+    "One device step you keep using, instead of a set that runs out",
+    "Fits people who already own serums and want help making the routine feel more complete",
+    "Stylevana is an active Capilorix merchant (approved 2026-12-28)"
+  ],
+  "pros": [
+    "Higher-ticket reusable device, not a consumable",
+    "Clear fit if dull-looking skin is the problem and you will use it weekly",
+    "Merchant image verified loading 2026-12-28"
+  ],
+  "cons": [
+    "Premium listed price \u2014 confirm current price, plug/voltage and shipping at Stylevana",
+    "Devices only help if you use them consistently; read the manual and warnings first",
+    "Not for broken/irritated skin; check merchant guidance if pregnant or using prescription topicals"
+  ],
+  "verdict": "Choose the Age-R Booster Glow Pink if you want a reusable device step and will use it consistently. Choose the PDRN Night Care Trio if you prefer a lower-priced night routine in products. Confirm details and price at Stylevana before buying.",
+  "subCategory": "Beauty Devices",
+  "frontImage": "https://sv9-cdn.stylevana.com/media/catalog/product/m/e/medicube-age-r-booster-glow-pink-170g-178.jpeg",
+  "galleryImages": [
+    "https://sv9-cdn.stylevana.com/media/catalog/product/m/e/medicube-age-r-booster-glow-pink-170g-178.jpeg"
+  ],
+  "fullReviewSections": {
+    "formula": "Age-R Booster Glow Pink device, per the CJ/Stylevana listing checked 2026-12-28. Read the full specifications, warnings and what is included on the merchant page before ordering.",
+    "testing": "Desk research only: CJ product feed 2026-12-28 (Stylevana advertiser 7819130, SKU 118088, $209 sale / $279 list, in stock), merchant image verified 200. We did not personally test this device.",
+    "howToUse": "Use only as the device manual directs, on clean skin with your usual serum step if the manual allows. Start gently, avoid broken or irritated areas, and follow with moisturizer and morning SPF.",
+    "whoShouldBuy": "Best for dull, uneven-looking skin where you already have products and want a reusable step. Prefer products over devices? See our A vs B with the PDRN Night Care Trio.",
+    "faq": "Device or set? The device suits consistent weekly users; the trio suits a simple night routine. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Medicube Age-R Booster Glow Pink beauty device"
+},
+{
+  "adId": "17312874",
+  "advertiserId": "7819130",
+  "brand": "Medicube",
+  "merchant": "Stylevana (CJ Affiliate)",
+  "currency": "$",
+  "badgeColor": "champagne",
+  "inStock": true,
+  "author": "Capilorix Editorial Team",
+  "publishedDate": "December 28, 2026",
+  "readTime": "5 min read",
+  "category": "Skincare",
+  "discountPercent": 19,
+  "mainCategory": "skincare",
+  "secondaryCategories": [
+    "skincare",
+    "k-beauty"
+  ],
+  "id": "stylevana-medicube-pdrn-night-care-trio-set",
+  "slug": "medicube-pdrn-night-care-trio-set-review",
+  "sku": "102637",
+  "name": "Medicube PDRN Night Care Trio Set",
+  "price": 66.99,
+  "originalPrice": 83,
+  "badge": "Night set \u2022 Simple evening routine",
+  "image": "https://sv9-cdn.stylevana.com/media/catalog/product/s/k/skitmec00196-1.jpg",
+  "affiliateUrl": "https://www.kqzyfj.com/click-101917646-17312874?url=https%3A%2F%2Fwww.stylevana.com%2Fen_US%2Fmedicube-pdrn-night-care-trio-set.html%3Futm_source%3Dcj%26utm_medium%3Daffiliate%26utm_campaign%3DCJ_Affiliate%26sonid%3D102637%26___store%3Dbwsvxxb_en&cjsku=102637",
+  "destinationUrl": "https://www.stylevana.com/en_US/medicube-pdrn-night-care-trio-set.html",
+  "targetAudience": "For dry or tired-looking skin that wants a ready-made night routine in one set, without choosing three separate products.",
+  "skinType": "Dry, tired-looking skin; night-routine beginners",
+  "keyIngredients": [
+    "PDRN night-care line (per listing name)",
+    "Trio set format",
+    "Evening routine step",
+    "Medicube Korean skincare"
+  ],
+  "blogTitle": "Medicube PDRN Night Care Trio Review: Simple Night Routine?",
+  "blogSummary": "PDRN Night Care Trio Set listed $66.99 (was $83) at Stylevana via CJ, checked 2026-12-28. Night set vs Age-R device: choose by budget and habit. Ad: affiliate link disclosed; we did not personally test it.",
+  "features": [
+    "3-piece night-care set listed $66.99 at Stylevana (CJ feed in stock 2026-12-28) \u2014 confirm contents and price at the merchant",
+    "Ready-made evening routine if you do not want to match products yourself",
+    "Lower listed price than the Age-R device, with no device to learn",
+    "Stylevana is an active Capilorix merchant (approved 2026-12-28)"
+  ],
+  "pros": [
+    "Simple night routine in one order",
+    "Much lower listed price than the device ($66.99 vs $209)",
+    "Merchant image verified loading 2026-12-28"
+  ],
+  "cons": [
+    "Consumable set \u2014 it runs out, unlike a device",
+    "Confirm exact contents, sizes and ingredient list at Stylevana",
+    "PDRN products are cosmetic care, not a medical treatment; patch test first"
+  ],
+  "verdict": "Choose the PDRN Night Care Trio if you want a simple night routine at a lower listed price. Choose the Age-R Booster Glow Pink if you want a reusable device step. Confirm contents and price at Stylevana before buying.",
+  "subCategory": "Skincare Sets",
+  "frontImage": "https://sv9-cdn.stylevana.com/media/catalog/product/s/k/skitmec00196-1.jpg",
+  "galleryImages": [
+    "https://sv9-cdn.stylevana.com/media/catalog/product/s/k/skitmec00196-1.jpg"
+  ],
+  "fullReviewSections": {
+    "formula": "PDRN Night Care Trio Set, per the CJ/Stylevana listing checked 2026-12-28. Read the full contents and ingredient lists on the merchant page before ordering.",
+    "testing": "Desk research only: CJ product feed 2026-12-28 (Stylevana advertiser 7819130, SKU 102637, $66.99 sale / $83 list, in stock), merchant image verified 200. We did not personally test this set.",
+    "howToUse": "Use in the evening in the order the set directions give, after cleansing. Patch test new products, introduce one step at a time if sensitive, and use SPF in the morning.",
+    "whoShouldBuy": "Best for dry, tired-looking skin wanting a ready-made night routine. Prefer a reusable device? See our A vs B with the Age-R Booster Glow Pink.",
+    "faq": "Set or device? The trio suits a simple night routine; the device suits consistent weekly users. Is this an ad? Yes: Capilorix may earn a commission if you buy through links on this page, at no extra cost to you."
+  },
+  "imageAlt": "Medicube PDRN Night Care Trio Set"
+},
+{
+  "adId": "17312874",
+  "advertiserId": "7819130",
   "brand": "Ryo",
   "merchant": "Stylevana (CJ Affiliate)",
   "category": "Hair Care",
