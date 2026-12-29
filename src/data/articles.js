@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-medicube-glow-vs-pdrn-trio-2026",
+  "slug": "medicube-age-r-booster-glow-vs-pdrn-night-trio-which-first-guide",
+  "title": "Medicube Age-R Booster Glow vs PDRN Night Trio: Device or Night Set First",
+  "subtitle": "Booster Glow Pink device ($209) vs PDRN Night Care Trio Set ($66.99): reusable tool vs consumable night routine, and who should start where.",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Medicube Age-R Booster Glow vs PDRN Night Trio compared: device commitment, night-routine simplicity, sensitive-skin caution and honest price math.",
+  "metaTitle": "Medicube Booster Glow vs PDRN Trio Guide | Capilorix",
+  "metaDescription": "Medicube Age-R Booster Glow ($209) vs PDRN Night Trio ($66.99): which first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/medicube-age-r-booster-glow-vs-pdrn-night-trio-which-first-guide",
+  "assignedProductIds": [
+    "stylevana-medicube-age-r-booster-glow-pink",
+    "stylevana-medicube-pdrn-night-care-trio-set"
+  ],
+  "featuredProductId": "stylevana-medicube-age-r-booster-glow-pink",
+  "pros": [
+    "Device is reusable, so cost spreads over months if you actually use it",
+    "Night trio is the lower-commitment start for routine beginners",
+    "Both from Stylevana, an active Capilorix merchant checked 2026-12-28"
+  ],
+  "cons": [
+    "Device needs consistent use and manual/warning checks; not for broken or irritated skin",
+    "Trio contents and sizes must be confirmed at the merchant; consumables run out"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: tool or routine first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Already have a stable night routine and want a reusable glow-routine tool: Medicube Age-R Booster Glow Pink, listed $209 at Stylevana checked 2026-12-28. Still building a basic night routine and want the lower spend first: PDRN Night Care Trio Set, listed $66.99. Full comparison: /comparisons/medicube-age-r-booster-glow-vs-pdrn-night-trio."
+    },
+    {
+      "heading": "When the Booster Glow device wins",
+      "body": "Choose the device if you will use it several times a week for months, follow the manual, and keep it off broken or irritated skin. Review: /reviews/medicube-age-r-booster-glow-pink-review. Check merchant guidance first if pregnant, using prescription topicals, or if you have implants or a skin condition a clinician manages. Cosmetic devices give gradual, modest changes at best; no instant lift is promised here."
+    },
+    {
+      "heading": "When the PDRN night trio wins",
+      "body": "Choose the trio if your evenings are inconsistent, your skin is reactive, or you want to learn what a PDRN night routine feels like before a $209 tool. Review: /reviews/medicube-pdrn-night-care-trio-set-review. Confirm the exact three pieces, sizes and ingredient lists at Stylevana, patch test, and introduce one new product at a time."
+    },
+    {
+      "heading": "Price math without hype",
+      "body": "At listed prices the device costs about three trio sets. It only becomes better value if you keep using it after the novelty month and do not need to repurchase consumables to pair with it. If you tend to abandon gadgets, the trio is the honest first buy. See the hub /skincare-guide for a simple order: cleanse, treat, moisturize, SPF in the morning."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Confirm price, stock, contents, charging or battery details and warnings at Stylevana; prices checked 2026-12-28 can change. Persistent irritation, eczema or acne needs a clinician, not a device or a trio: cosmetics are not medical treatment."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use the device and trio together?",
+      "answer": "Only if the merchant directions for both allow it and your skin tolerates each alone first. Introduce one at a time so you can tell what helps or irritates."
+    },
+    {
+      "question": "Which is better for sensitive skin?",
+      "answer": "Start with the simpler routine and patch testing, and check device warnings carefully. Reactive skin is a reason to go slower, not to buy more."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-nutrafol-postpartum-vs-women-2026",
+  "slug": "nutrafol-postpartum-vs-nutrafol-women-which-to-choose-guide",
+  "title": "Nutrafol Postpartum vs Nutrafol Women: Choose by Life Stage, Not Hype",
+  "subtitle": "Postpartum 3-pack ($209, single $79) vs Women ($79): nursing label, timing after birth, and when waiting is the honest option.",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Nutrafol Postpartum vs Women compared by life stage: first year after birth and nursing vs everyday thinning, biotin lab warning, honest timing.",
+  "metaTitle": "Nutrafol Postpartum vs Women Guide | Capilorix",
+  "metaDescription": "Nutrafol Postpartum ($209 3-pack) vs Women ($79): which by life stage? Affiliate disclosed, not personally tested, prices checked 2026-12-27.",
+  "canonicalUrl": "https://www.capilorix.store/blog/nutrafol-postpartum-vs-nutrafol-women-which-to-choose-guide",
+  "assignedProductIds": [
+    "ecosmetics-nutrafol-postpartum-3pack",
+    "ecosmetics-nutrafol-women-120ct"
+  ],
+  "featuredProductId": "ecosmetics-nutrafol-postpartum-3pack",
+  "pros": [
+    "Clear life-stage split: Postpartum is the nursing-labelled formula, Women is not",
+    "Same 4-capsule daily format and $79 single-bottle listed price",
+    "Both from eCosmetics, an active Capilorix merchant checked 2026-12-27"
+  ],
+  "cons": [
+    "Postpartum shedding usually settles within a year on its own; weigh cost against natural recovery",
+    "Biotin can affect lab tests; supplements are not hair-loss treatment"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: which life stage are you in?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either supplement. In the first year after birth, especially if nursing: Nutrafol Postpartum, listed $79 single bottle and $209 for a 3-pack at eCosmetics checked 2026-12-27, is the formula labelled for that stage. Not pregnant or nursing and concerned about everyday thinning: Nutrafol Women, listed $79. Full comparison: /comparisons/nutrafol-postpartum-vs-nutrafol-women."
+    },
+    {
+      "heading": "When Postpartum wins",
+      "body": "Choose Postpartum only in its intended window and check with your doctor or midwife first, especially while nursing; it is not for pregnancy. Review: /reviews/nutrafol-postpartum-review. Shedding often peaks around four months after birth and usually settles within the first year, so a 3-pack is a commitment to weigh against that natural timeline, sleep, iron and nutrition checks your clinician may suggest."
+    },
+    {
+      "heading": "When Women wins",
+      "body": "Choose Women if you are outside the postpartum window and not nursing, and you want the everyday formula. Review: /reviews/nutrafol-women-review. If you are 45+ or in menopause, compare Women's Balance instead: /blog/nutrafol-women-vs-womens-balance-which-age-guide. Sudden, patchy or painful hair loss needs a clinician promptly, not a supplement."
+    },
+    {
+      "heading": "Biotin and lab-test warning",
+      "body": "Both routes involve biotin-containing supplements. Tell your clinician and lab before blood tests, because biotin can distort some results. Also check interactions with medicines, thyroid or hormone conditions, and allergies on the merchant ingredient list before ordering."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Confirm price, stock, capsule count and full directions at eCosmetics; prices checked 2026-12-27 can change. No regrowth is promised here. See the hub /hair-care-guide and checklist /checklists/hair-reset for gentle care basics while you decide."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I take Nutrafol Women while nursing?",
+      "answer": "Do not assume so. Postpartum is the nursing-labelled formula; ask your doctor or midwife before any supplement while nursing, and do not use either in pregnancy unless your clinician says so."
+    },
+    {
+      "question": "Is the 3-pack better value?",
+      "answer": "At listed prices $209 for three bottles versus $79 each saves $28, but only if you will finish them within the intended window. Confirm expiry and directions first."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-27; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-isee-water-wave-vs-kinky-straight-2026",
   "slug": "isee-water-wave-vs-kinky-straight-half-wig-beginner-guide",
   "title": "ISEE Water Wave vs Kinky Straight Half Wig: Which Texture for Beginners",
