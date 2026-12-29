@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-anua-set-vs-relief-sun-duo-2026",
+  "slug": "anua-heartleaf-set-vs-relief-sun-duo-sensitive-morning-guide",
+  "title": "Anua Heartleaf Set vs Relief Sun Duo Guide",
+  "subtitle": "Anua Heartleaf Skincare Hero Set ($53.49) vs Beauty of Joseon Relief Sun Duo Set ($27): calm-skin set first, or daily sunscreen first?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Anua Heartleaf Hero Set vs Relief Sun Duo compared: calming set or daily sunscreen first for sensitive, redness-prone mornings.",
+  "metaTitle": "Anua Heartleaf Set vs Relief Sun Duo Guide | Capilorix",
+  "metaDescription": "Anua Heartleaf Set ($53.49) vs Relief Sun Duo ($27): calm-skin set or sunscreen first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/anua-heartleaf-set-vs-relief-sun-duo-sensitive-morning-guide",
+  "assignedProductIds": [
+    "stylevana-anua-heartleaf-skincare-hero-set",
+    "stylevana-beauty-of-joseon-relief-sun-duo-set"
+  ],
+  "featuredProductId": "stylevana-anua-heartleaf-skincare-hero-set",
+  "pros": [
+    "Clear split: Anua is a calming routine set; Relief Sun Duo is the daily sunscreen habit",
+    "Both from Stylevana, an active Capilorix merchant, prices checked 2026-12-28",
+    "The duo format lowers per-tube sunscreen cost if you will finish both before expiry"
+  ],
+  "cons": [
+    "Confirm set contents, sizes and expiry on the merchant page before ordering",
+    "Neither product treats acne or rosacea; persistent redness needs a clinician"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: set or sunscreen first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Your routine is thin and skin feels redness-prone: Anua Heartleaf Skincare Hero Set, listed $53.49 at Stylevana checked 2026-12-28. You still skip daily sunscreen: Beauty of Joseon Relief Sun Duo Set, listed $27, comes first, because no calming set replaces SPF. Reviews: /reviews/anua-heartleaf-skincare-hero-set-review and /reviews/beauty-of-joseon-relief-sun-duo-set-review."
+    },
+    {
+      "heading": "When the Anua set wins",
+      "body": "Choose the set when mornings feel reactive and you want matched heartleaf steps instead of guessing layers. Calming set versus essence is compared in /comparisons/anua-heartleaf-vs-cosrx-snail-96. Confirm contents and directions at Stylevana before ordering."
+    },
+    {
+      "heading": "When Relief Sun Duo wins",
+      "body": "Choose the duo when budget leads or sunscreen is the missing habit. It also appears in /blog/relief-sun-duo-vs-cosrx-snail-96-morning-routine-guide. Reapply as the label directs; makeup over sunscreen does not extend protection all day."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect cosmetic comfort and consistency, not a treatment result. Introduce one new step at a time, patch test for several days, and give a routine weeks before judging. Sudden rash, swelling or persistent redness needs a clinician."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Patch test either product, check ingredients for known allergies, and confirm expiry dates on arrival. See /skincare-guide for the basic routine order."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use both?",
+      "answer": "Yes: calming steps first, sunscreen last in the morning. Introduce one new product at a time so irritation has a clear cause."
+    },
+    {
+      "question": "Which first on a budget?",
+      "answer": "If you own no sunscreen you use daily, the $27 duo first. If SPF is covered and routine is the gap, the Anua set."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-obagi-dry-kit-vs-bader-rich-2026",
+  "slug": "obagi-nu-derm-fx-dry-kit-vs-augustinus-bader-rich-cream-guide",
+  "title": "Obagi Nu-Derm Fx Kit vs Bader Rich Cream Guide",
+  "subtitle": "Obagi Nu-Derm Fx Normal To Dry Kit 8Pc ($525) vs Augustinus Bader The Rich Cream 1.7oz ($315): full system, or one rich cream?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Obagi Nu-Derm Fx Dry Kit vs Augustinus Bader Rich Cream compared: $525 matched system or $315 single rich cream, honest limits.",
+  "metaTitle": "Obagi Nu-Derm Fx Kit vs Bader Rich Cream Guide | Capilorix",
+  "metaDescription": "Obagi Nu-Derm Fx Dry Kit ($525) vs Bader Rich Cream ($315): full system or one cream? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/obagi-nu-derm-fx-dry-kit-vs-augustinus-bader-rich-cream-guide",
+  "assignedProductIds": [
+    "ecosmetics-obagi-nu-derm-fx-normal-dry-kit",
+    "ecosmetics-augustinus-bader-the-rich-cream-17oz"
+  ],
+  "featuredProductId": "ecosmetics-obagi-nu-derm-fx-normal-dry-kit",
+  "pros": [
+    "Clear split: Obagi is matched steps in one box; Bader Rich is one rich cream added to a routine that already works",
+    "Both from eCosmetics, an active Capilorix merchant, prices checked 2026-12-28",
+    "Dry vs oily kit choice is covered before you spend in the linked guide"
+  ],
+  "cons": [
+    "$525 is a serious spend: confirm contents, sizes, expiry and returns first",
+    "A strong system can irritate; patch test and check with a clinician for skin conditions"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: system or single cream?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. You want matched steps in one box and will follow a system: Obagi Nu-Derm Fx Normal To Dry Kit 8Pc, listed $525 at eCosmetics checked 2026-12-28. Your routine already works and only a richer cream is missing: Augustinus Bader The Rich Cream 1.7oz, listed $315. Reviews: /reviews/obagi-nu-derm-fx-normal-dry-kit-review and /reviews/augustinus-bader-the-rich-cream-review."
+    },
+    {
+      "heading": "When the Obagi kit wins",
+      "body": "Choose the kit when guessing layers is the problem and dry-skin matched steps keep you consistent. Dry versus oily is decided in /blog/obagi-nu-derm-fx-normal-dry-vs-normal-oily-guide. Confirm every piece and direction at eCosmetics before ordering."
+    },
+    {
+      "heading": "When Bader Rich Cream wins",
+      "body": "Choose the cream when cleanser, serum and sunscreen already suit you. Cream versus rich cream is compared in /blog/augustinus-bader-the-cream-vs-the-rich-cream-guide. One jar is also easier to patch test than eight new steps."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "No transformation is promised by either option. Expect gradual cosmetic change at best, sample or patch test first, and photograph skin monthly in the same light if you track it. Confirm price, stock and expiry at eCosmetics."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Strong systems can irritate, especially with other actives. Introduce slowly, stop if burning or peeling persists, and ask a clinician if you have eczema, rosacea or are pregnant. See /skincare-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the kit worth $210 more?",
+      "answer": "Only if you will use the matched steps as directed. If half the box would sit unused, the single cream is the honest buy."
+    },
+    {
+      "question": "Can I use both?",
+      "answer": "Adding a rich cream over a full system can overload skin. Start one route first and add nothing new for several weeks."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-pdrn-vs-snail-2026",
   "slug": "medicube-pdrn-night-trio-vs-cosrx-snail-96-night-routine-guide",
   "title": "Medicube PDRN Trio vs COSRX Snail 96 Guide",
