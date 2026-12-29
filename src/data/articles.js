@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-nutrafol-balance-vs-serum-2026",
+  "slug": "nutrafol-womens-balance-vs-hair-serum-capsules-or-topical-guide",
+  "title": "Nutrafol Women's Balance vs Hair Serum: Capsules or Topical First",
+  "subtitle": "Women's Balance capsules ($79) vs Hair Serum 1.7 oz ($69): inside support for 45+ thinning vs a once-daily scalp step, and who should skip which.",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Nutrafol Women's Balance vs Hair Serum compared: menopause-stage capsules vs topical scalp serum, biotin warning, honest 3-6 month timing.",
+  "metaTitle": "Nutrafol Balance vs Hair Serum Guide | Capilorix",
+  "metaDescription": "Nutrafol Women's Balance ($79) vs Hair Serum ($69): capsules or topical first? Affiliate disclosed, not personally tested, prices checked 2026-12-27.",
+  "canonicalUrl": "https://www.capilorix.store/blog/nutrafol-womens-balance-vs-hair-serum-capsules-or-topical-guide",
+  "assignedProductIds": [
+    "ecosmetics-nutrafol-womens-balance-120ct",
+    "ecosmetics-nutrafol-hair-serum-women-17oz"
+  ],
+  "featuredProductId": "ecosmetics-nutrafol-womens-balance-120ct",
+  "pros": [
+    "Clear split: Balance is the 45+/menopause-stage capsule formula, Serum is topical and capsule-free",
+    "Serum avoids biotin lab-test interference entirely",
+    "Both from eCosmetics, an active Capilorix merchant checked 2026-12-27"
+  ],
+  "cons": [
+    "Capsules need 4 a day for months; biotin can affect lab tests",
+    "Topical serum needs daily scalp consistency; neither is hair-loss treatment"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: inside or on the scalp?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. You are 45+ and thinning tracks peri- or postmenopause, and you will take 4 capsules daily: Nutrafol Women's Balance, listed $79 at eCosmetics checked 2026-12-27. You prefer a topical, vegan, capsule-free step once daily on the scalp: Nutrafol Hair Serum for Women 1.7 oz, listed $69. Full comparison: /comparisons/nutrafol-womens-balance-vs-hair-serum."
+    },
+    {
+      "heading": "When Women's Balance capsules win",
+      "body": "Choose Balance if the life-stage fit is right and a daily capsule habit is realistic for at least 3-6 months. Review: /reviews/nutrafol-womens-balance-review. Check the ingredient list against your medicines and hormone or thyroid conditions with your clinician first, and tell your lab before blood tests: biotin can distort some results."
+    },
+    {
+      "heading": "When the Hair Serum wins",
+      "body": "Choose the serum if you dislike supplements, want to avoid biotin, or prefer a visible daily scalp ritual. Review: /reviews/nutrafol-hair-serum-review. Apply as directed, patch test first, and stop if irritation persists. A topical cannot replace a clinician visit for sudden, patchy or painful shedding."
+    },
+    {
+      "heading": "Price and patience math",
+      "body": "At listed prices the serum is $10 less per bottle, but bottle size and daily amount decide the real monthly cost: confirm how long 1.7 oz lasts at the merchant. Either route is a months-long commitment with gradual, modest change at best; no regrowth is promised here. See /hair-care-guide for gentle basics while you decide."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Confirm price, stock, sizes, full ingredients and directions at eCosmetics; prices checked 2026-12-27 can change. Not for pregnancy or nursing unless your clinician says so. Persistent shedding needs a clinician, not a capsule or serum."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use both together?",
+      "answer": "Only if both direction labels allow it and your clinician is fine with the capsule ingredients. Starting one at a time makes it clearer what helps or irritates."
+    },
+    {
+      "question": "Which avoids biotin lab issues?",
+      "answer": "The topical serum. The capsules contain biotin, so tell your clinician and lab before blood tests."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-27; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-hyvia-vs-lipid-body-2026",
+  "slug": "epicutis-hyvia-creme-vs-lipid-body-treatment-face-or-body-guide",
+  "title": "Epicutis Hyvia Creme vs Lipid Body Treatment: Face or Body First",
+  "subtitle": "Hyvia Creme 1.7 oz ($195) vs Lipid Body Treatment 7.4 oz ($225): rich face cream vs larger body coverage, and how to spend once, correctly.",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Epicutis Hyvia Creme vs Lipid Body Treatment compared: dry tight face vs rough arms and legs, size and price math, honest winter order.",
+  "metaTitle": "Epicutis Hyvia vs Lipid Body Guide | Capilorix",
+  "metaDescription": "Epicutis Hyvia Creme ($195) vs Lipid Body Treatment ($225): face or body first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/epicutis-hyvia-creme-vs-lipid-body-treatment-face-or-body-guide",
+  "assignedProductIds": [
+    "ecosmetics-epicutis-hyvia-creme-17oz",
+    "ecosmetics-epicutis-lipid-body-treatment-74oz"
+  ],
+  "featuredProductId": "ecosmetics-epicutis-hyvia-creme-17oz",
+  "pros": [
+    "Clear split by area: Hyvia is the face cream step, Lipid Body is body coverage in a larger size",
+    "Body treatment gives 7.4 oz for arms, legs and rough patches",
+    "Both from eCosmetics, an active Capilorix merchant checked 2026-12-28"
+  ],
+  "cons": [
+    "Both are premium; buying both at once is a $420 listed spend",
+    "Neither treats eczema or dermatitis; persistent irritation needs a clinician"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: where is the dryness?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Dryness is mainly a tight, sensitive-feeling face in winter: Epicutis Hyvia Creme 1.7 oz, listed $195 at eCosmetics checked 2026-12-28. Dryness is mainly arms, legs, elbows and rough patches that basic lotion leaves tight: Lipid Body Treatment 7.4 oz, listed $225. Full comparison: /comparisons/epicutis-hyvia-creme-vs-lipid-body-treatment."
+    },
+    {
+      "heading": "When Hyvia Creme wins",
+      "body": "Choose Hyvia as the rich cream step after serum when your face is the problem and body lotion already handles the rest. Review: /reviews/epicutis-hyvia-creme-review. Patch test, introduce it alone for a week, and keep expectations cosmetic: comfort and moisture, not a medical fix."
+    },
+    {
+      "heading": "When Lipid Body Treatment wins",
+      "body": "Choose the body treatment when coverage area is the issue: a face-sized jar cannot cover legs daily. Review: /reviews/epicutis-lipid-body-treatment-review. At listed prices it is about $30 per ounce versus about $115 per ounce for Hyvia, which is exactly why area, not brand, should decide."
+    },
+    {
+      "heading": "If both face and body are dry",
+      "body": "Fix the worse area first and keep the other on a simpler moisturizer for a month; that tells you whether the premium step earns its place before a $420 combined spend. See the hub /skincare-guide for a simple winter order and /blog/epicutis-hyvia-creme-vs-augustinus-bader-rich-cream-guide if you are comparing rich face creams instead."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Confirm price, stock, size and full ingredient lists at eCosmetics; prices checked 2026-12-28 can change. Cracked, bleeding, itchy or spreading skin needs a clinician: cosmetics are not medical treatment."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use Hyvia Creme on my body?",
+      "answer": "You could on a small rough patch, but at 1.7 oz it is poor value for large areas. The 7.4 oz body treatment exists for that job."
+    },
+    {
+      "question": "Which is better value per ounce?",
+      "answer": "Lipid Body Treatment, roughly $30/oz listed versus roughly $115/oz for Hyvia. Value only counts if it matches the dry area."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-medicube-glow-vs-pdrn-trio-2026",
   "slug": "medicube-age-r-booster-glow-vs-pdrn-night-trio-which-first-guide",
   "title": "Medicube Age-R Booster Glow vs PDRN Night Trio: Device or Night Set First",

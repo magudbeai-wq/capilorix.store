@@ -456,6 +456,16 @@
       "permanent": true
     },
     {
+      "source": "/reviews/nutrafol-womens-balance-vs-hair-serum-capsules-or-topical-guide",
+      "destination": "/blog/nutrafol-womens-balance-vs-hair-serum-capsules-or-topical-guide",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/epicutis-hyvia-creme-vs-lipid-body-treatment-face-or-body-guide",
+      "destination": "/blog/epicutis-hyvia-creme-vs-lipid-body-treatment-face-or-body-guide",
+      "permanent": true
+    },
+    {
       "source": "/reviews/medicube-age-r-booster-glow-vs-pdrn-night-trio-which-first-guide",
       "destination": "/blog/medicube-age-r-booster-glow-vs-pdrn-night-trio-which-first-guide",
       "permanent": true
