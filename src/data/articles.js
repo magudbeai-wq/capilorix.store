@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-isee-water-wave-vs-kinky-straight-2026",
+  "slug": "isee-water-wave-vs-kinky-straight-half-wig-beginner-guide",
+  "title": "ISEE Water Wave vs Kinky Straight Half Wig: Which Texture for Beginners",
+  "subtitle": "Highlight water wave ($124.55) vs kinky straight ($115.42): curl pattern, blending with your own hair, and daily upkeep decide, not the photo.",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "ISEE highlight water wave vs kinky straight half wig compared for beginners: blending, upkeep, heat styling caution and honest checks before ordering.",
+  "metaTitle": "Water Wave vs Kinky Straight Half Wig Guide | Capilorix",
+  "metaDescription": "ISEE water wave ($124.55) vs kinky straight ($115.42) half wig for beginners. Affiliate disclosed, not personally tested, prices checked 2026-12-27.",
+  "canonicalUrl": "https://www.capilorix.store/blog/isee-water-wave-vs-kinky-straight-half-wig-beginner-guide",
+  "assignedProductIds": [
+    "isee-highlight-water-wave-half-wig",
+    "isee-kinky-straight-half-wig"
+  ],
+  "featuredProductId": "isee-highlight-water-wave-half-wig",
+  "pros": [
+    "Half-wig format leaves your own hairline out, easier for beginners than lace",
+    "Water wave gives ready-made curl definition; kinky straight blends with blown-out natural hair",
+    "Both from ISEE Hair, an active Capilorix merchant checked 2026-12-27"
+  ],
+  "cons": [
+    "CJ listing did not state composition, length or density: confirm at merchant before ordering",
+    "Curly textures need more detangling time than straight ones"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: curls or blowout blend?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either wig. Want visible curls with a highlighted finish and minimal heat styling of your own hair: ISEE Highlight Water Wave Half Wig, listed $124.55 at ISEE Hair checked 2026-12-27. Want a straighter finish that blends with blown-out or pressed natural hair: ISEE Kinky Straight Half Wig, listed $115.42. Full comparison: /comparisons/isee-water-wave-vs-kinky-straight-half-wig."
+    },
+    {
+      "heading": "When water wave wins",
+      "body": "Choose water wave if your leave-out can be curled or twisted to match, or worn in a headband style where blending matters less. Curls hide the join better than straight hair, which helps beginners. Review: /reviews/isee-highlight-water-wave-half-wig-review. Budget detangling time with fingers and a spray bottle; dry brushing curls creates frizz."
+    },
+    {
+      "heading": "When kinky straight wins",
+      "body": "Choose kinky straight if your own hair is usually worn blown out, silk-pressed or in a textured straight style, so the leave-out matches without daily curling. Review: /reviews/isee-kinky-straight-half-wig-review. It is also the lower listed price of the two. If your hair is in braids or a protective style with no leave-out, a half wig may not suit: see /wigs-guide first."
+    },
+    {
+      "heading": "Beginner checks before ordering",
+      "body": "Confirm composition, length, density, cap size and return terms at ISEE Hair: the CJ listing we checked on 2026-12-27 did not state all of these, so we make no human-hair claim here. Check whether heat styling is allowed for the exact unit before using hot tools. See the checklist /checklists/wig-beginner for measuring and first-wear basics."
+    },
+    {
+      "heading": "Care basics that protect your money",
+      "body": "Detangle from ends upward, store on a stand or in its bag, and wash only when product builds up, following the merchant instructions for the exact fiber. A wig cap and gentle edge care protect your own hair underneath; tight wear all day, every day, is not a protective style."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which half wig is easier for a first-time wearer?",
+      "answer": "Water wave hides the join with curls, kinky straight blends if your leave-out is already straight. Match the texture to how you actually wear your own hair."
+    },
+    {
+      "question": "Can I heat-style these wigs?",
+      "answer": "Only if the merchant listing for the exact unit says heat-safe. Confirm composition first; do not assume."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to ISEE Hair are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-27; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-epicutis-oil-cleanser-vs-set-2026",
+  "slug": "epicutis-oil-cleanser-vs-cleansing-essential-set-double-cleanse-guide",
+  "title": "Epicutis Oil Cleanser vs Cleansing Essential Set: Single Bottle or Set",
+  "subtitle": "Oil Cleanser 4oz ($85) vs Cleansing Essential Set 2pc ($104.50): who needs just the first cleanse, and who benefits from the paired set.",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Epicutis Oil Cleanser vs Cleansing Essential Set compared for double cleansing: makeup and sunscreen removal, sensitive skin caution, honest price math.",
+  "metaTitle": "Epicutis Oil Cleanser vs Cleansing Set Guide | Capilorix",
+  "metaDescription": "Epicutis Oil Cleanser ($85) vs Cleansing Essential Set ($104.50) for double cleansing. Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/epicutis-oil-cleanser-vs-cleansing-essential-set-double-cleanse-guide",
+  "assignedProductIds": [
+    "ecosmetics-epicutis-oil-cleanser-4oz",
+    "ecosmetics-epicutis-cleansing-essential-set-2pc"
+  ],
+  "featuredProductId": "ecosmetics-epicutis-oil-cleanser-4oz",
+  "pros": [
+    "Oil-first step dissolves makeup and sunscreen before a gentle second cleanse",
+    "Set route pairs the steps so beginners do not have to guess",
+    "Both from eCosmetics, an active Capilorix merchant checked 2026-12-28"
+  ],
+  "cons": [
+    "Premium cleansing prices; a simple routine may not need both pieces",
+    "Confirm exact set contents and sizes at the merchant before ordering"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: one step or two?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Already own a gentle second cleanser you tolerate: Epicutis Oil Cleanser 4oz, listed $85 at eCosmetics checked 2026-12-28, covers the makeup/sunscreen-removal step. Starting from zero and want the pairing chosen for you: Cleansing Essential Set 2pc, listed $104.50. Full comparison: /comparisons/epicutis-oil-cleanser-vs-cleansing-essential-set."
+    },
+    {
+      "heading": "When the single oil cleanser wins",
+      "body": "Choose the single bottle if your current second cleanser already works and you only lack a first step for sunscreen, foundation or long-wear makeup. Review: /reviews/epicutis-oil-cleanser-review. Massage on dry skin, emulsify with water, rinse, then follow with your usual gentle cleanser only if your skin feels residue-prone."
+    },
+    {
+      "heading": "When the set wins",
+      "body": "Choose the set if you are rebuilding a routine and want both cleansing steps from one line, or buying for someone who will not research pairings. Review: /reviews/epicutis-cleansing-essential-set-review. Confirm the exact contents and sizes on the merchant page, since set configurations can change."
+    },
+    {
+      "heading": "Sensitive-skin caution",
+      "body": "Double cleansing is for evenings with makeup or water-resistant sunscreen, not a twice-daily ritual. If skin is reactive, patch test, keep water lukewarm, and skip the second cleanse on no-makeup days. See the hub /skincare-guide and checklist /checklists/winter-barrier for a simple order that protects the barrier."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Confirm price, stock, size and full directions at eCosmetics; prices checked 2026-12-28 can change. Persistent breakouts, eczema or irritation need a clinician, not a more expensive cleanser: cosmetics are not medical treatment."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need double cleansing every night?",
+      "answer": "Only when removing makeup or water-resistant sunscreen. On bare-skin days one gentle cleanse is usually enough."
+    },
+    {
+      "question": "Is the set better value than the single bottle?",
+      "answer": "It costs $19.50 more at listed prices and adds a second piece. It is better value only if you will actually use both; confirm contents first."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-nutrafol-women-vs-balance-age-2026",
   "slug": "nutrafol-women-vs-womens-balance-which-age-guide",
   "title": "Nutrafol Women vs Women's Balance: Which Formula by Age and Life Stage",
