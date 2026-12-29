@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-ryo-vs-kerastase-2026",
+  "slug": "ryo-hair-pack-vs-kerastase-masquintense-budget-or-rich-mask-guide",
+  "title": "Ryo Hair Pack vs Kerastase Masquintense: Budget Pack or Rich Mask",
+  "subtitle": "Ryo Hair Strengthen & Volume Pack 200ml ($12.83) vs Kerastase Masquintense Riche 6.8 oz ($67): flat weak-feeling hair vs very dry thick hair, and when the cheap pack is enough.",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Ryo Hair Pack vs Kerastase Masquintense compared: budget volume pack vs rich moisture mask, hair-thickness split, honest price math.",
+  "metaTitle": "Ryo Hair Pack vs Kerastase Mask Guide | Capilorix",
+  "metaDescription": "Ryo Hair Pack ($12.83) vs Kerastase Masquintense Riche ($67): budget or rich mask? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/ryo-hair-pack-vs-kerastase-masquintense-budget-or-rich-mask-guide",
+  "assignedProductIds": [
+    "stylevana-ryo-hair-strengthen-volume-care-hair-pack-200ml",
+    "ecosmetics-kerastase-masquintense-riche-68oz"
+  ],
+  "featuredProductId": "stylevana-ryo-hair-strengthen-volume-care-hair-pack-200ml",
+  "pros": [
+    "Clear split: Ryo is the budget weekly pack for weak, flat-feeling hair; Kerastase Riche is the richer mask for very dry, thick hair",
+    "Ryo listed $12.83 for 200ml at Stylevana, an active Capilorix merchant checked 2026-12-28",
+    "Both are rinse-out steps, so neither adds a leave-in layer to fine hair"
+  ],
+  "cons": [
+    "Rich masks can weigh fine or flat hair down if used too often or on roots",
+    "Neither repairs split ends; a trim is still the fix for split ends"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: flat or very dry?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Your hair feels weak and flat, tangles after washing, and budget matters: Ryo Hair Strengthen & Volume Care Hair Pack 200ml, listed $12.83 at Stylevana checked 2026-12-28. Your hair is very dry and thick and basic conditioner leaves it rough: Kerastase Nutritive Masquintense Riche 6.8 oz, listed $67 at eCosmetics. Full comparison: /comparisons/ryo-hair-pack-vs-kerastase-masquintense."
+    },
+    {
+      "heading": "When the Ryo pack wins",
+      "body": "Choose Ryo as a weekly treatment step when volume-feel and softness are the goal and a premium mask price is hard to justify. Review: /reviews/ryo-hair-strengthen-volume-care-hair-pack-review. Apply to damp lengths after shampoo, leave per pack directions, rinse well, and keep it off roots if your hair goes flat easily. Read the full ingredient list at Stylevana if you avoid fragrance or silicones."
+    },
+    {
+      "heading": "When Kerastase Masquintense Riche wins",
+      "body": "Choose Masquintense Riche when dryness is the main problem and your hair is thick enough to take a rich mask without going limp. Review: /reviews/kerastase-masquintense-riche-review. If your real problem is breakage rather than dryness, read /blog/hair-mask-vs-bond-repair-dry-damaged-hair-guide first: a moisture mask and a bond step solve different problems."
+    },
+    {
+      "heading": "Price math, honestly",
+      "body": "At listed prices one Kerastase jar costs about five Ryo packs. That gap only makes sense if the rich mask matches your hair type; on fine flat hair the cheaper pack can be the better fit, not just the cheaper one. Confirm price, shipping and stock at the merchant before ordering."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Confirm price, size, full ingredients and directions at Stylevana or eCosmetics; prices checked 2026-12-28 can change. Persistent scalp itching, sores or sudden shedding need a clinician, not a hair pack. See /hair-care-guide for gentle weekly basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can fine hair use Masquintense Riche?",
+      "answer": "It can, but rich masks often weigh fine hair down. Use a small amount on lengths only, less often, or start with the lighter budget pack."
+    },
+    {
+      "question": "Is the Ryo pack a bond repair treatment?",
+      "answer": "No. It is a hair pack for strength-and-volume care positioning. For breakage, compare bond-repair options in our hair mask vs bond repair guide."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to Stylevana and eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-lipid-serum-vs-hyvia-2026",
+  "slug": "epicutis-lipid-serum-vs-hyvia-creme-serum-or-cream-first-guide",
+  "title": "Epicutis Lipid Serum vs Hyvia Creme: Serum or Cream First",
+  "subtitle": "Lipid Serum 1 oz ($250) vs Hyvia Creme 1.7 oz ($195): a light serum step vs a rich cream step for sensitive-feeling winter skin, and how to buy one, not both.",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Epicutis Lipid Serum vs Hyvia Creme compared: serum-first vs cream-first winter routines, size and price math, who should skip both.",
+  "metaTitle": "Epicutis Lipid Serum vs Hyvia Guide | Capilorix",
+  "metaDescription": "Epicutis Lipid Serum ($250) vs Hyvia Creme ($195): serum or cream first? Affiliate disclosed, not personally tested, prices checked 2026-12-27/28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/epicutis-lipid-serum-vs-hyvia-creme-serum-or-cream-first-guide",
+  "assignedProductIds": [
+    "ecosmetics-epicutis-lipid-serum-1oz",
+    "ecosmetics-epicutis-hyvia-creme-17oz"
+  ],
+  "featuredProductId": "ecosmetics-epicutis-lipid-serum-1oz",
+  "pros": [
+    "Clear split: Lipid Serum is the light layer under moisturizer; Hyvia is the rich cream step itself",
+    "Both from eCosmetics, an active Capilorix merchant, prices checked 2026-12-27/28",
+    "Buying one first keeps a premium routine testable instead of a $445 combined spend"
+  ],
+  "cons": [
+    "Both are premium; neither treats eczema, rosacea or dermatitis",
+    "A serum alone may not be enough for very dry winter skin without a cream over it"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: what is missing in your routine?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. You already have a moisturizer you like but want a light, simple serum layer for sensitive-feeling skin: Epicutis Lipid Serum 1 oz, listed $250 at eCosmetics checked 2026-12-27. Your moisturizer itself is the problem and skin feels tight after washing: Hyvia Creme 1.7 oz, listed $195 checked 2026-12-28. Reviews: /reviews/epicutis-lipid-serum-review and /reviews/epicutis-hyvia-creme-review."
+    },
+    {
+      "heading": "When Lipid Serum wins",
+      "body": "Choose the serum if texture matters most: a light step you will actually use morning and night under a cream you already own. Patch test first and introduce it alone for a week so any irritation has a clear cause. If budget is the barrier, our comparison /comparisons/epicutis-lipid-serum-vs-beauty-formulas-ceramide shows the budget ceramide route honestly."
+    },
+    {
+      "heading": "When Hyvia Creme wins",
+      "body": "Choose Hyvia when dryness and tightness are the complaint and you want the cream step upgraded, not another layer added. Comparing rich creams instead? Read /blog/epicutis-hyvia-creme-vs-augustinus-bader-rich-cream-guide. Dryness mainly on arms and legs is a different job: see /blog/epicutis-hyvia-creme-vs-lipid-body-treatment-face-or-body-guide."
+    },
+    {
+      "heading": "Order of use if you own both",
+      "body": "Serum first on clean skin, cream over it to seal; that is the standard layering order and the reason these two are complements, not duplicates. Still, buy one first: a month with one premium step tells you whether Epicutis suits your skin before a $445 combined listed spend. See /skincare-guide for a simple winter order."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Confirm price, stock, size and full ingredient lists at eCosmetics; prices checked 2026-12-27/28 can change. Cracked, bleeding, itchy or spreading skin needs a clinician: cosmetics are not medical treatment."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need both serum and cream?",
+      "answer": "No. Start with the step your routine is missing: serum if your cream works, cream if tightness is the problem. Add the second only after a month."
+    },
+    {
+      "question": "Which is better value?",
+      "answer": "Hyvia gives 1.7 oz for $195 listed versus 1 oz of serum for $250, but they do different jobs. Value counts only if it matches the missing step."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-27/28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-nutrafol-balance-vs-serum-2026",
   "slug": "nutrafol-womens-balance-vs-hair-serum-capsules-or-topical-guide",
   "title": "Nutrafol Women's Balance vs Hair Serum: Capsules or Topical First",

@@ -456,6 +456,16 @@
       "permanent": true
     },
     {
+      "source": "/reviews/ryo-hair-pack-vs-kerastase-masquintense-budget-or-rich-mask-guide",
+      "destination": "/blog/ryo-hair-pack-vs-kerastase-masquintense-budget-or-rich-mask-guide",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/epicutis-lipid-serum-vs-hyvia-creme-serum-or-cream-first-guide",
+      "destination": "/blog/epicutis-lipid-serum-vs-hyvia-creme-serum-or-cream-first-guide",
+      "permanent": true
+    },
+    {
       "source": "/reviews/nutrafol-womens-balance-vs-hair-serum-capsules-or-topical-guide",
       "destination": "/blog/nutrafol-womens-balance-vs-hair-serum-capsules-or-topical-guide",
       "permanent": true
