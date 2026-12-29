@@ -3,6 +3,145 @@
 
 export const seedArticles = [
 {
+  "id": "art-hair-mask-vs-bond-repair-2026",
+  "slug": "hair-mask-vs-bond-repair-dry-damaged-hair-guide",
+  "title": "Hair Mask vs Bond Repair for Dry, Damaged Hair: Which to Buy First",
+  "subtitle": "Kerastase Masquintense Riche ($67) vs Olaplex No. 3 Plus ($34): moisture for dryness, bond care for breakage. Pick by your main problem.",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1526947425960-945c6e72858f?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Hair mask vs bond repair for dry damaged hair: Kerastase Nutritive Masquintense Riche vs Olaplex No. 3 Plus, who each suits, and when a trim beats both.",
+  "metaTitle": "Hair Mask vs Bond Repair: Dry Damaged Hair Guide | Capilorix",
+  "metaDescription": "Kerastase Masquintense Riche vs Olaplex No. 3 Plus compared: moisture mask for very dry hair vs bond repair for breakage. Affiliate disclosed, not personally tested.",
+  "canonicalUrl": "https://www.capilorix.store/blog/hair-mask-vs-bond-repair-dry-damaged-hair-guide",
+  "assignedProductIds": [
+    "ecosmetics-kerastase-masquintense-riche-68oz",
+    "ecosmetics-olaplex-no3-plus-33oz"
+  ],
+  "featuredProductId": "ecosmetics-kerastase-masquintense-riche-68oz",
+  "pros": [
+    "Mask route targets dryness and rough texture in one weekly step",
+    "Bond-repair route is the lower listed price ($34 vs $67) for breakage-prone hair",
+    "Both from eCosmetics, an active Capilorix merchant checked 2026-12-27"
+  ],
+  "cons": [
+    "Neither repairs split ends permanently; a trim still matters",
+    "Overuse can weigh fine hair down; follow label timing"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: dry or breaking?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Hair that feels dry, rough and thirsty but does not snap: start with a moisture mask such as Kerastase Nutritive Masquintense Riche 6.8oz, listed $67 at eCosmetics checked 2026-12-27. Hair that breaks, stretches gummy when wet, or was bleached/heat-styled hard: start with bond care such as Olaplex No. 3 Plus 3.3oz, listed $34. Full comparison: /comparisons/kerastase-masquintense-vs-olaplex-no-3-plus."
+    },
+    {
+      "heading": "When the mask wins",
+      "body": "Masquintense Riche is positioned for very dry, thicker hair needing moisture and softness. Use it as the weekly deep-condition step, keep it off the scalp if your roots get oily, and judge by combing ease and softness after two to three uses. Review: /reviews/kerastase-masquintense-riche-review. Fine or easily weighed-down hair should use less, less often, or choose a lighter conditioner instead."
+    },
+    {
+      "heading": "When bond repair wins",
+      "body": "Olaplex No. 3 Plus is a pre-shampoo bond-care step aimed at breakage-prone, chemically treated hair. It is not a conditioner replacement: follow with conditioner, and do not expect it to rejoin split ends. Review: /reviews/olaplex-no-3-plus-review. If breakage is severe or scalp is irritated, pause chemical services and see a stylist or clinician."
+    },
+    {
+      "heading": "Using both without waste",
+      "body": "Many damaged heads need both jobs at different times: bond care before washing on one wash day, moisture mask after shampooing on another. Introduce one first for two weeks so you know what helped. See the hub /hair-care-guide and checklist /checklists/hair-reset for a simple weekly order."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Confirm size, price, stock and full directions at eCosmetics; prices checked 2026-12-27 can change. Patch test if your scalp is sensitive, reduce heat styling, and trim split ends: no mask or bond product replaces cutting damaged ends."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is a hair mask or bond repair better for bleached hair?",
+      "answer": "Bleached hair often breaks first, so bond care is usually the first buy, with a moisture mask added for dryness. Introduce one at a time and trim split ends."
+    },
+    {
+      "question": "Can I use Kerastase Masquintense and Olaplex No. 3 Plus together?",
+      "answer": "Yes, on different steps: bond care before shampoo, mask after shampoo, ideally not both heavy steps every wash. Follow each label."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-27; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-hyvia-vs-bader-rich-2026",
+  "slug": "epicutis-hyvia-creme-vs-augustinus-bader-rich-cream-guide",
+  "title": "Epicutis Hyvia Creme vs Augustinus Bader The Rich Cream: Dry, Sensitive Skin Guide",
+  "subtitle": "$195 vs $315 listed: two premium barrier creams, two different reasons to buy. Choose by texture and budget, not by hype.",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://www.ecosmetics.com/wp-content/uploads/2026/04/Epicutis-Hyvia-Creme-1.7oz-860005311217.jpg",
+  "excerpt": "Epicutis Hyvia Creme ($195) vs Augustinus Bader The Rich Cream ($315) for dry, sensitive, winter-stressed skin: who each suits, what to confirm, and when to skip both.",
+  "metaTitle": "Epicutis Hyvia vs Augustinus Bader Rich Cream | Capilorix",
+  "metaDescription": "Epicutis Hyvia Creme vs Augustinus Bader The Rich Cream compared for dry sensitive skin: listed prices, texture fit and safety checks. Affiliate disclosed, not personally tested.",
+  "canonicalUrl": "https://www.capilorix.store/blog/epicutis-hyvia-creme-vs-augustinus-bader-rich-cream-guide",
+  "assignedProductIds": [
+    "ecosmetics-epicutis-hyvia-creme-17oz",
+    "ecosmetics-augustinus-bader-the-rich-cream-17oz",
+    "ecosmetics-epicutis-lipid-serum-1oz"
+  ],
+  "featuredProductId": "ecosmetics-epicutis-hyvia-creme-17oz",
+  "pros": [
+    "Hyvia Creme is the lower listed price ($195 vs $315) for a premium barrier-cream step",
+    "The Rich Cream is the richer texture pick for very dry skin that drinks up lighter creams",
+    "Both are from eCosmetics, an active Capilorix merchant checked 2026-12-28"
+  ],
+  "cons": [
+    "Both are major spends; confirm size, ingredients and return terms first",
+    "Neither replaces treatment for eczema, rosacea or another skin condition"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: calmer budget or richest texture?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either cream. Epicutis Hyvia Creme 1.7oz was listed $195 and Augustinus Bader The Rich Cream 1.7oz $315 at eCosmetics, checked 2026-12-28. Dry, sensitive, winter-tight skin on a controlled premium budget: start with Hyvia. Very dry skin that wants the richest cream texture and can justify $315: The Rich Cream. Full reviews: /reviews/epicutis-hyvia-creme-review and /reviews/augustinus-bader-the-rich-cream-review."
+    },
+    {
+      "heading": "Who Epicutis Hyvia Creme suits",
+      "body": "Hyvia sits in the Epicutis barrier-care line next to the Lipid Serum. It suits shoppers who want one premium moisturizer step for dry, reactive-feeling skin without paying Bader money. Compare it against its own sibling first at /comparisons/epicutis-hyvia-creme-vs-lipid-body-treatment, and confirm the full ingredient list at eCosmetics if you avoid specific ingredients."
+    },
+    {
+      "heading": "Who Augustinus Bader The Rich Cream suits",
+      "body": "The Rich Cream is the heavier of the two Bader creams; its lighter sibling is compared at /comparisons/augustinus-bader-the-cream-vs-the-rich-cream. Choose Rich only if dryness is your main complaint and lighter creams disappear within the hour. If you are combination or breakout-prone, the standard Cream or Hyvia is the safer first buy."
+    },
+    {
+      "heading": "When to skip both",
+      "body": "Skip both if your barrier is actively irritated, peeling from retinoids, or flaring: a simple fragrance-free moisturizer and sunscreen, used daily, beats a $195-$315 cream layered over irritation. See our hub /skincare-guide and the winter checklist /checklists/winter-barrier before spending. Persistent redness, itching or cracking needs a clinician, not a richer jar."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Confirm the 1.7oz size, price and stock at checkout, read ingredient lists, patch test for several days, and introduce one new cream at a time. Keep SPF every morning; no moisturizer replaces it. Prices were checked 2026-12-28 and can change."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is Augustinus Bader The Rich Cream worth $120 more than Epicutis Hyvia Creme?",
+      "answer": "Only if very dry skin and rich texture are your priority. Hyvia was listed $195 and The Rich Cream $315 on 2026-12-28; the difference buys texture and brand, not a guaranteed result."
+    },
+    {
+      "question": "Which is better for sensitive skin, Hyvia or The Rich Cream?",
+      "answer": "Sensitivity is individual. Hyvia is positioned in a barrier-care line and costs less to trial; patch test either cream first and stop if irritation appears."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices were checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-obagi-nu-derm-fx-dry-vs-oily-2026",
   "slug": "obagi-nu-derm-fx-normal-dry-vs-normal-oily-guide",
   "title": "Obagi Nu-Derm Fx Normal To Dry vs Normal To Oily: Which Kit?",

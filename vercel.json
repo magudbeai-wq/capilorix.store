@@ -456,6 +456,16 @@
       "permanent": true
     },
     {
+      "source": "/reviews/hair-mask-vs-bond-repair-dry-damaged-hair-guide",
+      "destination": "/blog/hair-mask-vs-bond-repair-dry-damaged-hair-guide",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/epicutis-hyvia-creme-vs-augustinus-bader-rich-cream-guide",
+      "destination": "/blog/epicutis-hyvia-creme-vs-augustinus-bader-rich-cream-guide",
+      "permanent": true
+    },
+    {
       "source": "/reviews/obagi-nu-derm-fx-normal-dry-vs-normal-oily-guide",
       "destination": "/blog/obagi-nu-derm-fx-normal-dry-vs-normal-oily-guide",
       "permanent": true
