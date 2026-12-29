@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-pdrn-vs-snail-2026",
+  "slug": "medicube-pdrn-night-trio-vs-cosrx-snail-96-night-routine-guide",
+  "title": "Medicube PDRN Trio vs COSRX Snail 96 Guide",
+  "subtitle": "Medicube PDRN Night Care Trio Set ($66.99) vs COSRX Advanced Snail 96 Essence 2ea Set ($32.09): full night set, or one hydrating layer?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Medicube PDRN Night Trio vs COSRX Snail 96 compared: set vs single essence, night-routine order, price math, patch-test basics.",
+  "metaTitle": "Medicube PDRN Trio vs COSRX Snail 96 Guide | Capilorix",
+  "metaDescription": "Medicube PDRN Trio ($66.99) vs COSRX Snail 96 ($32.09): night set or essence first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/medicube-pdrn-night-trio-vs-cosrx-snail-96-night-routine-guide",
+  "assignedProductIds": [
+    "stylevana-medicube-pdrn-night-care-trio-set",
+    "stylevana-cosrx-advanced-snail-96-essence-2ea-set"
+  ],
+  "featuredProductId": "stylevana-medicube-pdrn-night-care-trio-set",
+  "pros": [
+    "Clear split: the trio is a ready-made night routine; Snail 96 is one hydrating essence layer you add to what you own",
+    "Both from Stylevana, an active Capilorix merchant, prices checked 2026-12-28",
+    "The 2ea Snail format lowers per-bottle cost if you will finish both before expiry"
+  ],
+  "cons": [
+    "Confirm trio contents, sizes and expiry on the merchant page before ordering",
+    "Snail mucin is not for everyone: patch test, and skip it if you avoid animal-derived ingredients"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: set or single layer?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Night routine is empty and you want steps that arrive together: Medicube PDRN Night Care Trio Set, listed $66.99 at Stylevana checked 2026-12-28. You already own cleanser and moisturiser and only hydration feels missing: COSRX Advanced Snail 96 Essence 2ea Set, listed $32.09. Reviews: /reviews/medicube-pdrn-night-care-trio-set-review and /reviews/cosrx-advanced-snail-96-essence-review."
+    },
+    {
+      "heading": "When the PDRN trio wins",
+      "body": "Choose the trio when decision fatigue is the problem and a matched night set keeps you consistent. It also appears against a device in /blog/medicube-age-r-booster-glow-vs-pdrn-night-trio-which-first-guide. Confirm contents and directions at Stylevana before ordering."
+    },
+    {
+      "heading": "When COSRX Snail 96 wins",
+      "body": "Choose the essence when budget leads or your current routine only needs a hydrating layer under moisturiser. Comparing calming sets instead? See /comparisons/anua-heartleaf-vs-cosrx-snail-96 and /blog/heartleaf-vs-snail-mucin-sensitive-acne-prone-skin-guide."
+    },
+    {
+      "heading": "Price math, honestly",
+      "body": "At listed prices the trio costs about twice the Snail 2ea set. Pay for the trio for routine completeness, not for stronger promises: neither product is medicine and results are cosmetic and gradual. Confirm price, stock and expiry at Stylevana."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Patch test either product for several days, introduce one new step at a time, and stop if irritation persists. Persistent acne, eczema or sudden skin change needs a clinician. See /skincare-guide for the basic routine."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use both together?",
+      "answer": "You can layer an essence within a night routine, but introduce one new product first so irritation has a clear cause."
+    },
+    {
+      "question": "Which suits a beginner?",
+      "answer": "If you own nothing, the trio gives a complete night set. If you own basics, Snail 96 is the cheaper single addition."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-nutrafol-serum-vs-medicube-hair-2026",
+  "slug": "nutrafol-hair-serum-vs-medicube-no-1-hair-loss-set-topical-guide",
+  "title": "Nutrafol Hair Serum vs Medicube Hair Set Guide",
+  "subtitle": "Nutrafol Hair Serum for Women 1.7 oz ($69) vs Medicube No.1 Hair Loss Care Set ($64.69): daily scalp serum, or full wash-day set?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Nutrafol Hair Serum vs Medicube No.1 Hair Loss Set compared: $69 scalp serum vs $64.69 set, routine fit, honest limits, no regrowth promises.",
+  "metaTitle": "Nutrafol Serum vs Medicube Hair Set Guide | Capilorix",
+  "metaDescription": "Nutrafol Hair Serum ($69) vs Medicube No.1 Hair Loss Set ($64.69): serum or set first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/nutrafol-hair-serum-vs-medicube-no-1-hair-loss-set-topical-guide",
+  "assignedProductIds": [
+    "ecosmetics-nutrafol-hair-serum-women-17oz",
+    "stylevana-medicube-no-1-hair-loss-care-set"
+  ],
+  "featuredProductId": "ecosmetics-nutrafol-hair-serum-women-17oz",
+  "pros": [
+    "Clear split: Nutrafol is a leave-on daily scalp serum; Medicube is a wash-day care set",
+    "Both from active Capilorix merchants (eCosmetics and Stylevana), prices checked 2026-12-28",
+    "Near-equal listed prices, so routine fit decides, not budget"
+  ],
+  "cons": [
+    "Neither product is a hair-loss treatment and neither promises regrowth",
+    "Confirm set contents, serum size and directions at the merchant before ordering"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: serum or set?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. You want one daily leave-on scalp step: Nutrafol Hair Serum for Women 1.7 oz, listed $69 at eCosmetics checked 2026-12-28. Your wash-day routine itself needs rebuilding: Medicube No.1 Hair Loss Care Set, listed $64.69 at Stylevana. Reviews: /reviews/nutrafol-hair-serum-review and /reviews/medicube-no-1-hair-loss-care-set-review."
+    },
+    {
+      "heading": "When Nutrafol Hair Serum wins",
+      "body": "Choose the serum when shampoo and conditioner already suit you and a small daily scalp habit is realistic. Capsules versus topical is covered in /blog/nutrafol-womens-balance-vs-hair-serum-capsules-or-topical-guide."
+    },
+    {
+      "heading": "When the Medicube set wins",
+      "body": "Choose the set when scalp feels neglected on wash days and you prefer care built into washing over a daily leave-on. Comparing set versus capsules? See /blog/medicube-no-1-hair-loss-set-vs-nutrafol-women-scalp-or-capsules-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Cosmetic scalp care supports comfort and appearance; it does not diagnose or treat hair loss. Sudden shedding, patches, pain or scaling need a clinician promptly. Give any routine months, not days, and photograph the same part line monthly if you track change."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Patch test on a small scalp area, stop if itching or redness persists, and confirm ingredients if you have allergies or are pregnant or nursing. See /hair-care-guide for the basic routine."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use both?",
+      "answer": "Possibly, but start one first for several weeks so you can tell what helps and what irritates."
+    },
+    {
+      "question": "Which is cheaper per month?",
+      "answer": "It depends on how fast you finish each format; confirm sizes and usage directions at eCosmetics and Stylevana before comparing."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics and Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-relief-sun-vs-cosrx-2026",
   "slug": "relief-sun-duo-vs-cosrx-snail-96-morning-routine-guide",
   "title": "Relief Sun Duo vs COSRX Snail 96 Guide",
