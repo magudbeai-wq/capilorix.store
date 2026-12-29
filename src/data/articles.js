@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-medicube-hair-vs-nutrafol-2026",
+  "slug": "medicube-no-1-hair-loss-set-vs-nutrafol-women-scalp-or-capsules-guide",
+  "title": "Medicube Hair Loss Set vs Nutrafol Women Guide",
+  "subtitle": "Medicube No.1 Hair Loss Care Set ($64.69) vs Nutrafol Women 120 capsules ($79): scalp routine first, or daily capsules?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Medicube No.1 Hair Loss Care Set vs Nutrafol Women compared: topical scalp care vs capsules, monthly cost, biotin warning, who should see a clinician first.",
+  "metaTitle": "Medicube Hair Set vs Nutrafol Women Guide | Capilorix",
+  "metaDescription": "Medicube No.1 Hair Loss Set ($64.69) vs Nutrafol Women ($79): scalp care or capsules? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/medicube-no-1-hair-loss-set-vs-nutrafol-women-scalp-or-capsules-guide",
+  "assignedProductIds": [
+    "stylevana-medicube-no-1-hair-loss-care-set",
+    "ecosmetics-nutrafol-women-120ct"
+  ],
+  "featuredProductId": "stylevana-medicube-no-1-hair-loss-care-set",
+  "pros": [
+    "Clear split: Medicube is a wash-day scalp routine; Nutrafol is a daily capsule routine",
+    "Both from active Capilorix merchants (Stylevana and eCosmetics), prices checked 2026-12-28",
+    "Start with one route for 3 months so you can tell what, if anything, helped"
+  ],
+  "cons": [
+    "Neither product diagnoses or treats medical hair loss; sudden shedding needs a clinician",
+    "Nutrafol contains biotin, which can interfere with some lab tests - tell your clinician"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: scalp routine or capsules?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Your scalp feels oily, itchy or neglected and you want a wash-day routine first: Medicube No.1 Hair Loss Care Set, listed $64.69 at Stylevana checked 2026-12-28. You prefer a daily capsule habit and will take it for months: Nutrafol Women 120 capsules, listed $79 at eCosmetics. Reviews: /reviews/medicube-no-1-hair-loss-care-set-review and /reviews/nutrafol-women-review."
+    },
+    {
+      "heading": "When the Medicube set wins",
+      "body": "Choose the set when the problem you can see is scalp comfort and build-up, and you already wash regularly. It also appears in /comparisons/relief-sun-duo-vs-medicube-hair-loss-set. Follow the set directions exactly and patch test first; more product or more often is not better."
+    },
+    {
+      "heading": "When Nutrafol Women wins",
+      "body": "Choose Nutrafol when you will actually take capsules daily for at least 3 months; occasional use wastes the $79. Deciding which Nutrafol formula fits your age or stage? Read /blog/nutrafol-women-vs-womens-balance-which-age-guide and /blog/nutrafol-postpartum-vs-nutrafol-women-which-to-choose-guide. Tell your clinician about biotin before blood tests."
+    },
+    {
+      "heading": "Price math, honestly",
+      "body": "One Medicube set at $64.69 versus one Nutrafol bottle at $79 is not the real comparison: both are ongoing routines. Budget 3 months before judging either, and stop if you see no benefit or any irritation. Confirm price, stock and full ingredient lists at Stylevana and eCosmetics before ordering."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Patchy loss, scalp pain, scaling, or sudden heavy shedding needs a clinician, not a cosmetic set or supplement. If you are pregnant, nursing, or on medication, check with a clinician before supplements. See /hair-care-guide for the basic routine either option sits on top of."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use both together?",
+      "answer": "Many people combine scalp care with a supplement, but starting both at once hides which one helped or irritated. Start one, wait, then decide."
+    },
+    {
+      "question": "How long before judging?",
+      "answer": "Hair routines are slow. Give one route about 3 months of consistent use, take monthly photos in the same light, and stop if irritation appears."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to Stylevana and eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-isee-glueless-vs-kinky-2026",
+  "slug": "isee-glueless-half-wig-vs-kinky-straight-half-wig-budget-guide",
+  "title": "ISEE Glueless Half Wig vs Kinky Straight Guide",
+  "subtitle": "ISEE Wear & Go 3-in-1 Glueless Half Wig ($89) vs Kinky Straight InvisiFit Half Wig ($115.42): budget first wig, or invisible-hairline finish?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "ISEE 3-in-1 glueless half wig vs kinky straight half wig compared: $26 price gap, texture match, beginner fit, care basics.",
+  "metaTitle": "ISEE Glueless vs Kinky Straight Half Wig | Capilorix",
+  "metaDescription": "ISEE Wear & Go Glueless Half Wig ($89) vs Kinky Straight Half Wig ($115.42): which first? Affiliate disclosed, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/isee-glueless-half-wig-vs-kinky-straight-half-wig-budget-guide",
+  "assignedProductIds": [
+    "isee-hair-wear-go-3-in-1-glueless-half-wig",
+    "isee-kinky-straight-half-wig"
+  ],
+  "featuredProductId": "isee-hair-wear-go-3-in-1-glueless-half-wig",
+  "pros": [
+    "Clear split: the $89 3-in-1 is the budget first half wig; kinky straight is the texture-match, invisible-hairline step",
+    "Both from ISEE Hair (RSE-ISEE), an active Capilorix merchant, prices checked 2026-12-28",
+    "Half wigs leave your own hairline out, so no glue or lace melting for beginners"
+  ],
+  "cons": [
+    "Texture match matters more than price: a mismatched leave-out shows in daylight",
+    "Confirm length, cap size, colour and return terms at ISEE before ordering"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: budget first, or texture match?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either wig. First half wig and budget leads: ISEE Wear & Go 3-in-1 Glueless Half Wig, listed $89 at ISEE Hair checked 2026-12-28. Your leave-out is kinky-straight textured and blend is the whole point: ISEE Kinky Straight InvisiFit Half Wig, listed $115.42. Reviews: /reviews/isee-hair-wear-go-3-in-1-glueless-half-wig-review and /reviews/isee-kinky-straight-half-wig-review."
+    },
+    {
+      "heading": "When the $89 glueless wins",
+      "body": "Choose it to learn half-wig fit, blending and care without paying for the premium finish first. Comparing half wig against a full lace option instead? Read /comparisons/isee-half-wig-vs-isee-m-cap-9x6. Measure your head and check the cap details on the ISEE page before ordering."
+    },
+    {
+      "heading": "When kinky straight wins",
+      "body": "Choose kinky straight when your natural leave-out texture is the deciding factor; a cheaper wig in the wrong texture costs more in the end. Deciding between textures? See /blog/isee-water-wave-vs-kinky-straight-half-wig-beginner-guide and /comparisons/isee-water-wave-vs-kinky-straight-half-wig."
+    },
+    {
+      "heading": "Price math, honestly",
+      "body": "The gap is about $26 at listed prices. Pay it for texture match and the invisible-hairline design, not for length alone. Budget also for a wig stand, gentle shampoo and a wide-tooth comb. Confirm price, stock, length and shipping at ISEE Hair before ordering."
+    },
+    {
+      "heading": "Care basics that protect the spend",
+      "body": "Detangle from ends upward, wash gently only when needed, air-dry on a stand, and keep heat low unless the product page says otherwise. See /wigs-guide for beginner fit and blending basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need glue for either wig?",
+      "answer": "No. Both are half-wig styles designed to sit behind your own hairline; follow the fitting instructions on the ISEE page."
+    },
+    {
+      "question": "Which suits a complete beginner?",
+      "answer": "The $89 glueless 3-in-1, unless your leave-out texture clearly needs kinky straight to blend."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to ISEE Hair are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-medicube-x2-vs-glow-2026",
   "slug": "medicube-age-r-booster-pro-x2-vs-glow-pink-which-device-guide",
   "title": "Medicube Age-R X2 vs Glow Pink: Which Device Guide",
