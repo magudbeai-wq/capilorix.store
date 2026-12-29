@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-medicube-mini-plus-vs-glow-2026",
+  "slug": "medicube-age-r-booster-pro-mini-plus-vs-glow-pink-beginner-device-guide",
+  "title": "Medicube Age-R Mini Plus vs Glow Pink: First Device Guide",
+  "subtitle": "Age-R Booster Pro Mini Plus Pink ($109) vs Age-R Booster Glow Pink ($209): start small and travel-friendly, or pay more for the fuller glow-routine device?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Medicube Mini Plus vs Glow Pink compared for first-time device buyers: price gap, routine fit, warnings, honest expectations.",
+  "metaTitle": "Medicube Mini Plus vs Glow Pink Guide | Capilorix",
+  "metaDescription": "Medicube Age-R Mini Plus ($109) vs Glow Pink ($209): which first device? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/medicube-age-r-booster-pro-mini-plus-vs-glow-pink-beginner-device-guide",
+  "assignedProductIds": [
+    "stylevana-medicube-age-r-booster-pro-mini-plus-pink",
+    "stylevana-medicube-age-r-booster-glow-pink"
+  ],
+  "featuredProductId": "stylevana-medicube-age-r-booster-pro-mini-plus-pink",
+  "pros": [
+    "Clear split: Mini Plus is the lower-cost first step; Glow Pink is the bigger at-home routine commitment",
+    "Both from Stylevana, an active Capilorix merchant, prices checked 2026-12-28",
+    "Starting with one device keeps the routine testable before a larger spend"
+  ],
+  "cons": [
+    "Devices need consistency; occasional use is unlikely to show much",
+    "Neither replaces sunscreen, sleep, or medical treatment for skin conditions"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: first device or fuller routine?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either device. New to beauty devices, travel often, or unsure you will stick to a routine: Medicube Age-R Booster Pro Mini Plus Pink, listed $109 at Stylevana checked 2026-12-28. You already use skincare consistently and want the fuller glow-focused step at home: Age-R Booster Glow Pink, listed $209. Reviews: /reviews/medicube-age-r-booster-pro-mini-plus-pink-review and /reviews/medicube-age-r-booster-glow-pink-review."
+    },
+    {
+      "heading": "When Mini Plus wins",
+      "body": "Choose Mini Plus when the real question is habit, not features. A smaller, cheaper first device tells you within a month whether device time fits your evenings. Comparing the bigger models instead? Read /blog/medicube-age-r-booster-pro-x2-vs-mini-plus-guide. Follow the manual for modes, charging and session length; more minutes is not automatically better."
+    },
+    {
+      "heading": "When Glow Pink wins",
+      "body": "Choose Glow Pink when your basic routine is already steady and dull-looking skin before events is the complaint you want a device step for. It pairs in our comparison /comparisons/medicube-age-r-booster-glow-vs-pdrn-night-trio against a night trio set if you are deciding device versus products. Keep expectations cosmetic and gradual; no device here is a facelift or medical treatment."
+    },
+    {
+      "heading": "Price math, honestly",
+      "body": "At listed prices Glow Pink costs about $100 more than Mini Plus. That gap only makes sense if you will use it several times a week for months. If you are guessing about consistency, the cheaper first step is the honest pick, not the lesser one. Confirm price, stock, plug/charging details and warranty terms at Stylevana before ordering."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Read the full manual and warnings at Stylevana. If you are pregnant, have implants, a pacemaker, epilepsy, or a skin condition under treatment, check with a clinician before using any home device. Stop and seek care for pain, burns or persistent irritation. See /skincare-guide for the basic routine a device sits on top of."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can a beginner start with Glow Pink?",
+      "answer": "Yes, if your routine is already consistent. If consistency is the doubt, Mini Plus is the lower-risk first step."
+    },
+    {
+      "question": "Do I need both devices?",
+      "answer": "No. They overlap as device steps. Buy one, use it as directed for a month, then decide."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-triple-lipid-vs-hyvia-2026",
+  "slug": "skinceuticals-triple-lipid-restore-vs-epicutis-hyvia-rich-cream-guide",
+  "title": "Triple Lipid Restore vs Epicutis Hyvia: Rich Cream Guide",
+  "subtitle": "SkinCeuticals Triple Lipid Restore 2:4:2 1.6 oz ($155) vs Epicutis Hyvia Creme 1.7 oz ($195): lipid-rich mature-skin cream vs simple sensitive-skin cream.",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Triple Lipid Restore vs Hyvia Creme compared: dry mature skin vs sensitive tight skin, size and price math, who should skip both.",
+  "metaTitle": "Triple Lipid vs Hyvia Rich Cream Guide | Capilorix",
+  "metaDescription": "SkinCeuticals Triple Lipid Restore ($155) vs Epicutis Hyvia ($195): which rich cream? Affiliate disclosed, not personally tested, prices checked 2026-12-27/28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/skinceuticals-triple-lipid-restore-vs-epicutis-hyvia-rich-cream-guide",
+  "assignedProductIds": [
+    "ecosmetics-skinceuticals-triple-lipid-restore-16oz",
+    "ecosmetics-epicutis-hyvia-creme-17oz"
+  ],
+  "featuredProductId": "ecosmetics-skinceuticals-triple-lipid-restore-16oz",
+  "pros": [
+    "Clear split: Triple Lipid Restore is positioned for dry, mature-feeling skin; Hyvia for simple, sensitive-feeling routines",
+    "Both from eCosmetics, an active Capilorix merchant, prices checked 2026-12-27/28",
+    "Similar jar sizes make the price comparison fair: 1.6 oz vs 1.7 oz"
+  ],
+  "cons": [
+    "Both are premium creams; neither treats eczema, rosacea or dermatitis",
+    "Rich creams can feel heavy on oily or congestion-prone skin"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: mature dry or sensitive tight?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either cream. Skin feels dry, thinner and less bouncy with age, and you want a lipid-rich night cream: SkinCeuticals Triple Lipid Restore 2:4:2 1.6 oz, listed $155 at eCosmetics checked 2026-12-27. Skin feels tight and reactive and you want the simpler cream step: Epicutis Hyvia Creme 1.7 oz, listed $195 checked 2026-12-28. Reviews: /reviews/skinceuticals-triple-lipid-restore-review and /reviews/epicutis-hyvia-creme-review."
+    },
+    {
+      "heading": "When Triple Lipid Restore wins",
+      "body": "Choose Triple Lipid Restore as the rich evening step when dryness and mature-skin comfort are the complaint. It is the B side in /comparisons/skinceuticals-ce-ferulic-vs-triple-lipid-restore if you are deciding morning antioxidant versus night lipid cream. Use a pea-to-almond amount; a thick layer mostly wastes an expensive jar."
+    },
+    {
+      "heading": "When Hyvia Creme wins",
+      "body": "Choose Hyvia when sensitivity and simplicity lead: fewer steps, a cream you will use morning and night without layering experiments. Comparing other rich creams? Read /blog/epicutis-hyvia-creme-vs-augustinus-bader-rich-cream-guide. Serum-versus-cream question instead? See /blog/epicutis-lipid-serum-vs-hyvia-creme-serum-or-cream-first-guide."
+    },
+    {
+      "heading": "Price math, honestly",
+      "body": "Triple Lipid Restore lists $155 for 1.6 oz; Hyvia lists $195 for 1.7 oz, about $40 more for a similar jar. Pay the Hyvia premium only if the simple sensitive-skin positioning matches your skin; otherwise the cheaper rich cream is the rational first jar. Confirm price, stock and full ingredients at eCosmetics before ordering."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Patch test either cream first, especially if you use retinoids or acids. Cracked, bleeding, itchy or spreading skin needs a clinician: cosmetics are not medical treatment. See /skincare-guide for a simple winter order: gentle cleanse, moisturize, sunscreen by day."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can oily skin use these rich creams?",
+      "answer": "Usually they are more than oily skin needs. A lighter moisturizer is often the better fit; rich creams suit dry skin best."
+    },
+    {
+      "question": "Do I need both creams?",
+      "answer": "No. They fill the same rich-cream step. Pick by skin feel: mature dry versus sensitive tight."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-27/28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-ryo-vs-kerastase-2026",
   "slug": "ryo-hair-pack-vs-kerastase-masquintense-budget-or-rich-mask-guide",
   "title": "Ryo Hair Pack vs Kerastase Masquintense: Budget Pack or Rich Mask",
