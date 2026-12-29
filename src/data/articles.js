@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-medicube-x2-vs-glow-2026",
+  "slug": "medicube-age-r-booster-pro-x2-vs-glow-pink-which-device-guide",
+  "title": "Medicube Age-R X2 vs Glow Pink: Which Device Guide",
+  "subtitle": "Age-R Booster Pro X2 Pink ($258.90) vs Age-R Booster Glow Pink ($209): the top-step device or the glow-focused one?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Medicube Age-R Booster Pro X2 vs Glow Pink compared: price gap, routine commitment, warnings, who should start smaller instead.",
+  "metaTitle": "Medicube X2 vs Glow Pink Device Guide | Capilorix",
+  "metaDescription": "Medicube Age-R X2 ($258.90) vs Glow Pink ($209): which device? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/medicube-age-r-booster-pro-x2-vs-glow-pink-which-device-guide",
+  "assignedProductIds": [
+    "stylevana-medicube-age-r-booster-pro-x2-pink",
+    "stylevana-medicube-age-r-booster-glow-pink"
+  ],
+  "featuredProductId": "stylevana-medicube-age-r-booster-glow-pink",
+  "pros": [
+    "Clear split: X2 is the higher-price top step; Glow Pink is the glow-routine step for about $50 less",
+    "Both from Stylevana, an active Capilorix merchant, prices checked 2026-12-28",
+    "One device only: they overlap, so the choice is commitment level, not stacking"
+  ],
+  "cons": [
+    "Neither device replaces sunscreen, sleep, or medical treatment",
+    "Results, if any, are gradual and depend on consistent use as directed"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: top step or glow step?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either device. You already keep a steady routine and want Medicube's higher-price Age-R step: Age-R Booster Pro X2 Pink, listed $258.90 at Stylevana checked 2026-12-28. Dull-looking skin before events is the complaint and you want the glow-focused step for less: Age-R Booster Glow Pink, listed $209. Reviews: /reviews/medicube-age-r-booster-pro-x2-pink-review and /reviews/medicube-age-r-booster-glow-pink-review."
+    },
+    {
+      "heading": "When the X2 wins",
+      "body": "Choose the X2 only if device time is already a habit. At $258.90 it is the most expensive Medicube option we list, and occasional use wastes that premium. Comparing it with the smaller model instead? Read /blog/medicube-age-r-booster-pro-x2-vs-mini-plus-guide. Follow the manual for modes, charging and session length exactly."
+    },
+    {
+      "heading": "When Glow Pink wins",
+      "body": "Choose Glow Pink when the goal is a pre-event glow step inside an existing routine, not the fullest device commitment. It also appears in /comparisons/medicube-age-r-booster-glow-vs-pdrn-night-trio if you are deciding device versus a night product set. New to devices entirely? Start smaller: /blog/medicube-age-r-booster-pro-mini-plus-vs-glow-pink-beginner-device-guide."
+    },
+    {
+      "heading": "Price math, honestly",
+      "body": "The gap is about $50 at listed prices. Pay it only if you will use the X2 several times a week for months; otherwise Glow Pink, or even the $109 Mini Plus, is the honest first step. Confirm price, stock, plug/charging details and warranty terms at Stylevana before ordering."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Read the full manual and warnings at Stylevana. If you are pregnant, have implants, a pacemaker, epilepsy, or a skin condition under treatment, check with a clinician before using any home device. Stop and seek care for pain, burns or persistent irritation. See /skincare-guide for the basic routine a device sits on top of."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do I need both the X2 and Glow Pink?",
+      "answer": "No. They overlap as device steps. Buy one, use it as directed for a month, then decide."
+    },
+    {
+      "question": "Is the X2 worth $50 more?",
+      "answer": "Only with consistent use. If consistency is uncertain, Glow Pink or the Mini Plus is the lower-risk start."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-bader-cream-vs-hyvia-2026",
+  "slug": "augustinus-bader-the-cream-vs-epicutis-hyvia-light-or-rich-guide",
+  "title": "Augustinus Bader The Cream vs Epicutis Hyvia Guide",
+  "subtitle": "The Cream 1.7 oz ($315) vs Hyvia Creme 1.7 oz ($195): lighter luxury cream for combination skin, or simple sensitive-skin cream?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Augustinus Bader The Cream vs Epicutis Hyvia compared: combination vs sensitive skin, same jar size, $120 price gap, who should skip both.",
+  "metaTitle": "Bader The Cream vs Hyvia Guide | Capilorix",
+  "metaDescription": "Augustinus Bader The Cream ($315) vs Epicutis Hyvia ($195): light or rich? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/augustinus-bader-the-cream-vs-epicutis-hyvia-light-or-rich-guide",
+  "assignedProductIds": [
+    "ecosmetics-augustinus-bader-the-cream-17oz",
+    "ecosmetics-epicutis-hyvia-creme-17oz"
+  ],
+  "featuredProductId": "ecosmetics-epicutis-hyvia-creme-17oz",
+  "pros": [
+    "Same 1.7 oz jar size makes the $120 price gap a fair, honest comparison",
+    "Clear split: The Cream is the lighter luxury option; Hyvia is the simple sensitive-skin option",
+    "Both from eCosmetics, an active Capilorix merchant, prices checked 2026-12-28"
+  ],
+  "cons": [
+    "Both are premium creams; neither treats eczema, rosacea or dermatitis",
+    "At these prices, sample or patch test before committing to a full jar"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: light luxury or simple sensitive?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either cream. Combination skin that dislikes heavy creams and you want the lighter luxury step: Augustinus Bader The Cream 1.7 oz, listed $315 at eCosmetics checked 2026-12-28. Skin feels tight and reactive and you want the simpler cream: Epicutis Hyvia Creme 1.7 oz, listed $195. Reviews: /reviews/augustinus-bader-the-cream-review and /reviews/epicutis-hyvia-creme-review."
+    },
+    {
+      "heading": "When The Cream wins",
+      "body": "Choose The Cream when rich creams sit on your skin and you still want a premium moisturizer step morning and night. Deciding between the two Bader textures instead? Read /blog/augustinus-bader-the-cream-vs-the-rich-cream-guide. Use a small amount; with a $315 jar, over-application is just expensive waste."
+    },
+    {
+      "heading": "When Hyvia wins",
+      "body": "Choose Hyvia when sensitivity and simplicity lead, and the $120 saving matters. Comparing Hyvia with the richer Bader jar? See /blog/epicutis-hyvia-creme-vs-augustinus-bader-rich-cream-guide. Serum-versus-cream question instead? Read /blog/epicutis-lipid-serum-vs-hyvia-creme-serum-or-cream-first-guide."
+    },
+    {
+      "heading": "Price math, honestly",
+      "body": "Both jars are 1.7 oz: $315 versus $195. That $120 gap buys texture and brand positioning, not a medical outcome. If your skin is dry and mature-feeling, neither may be rich enough; compare /blog/skinceuticals-triple-lipid-restore-vs-epicutis-hyvia-rich-cream-guide. Confirm price, stock and full ingredients at eCosmetics before ordering."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Patch test either cream first, especially if you use retinoids or acids. Cracked, bleeding, itchy or spreading skin needs a clinician: cosmetics are not medical treatment. See /skincare-guide for a simple order: gentle cleanse, moisturize, sunscreen by day."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which suits combination skin better?",
+      "answer": "The Cream is positioned as the lighter of the two. Hyvia suits dry, sensitive-feeling skin that wants a simple cream step."
+    },
+    {
+      "question": "Do I need both creams?",
+      "answer": "No. They fill the same moisturizer step. Pick by skin feel and budget."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-medicube-mini-plus-vs-glow-2026",
   "slug": "medicube-age-r-booster-pro-mini-plus-vs-glow-pink-beginner-device-guide",
   "title": "Medicube Age-R Mini Plus vs Glow Pink: First Device Guide",
