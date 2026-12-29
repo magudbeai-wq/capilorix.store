@@ -456,6 +456,16 @@
       "permanent": true
     },
     {
+      "source": "/reviews/nutrafol-women-vs-womens-balance-which-age-guide",
+      "destination": "/blog/nutrafol-women-vs-womens-balance-which-age-guide",
+      "permanent": true
+    },
+    {
+      "source": "/reviews/skinceuticals-ce-ferulic-vs-triple-lipid-restore-winter-guide",
+      "destination": "/blog/skinceuticals-ce-ferulic-vs-triple-lipid-restore-winter-guide",
+      "permanent": true
+    },
+    {
       "source": "/reviews/hair-mask-vs-bond-repair-dry-damaged-hair-guide",
       "destination": "/blog/hair-mask-vs-bond-repair-dry-damaged-hair-guide",
       "permanent": true

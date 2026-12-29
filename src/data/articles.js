@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-nutrafol-women-vs-balance-age-2026",
+  "slug": "nutrafol-women-vs-womens-balance-which-age-guide",
+  "title": "Nutrafol Women vs Women's Balance: Which Formula by Age and Life Stage",
+  "subtitle": "Both listed $79 at eCosmetics: standard Women for most adults, Women's Balance positioned for 45+ and menopause. Choose by life stage, not by photo.",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Nutrafol Women vs Women's Balance compared by age and life stage, with honest supplement cautions: biotin lab warning, hormone checks, no regrowth promise.",
+  "metaTitle": "Nutrafol Women vs Women's Balance: Age Guide | Capilorix",
+  "metaDescription": "Nutrafol Women vs Women's Balance ($79 each) by age and menopause stage. Affiliate disclosed, not personally tested, prices checked 2026-12-27.",
+  "canonicalUrl": "https://www.capilorix.store/blog/nutrafol-women-vs-womens-balance-which-age-guide",
+  "assignedProductIds": [
+    "ecosmetics-nutrafol-women-120ct",
+    "ecosmetics-nutrafol-womens-balance-120ct"
+  ],
+  "featuredProductId": "ecosmetics-nutrafol-womens-balance-120ct",
+  "pros": [
+    "Same listed price ($79), so life stage decides, not budget",
+    "Balance formula is positioned for 45+ and menopause-related thinning",
+    "Both from eCosmetics, an active Capilorix merchant checked 2026-12-27"
+  ],
+  "cons": [
+    "Supplements are slow and not a regrowth guarantee",
+    "Biotin can affect some lab tests; tell your clinician before blood work"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: under 45 or 45+?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Most adults under 45 with everyday shedding concerns are the audience for Nutrafol Women 120ct, listed $79 at eCosmetics checked 2026-12-27. Women 45+ or in perimenopause/menopause are the audience for Nutrafol Women's Balance 120ct, also listed $79. Postpartum or nursing? Neither of these two: see /comparisons/nutrafol-postpartum-vs-nutrafol-women instead."
+    },
+    {
+      "heading": "When Nutrafol Women wins",
+      "body": "Pick Women if you are under 45, not pregnant or nursing, and want the standard formula. Review: /reviews/nutrafol-women-review. Judge over months, not weeks, keep photos in the same light, and fix basics first: protein, iron or vitamin D deficiency, tight hairstyles and harsh heat can all drive shedding that no capsule fixes."
+    },
+    {
+      "heading": "When Women's Balance wins",
+      "body": "Pick Balance if you are 45+ or noticing menopause-stage changes and want the formula positioned for that stage. Review: /reviews/nutrafol-womens-balance-review. If you take hormone therapy, thyroid medicine or other prescriptions, check with your clinician or pharmacist before starting any supplement."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Hair supplements, when they help, help gradually and only some people. Sudden heavy shedding, bald patches, scalp pain or itching need a clinician, not a checkout. See the hub /hair-care-guide and checklist /checklists/hair-reset for the non-supplement basics that matter alongside."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Confirm price, stock, capsule count and full supplement facts at eCosmetics; prices checked 2026-12-27 can change. Biotin in these formulas can interfere with some lab tests, so tell your clinician before blood work. Not for pregnancy unless your clinician says so."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "I am 44, which Nutrafol should I buy?",
+      "answer": "Age is a guide, not a rule: if menopause-stage changes have started, Balance is positioned for you; otherwise Women. When unsure, ask your clinician."
+    },
+    {
+      "question": "Can I take both formulas together?",
+      "answer": "No need and not advised: they overlap. Pick one by life stage and give it months before judging."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-27; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-skinceuticals-ce-vs-triple-lipid-winter-2026",
+  "slug": "skinceuticals-ce-ferulic-vs-triple-lipid-restore-winter-guide",
+  "title": "SkinCeuticals C E Ferulic vs Triple Lipid Restore: Which to Buy First in Winter",
+  "subtitle": "Antioxidant serum ($185) vs lipid cream ($155): dullness and daytime protection support, or dry tight skin needing comfort. Pick by your main problem.",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "SkinCeuticals C E Ferulic vs Triple Lipid Restore in winter: who should buy the vitamin C serum first, who needs the lipid cream, and how to layer both.",
+  "metaTitle": "C E Ferulic vs Triple Lipid Restore: Winter Guide | Capilorix",
+  "metaDescription": "SkinCeuticals C E Ferulic ($185) vs Triple Lipid Restore ($155) compared for winter skin. Affiliate disclosed, not personally tested, prices checked 2026-12-27.",
+  "canonicalUrl": "https://www.capilorix.store/blog/skinceuticals-ce-ferulic-vs-triple-lipid-restore-winter-guide",
+  "assignedProductIds": [
+    "ecosmetics-skinceuticals-ce-ferulic-1oz",
+    "ecosmetics-skinceuticals-triple-lipid-restore-16oz"
+  ],
+  "featuredProductId": "ecosmetics-skinceuticals-ce-ferulic-1oz",
+  "pros": [
+    "Serum route targets dull, uneven-looking skin in a morning step",
+    "Cream route targets dry, tight, uncomfortable winter skin",
+    "Both from eCosmetics, an active Capilorix merchant checked 2026-12-27"
+  ],
+  "cons": [
+    "Premium prices; sample or patch test first if skin is reactive",
+    "Vitamin C can sting on broken or freshly exfoliated skin"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: dull or dry?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Skin that looks dull and uneven but feels comfortable: start with SkinCeuticals C E Ferulic 1oz, listed $185 at eCosmetics checked 2026-12-27, used in the morning under sunscreen. Skin that feels dry, tight and rough in cold weather: start with Triple Lipid Restore 2:4:2 1.6oz, listed $155. Full comparison: /comparisons/skinceuticals-ce-ferulic-vs-triple-lipid-restore."
+    },
+    {
+      "heading": "When C E Ferulic wins",
+      "body": "Choose the serum first if your main complaint is dullness and you already have a moisturizer you tolerate. It is a thin morning layer, not a cream replacement, and sunscreen still goes on top. Review: /reviews/skinceuticals-ce-ferulic-review. If your skin stings with vitamin C or you use strong exfoliants nightly, introduce it slowly on alternate mornings."
+    },
+    {
+      "heading": "When Triple Lipid Restore wins",
+      "body": "Choose the cream first if winter dryness is the problem: tight cheeks, flaking around the nose, makeup sitting in dry patches. A lipid-rich cream supports comfort while you keep the rest of the routine simple. Review: /reviews/skinceuticals-triple-lipid-restore-review. Very oily skin may find it rich; use a thin layer at night only."
+    },
+    {
+      "heading": "Layering both without waste",
+      "body": "Serum in the morning, cream at night is the simplest split, or serum then cream then sunscreen on very dry mornings. Introduce one first for two weeks so you know what helped. See the hub /skincare-guide and checklist /checklists/winter-barrier for a simple winter order."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Confirm size, price, stock and full directions at eCosmetics; prices checked 2026-12-27 can change. Patch test if sensitive, pause other strong actives while starting, and see a clinician for persistent redness, eczema or irritation: cosmetics are not medical treatment."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use C E Ferulic and Triple Lipid Restore together?",
+      "answer": "Yes: serum first, then cream, then sunscreen in the morning; or serum morning and cream night. Introduce one at a time."
+    },
+    {
+      "question": "Which is better for sensitive winter skin?",
+      "answer": "If skin is dry and reactive, start with the cream and add vitamin C later, slowly. Patch test either way."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-27; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-hair-mask-vs-bond-repair-2026",
   "slug": "hair-mask-vs-bond-repair-dry-damaged-hair-guide",
   "title": "Hair Mask vs Bond Repair for Dry, Damaged Hair: Which to Buy First",
