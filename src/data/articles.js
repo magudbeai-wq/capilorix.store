@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-relief-sun-vs-cosrx-2026",
+  "slug": "relief-sun-duo-vs-cosrx-snail-96-morning-routine-guide",
+  "title": "Relief Sun Duo vs COSRX Snail 96 Guide",
+  "subtitle": "Beauty of Joseon Relief Sun Duo Set ($27) vs COSRX Advanced Snail 96 Essence 2ea Set ($32.09): daily SPF first, or hydrating essence first?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Relief Sun Duo vs COSRX Snail 96 compared: which morning-routine purchase comes first, layering order, price math, patch-test basics.",
+  "metaTitle": "Relief Sun Duo vs COSRX Snail 96 Guide | Capilorix",
+  "metaDescription": "Beauty of Joseon Relief Sun Duo ($27) vs COSRX Snail 96 ($32.09): SPF or essence first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/relief-sun-duo-vs-cosrx-snail-96-morning-routine-guide",
+  "assignedProductIds": [
+    "stylevana-beauty-of-joseon-relief-sun-duo-set",
+    "stylevana-cosrx-advanced-snail-96-essence-2ea-set"
+  ],
+  "featuredProductId": "stylevana-beauty-of-joseon-relief-sun-duo-set",
+  "pros": [
+    "Clear order: sunscreen is the non-negotiable morning step; essence is an optional hydration layer under it",
+    "Both from Stylevana, an active Capilorix merchant, prices checked 2026-12-28",
+    "Duo and 2ea formats lower the per-unit cost if you will finish them before expiry"
+  ],
+  "cons": [
+    "Confirm the SPF rating, filters and expiry on the merchant page before ordering",
+    "Snail mucin is not for everyone: patch test, and skip it if you avoid animal-derived ingredients"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: SPF first, essence second",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. If you do not yet wear sunscreen daily, buy that first: Beauty of Joseon Relief Sun Duo Set, listed $27 at Stylevana checked 2026-12-28. If SPF is already a habit and skin feels tight under it, add COSRX Advanced Snail 96 Essence 2ea Set, listed $32.09. Reviews: /reviews/beauty-of-joseon-relief-sun-duo-set-review and /reviews/cosrx-advanced-snail-96-essence-review."
+    },
+    {
+      "heading": "When the Relief Sun duo wins",
+      "body": "Choose the duo when mornings are rushed and a sunscreen you will actually apply generously beats a perfect essence you skip. More on daily use: /blog/korean-sunscreen-duo-daily-sensitive-skin-guide. Confirm rating, contents and expiry at Stylevana."
+    },
+    {
+      "heading": "When COSRX Snail 96 wins",
+      "body": "Choose the essence when hydration is the gap: tightness after cleansing, makeup clinging to dry patches. It layers before moisturiser and sunscreen. Comparing calming sets instead? See /comparisons/anua-heartleaf-vs-cosrx-snail-96 and /blog/heartleaf-vs-snail-mucin-sensitive-acne-prone-skin-guide."
+    },
+    {
+      "heading": "Layering order, honestly",
+      "body": "Cleanser, essence, moisturiser if needed, then sunscreen last in the morning; essence alone at night. Never mix sunscreen into moisturiser to stretch it, and reapply outdoors as directed. Confirm price, stock and sizes at Stylevana before ordering."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Patch test either product for several days, especially with reactive skin. Sunscreen does not make prolonged sun exposure safe, and neither product treats eczema or acne; persistent problems need a clinician. See /skincare-guide for the basic routine."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use both together?",
+      "answer": "Yes: essence first, sunscreen last in the morning. Introduce one new product at a time so irritation has a clear cause."
+    },
+    {
+      "question": "Which should a beginner buy first?",
+      "answer": "The sunscreen duo. Daily SPF protects every other step; an essence is an upgrade after that habit sticks."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-ryo-vs-olaplex-2026",
+  "slug": "ryo-hair-pack-vs-olaplex-no-3-budget-repair-guide",
+  "title": "Ryo Hair Pack vs Olaplex No. 3 Guide",
+  "subtitle": "Ryo Hair Strengthen & Volume Care Hair Pack 200ml ($12.83) vs Olaplex No. 3 Plus 3.3 oz ($34): budget wash-day mask, or bond-repair treatment?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522338242992-e1a54906a8da?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Ryo Hair Pack vs Olaplex No. 3 Plus compared: $12.83 budget mask vs $34 bond treatment, who each suits, how often to use, honest limits.",
+  "metaTitle": "Ryo Hair Pack vs Olaplex No. 3 Guide | Capilorix",
+  "metaDescription": "Ryo Hair Pack ($12.83) vs Olaplex No. 3 Plus ($34): budget mask or bond repair? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/ryo-hair-pack-vs-olaplex-no-3-budget-repair-guide",
+  "assignedProductIds": [
+    "stylevana-ryo-hair-strengthen-volume-care-hair-pack-200ml",
+    "ecosmetics-olaplex-no3-plus-33oz"
+  ],
+  "featuredProductId": "stylevana-ryo-hair-strengthen-volume-care-hair-pack-200ml",
+  "pros": [
+    "Clear split: Ryo is a low-cost wash-day conditioning pack; Olaplex No. 3 Plus is a pre-shampoo bond-repair treatment",
+    "Both from active Capilorix merchants (Stylevana and eCosmetics), prices checked 2026-12-28",
+    "Starting with the $12.83 pack risks little while you learn what your hair needs"
+  ],
+  "cons": [
+    "Neither product regrows hair or repairs split ends permanently; trims still matter",
+    "Bleached or heat-damaged hair may need the bond step plus gentler styling, not a mask alone"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: budget mask or bond repair?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Hair feels dry and flat and budget leads: Ryo Hair Strengthen & Volume Care Hair Pack 200ml, listed $12.83 at Stylevana checked 2026-12-28. Hair is bleached, snapping or stretchy when wet: Olaplex No. 3 Plus, listed $34 at eCosmetics. Reviews: /reviews/ryo-hair-strengthen-volume-care-hair-pack-review and /reviews/olaplex-no-3-plus-review."
+    },
+    {
+      "heading": "When the Ryo pack wins",
+      "body": "Choose Ryo for regular wash-day softness and volume care at a price you can repeat monthly. It also appears against a premium mask in /blog/ryo-hair-pack-vs-kerastase-masquintense-budget-or-rich-mask-guide and /comparisons/ryo-hair-pack-vs-kerastase-masquintense."
+    },
+    {
+      "heading": "When Olaplex No. 3 Plus wins",
+      "body": "Choose Olaplex when chemical or heat damage is the main story and you will follow the pre-shampoo timing weekly. Deciding mask versus bond repair in general? Read /blog/hair-mask-vs-bond-repair-dry-damaged-hair-guide and /comparisons/kerastase-masquintense-vs-olaplex-no-3-plus."
+    },
+    {
+      "heading": "Price math, honestly",
+      "body": "At listed prices one Olaplex bottle costs about 2.6 Ryo packs. Pay the premium for the bond-repair step on damaged hair, not for everyday conditioning. Confirm price, size, stock and directions at Stylevana and eCosmetics before ordering."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Patch test new hair products, keep masks off an irritated scalp unless directions say otherwise, and cut back heat styling while hair recovers. Sudden shedding, scalp pain or scaling needs a clinician, not a mask. See /hair-care-guide for the basic routine."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use both in one week?",
+      "answer": "Yes: Olaplex as the occasional pre-shampoo treatment, Ryo as the wash-day pack on other days. Start one first so you can judge it."
+    },
+    {
+      "question": "Which suits fine, flat hair?",
+      "answer": "Start with the Ryo volume-care pack and use a small amount on lengths only; heavy masks can weigh fine hair down."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to Stylevana and eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-medicube-hair-vs-nutrafol-2026",
   "slug": "medicube-no-1-hair-loss-set-vs-nutrafol-women-scalp-or-capsules-guide",
   "title": "Medicube Hair Loss Set vs Nutrafol Women Guide",
