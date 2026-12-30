@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-medicube-mini-plus-vs-pdrn-trio-2026",
+  "slug": "medicube-booster-pro-mini-plus-vs-pdrn-night-trio-device-or-night-set-guide",
+  "title": "Medicube Mini Plus vs PDRN Night Trio Guide",
+  "subtitle": "Medicube Age-R Booster Pro Mini Plus Pink ($109) vs PDRN Night Care Trio Set ($66.99): a glow device step, or a ready-made night routine first?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Medicube Mini Plus device vs PDRN Night Trio compared: device step or night set first, honest limits and who each suits.",
+  "metaTitle": "Medicube Mini Plus vs PDRN Trio Guide | Capilorix",
+  "metaDescription": "Medicube Mini Plus ($109) vs PDRN Night Trio ($66.99): glow device or night routine set first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/medicube-booster-pro-mini-plus-vs-pdrn-night-trio-device-or-night-set-guide",
+  "assignedProductIds": [
+    "stylevana-medicube-age-r-booster-pro-mini-plus-pink",
+    "stylevana-medicube-pdrn-night-care-trio-set"
+  ],
+  "featuredProductId": "stylevana-medicube-age-r-booster-pro-mini-plus-pink",
+  "pros": [
+    "Clear split: the Mini Plus is a compact device step for a glow routine; the PDRN Trio is a ready-made evening skincare set",
+    "Both from Stylevana, an active Capilorix merchant, prices checked 2026-12-28",
+    "The Trio is the lower-cost first step if your night routine is not sorted yet"
+  ],
+  "cons": [
+    "A device only helps if you use it consistently and follow the manual warnings",
+    "Confirm set contents, sizes, expiry and returns before ordering either"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: device step or night set?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Your basics are sorted and you want a compact glow-device step: Medicube Age-R Booster Pro Mini Plus Pink, listed $109 at Stylevana checked 2026-12-28. Your evenings are inconsistent and you want one ready-made night routine: Medicube PDRN Night Care Trio Set, listed $66.99. Reviews: /reviews/medicube-age-r-booster-pro-mini-plus-pink-review and /reviews/medicube-pdrn-night-care-trio-set-review."
+    },
+    {
+      "heading": "When the Mini Plus wins",
+      "body": "Choose it when you already cleanse, moisturize and use sunscreen daily and want to add one device step in a smaller, travel-friendly format. Mini Plus versus the Glow Pink device is compared in /blog/medicube-age-r-booster-pro-mini-plus-vs-glow-pink-beginner-device-guide. Follow the device manual and warnings, and confirm current directions at Stylevana before ordering."
+    },
+    {
+      "heading": "When the PDRN Night Trio wins",
+      "body": "Choose it when dry, tired-looking skin and an unsettled evening routine are the real problem, because a set removes the guesswork of choosing three separate products. Night-routine pairings are compared in /blog/medicube-pdrn-night-trio-vs-cosrx-snail-96-night-routine-guide and /blog/medicube-pdrn-night-trio-vs-anua-heartleaf-set-night-or-calming-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect a routine upgrade at best, not a treatment result. Add one new step at a time for several weeks so you know what your skin actually likes, and keep daily sunscreen either way."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Patch test new skincare first and follow all device warnings. Ask a clinician if you have eczema, rosacea or persistent acne, or before using a device on irritated skin. See /k-beauty for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should I buy first?",
+      "answer": "Buy the missing job first: no settled night routine points to the PDRN Trio ($66.99); basics sorted and wanting a device step points to the Mini Plus ($109), prices checked 2026-12-28."
+    },
+    {
+      "question": "Can I use both together?",
+      "answer": "They are different steps, a night set and a device, but introduce one at a time and follow the device manual and product directions at Stylevana."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-isee-water-wave-vs-balayage-2026",
+  "slug": "isee-highlight-water-wave-half-wig-vs-balayage-highlight-wig-guide",
+  "title": "ISEE Water Wave Half Wig vs Balayage Wig Guide",
+  "subtitle": "ISEE Highlight Water Wave Half Wig ($124.55) vs Balayage Highlight Glueless Wig ($135): flip-over volume, or full salon color?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "ISEE water wave half wig vs balayage highlight wig compared: easy flip-over fit or full glueless color, honest limits.",
+  "metaTitle": "ISEE Water Wave vs Balayage Wig Guide | Capilorix",
+  "metaDescription": "ISEE Water Wave Half Wig ($124.55) vs Balayage Highlight Wig ($135): flip-over volume or full salon color? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/isee-highlight-water-wave-half-wig-vs-balayage-highlight-wig-guide",
+  "assignedProductIds": [
+    "isee-highlight-water-wave-half-wig",
+    "isee-hair-balayage-highlight-colored-wigs"
+  ],
+  "featuredProductId": "isee-highlight-water-wave-half-wig",
+  "pros": [
+    "Clear split: the water wave half wig suits beginners wanting highlighted volume with a flip-over fit and no lace-front install; the balayage wig suits shoppers wanting full multi-dimensional salon color without chemical damage",
+    "Both from ISEE Hair, an active Capilorix merchant, prices checked 2026-12-28",
+    "Glueless formats on both sides keep daily wear simpler than glued installs"
+  ],
+  "cons": [
+    "Confirm length, cap size, color, density and returns before ordering; screen colors vary",
+    "A half wig still needs your own front hair blended for the most natural finish"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: flip-over volume or full color?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either wig. You want highlighted water-wave volume with an easy flip-over half-wig fit: ISEE Wear Go Highlight Water Wave Half Wig, listed $124.55 at ISEE Hair checked 2026-12-28. You want full balayage and honey-blonde color in a glueless human-hair wig: ISEE Balayage Highlight Wig, listed $135. Reviews: /reviews/isee-highlight-water-wave-half-wig-review and /reviews/isee-hair-balayage-highlight-colored-wigs-review."
+    },
+    {
+      "heading": "When the water wave half wig wins",
+      "body": "Choose it when you are new to wigs and want volume and highlights without a lace-front install, using the InvisiFit strap flip-over fit. Half-wig textures are compared in /blog/isee-water-wave-vs-kinky-straight-half-wig-beginner-guide and /blog/isee-glueless-half-wig-vs-kinky-straight-half-wig-budget-guide. Confirm length and cap details at ISEE Hair before ordering."
+    },
+    {
+      "heading": "When the balayage wig wins",
+      "body": "Choose it when the color itself is the point and you want a full glueless wig with salon-style dimension, without dyeing your own hair. A beginner lace alternative is compared in /blog/isee-balayage-highlight-wig-vs-m-cap-9x6-lace-wig-beginner-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect a style change, not a perfect salon replica out of the box. Budget time for blending, parting and gentle heat styling within the hair's limits, and store the wig on a stand between wears."
+    },
+    {
+      "heading": "Checks before ordering",
+      "body": "Confirm human-hair grade, length, density, cap size and the returns window at ISEE Hair, and check the color against daylight photos. See /wigs-guide for fit basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which is easier for a beginner?",
+      "answer": "The water wave half wig ($124.55) is the simpler first step with its flip-over fit; the balayage wig ($135) gives fuller color coverage, prices checked 2026-12-28."
+    },
+    {
+      "question": "Do either need glue?",
+      "answer": "Both are listed as glueless formats; confirm the exact cap and strap or lace details at ISEE Hair before ordering."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to ISEE Hair are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-ce-ferulic-vs-bader-cream-2026",
   "slug": "skinceuticals-ce-ferulic-vs-augustinus-bader-the-cream-morning-guide",
   "title": "C E Ferulic vs Bader The Cream Morning Guide",
