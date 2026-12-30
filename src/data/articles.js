@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-triple-lipid-vs-bader-rich-2026",
+  "slug": "skinceuticals-triple-lipid-restore-vs-augustinus-bader-rich-cream-guide",
+  "title": "Triple Lipid Restore vs Bader Rich Cream Guide",
+  "subtitle": "SkinCeuticals Triple Lipid Restore 2:4:2 ($155) vs Augustinus Bader The Rich Cream ($315): targeted lipid cream, or premium rich cream?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Triple Lipid Restore vs Bader Rich Cream compared: lipid-focused dry-skin cream or premium rich moisturizer, honest limits.",
+  "metaTitle": "Triple Lipid vs Bader Rich Cream Guide | Capilorix",
+  "metaDescription": "Triple Lipid Restore ($155) vs Bader Rich Cream ($315): which rich cream for dry skin? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/skinceuticals-triple-lipid-restore-vs-augustinus-bader-rich-cream-guide",
+  "assignedProductIds": [
+    "ecosmetics-skinceuticals-triple-lipid-restore-16oz",
+    "ecosmetics-augustinus-bader-the-rich-cream-17oz"
+  ],
+  "featuredProductId": "ecosmetics-skinceuticals-triple-lipid-restore-16oz",
+  "pros": [
+    "Clear split: Triple Lipid Restore is a lipid-ratio cream for dry, mature-feeling skin; Bader Rich Cream is the richer premium all-in-one moisturizer step",
+    "Both from eCosmetics, an active Capilorix merchant, prices checked 2026-12-28",
+    "Triple Lipid costs about half the Bader price for a similar rich-cream job"
+  ],
+  "cons": [
+    "Both are premium prices: confirm size, expiry and returns before ordering",
+    "Rich creams can feel heavy on oily or congestion-prone skin; neither replaces sunscreen"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: lipid cream or premium rich cream?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Dry skin that feels thin and tight in winter and you want a lipid-focused cream without the highest price: SkinCeuticals Triple Lipid Restore 2:4:2 1.6oz, listed $155 at eCosmetics checked 2026-12-28. You want one rich premium moisturizer step and budget allows: Augustinus Bader The Rich Cream 1.7oz, listed $315. Reviews: /reviews/skinceuticals-triple-lipid-restore-review and /reviews/augustinus-bader-the-rich-cream-review."
+    },
+    {
+      "heading": "When Triple Lipid Restore wins",
+      "body": "Choose it when dryness is the main complaint and value matters: it targets the lipid side of the barrier at roughly half the Bader price. Pairing with a vitamin C serum is covered in /blog/skinceuticals-ce-ferulic-vs-triple-lipid-restore-winter-guide. Confirm current size and directions at eCosmetics before ordering."
+    },
+    {
+      "heading": "When Bader Rich Cream wins",
+      "body": "Choose it when you prefer one rich cream step and already like the Bader approach. Rich versus regular Cream is compared in /blog/augustinus-bader-the-cream-vs-the-rich-cream-guide, and Hyvia versus Rich Cream in /blog/epicutis-hyvia-creme-vs-augustinus-bader-rich-cream-guide. It will not replace a cleanser or sunscreen."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect comfort and softer-feeling skin at best, not a treatment result. Give a rich cream several weeks, use it mainly at night if mornings feel heavy, and keep daily sunscreen either way."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Patch test first, introduce one new rich cream at a time, and ask a clinician if you have eczema, rosacea or persistent acne. See /skincare-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which is better value?",
+      "answer": "Triple Lipid Restore, at $155 versus $315 checked 2026-12-28, if a lipid-focused dry-skin cream is what you need. Bader is a preference buy, not a value buy."
+    },
+    {
+      "question": "Can oily skin use these?",
+      "answer": "Both are rich creams aimed at dry skin. Oily-leaning skin usually does better with a lighter cream; confirm directions at eCosmetics."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-isee-crochet-vs-raw-bundles-2026",
+  "slug": "isee-crochet-braiding-bundles-vs-raw-virgin-hair-bundles-guide",
+  "title": "ISEE Crochet Bundles vs Raw Virgin Bundles Guide",
+  "subtitle": "ISEE Pre-Looped Crochet Braiding Bundles ($62) vs ISEE Raw Virgin Hair Bundles ($49): protective crochet install, or sew-in weave hair?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "ISEE crochet braiding bundles vs raw virgin weave bundles compared: pre-looped protective style or sew-in bundles, honest limits.",
+  "metaTitle": "ISEE Crochet vs Raw Virgin Bundles Guide | Capilorix",
+  "metaDescription": "ISEE crochet bundles ($62) vs raw virgin bundles ($49): protective crochet or sew-in weave? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/isee-crochet-braiding-bundles-vs-raw-virgin-hair-bundles-guide",
+  "assignedProductIds": [
+    "isee-hair-crochet-human-hair-braiding-bundles",
+    "isee-hair-raw-virgin-human-hair-bundles"
+  ],
+  "featuredProductId": "isee-hair-crochet-human-hair-braiding-bundles",
+  "pros": [
+    "Clear split: pre-looped crochet bundles suit a protective, lower-manipulation install; raw virgin bundles suit sew-in weave styling",
+    "Both from ISEE Hair, an active Capilorix merchant, prices checked 2026-12-28",
+    "Both cost far less than a full lace wig for a length or texture change"
+  ],
+  "cons": [
+    "Confirm length, bundle count, texture, colour and returns on the merchant page before ordering",
+    "Install quality decides the result; neither option is a medical hair-loss treatment"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: crochet install or sew-in bundles?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. You want a protective style with pre-looped hair and less daily manipulation: ISEE Hair Pre-Looped Human Hair Crochet Braiding Bundles, listed $62 at ISEE Hair checked 2026-12-28. You want sew-in weave hair you can style like a traditional install: ISEE Hair Raw Virgin Human Hair Weave Bundles, listed $49. Reviews: /reviews/isee-hair-crochet-human-hair-braiding-bundles-review and /reviews/isee-hair-raw-virgin-human-hair-bundles-review."
+    },
+    {
+      "heading": "When crochet bundles win",
+      "body": "Choose them when scalp rest and a faster install matter more than a flat sew-in finish. Wig alternatives for beginners are covered in /blog/isee-balayage-highlight-wig-vs-m-cap-9x6-lace-wig-beginner-guide. Check how many packs your chosen style needs before ordering, because one pack rarely covers a full head."
+    },
+    {
+      "heading": "When raw virgin bundles win",
+      "body": "Choose them when you or your stylist prefer a sew-in and want body-wave or straight textures. Half-wig shortcuts are compared in /blog/isee-water-wave-vs-kinky-straight-half-wig-beginner-guide. Confirm bundle lengths and whether a closure is included, because bundles alone do not finish every install."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect a styling choice, not your own hair: shedding, tangling and lifespan depend on install, washing and night protection. Budget for install, a satin bonnet and gentle detangling either way."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm return terms for hair before you buy, since hygiene rules can limit returns. Avoid installs that pull tightly on edges, and rest your scalp between protective styles. See /wigs-guide for basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which is easier for a beginner?",
+      "answer": "Usually crochet bundles, because pre-looped hair lowers install skill. Sew-in bundles normally need a stylist or sew-in experience."
+    },
+    {
+      "question": "How many packs do I need?",
+      "answer": "It depends on length, texture and fullness. Confirm the recommended pack count on the ISEE Hair page for your style before ordering."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to ISEE Hair are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-obagi-oily-kit-vs-bader-cream-2026",
   "slug": "obagi-nu-derm-fx-oily-kit-vs-augustinus-bader-the-cream-guide",
   "title": "Obagi Nu-Derm Fx Oily Kit vs Bader The Cream Guide",
