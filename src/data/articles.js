@@ -3,6 +3,282 @@
 
 export const seedArticles = [
 {
+  "id": "art-obagi-oily-kit-vs-bader-cream-2026",
+  "slug": "obagi-nu-derm-fx-oily-kit-vs-augustinus-bader-the-cream-guide",
+  "title": "Obagi Nu-Derm Fx Oily Kit vs Bader The Cream Guide",
+  "subtitle": "Obagi Nu-Derm Fx Normal To Oily 8-piece kit ($540) vs Augustinus Bader The Cream 1.7oz ($315): full system, or one premium cream?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Obagi Nu-Derm Fx oily-skin kit vs Augustinus Bader The Cream compared: structured 8-step system or simpler premium cream, honest limits.",
+  "metaTitle": "Obagi Oily Kit vs Bader The Cream Guide | Capilorix",
+  "metaDescription": "Obagi Nu-Derm Fx Oily kit ($540) vs Bader The Cream ($315): full system or one cream? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/obagi-nu-derm-fx-oily-kit-vs-augustinus-bader-the-cream-guide",
+  "assignedProductIds": [
+    "ecosmetics-obagi-nu-derm-fx-normal-oily-kit",
+    "ecosmetics-augustinus-bader-the-cream-17oz"
+  ],
+  "featuredProductId": "ecosmetics-obagi-nu-derm-fx-normal-oily-kit",
+  "pros": [
+    "Clear split: Obagi is a structured 8-piece system for normal-to-oily skin; Bader The Cream is one lighter premium moisturizer step",
+    "Both from eCosmetics, an active Capilorix merchant, prices checked 2026-12-28",
+    "System buyers get matched steps; cream buyers keep their existing routine"
+  ],
+  "cons": [
+    "Both are premium prices: confirm contents, sizes, expiry and returns before ordering",
+    "A multi-step system is a commitment; neither product treats acne or replaces sunscreen"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: full system or one cream?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Normal-to-oily skin and you want every step decided for you: Obagi Nu-Derm Fx Starter System Kit For Normal To Oily Skin 8Pc, listed $540 at eCosmetics checked 2026-12-28. You already like your cleanser and actives and only the moisturizer step feels weak: Augustinus Bader The Cream 1.7oz, listed $315. Reviews: /reviews/obagi-nu-derm-fx-normal-oily-kit-review and /reviews/augustinus-bader-the-cream-review."
+    },
+    {
+      "heading": "When the Obagi oily kit wins",
+      "body": "Choose it when guesswork is the problem and you will follow a set order morning and night. Dry versus oily kits are compared in /blog/obagi-nu-derm-fx-normal-dry-vs-normal-oily-guide. Confirm every step and size at eCosmetics before ordering, and introduce the system as directed, not all at once if your skin is reactive."
+    },
+    {
+      "heading": "When Bader The Cream wins",
+      "body": "Choose it when one lighter cream is the honest gap, especially if richer creams feel heavy on oily-leaning skin. Cream versus Rich Cream is covered in /blog/augustinus-bader-the-cream-vs-the-rich-cream-guide. It will not replace a cleanser, treatment step or sunscreen."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect gradual cosmetic change at best, not a treatment result. Photograph skin monthly in the same light if you track it, give a routine several weeks, and keep daily sunscreen either way."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Patch test first, avoid layering extra strong actives on day one, and ask a clinician if you have eczema, rosacea, persistent acne or are pregnant. See /skincare-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Is the kit worth it over one cream?",
+      "answer": "Only if you will use most of the 8 steps. If you only need a moisturizer, one cream is the honest buy even at a premium price."
+    },
+    {
+      "question": "Which suits oily skin better?",
+      "answer": "The Obagi kit here is the normal-to-oily version, and Bader The Cream is the lighter of the two Bader creams. Confirm current directions at eCosmetics."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-isee-balayage-vs-mcap-2026",
+  "slug": "isee-balayage-highlight-wig-vs-m-cap-9x6-lace-wig-beginner-guide",
+  "title": "ISEE Balayage Wig vs M-Cap 9x6 Lace Wig Guide",
+  "subtitle": "ISEE Balayage Highlight Glueless Wig ($135) vs ISEE M-Cap 9x6 Wear-and-Go Lace Wig ($119): colour first, or easy lace first?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "ISEE balayage highlight wig vs M-Cap 9x6 lace wig compared: ready-made colour or beginner-friendly wear-and-go lace, honest limits.",
+  "metaTitle": "ISEE Balayage vs M-Cap 9x6 Wig Guide | Capilorix",
+  "metaDescription": "ISEE Balayage wig ($135) vs M-Cap 9x6 lace wig ($119): colour or easy lace first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/isee-balayage-highlight-wig-vs-m-cap-9x6-lace-wig-beginner-guide",
+  "assignedProductIds": [
+    "isee-hair-balayage-highlight-colored-wigs",
+    "isee-hair-m-cap-9x6-wear-go-lace-wig"
+  ],
+  "featuredProductId": "isee-hair-balayage-highlight-colored-wigs",
+  "pros": [
+    "Clear split: balayage wig sells ready-made highlight colour; M-Cap 9x6 sells beginner wear-and-go lace fit",
+    "Both from ISEE Hair, an active Capilorix merchant, prices checked 2026-12-28",
+    "Glueless formats suit buyers who do not want adhesive installs"
+  ],
+  "cons": [
+    "Confirm length, density, cap size, colour and returns on the merchant page before ordering",
+    "Colour on screen differs from real light; neither wig is a medical hair-loss treatment"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: colour first or easy lace first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either wig. You want highlight colour without dyeing your own hair: ISEE Hair Balayage Highlight and Honey Blonde Glueless Human Hair Wig, listed $135 at ISEE Hair checked 2026-12-28. You are new to lace and want the simplest wear-and-go fit: ISEE Hair M-Cap 9x6 Wear-and-Go Glueless Pre-Cut HD Lace Wig, listed $119. Reviews: /reviews/isee-hair-balayage-highlight-colored-wigs-review and /reviews/isee-hair-m-cap-9x6-wear-go-lace-wig-review."
+    },
+    {
+      "heading": "When the balayage wig wins",
+      "body": "Choose it when the colour is the point and you would otherwise pay for salon highlights. Half-wig alternatives are covered in /blog/isee-water-wave-vs-kinky-straight-half-wig-beginner-guide. Check the exact shade, length and density at ISEE Hair, because highlight placement varies by unit."
+    },
+    {
+      "heading": "When the M-Cap 9x6 wins",
+      "body": "Choose it when install confidence matters most: pre-cut lace and a wear-and-go cap lower the beginner learning curve. Budget glueless options are compared in /blog/isee-glueless-half-wig-vs-kinky-straight-half-wig-budget-guide. Measure your head and confirm cap size before ordering."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect a styling tool, not your own hair: parting space, shedding and tangling depend on care, and colour-treated hair needs gentler washing. Budget for a wig cap, wide-tooth comb and storage stand."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm return terms for wigs before you buy, since hygiene rules can limit returns. If you have scalp sensitivity, check cap materials and avoid tight fits. See /wigs-guide for basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which is better for a first wig?",
+      "answer": "Usually the M-Cap 9x6, because pre-cut wear-and-go lace is simpler. Pick balayage first only if ready-made colour is your main reason to buy."
+    },
+    {
+      "question": "Can I dye or heat-style them?",
+      "answer": "Confirm fibre and processing on the merchant page first. Colour-treated hair is more fragile, so test heat low and strand-test any dye."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to ISEE Hair are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-ce-ferulic-vs-lipid-serum-2026",
+  "slug": "skinceuticals-ce-ferulic-vs-epicutis-lipid-serum-vitamin-c-or-barrier-guide",
+  "title": "C E Ferulic vs Epicutis Lipid Serum Guide",
+  "subtitle": "SkinCeuticals C E Ferulic 1oz ($185) vs Epicutis Lipid Serum 1oz ($250): vitamin C antioxidant first, or barrier serum first?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "SkinCeuticals C E Ferulic vs Epicutis Lipid Serum compared: morning vitamin C or simple barrier serum first, honest limits.",
+  "metaTitle": "C E Ferulic vs Epicutis Lipid Serum Guide | Capilorix",
+  "metaDescription": "C E Ferulic ($185) vs Epicutis Lipid Serum ($250): vitamin C or barrier serum first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/skinceuticals-ce-ferulic-vs-epicutis-lipid-serum-vitamin-c-or-barrier-guide",
+  "assignedProductIds": [
+    "ecosmetics-skinceuticals-ce-ferulic-1oz",
+    "ecosmetics-epicutis-lipid-serum-1oz"
+  ],
+  "featuredProductId": "ecosmetics-skinceuticals-ce-ferulic-1oz",
+  "pros": [
+    "Clear split: C E Ferulic is a morning antioxidant step; Lipid Serum is a short-ingredient barrier-comfort step",
+    "Both from eCosmetics, an active Capilorix merchant, prices checked 2026-12-28",
+    "Sensitive-feeling skin can start with the simpler formula before adding strong actives"
+  ],
+  "cons": [
+    "Both are premium prices: confirm size, expiry and returns before ordering",
+    "Vitamin C can sting reactive skin; neither serum replaces daily sunscreen"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: vitamin C or barrier first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Your skin tolerates actives and dullness is the concern: SkinCeuticals C E Ferulic, listed $185 at eCosmetics checked 2026-12-28. Your skin feels reactive and simplicity matters most: Epicutis Lipid Serum, listed $250. Reviews: /reviews/skinceuticals-ce-ferulic-review and /reviews/epicutis-lipid-serum-review."
+    },
+    {
+      "heading": "When C E Ferulic wins",
+      "body": "Choose it as a morning step under sunscreen when you want a well-known vitamin C formula and your skin is not currently irritated. It is also compared with a rich cream in /blog/skinceuticals-ce-ferulic-vs-triple-lipid-restore-winter-guide. Introduce slowly and stop if stinging persists."
+    },
+    {
+      "heading": "When Lipid Serum wins",
+      "body": "Choose it when a short ingredient list and calm-feeling skin matter more than an active. Serum versus cream is covered in /blog/epicutis-lipid-serum-vs-hyvia-creme-serum-or-cream-first-guide. Confirm directions at eCosmetics before ordering."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect gradual cosmetic change at best, not a treatment result. Give one new serum several weeks, photograph skin monthly in the same light if you track it, and keep sunscreen daily either way."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Patch test first, avoid layering strong actives on day one, and ask a clinician if you have eczema, rosacea or are pregnant. See /skincare-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use both?",
+      "answer": "Some routines do, vitamin C in the morning and a barrier serum at night, but start one first for several weeks so irritation has a clear cause."
+    },
+    {
+      "question": "Which first for sensitive skin?",
+      "answer": "The simpler barrier route first. Add vitamin C later only if skin feels calm and you patch test."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-pdrn-trio-vs-anua-set-2026",
+  "slug": "medicube-pdrn-night-trio-vs-anua-heartleaf-set-night-or-calming-guide",
+  "title": "Medicube PDRN Trio vs Anua Heartleaf Set Guide",
+  "subtitle": "Medicube PDRN Night Care Trio Set ($66.99) vs Anua Heartleaf Skincare Hero Set ($53.49): night set, or calming set first?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Medicube PDRN Night Trio vs Anua Heartleaf Set compared: ready-made night routine or calming heartleaf set first.",
+  "metaTitle": "Medicube PDRN Trio vs Anua Heartleaf Set Guide | Capilorix",
+  "metaDescription": "Medicube PDRN Trio ($66.99) vs Anua Heartleaf Set ($53.49): night set or calming set? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/medicube-pdrn-night-trio-vs-anua-heartleaf-set-night-or-calming-guide",
+  "assignedProductIds": [
+    "stylevana-medicube-pdrn-night-care-trio-set",
+    "stylevana-anua-heartleaf-skincare-hero-set"
+  ],
+  "featuredProductId": "stylevana-medicube-pdrn-night-care-trio-set",
+  "pros": [
+    "Clear split: PDRN Trio is a ready-made evening set; Anua is a calming heartleaf routine set",
+    "Both from Stylevana, an active Capilorix merchant, prices checked 2026-12-28",
+    "Sets lower the guessing for beginners who will actually use matched steps"
+  ],
+  "cons": [
+    "Confirm set contents, sizes and expiry on the merchant page before ordering",
+    "Neither set treats acne or rosacea; persistent redness needs a clinician"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: night set or calming set?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Evenings are unstructured and skin feels tired-looking: Medicube PDRN Night Care Trio Set, listed $66.99 at Stylevana checked 2026-12-28. Skin feels redness-prone and calming steps are the gap: Anua Heartleaf Skincare Hero Set, listed $53.49. Reviews: /reviews/medicube-pdrn-night-care-trio-set-review and /reviews/anua-heartleaf-skincare-hero-set-review."
+    },
+    {
+      "heading": "When the PDRN Trio wins",
+      "body": "Choose it when a matched night routine keeps you consistent. It is also compared at night in /blog/medicube-pdrn-night-trio-vs-cosrx-snail-96-night-routine-guide. Confirm contents and directions at Stylevana before ordering."
+    },
+    {
+      "heading": "When the Anua set wins",
+      "body": "Choose it when mornings feel reactive and heartleaf steps are the point. Calming set versus sunscreen is covered in /blog/anua-heartleaf-set-vs-relief-sun-duo-sensitive-morning-guide. Introduce one new step at a time."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect cosmetic comfort and consistency, not a treatment result. Patch test, give a routine weeks before judging, and keep daily sunscreen in the morning whichever set you pick."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Check ingredients for known allergies and confirm expiry dates on arrival. Sudden rash, swelling or persistent redness needs a clinician. See /skincare-guide for routine order."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I use both sets?",
+      "answer": "That is usually too many new steps at once. Pick one set first, use it for several weeks, then decide what is still missing."
+    },
+    {
+      "question": "Which first on a budget?",
+      "answer": "The Anua set is listed lower. If evenings are the real gap and you will use all three steps, the trio can still be the honest buy."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-anua-set-vs-relief-sun-duo-2026",
   "slug": "anua-heartleaf-set-vs-relief-sun-duo-sensitive-morning-guide",
   "title": "Anua Heartleaf Set vs Relief Sun Duo Guide",
