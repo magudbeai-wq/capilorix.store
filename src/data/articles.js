@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-ce-ferulic-vs-bader-cream-2026",
+  "slug": "skinceuticals-ce-ferulic-vs-augustinus-bader-the-cream-morning-guide",
+  "title": "C E Ferulic vs Bader The Cream Morning Guide",
+  "subtitle": "SkinCeuticals C E Ferulic ($185) vs Augustinus Bader The Cream ($315): morning vitamin C serum, or premium moisturizer first?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "C E Ferulic vs Bader The Cream compared: antioxidant serum step or premium cream step, honest limits and who each suits.",
+  "metaTitle": "C E Ferulic vs Bader The Cream Guide | Capilorix",
+  "metaDescription": "C E Ferulic ($185) vs Bader The Cream ($315): vitamin C serum or premium moisturizer first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/skinceuticals-ce-ferulic-vs-augustinus-bader-the-cream-morning-guide",
+  "assignedProductIds": [
+    "ecosmetics-skinceuticals-ce-ferulic-1oz",
+    "ecosmetics-augustinus-bader-the-cream-17oz"
+  ],
+  "featuredProductId": "ecosmetics-skinceuticals-ce-ferulic-1oz",
+  "pros": [
+    "Clear split: C E Ferulic is a morning antioxidant serum step under sunscreen; Bader The Cream is a lighter premium moisturizer step",
+    "Both from eCosmetics, an active Capilorix merchant, prices checked 2026-12-28",
+    "They solve different jobs, so buying one does not replace the other"
+  ],
+  "cons": [
+    "Both are premium prices: confirm size, expiry and returns before ordering",
+    "Vitamin C serums can tingle on sensitive skin; neither product replaces daily sunscreen"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: serum step or cream step?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. You want a morning antioxidant serum under sunscreen and your moisturizer is already sorted: SkinCeuticals C E Ferulic 1oz, listed $185 at eCosmetics checked 2026-12-28. You want one lighter premium moisturizer step for combination-leaning skin: Augustinus Bader The Cream 1.7oz, listed $315. Reviews: /reviews/skinceuticals-ce-ferulic-review and /reviews/augustinus-bader-the-cream-review."
+    },
+    {
+      "heading": "When C E Ferulic wins",
+      "body": "Choose it when dullness and sun-exposed city skin are the concern and you already use sunscreen daily, because an antioxidant serum sits under sunscreen, not instead of it. Serum versus barrier cream is compared in /blog/skinceuticals-ce-ferulic-vs-epicutis-lipid-serum-vitamin-c-or-barrier-guide. Confirm current directions at eCosmetics before ordering."
+    },
+    {
+      "heading": "When Bader The Cream wins",
+      "body": "Choose it when comfort and a simple cream step matter more than adding a serum, and rich creams feel too heavy. Cream versus Rich Cream is compared in /blog/augustinus-bader-the-cream-vs-the-rich-cream-guide, and a lipid-cream alternative in /blog/skinceuticals-triple-lipid-restore-vs-augustinus-bader-rich-cream-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect a routine upgrade at best, not a treatment result. Introduce one new premium step at a time for several weeks so you know what your skin actually likes, and keep sunscreen either way."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Patch test first, especially with vitamin C. Ask a clinician if you have eczema, rosacea or persistent acne. See /skincare-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should I buy first?",
+      "answer": "Buy the missing job first: no morning serum and sunscreen already daily points to C E Ferulic ($185); no comfortable moisturizer points to The Cream ($315), prices checked 2026-12-28."
+    },
+    {
+      "question": "Can I use both together?",
+      "answer": "They are different steps, serum then cream then sunscreen in the morning, if your skin tolerates both. Introduce one at a time and confirm directions at eCosmetics."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-anua-vs-cosrx-snail-2026",
+  "slug": "anua-heartleaf-set-vs-cosrx-snail-96-calming-or-hydrating-guide",
+  "title": "Anua Heartleaf Set vs COSRX Snail 96 Guide",
+  "subtitle": "Anua Heartleaf Skincare Hero Set ($53.49) vs COSRX Advanced Snail 96 Essence 2ea Set ($32.09): calming set, or hydrating essence?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-30",
+  "updatedAt": "2026-12-30",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Anua Heartleaf set vs COSRX Snail 96 compared: calming multi-step set or simple hydrating essence, honest limits.",
+  "metaTitle": "Anua Heartleaf vs COSRX Snail 96 Guide | Capilorix",
+  "metaDescription": "Anua Heartleaf set ($53.49) vs COSRX Snail 96 ($32.09): calming set or hydrating essence? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/anua-heartleaf-set-vs-cosrx-snail-96-calming-or-hydrating-guide",
+  "assignedProductIds": [
+    "stylevana-anua-heartleaf-skincare-hero-set",
+    "stylevana-cosrx-advanced-snail-96-essence-2ea-set"
+  ],
+  "featuredProductId": "stylevana-anua-heartleaf-skincare-hero-set",
+  "pros": [
+    "Clear split: Anua Heartleaf set suits redness-prone, sensitive-feeling skin wanting a calming routine; COSRX Snail 96 suits dehydrated skin wanting one hydrating essence step",
+    "Both from Stylevana, an active Capilorix merchant, prices checked 2026-12-28",
+    "COSRX 2ea set is the lower-cost way to test a snail essence routine"
+  ],
+  "cons": [
+    "Confirm set contents, sizes, expiry and returns before ordering",
+    "Snail mucin is not for everyone, including some people with dust-mite or shellfish sensitivity concerns; patch test first"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: calming set or hydrating essence?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Your skin feels reactive and you want a heartleaf-based calming set: Anua Heartleaf Skincare Hero Set, listed $53.49 at Stylevana checked 2026-12-28. Your skin feels dehydrated and you want one simple hydrating essence: COSRX Advanced Snail 96 Mucin Power Essence 2ea Set, listed $32.09. Reviews: /reviews/anua-heartleaf-skincare-hero-set-review and /reviews/cosrx-advanced-snail-96-essence-review."
+    },
+    {
+      "heading": "When the Anua set wins",
+      "body": "Choose it when calming is the main job and a matched set saves you building a routine step by step. Anua versus sunscreen-first mornings is covered in /blog/anua-heartleaf-set-vs-relief-sun-duo-sensitive-morning-guide. Confirm exactly which products and sizes are in the set at Stylevana before ordering."
+    },
+    {
+      "heading": "When COSRX Snail 96 wins",
+      "body": "Choose it when tight, dehydrated skin is the complaint and you want a single essence layer under moisturizer. Night-routine pairings are compared in /blog/medicube-pdrn-night-trio-vs-cosrx-snail-96-night-routine-guide. Patch test first, especially with sensitivity concerns."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect calmer-feeling or better-hydrated skin at best, not a treatment for acne, eczema or rosacea. Introduce one new product at a time and keep daily sunscreen either way."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Patch test first and stop if irritation persists. Ask a clinician for persistent redness or breakouts. See /k-beauty for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which is better value?",
+      "answer": "COSRX Snail 96 2ea at $32.09 versus the Anua set at $53.49, checked 2026-12-28, if one hydrating essence is what you need. The Anua set buys a fuller calming routine."
+    },
+    {
+      "question": "Can sensitive skin use both?",
+      "answer": "Not at once at first. Patch test, introduce one product at a time, and confirm full ingredient lists at Stylevana."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-triple-lipid-vs-bader-rich-2026",
   "slug": "skinceuticals-triple-lipid-restore-vs-augustinus-bader-rich-cream-guide",
   "title": "Triple Lipid Restore vs Bader Rich Cream Guide",
