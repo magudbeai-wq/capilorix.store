@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-kerastase-vs-medicube-hair-set-2026",
+  "slug": "kerastase-masquintense-vs-medicube-hair-loss-set-mask-or-scalp-guide",
+  "title": "Kerastase Masquintense vs Medicube Hair Loss Set Guide",
+  "subtitle": "Kerastase Masquintense Riche mask ($67) vs Medicube No.1 Hair Loss Care Set ($64.69): dry lengths, or scalp first?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Kerastase Masquintense vs Medicube hair loss set compared: moisture mask for dry thick hair or scalp-care set, honest limits.",
+  "metaTitle": "Kerastase Mask vs Medicube Hair Set | Capilorix",
+  "metaDescription": "Kerastase Masquintense Riche ($67) vs Medicube No.1 Hair Loss Set ($64.69): mask or scalp set first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/kerastase-masquintense-vs-medicube-hair-loss-set-mask-or-scalp-guide",
+  "assignedProductIds": [
+    "ecosmetics-kerastase-masquintense-riche-68oz",
+    "stylevana-medicube-no-1-hair-loss-care-set"
+  ],
+  "featuredProductId": "ecosmetics-kerastase-masquintense-riche-68oz",
+  "pros": [
+    "Clear split by problem: the Kerastase mask targets very dry, thick lengths; the Medicube set targets scalp care and the look of thinning",
+    "Similar listed prices ($67 vs $64.69 checked 2026-12-28), so the choice is about where your problem sits, not budget",
+    "Both from active Capilorix merchants (eCosmetics and Stylevana)"
+  ],
+  "cons": [
+    "A mask will not treat scalp issues, and a scalp set will not deeply condition dry ends",
+    "Neither is a medical hair-loss treatment; persistent shedding needs a clinician, not a cosmetic set"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: mask or scalp set first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Your lengths feel dry, rough and hard to detangle, especially thick hair: Kerastase Nutritive Masquintense Riche 6.8oz, listed $67 at eCosmetics checked 2026-12-28. Your concern is the scalp and the look of thinning at the part: Medicube No.1 Hair Loss Care Set, listed $64.69 at Stylevana. Reviews: /reviews/kerastase-masquintense-riche-review and /reviews/medicube-no-1-hair-loss-care-set-review."
+    },
+    {
+      "heading": "When the Kerastase mask wins",
+      "body": "Choose the mask when dryness and manageability are the complaint and your scalp feels fine. Budget mask alternatives are compared in /blog/ryo-hair-pack-vs-kerastase-masquintense-budget-or-rich-mask-guide, and mask versus bond repair in /blog/hair-mask-vs-bond-repair-dry-damaged-hair-guide."
+    },
+    {
+      "heading": "When the Medicube set wins",
+      "body": "Choose the set when you want a scalp-focused routine in one box. Scalp set versus capsules is compared in /blog/medicube-no-1-hair-loss-set-vs-nutrafol-women-scalp-or-capsules-guide, and topical serum versus this set in /blog/nutrafol-hair-serum-vs-medicube-no-1-hair-loss-set-topical-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect softer-feeling lengths from a mask and a cleaner-feeling scalp routine from the set over weeks of consistent use. Neither promises regrowth. Shedding that is sudden, patchy or persistent is a medical question first."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm set contents, sizes and ingredient lists at the merchant before ordering. Patch test scalp products, follow the directed frequency, and see /hair-care-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should I buy first?",
+      "answer": "Dry, rough lengths: Kerastase Masquintense ($67 listed). Scalp concern and thinning look: Medicube set ($64.69 listed). Prices checked 2026-12-28; confirm at the merchant."
+    },
+    {
+      "question": "Can I use both together?",
+      "answer": "Yes, they sit at different places: scalp set at the roots as directed, mask on mid-lengths and ends. Introduce one change at a time."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics and Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28."
+    }
+  ]
+},
+{
+  "id": "art-bader-cream-vs-medicube-x2-2026",
+  "slug": "augustinus-bader-cream-vs-medicube-booster-pro-x2-cream-or-device-guide",
+  "title": "Augustinus Bader The Cream vs Medicube Booster Pro X2 Guide",
+  "subtitle": "Augustinus Bader The Cream 1.7oz ($315) vs Medicube Age-R Booster Pro X2 Pink ($258.90): premium cream, or device first?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Augustinus Bader The Cream vs Medicube Booster Pro X2 compared: daily premium cream or at-home device, honest limits.",
+  "metaTitle": "Bader Cream vs Medicube X2 Device | Capilorix",
+  "metaDescription": "Augustinus Bader The Cream ($315) vs Medicube Age-R Booster Pro X2 ($258.90): cream or device first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/augustinus-bader-cream-vs-medicube-booster-pro-x2-cream-or-device-guide",
+  "assignedProductIds": [
+    "ecosmetics-augustinus-bader-the-cream-17oz",
+    "stylevana-medicube-age-r-booster-pro-x2-pink"
+  ],
+  "featuredProductId": "ecosmetics-augustinus-bader-the-cream-17oz",
+  "pros": [
+    "Clear split by habit: The Cream is a daily step with no charging or technique; the X2 is a device you must use consistently to justify the cost",
+    "Both are higher-ticket picks from active merchants (eCosmetics and Stylevana), prices checked 2026-12-28",
+    "A device is a one-time buy; a premium cream is a repeat purchase, so long-term cost differs"
+  ],
+  "cons": [
+    "The Cream at $315 is a steep repeat cost if you use it twice daily",
+    "A device only pays off with regular use and correct technique; confirm modes, charging and warnings first"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: cream or device first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. You want one premium daily moisturizer step and will not keep a device routine: Augustinus Bader The Cream 1.7oz, listed $315 at eCosmetics checked 2026-12-28. You enjoy at-home devices and will use one several times a week: Medicube Age-R Booster Pro X2 Pink, listed $258.90 at Stylevana. Reviews: /reviews/augustinus-bader-the-cream-review and /reviews/medicube-age-r-booster-pro-x2-pink-review."
+    },
+    {
+      "heading": "When The Cream wins",
+      "body": "Choose the cream when simplicity wins and your routine needs a reliable daily moisturizer. Cream versus Rich Cream is compared in /blog/augustinus-bader-the-cream-vs-the-rich-cream-guide, and light versus rich textures in /blog/augustinus-bader-the-cream-vs-epicutis-hyvia-light-or-rich-guide."
+    },
+    {
+      "heading": "When the Booster Pro X2 wins",
+      "body": "Choose the device when you already own serums and moisturizer you like and want to add a tool, not another jar. X2 versus Mini Plus is compared in /blog/medicube-age-r-booster-pro-x2-vs-mini-plus-guide, and X2 versus Glow Pink in /blog/medicube-age-r-booster-pro-x2-vs-glow-pink-which-device-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect gradual cosmetic improvement over weeks from either choice, not a medical or overnight result. The best pick is the one you will actually use consistently; an unused device and an unopened cream both earn nothing for your skin."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm cream ingredients and device modes, charging and warnings at the merchant before ordering. Check with a clinician before device use if you have implants, are pregnant, or have a skin condition, and see /skincare-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which is better value long term?",
+      "answer": "The X2 ($258.90 listed) is one-time if you use it; The Cream ($315 listed) repeats each jar. Value depends on consistent use. Prices checked 2026-12-28."
+    },
+    {
+      "question": "Can I use both together?",
+      "answer": "Yes: device sessions as directed, cream as your daily moisturizer. Introduce one change at a time so you can judge tolerance."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics and Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28."
+    }
+  ]
+},
+{
   "id": "art-obagi-dry-vs-lipid-serum-2026",
   "slug": "obagi-nu-derm-fx-dry-kit-vs-epicutis-lipid-serum-kit-or-serum-guide",
   "title": "Obagi Nu-Derm Fx Dry Kit vs Epicutis Lipid Serum Guide",
