@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-medicube-x2-vs-pdrn-trio-2026",
+  "slug": "medicube-age-r-booster-pro-x2-vs-pdrn-night-trio-flagship-or-night-set-guide",
+  "title": "Medicube Booster Pro X2 vs PDRN Night Trio Guide",
+  "subtitle": "Medicube Age-R Booster Pro X2 ($258.90) vs PDRN Night Care Trio ($66.99): flagship device, or night set first?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Medicube Age-R Booster Pro X2 vs PDRN Night Care Trio compared: reusable flagship device or lower-priced night routine first, honest limits.",
+  "metaTitle": "Medicube X2 vs PDRN Night Trio Guide | Capilorix",
+  "metaDescription": "Medicube Age-R Booster Pro X2 ($258.90) vs PDRN Night Trio ($66.99): device or night set first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/medicube-age-r-booster-pro-x2-vs-pdrn-night-trio-flagship-or-night-set-guide",
+  "assignedProductIds": [
+    "stylevana-medicube-age-r-booster-pro-x2-pink",
+    "stylevana-medicube-pdrn-night-care-trio-set"
+  ],
+  "featuredProductId": "stylevana-medicube-age-r-booster-pro-x2-pink",
+  "pros": [
+    "Clear split by commitment: the X2 is a reusable flagship device you must use weekly to justify $258.90; the PDRN Trio is a $66.99 night routine with nothing to learn or charge",
+    "Both from Stylevana, an active Capilorix merchant, prices checked 2026-12-28",
+    "Starting with the night set first is the cheaper way to test whether a consistent routine sticks before buying a device"
+  ],
+  "cons": [
+    "The X2 is the highest-priced device in this comparison; confirm specs, modes, plug/voltage and returns before ordering",
+    "A night set runs out and needs rebuying; a device does not, but only pays off if you actually use it"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: device first or night set first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. You already keep a routine and will use a device several times a week: Medicube Age-R Booster Pro X2 Pink, listed $258.90 at Stylevana checked 2026-12-28. You want a simpler, cheaper night step first: Medicube PDRN Night Care Trio Set, listed $66.99. Reviews: /reviews/medicube-age-r-booster-pro-x2-pink-review and /reviews/medicube-pdrn-night-care-trio-set-review."
+    },
+    {
+      "heading": "When the X2 wins",
+      "body": "Choose the flagship when consistency is proven, because a reusable device only beats consumables if it stays in your weekly routine for months. Smaller-device options are compared in /blog/medicube-age-r-booster-pro-x2-vs-mini-plus-guide and /blog/medicube-age-r-booster-pro-x2-vs-glow-pink-which-device-guide."
+    },
+    {
+      "heading": "When the PDRN Trio wins",
+      "body": "Choose the trio when budget or simplicity comes first, or when you are still building the night-routine habit. The Glow device versus this trio is compared in /blog/medicube-age-r-booster-glow-vs-pdrn-night-trio-which-first-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect a routine upgrade, not a medical result from either choice. Give any new step several weeks, introduce one change at a time, and keep daily sunscreen in the morning either way."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm specs, modes, warnings and what is included at Stylevana before ordering the X2, and read the trio ingredient lists if you are sensitive to fragrance or actives. Patch test new products and see /skincare-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should a beginner buy first?",
+      "answer": "Most beginners should start with the PDRN Night Trio ($66.99 listed) and only add the X2 ($258.90 listed) once a consistent routine is proven, prices checked 2026-12-28."
+    },
+    {
+      "question": "Is the X2 worth it if I use it rarely?",
+      "answer": "No. A flagship device only makes sense with regular weekly use; rare use makes the cheaper night set the better spend."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-nutrafol-women-vs-serum-2026",
+  "slug": "nutrafol-women-capsules-vs-hair-serum-daily-routine-guide",
+  "title": "Nutrafol Women Capsules vs Hair Serum Guide",
+  "subtitle": "Nutrafol Women 120ct ($79) vs Nutrafol Hair Serum 1.7oz ($69): daily capsules, or topical scalp step?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Nutrafol Women capsules vs Nutrafol Hair Serum compared by daily routine: swallow-and-forget or topical scalp step, honest limits.",
+  "metaTitle": "Nutrafol Women vs Hair Serum Guide | Capilorix",
+  "metaDescription": "Nutrafol Women 120ct ($79) vs Hair Serum 1.7oz ($69): capsules or topical first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/nutrafol-women-capsules-vs-hair-serum-daily-routine-guide",
+  "assignedProductIds": [
+    "ecosmetics-nutrafol-women-120ct",
+    "ecosmetics-nutrafol-hair-serum-women-17oz"
+  ],
+  "featuredProductId": "ecosmetics-nutrafol-women-120ct",
+  "pros": [
+    "Clear split by routine: Women capsules are a daily supplement habit; the Hair Serum is a topical scalp step you apply where thinning shows",
+    "Both from eCosmetics, an active Capilorix merchant, prices checked 2026-12-28",
+    "Choosing the format you will actually keep daily matters more than the $10 price gap"
+  ],
+  "cons": [
+    "Neither is a medical treatment and neither promises regrowth; sudden or patchy shedding needs a clinician first",
+    "The capsules contain biotin, which can skew some lab tests; tell your clinician before blood work"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: capsules or topical first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. You keep a daily supplement habit easily: Nutrafol Women 120 capsules, listed $79 at eCosmetics checked 2026-12-28. You prefer a topical step on the scalp and dislike swallowing capsules: Nutrafol Hair Serum for Women 1.7oz, listed $69. Reviews: /reviews/nutrafol-women-review and /reviews/nutrafol-hair-serum-review."
+    },
+    {
+      "heading": "When Women capsules win",
+      "body": "Choose capsules when your routine is built around a morning supplement and you want the standard Women formula rather than a life-stage one. Postpartum and Balance formulas are compared in /blog/nutrafol-postpartum-vs-nutrafol-women-which-to-choose-guide and /blog/nutrafol-women-vs-womens-balance-which-age-guide."
+    },
+    {
+      "heading": "When the Hair Serum wins",
+      "body": "Choose the serum when a visible scalp step fits your styling routine better, or when supplements are not for you. Balance capsules versus this serum are compared in /blog/nutrafol-womens-balance-vs-hair-serum-capsules-or-topical-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect support over months of consistent use, not a quick fix. Judge either format after a full season, keep photos in the same light, and do not stack both at once unless your budget and clinician agree."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm capsule count, directions and ingredients at eCosmetics before ordering. Tell your clinician about biotin before lab tests, and see /hair-care-guide for shedding basics and when to seek care."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which Nutrafol format should I start with?",
+      "answer": "Start with the format you will keep daily: Women capsules ($79 listed) for a supplement habit, Hair Serum ($69 listed) for a topical scalp step, prices checked 2026-12-28."
+    },
+    {
+      "question": "Can I use both together?",
+      "answer": "Many routines pair them, but start one at a time so you can judge tolerance and cost; ask your clinician if you take medication."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-nutrafol-postpartum-vs-balance-2026",
   "slug": "nutrafol-postpartum-vs-womens-balance-life-stage-guide",
   "title": "Nutrafol Postpartum vs Women's Balance Guide",
