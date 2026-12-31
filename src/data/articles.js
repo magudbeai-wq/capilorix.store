@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-nutrafol-postpartum-vs-balance-2026",
+  "slug": "nutrafol-postpartum-vs-womens-balance-life-stage-guide",
+  "title": "Nutrafol Postpartum vs Women's Balance Guide",
+  "subtitle": "Nutrafol Postpartum 3-Pack ($209) vs Women's Balance ($79): first year after baby, or 45+ menopause stage?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Nutrafol Postpartum vs Women's Balance compared by life stage: nursing-labeled first-year formula or 45+ balance formula, honest limits.",
+  "metaTitle": "Nutrafol Postpartum vs Women's Balance | Capilorix",
+  "metaDescription": "Nutrafol Postpartum 3-pack ($209) vs Women's Balance ($79): choose by life stage, not photo. Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/nutrafol-postpartum-vs-womens-balance-life-stage-guide",
+  "assignedProductIds": [
+    "ecosmetics-nutrafol-postpartum-3pack",
+    "ecosmetics-nutrafol-womens-balance-120ct"
+  ],
+  "featuredProductId": "ecosmetics-nutrafol-postpartum-3pack",
+  "pros": [
+    "Clear split by life stage: Postpartum is the nursing-labeled formula for the first year after birth; Women's Balance is built for 45+ and menopause-stage shedding",
+    "Both from eCosmetics, an active Capilorix merchant, prices checked 2026-12-28",
+    "Choosing by stage avoids paying for a formula that was not designed for your situation"
+  ],
+  "cons": [
+    "Neither is a medical treatment and neither promises regrowth; postpartum shedding usually settles within a year on its own",
+    "Both contain biotin, which can skew some lab tests; tell your clinician before blood work"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: choose by life stage",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. You gave birth within the last year and may be nursing: Nutrafol Postpartum, listed $209 for a 3-pack at eCosmetics checked 2026-12-28. You are 45+ and shedding arrived with perimenopause or menopause: Nutrafol Women's Balance, listed $79. Reviews: /reviews/nutrafol-postpartum-review and /reviews/nutrafol-womens-balance-review."
+    },
+    {
+      "heading": "When Postpartum wins",
+      "body": "Choose it in the first year after baby, especially while nursing, because it is the only Nutrafol formula labeled suitable for nursing and it leaves out ashwagandha and saw palmetto. It is not for pregnancy, and your doctor should still clear any supplement. Postpartum versus the standard Women formula is compared in /blog/nutrafol-postpartum-vs-nutrafol-women-which-to-choose-guide."
+    },
+    {
+      "heading": "When Women's Balance wins",
+      "body": "Choose it when shedding tracks with hormonal change at 45+, because the formula targets that stage rather than postpartum recovery. If you take hormone or thyroid medication, check with your clinician first. Balance versus the topical Hair Serum is compared in /blog/nutrafol-womens-balance-vs-hair-serum-capsules-or-topical-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect support for a routine over months, not a quick fix. Postpartum shedding peaks around month four and usually settles within a year even without a supplement, so weigh the $209 3-pack against patience and a doctor visit first."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm the exact formula, capsule count and directions at eCosmetics before ordering. Tell your clinician about biotin before lab tests, and see /hair-care-guide for shedding basics and when to seek care."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which Nutrafol fits my stage?",
+      "answer": "First year after baby or nursing points to Postpartum ($209 3-pack listed); 45+ menopause-stage shedding points to Women's Balance ($79 listed), prices checked 2026-12-28."
+    },
+    {
+      "question": "Can I take Postpartum while pregnant?",
+      "answer": "No. Postpartum is labeled for after birth and nursing, not pregnancy. Ask your doctor before any supplement in pregnancy."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-epicutis-lipid-body-vs-triple-lipid-2026",
+  "slug": "epicutis-lipid-body-treatment-vs-triple-lipid-restore-guide",
+  "title": "Epicutis Lipid Body vs Triple Lipid Restore Guide",
+  "subtitle": "Epicutis Lipid Body Treatment 7.4oz ($225) vs SkinCeuticals Triple Lipid Restore 1.6oz ($155): dry body skin, or dry face first?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Epicutis Lipid Body Treatment vs SkinCeuticals Triple Lipid Restore compared: body-first or face-first lipid care, honest limits.",
+  "metaTitle": "Lipid Body vs Triple Lipid Restore Guide | Capilorix",
+  "metaDescription": "Epicutis Lipid Body Treatment ($225) vs Triple Lipid Restore ($155): dry body or dry face first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/epicutis-lipid-body-treatment-vs-triple-lipid-restore-guide",
+  "assignedProductIds": [
+    "ecosmetics-epicutis-lipid-body-treatment-74oz",
+    "ecosmetics-skinceuticals-triple-lipid-restore-16oz"
+  ],
+  "featuredProductId": "ecosmetics-epicutis-lipid-body-treatment-74oz",
+  "pros": [
+    "Clear split by area: Lipid Body Treatment is a 7.4oz body format for dry, tight body skin; Triple Lipid Restore is a 1.6oz face cream for a dry, depleted-feeling face",
+    "Both from eCosmetics, an active Capilorix merchant, prices checked 2026-12-28",
+    "Buying the right area first avoids using a small face jar on the whole body, or a body treatment as your only face step"
+  ],
+  "cons": [
+    "Both are premium spends; confirm size, contents and returns before ordering",
+    "Rich lipid formulas can feel heavy on oily or congestion-prone skin; patch test first"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: body first or face first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Dry, tight skin on arms, legs and torso is your main complaint: Epicutis Lipid Body Treatment 7.4oz, listed $225 at eCosmetics checked 2026-12-28. A dry face that feels depleted in winter is the problem: SkinCeuticals Triple Lipid Restore 2:4:2 1.6oz, listed $155. Reviews: /reviews/epicutis-lipid-body-treatment-review and /reviews/skinceuticals-triple-lipid-restore-review."
+    },
+    {
+      "heading": "When Lipid Body Treatment wins",
+      "body": "Choose it when body skin, not your face, is where dryness shows, because the 7.4oz format is sized for larger areas. Face-versus-body Epicutis choices are compared in /blog/epicutis-hyvia-creme-vs-lipid-body-treatment-face-or-body-guide."
+    },
+    {
+      "heading": "When Triple Lipid Restore wins",
+      "body": "Choose it when your face feels dry and uncomfortable despite moisturizer, because it is a concentrated face step rather than a body lotion. Rich face creams are compared in /blog/skinceuticals-triple-lipid-restore-vs-augustinus-bader-rich-cream-guide and /blog/skinceuticals-triple-lipid-restore-vs-epicutis-hyvia-rich-cream-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect comfort and a less tight, dry feeling with consistent use, not a medical result. Add one rich step at a time for several weeks, and keep daily sunscreen on exposed skin either way."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Patch test first and follow merchant directions. Ask a clinician about persistent eczema, cracking or itching that does not settle. See /skincare-guide for barrier basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should I buy first?",
+      "answer": "Buy for the area that bothers you most: dry body skin points to Lipid Body Treatment ($225 listed); dry face points to Triple Lipid Restore ($155 listed), prices checked 2026-12-28."
+    },
+    {
+      "question": "Can I use the body treatment on my face?",
+      "answer": "It is a body format; use face products on the face and follow the directions at eCosmetics for each product."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-medicube-mini-plus-vs-pdrn-trio-2026",
   "slug": "medicube-booster-pro-mini-plus-vs-pdrn-night-trio-device-or-night-set-guide",
   "title": "Medicube Mini Plus vs PDRN Night Trio Guide",
