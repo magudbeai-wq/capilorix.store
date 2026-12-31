@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-obagi-dry-vs-lipid-serum-2026",
+  "slug": "obagi-nu-derm-fx-dry-kit-vs-epicutis-lipid-serum-kit-or-serum-guide",
+  "title": "Obagi Nu-Derm Fx Dry Kit vs Epicutis Lipid Serum Guide",
+  "subtitle": "Obagi Nu-Derm Fx Normal To Dry kit ($525) vs Epicutis Lipid Serum 1oz ($250): full kit, or one barrier serum?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Obagi Nu-Derm Fx Dry kit vs Epicutis Lipid Serum compared: complete multi-step kit or single calming serum, honest limits.",
+  "metaTitle": "Obagi Dry Kit vs Epicutis Lipid Serum | Capilorix",
+  "metaDescription": "Obagi Nu-Derm Fx Dry kit ($525) vs Epicutis Lipid Serum ($250): full kit or one serum first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/obagi-nu-derm-fx-dry-kit-vs-epicutis-lipid-serum-kit-or-serum-guide",
+  "assignedProductIds": [
+    "ecosmetics-obagi-nu-derm-fx-normal-dry-kit",
+    "ecosmetics-epicutis-lipid-serum-1oz"
+  ],
+  "featuredProductId": "ecosmetics-obagi-nu-derm-fx-normal-dry-kit",
+  "pros": [
+    "Clear split by commitment: the Obagi kit is a full multi-step system for normal-to-dry skin; the Lipid Serum is one barrier-focused step you slot into a routine you already keep",
+    "Both from eCosmetics, an active Capilorix merchant, prices checked 2026-12-28",
+    "Starting with one serum first is the cheaper way to test tolerance before committing to a $525 kit"
+  ],
+  "cons": [
+    "The kit only pays off if you follow every step as directed; confirm contents, sizes and warnings before ordering",
+    "A single serum will not replace a full routine if your concern needs several steps working together"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: full kit or one serum first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. You want a complete, structured system for normal-to-dry skin and will follow it daily: Obagi Nu-Derm Fx Normal To Dry kit, listed $525 at eCosmetics checked 2026-12-28. You want one calming barrier step first, or your skin feels reactive: Epicutis Lipid Serum 1oz, listed $250. Reviews: /reviews/obagi-nu-derm-fx-normal-dry-kit-review and /reviews/epicutis-lipid-serum-review."
+    },
+    {
+      "heading": "When the Obagi kit wins",
+      "body": "Choose the kit when you prefer one brand's full sequence over mixing products yourself, and budget allows the higher upfront cost. Dry versus oily kits are compared in /blog/obagi-nu-derm-fx-normal-dry-vs-normal-oily-guide, and the dry kit versus a rich cream in /blog/obagi-nu-derm-fx-dry-kit-vs-augustinus-bader-rich-cream-guide."
+    },
+    {
+      "heading": "When the Lipid Serum wins",
+      "body": "Choose the serum when barrier comfort comes first, when you already own cleanser and moisturizer you like, or when you want to change only one variable at a time. Serum versus cream is compared in /blog/epicutis-lipid-serum-vs-hyvia-creme-serum-or-cream-first-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect gradual cosmetic improvement over weeks of consistent use, not an overnight or medical result from either choice. Introduce one change at a time, keep daily sunscreen in the morning, and stop and seek advice if irritation persists."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm kit contents, step order, ingredient lists and warnings at eCosmetics before ordering. Patch test new products, especially if you use retinoids or acids, and see /skincare-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should a beginner buy first?",
+      "answer": "Most beginners should start with the Lipid Serum ($250 listed) as one change, and only move to the Obagi kit ($525 listed) once tolerance and routine consistency are proven, prices checked 2026-12-28."
+    },
+    {
+      "question": "Is the kit worth it if I skip steps?",
+      "answer": "No. A multi-step kit only makes sense if you follow the full sequence; skipping steps makes the single serum the better spend."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
+  "id": "art-epicutis-cleanser-vs-anua-2026",
+  "slug": "epicutis-oil-cleanser-vs-anua-heartleaf-set-cleanse-or-calm-guide",
+  "title": "Epicutis Oil Cleanser vs Anua Heartleaf Set Guide",
+  "subtitle": "Epicutis Oil Cleanser 4oz ($85) vs Anua Heartleaf Hero Set ($53.49): gentle first cleanse, or calming K-beauty set?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Epicutis Oil Cleanser vs Anua Heartleaf Hero Set compared by first step: makeup-removing oil cleanse or calming set, honest limits.",
+  "metaTitle": "Epicutis Cleanser vs Anua Heartleaf Set | Capilorix",
+  "metaDescription": "Epicutis Oil Cleanser ($85) vs Anua Heartleaf Set ($53.49): cleanse first or calm first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/epicutis-oil-cleanser-vs-anua-heartleaf-set-cleanse-or-calm-guide",
+  "assignedProductIds": [
+    "ecosmetics-epicutis-oil-cleanser-4oz",
+    "stylevana-anua-heartleaf-skincare-hero-set"
+  ],
+  "featuredProductId": "ecosmetics-epicutis-oil-cleanser-4oz",
+  "pros": [
+    "Clear split by first problem: the Oil Cleanser fixes the makeup/SPF removal step; the Anua set builds a calming heartleaf routine for sensitive, acne-prone-feeling skin",
+    "Both from active Capilorix merchants (eCosmetics and Stylevana), prices checked 2026-12-28",
+    "Fixing cleansing first often makes every later step work better, whichever set you choose next"
+  ],
+  "cons": [
+    "An oil cleanser is one step, not a full routine; very oily skin may prefer it only at night",
+    "A set means several new products at once; introduce them one at a time so you can spot irritation"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: cleanse first or calm first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Makeup and sunscreen never fully come off and skin feels tight after washing: Epicutis Oil Cleanser 4oz, listed $85 at eCosmetics checked 2026-12-28. Your routine is thin and skin feels reactive and breakout-prone: Anua Heartleaf Skincare Hero Set, listed $53.49 at Stylevana. Reviews: /reviews/epicutis-oil-cleanser-review and /reviews/anua-heartleaf-skincare-hero-set-review."
+    },
+    {
+      "heading": "When the Oil Cleanser wins",
+      "body": "Choose the cleanser when the first step is the problem, especially if you double-cleanse or wear long-wear SPF. Cleanser versus cleansing set is compared in /blog/epicutis-oil-cleanser-vs-cleansing-essential-set-double-cleanse-guide."
+    },
+    {
+      "heading": "When the Anua set wins",
+      "body": "Choose the set when you need several calming steps at a lower total price and like K-beauty heartleaf formulas. Heartleaf versus snail mucin is compared in /blog/heartleaf-vs-snail-mucin-sensitive-acne-prone-skin-guide and /blog/anua-heartleaf-set-vs-cosrx-snail-96-calming-or-hydrating-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect cleaner, calmer-feeling skin over weeks, not acne treatment from either choice. Cosmetic products do not replace medical care for persistent or painful breakouts."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm sizes, contents and ingredient lists at the merchant before ordering. Patch test new products, introduce set items one at a time, and see /skincare-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should a beginner buy first?",
+      "answer": "If makeup/SPF removal is the struggle, start with the Oil Cleanser ($85 listed); if you have almost no routine, start with the Anua set ($53.49 listed), prices checked 2026-12-28."
+    },
+    {
+      "question": "Can I use both together?",
+      "answer": "Yes, they sit at different steps: oil cleanse first at night, then calming steps. Introduce one change at a time so you can judge tolerance."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics and Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28; confirm at the merchant."
+    }
+  ]
+},
+{
   "id": "art-medicube-x2-vs-pdrn-trio-2026",
   "slug": "medicube-age-r-booster-pro-x2-vs-pdrn-night-trio-flagship-or-night-set-guide",
   "title": "Medicube Booster Pro X2 vs PDRN Night Trio Guide",
