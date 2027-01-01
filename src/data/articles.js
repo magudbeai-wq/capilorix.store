@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-ce-ferulic-vs-pdrn-trio-2027",
+  "slug": "skinceuticals-ce-ferulic-vs-medicube-pdrn-night-trio-morning-or-night-guide",
+  "title": "SkinCeuticals C E Ferulic vs Medicube PDRN Night Trio Guide",
+  "subtitle": "SkinCeuticals C E Ferulic 1oz ($185) vs Medicube PDRN Night Care Trio Set ($66.99): morning antioxidant serum, or night routine first?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "C E Ferulic vs Medicube PDRN Night Trio compared: one premium morning serum or a ready-made night set, honest limits.",
+  "metaTitle": "C E Ferulic vs PDRN Night Trio | Capilorix",
+  "metaDescription": "SkinCeuticals C E Ferulic ($185) vs Medicube PDRN Night Trio ($66.99): morning serum or night set first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/skinceuticals-ce-ferulic-vs-medicube-pdrn-night-trio-morning-or-night-guide",
+  "assignedProductIds": [
+    "ecosmetics-skinceuticals-ce-ferulic-1oz",
+    "stylevana-medicube-pdrn-night-care-trio-set"
+  ],
+  "featuredProductId": "ecosmetics-skinceuticals-ce-ferulic-1oz",
+  "pros": [
+    "Clear split by routine gap: C E Ferulic is one focused morning step under sunscreen; the PDRN Trio is a ready-made evening routine in one box",
+    "The Trio is the lower listed price ($66.99 vs $185 checked 2026-12-28) for beginners building consistency first",
+    "Both from active Capilorix merchants (eCosmetics and Stylevana)"
+  ],
+  "cons": [
+    "A premium serum is a repeat purchase; $185 per ounce adds up with daily use",
+    "A night set only helps if you actually keep an evening routine; confirm contents and directions first"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: morning serum or night set first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Your basics are sorted and you want a morning antioxidant step under sunscreen: SkinCeuticals C E Ferulic 1oz, listed $185 at eCosmetics checked 2026-12-28. Your evenings are inconsistent and you want one ready-made night routine: Medicube PDRN Night Care Trio Set, listed $66.99 at Stylevana. Reviews: /reviews/skinceuticals-ce-ferulic-review and /reviews/medicube-pdrn-night-care-trio-set-review."
+    },
+    {
+      "heading": "When C E Ferulic wins",
+      "body": "Choose the serum when your moisturizer and sunscreen are already habits and you want one targeted morning upgrade. Vitamin C versus a barrier serum is compared in /blog/skinceuticals-ce-ferulic-vs-epicutis-lipid-serum-vitamin-c-or-barrier-guide, and serum versus cream in /blog/skinceuticals-ce-ferulic-vs-augustinus-bader-the-cream-morning-guide."
+    },
+    {
+      "heading": "When the PDRN Night Trio wins",
+      "body": "Choose the set when consistency, not another premium bottle, is your real problem. Night set versus a calming set is compared in /blog/medicube-pdrn-night-trio-vs-anua-heartleaf-set-night-or-calming-guide, and night set versus snail essence in /blog/medicube-pdrn-night-trio-vs-cosrx-snail-96-night-routine-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect gradual cosmetic improvement over weeks from either choice, not a medical or overnight result. A serum you use every morning beats a set that sits unopened, and the reverse is equally true."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm set contents, sizes, directions and ingredient lists at the merchant before ordering. Patch test new actives, introduce one change at a time, and see /skincare-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should I buy first?",
+      "answer": "Basics sorted, morning upgrade wanted: C E Ferulic ($185 listed). No steady night routine yet: PDRN Trio ($66.99 listed). Prices checked 2026-12-28; confirm at the merchant."
+    },
+    {
+      "question": "Can I use both together?",
+      "answer": "Yes: serum in the morning under sunscreen, night set in the evening as directed. Introduce one change at a time so you can judge tolerance."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics and Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28."
+    }
+  ]
+},
+{
+  "id": "art-isee-half-wig-vs-mcap-2027",
+  "slug": "isee-glueless-half-wig-vs-m-cap-9x6-lace-wig-beginner-guide",
+  "title": "ISEE Glueless Half Wig vs M-Cap 9x6 Lace Wig Guide",
+  "subtitle": "ISEE Wear & Go 3-in-1 Glueless Half Wig ($89) vs ISEE M-Cap 9x6 Wear-and-Go HD Lace Wig ($119): blend with your own hair, or full lace parting?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "ISEE glueless half wig vs M-Cap 9x6 lace wig compared: fastest beginner install or deeper parting space, honest limits.",
+  "metaTitle": "ISEE Half Wig vs M-Cap 9x6 Wig | Capilorix",
+  "metaDescription": "ISEE Wear & Go Half Wig ($89) vs M-Cap 9x6 HD Lace Wig ($119): which glueless wig for beginners? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/isee-glueless-half-wig-vs-m-cap-9x6-lace-wig-beginner-guide",
+  "assignedProductIds": [
+    "isee-hair-wear-go-3-in-1-glueless-half-wig",
+    "isee-hair-m-cap-9x6-wear-go-lace-wig"
+  ],
+  "featuredProductId": "isee-hair-wear-go-3-in-1-glueless-half-wig",
+  "pros": [
+    "Both are glueless wear-and-go styles, so neither needs glue, lace cutting skill or a salon install",
+    "The half wig is the lower listed price ($89 vs $119 checked 2026-12-28) and blends with your own front hairline",
+    "Both from an active Capilorix merchant (RSE-ISEE Hair)"
+  ],
+  "cons": [
+    "A half wig needs your own front hair to blend, so it suits some hairlines and textures better than others",
+    "The M-Cap costs more and lace still needs gentle handling to keep the hairline looking natural"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: half wig or M-Cap first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. You want the fastest beginner install and your own front hair can blend: ISEE Wear & Go 3-in-1 Glueless Half Wig, listed $89 checked 2026-12-28. You want a deeper 9x6 parting space and a full lace hairline: ISEE M-Cap 9x6 Wear-and-Go Glueless Pre-Cut HD Lace Wig, listed $119. Reviews: /reviews/isee-hair-wear-go-3-in-1-glueless-half-wig-review and /reviews/isee-hair-m-cap-9x6-wear-go-lace-wig-review."
+    },
+    {
+      "heading": "When the half wig wins",
+      "body": "Choose the half wig for speed, budget and a natural blend when your front hair is healthy. Half wig versus a kinky straight style is compared in /blog/isee-glueless-half-wig-vs-kinky-straight-half-wig-budget-guide, and water wave versus kinky straight in /blog/isee-water-wave-vs-kinky-straight-half-wig-beginner-guide."
+    },
+    {
+      "heading": "When the M-Cap 9x6 wins",
+      "body": "Choose the M-Cap when parting freedom and a covered hairline matter more than the lowest price. Balayage colour versus the M-Cap is compared in /blog/isee-balayage-highlight-wig-vs-m-cap-9x6-lace-wig-beginner-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect a learning curve with either style: cap fit, blending and gentle detangling decide how natural it looks, not the product photo. Human hair still needs washing, conditioning and careful storage."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm length, density, cap size, colour and return terms at the merchant before ordering, and measure your head first. See /hair-care-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should a beginner buy first?",
+      "answer": "Fastest, cheapest start with your own front hair blending: half wig ($89 listed). Deeper parting and full lace hairline: M-Cap 9x6 ($119 listed). Prices checked 2026-12-28; confirm at the merchant."
+    },
+    {
+      "question": "Do either need glue?",
+      "answer": "No: both are glueless wear-and-go styles as listed. Confirm cap construction and sizing at the merchant before ordering."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to ISEE Hair are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28."
+    }
+  ]
+},
+{
   "id": "art-hyvia-vs-medicube-glow-2027",
   "slug": "epicutis-hyvia-creme-vs-medicube-booster-glow-pink-cream-or-device-guide",
   "title": "Epicutis Hyvia Creme vs Medicube Booster Glow Pink Guide",
