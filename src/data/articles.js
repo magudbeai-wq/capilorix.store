@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-hyvia-vs-medicube-glow-2027",
+  "slug": "epicutis-hyvia-creme-vs-medicube-booster-glow-pink-cream-or-device-guide",
+  "title": "Epicutis Hyvia Creme vs Medicube Booster Glow Pink Guide",
+  "subtitle": "Epicutis Hyvia Creme 1.7oz ($195) vs Medicube Age-R Booster Glow Pink ($209): simple barrier cream, or glow device first?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Epicutis Hyvia Creme vs Medicube Booster Glow Pink compared: daily barrier cream or at-home glow device, honest limits.",
+  "metaTitle": "Hyvia Creme vs Medicube Glow Device | Capilorix",
+  "metaDescription": "Epicutis Hyvia Creme ($195) vs Medicube Age-R Booster Glow Pink ($209): cream or device first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/epicutis-hyvia-creme-vs-medicube-booster-glow-pink-cream-or-device-guide",
+  "assignedProductIds": [
+    "ecosmetics-epicutis-hyvia-creme-17oz",
+    "stylevana-medicube-age-r-booster-glow-pink"
+  ],
+  "featuredProductId": "ecosmetics-epicutis-hyvia-creme-17oz",
+  "pros": [
+    "Clear split by need: Hyvia is a daily moisturizer step for dry, tight-feeling skin; Glow Pink is a reusable device step you must use consistently",
+    "Similar listed prices ($195 vs $209 checked 2026-12-28), so habit, not budget, decides",
+    "Both from active Capilorix merchants (eCosmetics and Stylevana)"
+  ],
+  "cons": [
+    "A cream is a repeat purchase; $195 per jar adds up with twice-daily use",
+    "A device only pays off with regular use and correct technique; confirm modes, charging and warnings first"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: cream or device first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Your skin feels dry and tight and your routine needs a reliable daily cream: Epicutis Hyvia Creme 1.7oz, listed $195 at eCosmetics checked 2026-12-28. Your moisturizer is already sorted and you will use a device several times a week: Medicube Age-R Booster Glow Pink, listed $209 at Stylevana. Reviews: /reviews/epicutis-hyvia-creme-review and /reviews/medicube-age-r-booster-glow-pink-review."
+    },
+    {
+      "heading": "When Hyvia Creme wins",
+      "body": "Choose the cream when comfort comes first and simplicity keeps you consistent. Hyvia versus a richer cream is compared in /blog/epicutis-hyvia-creme-vs-augustinus-bader-rich-cream-guide, and serum versus cream order in /blog/epicutis-lipid-serum-vs-hyvia-creme-serum-or-cream-first-guide."
+    },
+    {
+      "heading": "When Booster Glow Pink wins",
+      "body": "Choose the device when you already own products you like and want to add a tool, not another jar. Glow versus the flagship X2 is compared in /blog/medicube-age-r-booster-pro-x2-vs-glow-pink-which-device-guide, and Glow versus a night set in /blog/medicube-age-r-booster-glow-vs-pdrn-night-trio-which-first-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect gradual cosmetic improvement over weeks from either choice, not a medical or overnight result. The best pick is the one you will actually use consistently; an unused device and an unopened cream both do nothing for your skin."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm cream ingredients and device modes, charging, voltage and warnings at the merchant before ordering. Check with a clinician before device use if you have implants, are pregnant, or have a skin condition, and see /skincare-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should I buy first?",
+      "answer": "Dry, tight-feeling skin needing a daily cream: Hyvia ($195 listed). Moisturizer sorted and you want a device step: Glow Pink ($209 listed). Prices checked 2026-12-28; confirm at the merchant."
+    },
+    {
+      "question": "Can I use both together?",
+      "answer": "Yes: device sessions as directed, cream as your daily moisturizer. Introduce one change at a time so you can judge tolerance."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics and Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28."
+    }
+  ]
+},
+{
+  "id": "art-olaplex-vs-medicube-hair-set-2027",
+  "slug": "olaplex-no-3-plus-vs-medicube-hair-loss-set-repair-or-scalp-guide",
+  "title": "Olaplex No. 3 Plus vs Medicube Hair Loss Set Guide",
+  "subtitle": "Olaplex No. 3 Plus Complete Repair 3.3oz ($34) vs Medicube No.1 Hair Loss Care Set ($64.69): breaking lengths, or scalp first?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2027-01-01",
+  "updatedAt": "2027-01-01",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Olaplex No. 3 Plus vs Medicube hair loss set compared: bond repair for breaking hair or scalp-care set, honest limits.",
+  "metaTitle": "Olaplex No. 3 vs Medicube Hair Set | Capilorix",
+  "metaDescription": "Olaplex No. 3 Plus ($34) vs Medicube No.1 Hair Loss Set ($64.69): repair or scalp set first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/olaplex-no-3-plus-vs-medicube-hair-loss-set-repair-or-scalp-guide",
+  "assignedProductIds": [
+    "ecosmetics-olaplex-no3-plus-33oz",
+    "stylevana-medicube-no-1-hair-loss-care-set"
+  ],
+  "featuredProductId": "ecosmetics-olaplex-no3-plus-33oz",
+  "pros": [
+    "Clear split by problem: Olaplex targets fragile, breaking lengths; the Medicube set targets scalp care and the look of thinning",
+    "Olaplex is the lower listed price ($34 vs $64.69 checked 2026-12-28) for a single focused step",
+    "Both from active Capilorix merchants (eCosmetics and Stylevana)"
+  ],
+  "cons": [
+    "Bond repair will not treat scalp issues, and a scalp set will not repair bleached, snapping ends",
+    "Neither is a medical hair-loss treatment; persistent shedding needs a clinician, not a cosmetic set"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: repair or scalp set first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Your lengths snap, stretch or break after bleach, colour or heat: Olaplex No. 3 Plus Complete Repair 3.3oz, listed $34 at eCosmetics checked 2026-12-28. Your concern is the scalp and the look of thinning at the part: Medicube No.1 Hair Loss Care Set, listed $64.69 at Stylevana. Reviews: /reviews/olaplex-no-3-plus-review and /reviews/medicube-no-1-hair-loss-care-set-review."
+    },
+    {
+      "heading": "When Olaplex No. 3 Plus wins",
+      "body": "Choose repair when breakage is the complaint and your scalp feels fine. Mask versus bond repair is compared in /blog/hair-mask-vs-bond-repair-dry-damaged-hair-guide, and a budget pack versus Olaplex in /blog/ryo-hair-pack-vs-olaplex-no-3-budget-repair-guide."
+    },
+    {
+      "heading": "When the Medicube set wins",
+      "body": "Choose the set when you want a scalp-focused routine in one box. Scalp set versus capsules is compared in /blog/medicube-no-1-hair-loss-set-vs-nutrafol-women-scalp-or-capsules-guide, and mask versus this set in /blog/kerastase-masquintense-vs-medicube-hair-loss-set-mask-or-scalp-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect stronger-feeling lengths from consistent repair use and a cleaner-feeling scalp routine from the set over weeks. Neither promises regrowth. Shedding that is sudden, patchy or persistent is a medical question first."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm set contents, sizes, directions and ingredient lists at the merchant before ordering. Patch test scalp products, follow the directed frequency, and see /hair-care-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should I buy first?",
+      "answer": "Snapping, bleached or heat-damaged lengths: Olaplex No. 3 Plus ($34 listed). Scalp concern and thinning look: Medicube set ($64.69 listed). Prices checked 2026-12-28; confirm at the merchant."
+    },
+    {
+      "question": "Can I use both together?",
+      "answer": "Yes, they sit at different places: scalp set at the roots as directed, repair treatment on the lengths. Introduce one change at a time."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics and Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28."
+    }
+  ]
+},
+{
   "id": "art-kerastase-vs-medicube-hair-set-2026",
   "slug": "kerastase-masquintense-vs-medicube-hair-loss-set-mask-or-scalp-guide",
   "title": "Kerastase Masquintense vs Medicube Hair Loss Set Guide",
