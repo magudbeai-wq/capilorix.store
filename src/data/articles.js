@@ -3,6 +3,282 @@
 
 export const seedArticles = [
 {
+  "id": "art-bader-rich-vs-medicube-x2-2027",
+  "slug": "augustinus-bader-rich-cream-vs-medicube-booster-pro-x2-rich-cream-or-device-guide",
+  "title": "Augustinus Bader Rich Cream vs Medicube Booster Pro X2 Guide",
+  "subtitle": "Augustinus Bader The Rich Cream 1.7oz ($315) vs Medicube Age-R Booster Pro X2 Pink ($258.90): one rich cream, or a flagship device first?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Augustinus Bader Rich Cream vs Medicube Booster Pro X2 compared: rich daily cream or flagship skincare device, honest limits.",
+  "metaTitle": "Bader Rich Cream vs Medicube X2 | Capilorix",
+  "metaDescription": "Augustinus Bader Rich Cream ($315) vs Medicube Booster Pro X2 Pink ($258.90): rich cream or device first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/augustinus-bader-rich-cream-vs-medicube-booster-pro-x2-rich-cream-or-device-guide",
+  "assignedProductIds": [
+    "ecosmetics-augustinus-bader-the-rich-cream-17oz",
+    "stylevana-medicube-age-r-booster-pro-x2-pink"
+  ],
+  "featuredProductId": "ecosmetics-augustinus-bader-the-rich-cream-17oz",
+  "pros": [
+    "Clear split: the Rich Cream is a daily moisturizer step you simply apply; the X2 is a device you must charge, learn and use on a schedule",
+    "The X2 is the lower listed price ($258.90 vs $315 checked 2026-12-28) and is a one-time device cost, while the cream is a repeat purchase",
+    "Both from active Capilorix merchants (eCosmetics and Stylevana)"
+  ],
+  "cons": [
+    "A rich cream can feel heavy on oily or congestion-prone skin",
+    "A device only helps if you keep using it; it does not replace cleanser, moisturizer or sunscreen"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: rich cream or device first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Your skin feels dry and tight and you want one rich daily cream: Augustinus Bader The Rich Cream 1.7oz, listed $315 at eCosmetics checked 2026-12-28. You already moisturize well and want a flagship at-home device step instead: Medicube Age-R Booster Pro X2 Pink, listed $258.90 at Stylevana. Reviews: /reviews/augustinus-bader-the-rich-cream-review and /reviews/medicube-age-r-booster-pro-x2-pink-review."
+    },
+    {
+      "heading": "When the Rich Cream wins",
+      "body": "Choose the cream when dryness is the main complaint and simplicity decides whether you stay consistent. Rich versus regular cream is compared in /blog/augustinus-bader-the-cream-vs-the-rich-cream-guide, and rich cream versus a winter cream in /blog/skinceuticals-triple-lipid-restore-vs-augustinus-bader-rich-cream-guide."
+    },
+    {
+      "heading": "When the Medicube X2 wins",
+      "body": "Choose the device when your basics are covered and you will actually follow a device routine several times a week. X2 versus the Glow Pink is compared in /blog/medicube-age-r-booster-pro-x2-vs-glow-pink-which-device-guide, and X2 versus a night set in /blog/medicube-age-r-booster-pro-x2-vs-pdrn-night-trio-flagship-or-night-set-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect gradual cosmetic change over weeks from either choice, not a medical or overnight result. A device left in a drawer is worse value than a cream used daily, and the reverse is equally true."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm size, directions, device modes, charging and return terms at the merchant before ordering. Patch test new creams, follow device instructions exactly, use sunscreen daily, and see /skincare-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should I buy first?",
+      "answer": "Dry skin needing one rich cream: Bader Rich Cream ($315 listed). Basics covered, want a device step: Medicube X2 ($258.90 listed). Prices checked 2026-12-28; confirm at the merchant."
+    },
+    {
+      "question": "Can I use both together?",
+      "answer": "They are different steps, so many routines pair a device with a moisturizer. Introduce one change at a time and follow both sets of directions."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics and Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28."
+    }
+  ]
+},
+{
+  "id": "art-isee-highlight-vs-mcap-2027",
+  "slug": "isee-highlight-water-wave-half-wig-vs-m-cap-9x6-lace-wig-colour-or-parting-guide",
+  "title": "ISEE Highlight Water Wave Half Wig vs M-Cap 9x6 Lace Wig Guide",
+  "subtitle": "ISEE Highlight Water Wave Half Wig ($124.55) vs ISEE M-Cap 9x6 HD Lace Wig ($119): highlighted waves, or deeper lace parting?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "ISEE highlight water wave half wig vs M-Cap 9x6 lace wig compared: highlighted wave blend or full lace parting space, honest limits.",
+  "metaTitle": "ISEE Highlight Half Wig vs M-Cap | Capilorix",
+  "metaDescription": "ISEE Highlight Water Wave Half Wig ($124.55) vs M-Cap 9x6 HD Lace Wig ($119): highlighted waves or lace parting? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/isee-highlight-water-wave-half-wig-vs-m-cap-9x6-lace-wig-colour-or-parting-guide",
+  "assignedProductIds": [
+    "isee-highlight-water-wave-half-wig",
+    "isee-hair-m-cap-9x6-wear-go-lace-wig"
+  ],
+  "featuredProductId": "isee-highlight-water-wave-half-wig",
+  "pros": [
+    "Both are glueless wear-and-go styles, so neither needs glue or a salon install",
+    "The highlight water wave half wig gives colour dimension and waves without dyeing your own hair, for a slightly higher listed price ($124.55 vs $119 checked 2026-12-28)",
+    "Both from an active Capilorix merchant (RSE-ISEE Hair)"
+  ],
+  "cons": [
+    "A half wig needs your own front hair to blend, so highlight placement suits some hairlines better than others",
+    "The M-Cap lace still needs gentle handling to keep the hairline looking natural"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: highlighted waves or lace parting?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. You want highlighted water waves and a natural front blend: ISEE Highlight Water Wave Half Wig, listed $124.55 checked 2026-12-28. You want a deeper 9x6 parting space and a full lace hairline instead: ISEE M-Cap 9x6 Wear-and-Go Glueless Pre-Cut HD Lace Wig, listed $119. Reviews: /reviews/isee-highlight-water-wave-half-wig-review and /reviews/isee-hair-m-cap-9x6-wear-go-lace-wig-review."
+    },
+    {
+      "heading": "When the highlight water wave half wig wins",
+      "body": "Choose the half wig when colour and wave pattern matter most and you want the fastest install. Highlight versus balayage is compared in /blog/isee-highlight-water-wave-half-wig-vs-balayage-highlight-wig-guide, and water wave versus kinky straight in /blog/isee-water-wave-vs-kinky-straight-half-wig-beginner-guide."
+    },
+    {
+      "heading": "When the M-Cap 9x6 wins",
+      "body": "Choose the M-Cap when parting freedom and a covered hairline matter more than highlighted waves. Kinky straight half wig versus M-Cap is compared in /blog/isee-kinky-straight-half-wig-vs-m-cap-9x6-lace-wig-texture-or-parting-guide, and balayage versus M-Cap in /blog/isee-balayage-highlight-wig-vs-m-cap-9x6-lace-wig-beginner-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect a learning curve with either style: cap fit, blending and gentle detangling decide how natural it looks, not the product photo. Highlighted human hair still needs washing, conditioning and careful storage."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm length, density, cap size, colour and return terms at the merchant before ordering, and measure your head first. See /hair-care-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should a beginner buy first?",
+      "answer": "Highlighted waves with your own front hair blended: highlight water wave half wig ($124.55 listed). Deeper parting and full lace hairline: M-Cap 9x6 ($119 listed). Prices checked 2026-12-28; confirm at the merchant."
+    },
+    {
+      "question": "Do either need glue?",
+      "answer": "No: both are glueless wear-and-go styles as listed. Confirm cap construction and sizing at the merchant before ordering."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to ISEE Hair are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28."
+    }
+  ]
+},
+{
+  "id": "art-obagi-oily-vs-lipid-serum-2027",
+  "slug": "obagi-nu-derm-fx-oily-kit-vs-epicutis-lipid-serum-kit-or-serum-guide",
+  "title": "Obagi Nu-Derm Fx Oily Kit vs Epicutis Lipid Serum Guide",
+  "subtitle": "Obagi Nu-Derm Fx Normal To Oily Kit ($540) vs Epicutis Lipid Serum 1oz ($250): full transformation kit, or one barrier serum first?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Obagi Nu-Derm Fx Oily Kit vs Epicutis Lipid Serum compared: complete kit commitment or single premium serum, honest limits.",
+  "metaTitle": "Obagi Oily Kit vs Lipid Serum | Capilorix",
+  "metaDescription": "Obagi Nu-Derm Fx Oily Kit ($540) vs Epicutis Lipid Serum ($250): full kit or one serum first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/obagi-nu-derm-fx-oily-kit-vs-epicutis-lipid-serum-kit-or-serum-guide",
+  "assignedProductIds": [
+    "ecosmetics-obagi-nu-derm-fx-normal-oily-kit",
+    "ecosmetics-epicutis-lipid-serum-1oz"
+  ],
+  "featuredProductId": "ecosmetics-obagi-nu-derm-fx-normal-oily-kit",
+  "pros": [
+    "Clear split by commitment: the Obagi kit is a complete multi-step system for normal-to-oily skin; the Lipid Serum is one focused step you add to a routine you already keep",
+    "The serum is the lower listed price ($250 vs $540 checked 2026-12-28) if you want to test one premium product before a full kit",
+    "Both from an active Capilorix merchant (eCosmetics)"
+  ],
+  "cons": [
+    "A full kit is a big repeat cost and only pays off if you follow every step as directed",
+    "One serum will not replace a full routine; cleanser, moisturizer and sunscreen still matter"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: full kit or one serum first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. You want a complete, structured system for normal-to-oily skin and will follow it daily: Obagi Nu-Derm Fx Starter System Kit For Normal To Oily Skin, listed $540 at eCosmetics checked 2026-12-28. You already have basics you like and want one premium barrier-focused step: Epicutis Lipid Serum 1oz, listed $250. Reviews: /reviews/obagi-nu-derm-fx-normal-oily-kit-review and /reviews/epicutis-lipid-serum-review."
+    },
+    {
+      "heading": "When the Obagi oily kit wins",
+      "body": "Choose the kit when guessing product by product is your problem and a set sequence would help you stay consistent. Oily kit versus a rich cream is compared in /blog/obagi-nu-derm-fx-oily-kit-vs-augustinus-bader-the-cream-guide, and dry versus oily kits in /blog/obagi-nu-derm-fx-normal-dry-vs-normal-oily-guide."
+    },
+    {
+      "heading": "When the Lipid Serum wins",
+      "body": "Choose the serum when your routine works but feels thin on barrier support, or when $540 is too much to commit before testing one product. Serum versus cream is compared in /blog/epicutis-lipid-serum-vs-hyvia-creme-serum-or-cream-first-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect gradual cosmetic change over weeks from either choice, not a medical or overnight result. A kit used halfway is worse value than one serum used daily, and the reverse is equally true."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm kit contents, sizes, directions and ingredient lists at the merchant before ordering. Patch test new actives, introduce one change at a time, use sunscreen daily, and see /skincare-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should I buy first?",
+      "answer": "Want a complete system and will follow it: Obagi oily kit ($540 listed). Already have basics, want one step: Lipid Serum ($250 listed). Prices checked 2026-12-28; confirm at the merchant."
+    },
+    {
+      "question": "Can I use both together?",
+      "answer": "Only with care: a full kit already has its own steps, so adding a premium serum may duplicate steps. Introduce one change at a time and follow kit directions."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28."
+    }
+  ]
+},
+{
+  "id": "art-isee-kinky-vs-mcap-2027",
+  "slug": "isee-kinky-straight-half-wig-vs-m-cap-9x6-lace-wig-texture-or-parting-guide",
+  "title": "ISEE Kinky Straight Half Wig vs M-Cap 9x6 Lace Wig Guide",
+  "subtitle": "ISEE Kinky Straight Half Wig ($115.42) vs ISEE M-Cap 9x6 HD Lace Wig ($119): natural texture blend, or deeper lace parting?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "ISEE kinky straight half wig vs M-Cap 9x6 lace wig compared: texture-matched blend or full lace parting space, honest limits.",
+  "metaTitle": "ISEE Kinky Half Wig vs M-Cap | Capilorix",
+  "metaDescription": "ISEE Kinky Straight Half Wig ($115.42) vs M-Cap 9x6 HD Lace Wig ($119): texture blend or lace parting? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/isee-kinky-straight-half-wig-vs-m-cap-9x6-lace-wig-texture-or-parting-guide",
+  "assignedProductIds": [
+    "isee-kinky-straight-half-wig",
+    "isee-hair-m-cap-9x6-wear-go-lace-wig"
+  ],
+  "featuredProductId": "isee-kinky-straight-half-wig",
+  "pros": [
+    "Both are glueless wear-and-go styles, so neither needs glue or a salon install",
+    "The kinky straight half wig blends with natural texture at the front and is slightly lower listed ($115.42 vs $119 checked 2026-12-28)",
+    "Both from an active Capilorix merchant (RSE-ISEE Hair)"
+  ],
+  "cons": [
+    "A half wig needs your own front hair to blend, so it suits some hairlines and textures better than others",
+    "The M-Cap lace still needs gentle handling to keep the hairline looking natural"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: texture blend or lace parting?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Your front hair is kinky straight textured and you want it to blend naturally: ISEE Wear Go Invisible Hairline Kinky Straight Half Wig, listed $115.42 checked 2026-12-28. You want a deeper 9x6 parting space and a full lace hairline instead: ISEE M-Cap 9x6 Wear-and-Go Glueless Pre-Cut HD Lace Wig, listed $119. Reviews: /reviews/isee-kinky-straight-half-wig-review and /reviews/isee-hair-m-cap-9x6-wear-go-lace-wig-review."
+    },
+    {
+      "heading": "When the kinky straight half wig wins",
+      "body": "Choose the half wig when texture match at your own hairline matters most and you want the fastest install. Half wig versus half wig is compared in /blog/isee-glueless-half-wig-vs-kinky-straight-half-wig-budget-guide, and water wave versus kinky straight in /blog/isee-water-wave-vs-kinky-straight-half-wig-beginner-guide."
+    },
+    {
+      "heading": "When the M-Cap 9x6 wins",
+      "body": "Choose the M-Cap when parting freedom and a covered hairline matter more than blending your own front hair. Glueless half wig versus M-Cap is compared in /blog/isee-glueless-half-wig-vs-m-cap-9x6-lace-wig-beginner-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect a learning curve with either style: cap fit, blending and gentle detangling decide how natural it looks, not the product photo. Human hair still needs washing, conditioning and careful storage."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm length, density, cap size, colour and return terms at the merchant before ordering, and measure your head first. See /hair-care-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should a beginner buy first?",
+      "answer": "Natural texture blend with your own front hair: kinky straight half wig ($115.42 listed). Deeper parting and full lace hairline: M-Cap 9x6 ($119 listed). Prices checked 2026-12-28; confirm at the merchant."
+    },
+    {
+      "question": "Do either need glue?",
+      "answer": "No: both are glueless wear-and-go styles as listed. Confirm cap construction and sizing at the merchant before ordering."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to ISEE Hair are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28."
+    }
+  ]
+},
+{
   "id": "art-ce-ferulic-vs-pdrn-trio-2027",
   "slug": "skinceuticals-ce-ferulic-vs-medicube-pdrn-night-trio-morning-or-night-guide",
   "title": "SkinCeuticals C E Ferulic vs Medicube PDRN Night Trio Guide",
