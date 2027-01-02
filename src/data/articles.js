@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-lipid-body-vs-bader-cream-2027",
+  "slug": "epicutis-lipid-body-treatment-vs-augustinus-bader-the-cream-body-or-face-guide",
+  "title": "Epicutis Lipid Body Treatment vs Augustinus Bader The Cream Guide",
+  "subtitle": "Epicutis Lipid Body Treatment 7.4oz ($225) vs Augustinus Bader The Cream 1.7oz ($315): dry body skin first, or a lighter face cream?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Epicutis Lipid Body Treatment vs Augustinus Bader The Cream compared: body dryness or lighter daily face cream, honest limits.",
+  "metaTitle": "Lipid Body vs Bader The Cream | Capilorix",
+  "metaDescription": "Epicutis Lipid Body Treatment ($225) vs Augustinus Bader The Cream ($315): body or face first? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/epicutis-lipid-body-treatment-vs-augustinus-bader-the-cream-body-or-face-guide",
+  "assignedProductIds": [
+    "ecosmetics-epicutis-lipid-body-treatment-74oz",
+    "ecosmetics-augustinus-bader-the-cream-17oz"
+  ],
+  "featuredProductId": "ecosmetics-epicutis-lipid-body-treatment-74oz",
+  "pros": [
+    "Clear split: Lipid Body is a large 7.4oz body treatment for dry arms, legs and torso; The Cream is a 1.7oz lighter face cream",
+    "Lipid Body is the lower listed price ($225 vs $315 checked 2026-12-28) with far more product per ounce",
+    "Both from an active Capilorix merchant (eCosmetics)"
+  ],
+  "cons": [
+    "A body treatment is not a substitute for a face routine, sunscreen included",
+    "A premium face cream is poor value if your real complaint is dry body skin"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: body or face first?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Your arms and legs feel dry and tight after showers: Epicutis Lipid Body Treatment 7.4oz, listed $225 at eCosmetics checked 2026-12-28. Your face needs a lighter daily cream that layers well: Augustinus Bader The Cream 1.7oz, listed $315. Reviews: /reviews/epicutis-lipid-body-treatment-review and /reviews/augustinus-bader-the-cream-review."
+    },
+    {
+      "heading": "When Lipid Body wins",
+      "body": "Choose the body treatment when dryness below the neck is the main complaint and you will apply it after showering. Body versus a winter face cream is compared in /blog/epicutis-lipid-body-treatment-vs-triple-lipid-restore-guide, and face-or-body with Hyvia in /blog/epicutis-hyvia-creme-vs-lipid-body-treatment-face-or-body-guide."
+    },
+    {
+      "heading": "When Bader The Cream wins",
+      "body": "Choose The Cream when combination or normal face skin wants a lighter texture than a rich cream. Light versus rich is compared in /blog/augustinus-bader-the-cream-vs-the-rich-cream-guide, and The Cream versus Hyvia in /blog/augustinus-bader-the-cream-vs-epicutis-hyvia-light-or-rich-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect softer-feeling skin over weeks of consistent use from either choice, not a medical result. Using a face cream on the whole body empties the jar fast and costs far more per ounce."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm size, directions and return terms at the merchant before ordering. Patch test new products, use sunscreen daily on exposed skin, and see /skincare-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should I buy first?",
+      "answer": "Dry body skin: Lipid Body Treatment ($225 listed). Lighter daily face cream: Bader The Cream ($315 listed). Prices checked 2026-12-28; confirm at the merchant."
+    },
+    {
+      "question": "Can I use the body treatment on my face?",
+      "answer": "Follow the merchant directions for intended use; a body product is not automatically a face product. Introduce one change at a time."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28."
+    }
+  ]
+},
+{
+  "id": "art-womens-balance-vs-medicube-hair-2027",
+  "slug": "nutrafol-womens-balance-vs-medicube-hair-loss-set-capsules-or-scalp-guide",
+  "title": "Nutrafol Women's Balance vs Medicube Hair Loss Set Guide",
+  "subtitle": "Nutrafol Women's Balance 120ct ($79) vs Medicube No.1 Hair Loss Care Set ($64.69): daily capsules for 45+, or a topical scalp set?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Nutrafol Women's Balance vs Medicube No.1 Hair Loss Care Set compared: capsules or topical scalp care, honest limits.",
+  "metaTitle": "Women's Balance vs Medicube Hair Set | Capilorix",
+  "metaDescription": "Nutrafol Women's Balance ($79) vs Medicube No.1 Hair Loss Care Set ($64.69): capsules or scalp set? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/nutrafol-womens-balance-vs-medicube-hair-loss-set-capsules-or-scalp-guide",
+  "assignedProductIds": [
+    "ecosmetics-nutrafol-womens-balance-120ct",
+    "stylevana-medicube-no-1-hair-loss-care-set"
+  ],
+  "featuredProductId": "ecosmetics-nutrafol-womens-balance-120ct",
+  "pros": [
+    "Clear split: Women's Balance is a daily capsule routine aimed at women 45+; the Medicube set is topical scalp care you apply in the shower routine",
+    "The Medicube set is the lower listed price ($64.69 vs $79 checked 2026-12-28) and needs no supplement habit",
+    "Both from active Capilorix merchants (eCosmetics and Stylevana)"
+  ],
+  "cons": [
+    "Capsules only suit people who will take them daily for months and who have checked suitability",
+    "A topical set does not address internal or hormonal factors; neither replaces medical advice for hair loss"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: capsules or scalp set?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. You are 45+ and want a daily capsule routine for thinning-looking hair: Nutrafol Women's Balance 120 capsules, listed $79 at eCosmetics checked 2026-12-28. You prefer topical scalp care in your wash routine: Medicube No.1 Hair Loss Care Set, listed $64.69 at Stylevana. Reviews: /reviews/nutrafol-womens-balance-review and /reviews/medicube-no-1-hair-loss-care-set-review."
+    },
+    {
+      "heading": "When Women's Balance wins",
+      "body": "Choose the capsules when life stage is central and a daily supplement habit is realistic. Balance versus the hair serum is compared in /blog/nutrafol-womens-balance-vs-hair-serum-capsules-or-topical-guide, and Women versus Balance by age in /blog/nutrafol-women-vs-womens-balance-which-age-guide."
+    },
+    {
+      "heading": "When the Medicube set wins",
+      "body": "Choose the topical set when you want scalp-focused care without supplements. The set versus Nutrafol Women capsules is compared in /blog/medicube-no-1-hair-loss-set-vs-nutrafol-women-scalp-or-capsules-guide, and versus Olaplex repair in /blog/olaplex-no-3-plus-vs-medicube-hair-loss-set-repair-or-scalp-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Hair routines are slow: judge either choice over months of consistent use, with photos in the same light. Sudden or patchy hair loss deserves a clinician, not a shopping cart."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm ingredients, directions and return terms at the merchant before ordering. Check supplement suitability with your clinician or pharmacist, especially with medication, and see /hair-care-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should I buy first?",
+      "answer": "Women 45+ wanting capsules: Women's Balance ($79 listed). Topical scalp care: Medicube set ($64.69 listed). Prices checked 2026-12-28; confirm at the merchant."
+    },
+    {
+      "question": "Can I use both together?",
+      "answer": "They are different routes, so some routines pair them. Introduce one change at a time and check supplement suitability first."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics and Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28."
+    }
+  ]
+},
+{
   "id": "art-bader-rich-vs-medicube-x2-2027",
   "slug": "augustinus-bader-rich-cream-vs-medicube-booster-pro-x2-rich-cream-or-device-guide",
   "title": "Augustinus Bader Rich Cream vs Medicube Booster Pro X2 Guide",
