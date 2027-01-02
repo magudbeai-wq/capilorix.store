@@ -3,6 +3,144 @@
 
 export const seedArticles = [
 {
+  "id": "art-ryo-vs-medicube-hair-set-2027",
+  "slug": "ryo-hair-pack-vs-medicube-hair-loss-set-budget-mask-or-scalp-guide",
+  "title": "Ryo Hair Pack vs Medicube Hair Loss Set Guide",
+  "subtitle": "Ryo Hair Strengthen & Volume Care Hair Pack 200ml ($12.83) vs Medicube No.1 Hair Loss Care Set ($64.69): budget wash-day mask, or a full scalp set?",
+  "articleType": "comparison",
+  "category": "haircare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1522337660859-02fbefca4702?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Ryo Hair Pack vs Medicube No.1 Hair Loss Care Set compared: cheap mask for flat weak-feeling hair or a scalp-focused set, honest limits.",
+  "metaTitle": "Ryo Hair Pack vs Medicube Hair Set | Capilorix",
+  "metaDescription": "Ryo Hair Pack ($12.83) vs Medicube No.1 Hair Loss Care Set ($64.69): budget mask or scalp set? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/ryo-hair-pack-vs-medicube-hair-loss-set-budget-mask-or-scalp-guide",
+  "assignedProductIds": [
+    "stylevana-ryo-hair-strengthen-volume-care-hair-pack-200ml",
+    "stylevana-medicube-no-1-hair-loss-care-set"
+  ],
+  "featuredProductId": "stylevana-ryo-hair-strengthen-volume-care-hair-pack-200ml",
+  "pros": [
+    "Clear split: Ryo is one low-cost 200ml wash-day pack for weak, flat-feeling hair; the Medicube set is a multi-step scalp routine",
+    "Ryo is far cheaper to repeat ($12.83 vs $64.69 checked 2026-12-28)",
+    "Both from an active Capilorix merchant (Stylevana) with real affiliate links"
+  ],
+  "cons": [
+    "A mask does not treat hair loss; neither product replaces medical advice for shedding",
+    "A full set only pays off if you will actually follow the extra steps"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: mask or scalp set?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Hair feels weak and flat and you want a cheap weekly pack: Ryo Hair Strengthen & Volume Care Hair Pack 200ml, listed $12.83 at Stylevana checked 2026-12-28. You want a structured scalp routine for thinning-looking hair: Medicube No.1 Hair Loss Care Set, listed $64.69. Reviews: /reviews/ryo-hair-strengthen-volume-care-hair-pack-review and /reviews/medicube-no-1-hair-loss-care-set-review."
+    },
+    {
+      "heading": "When Ryo wins",
+      "body": "Choose Ryo when budget and simplicity decide, and softness/volume on wash day is the goal. Ryo versus a premium mask is compared in /blog/ryo-hair-pack-vs-kerastase-masquintense-budget-or-rich-mask-guide, and versus bond repair in /blog/ryo-hair-pack-vs-olaplex-no-3-budget-repair-guide."
+    },
+    {
+      "heading": "When the Medicube set wins",
+      "body": "Choose the set when the scalp, not the lengths, is your focus and you will keep a routine for months. The set versus capsules is compared in /blog/medicube-no-1-hair-loss-set-vs-nutrafol-women-scalp-or-capsules-guide, and versus a topical serum in /blog/nutrafol-hair-serum-vs-medicube-no-1-hair-loss-set-topical-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect better-feeling hair and a tidier routine, not regrowth promises. Judge over months with photos in the same light; sudden or patchy loss deserves a clinician."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm size, directions and return terms at the merchant before ordering. Patch test scalp products, stop if irritation persists, and see /hair-care-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should I buy first?",
+      "answer": "Flat, weak-feeling lengths on a budget: Ryo ($12.83 listed). Scalp-focused routine: Medicube set ($64.69 listed). Prices checked 2026-12-28; confirm at the merchant."
+    },
+    {
+      "question": "Can I use both together?",
+      "answer": "Yes as different steps: scalp set for the scalp, Ryo pack on the lengths on wash day. Introduce one change at a time."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28."
+    }
+  ]
+},
+{
+  "id": "art-triple-lipid-vs-pdrn-trio-2027",
+  "slug": "skinceuticals-triple-lipid-restore-vs-medicube-pdrn-night-trio-rich-cream-or-night-set-guide",
+  "title": "SkinCeuticals Triple Lipid Restore vs Medicube PDRN Night Trio Guide",
+  "subtitle": "SkinCeuticals Triple Lipid Restore 2:4:2 1.6oz ($155) vs Medicube PDRN Night Care Trio Set ($66.99): one rich lipid cream, or a full night set for less?",
+  "articleType": "comparison",
+  "category": "skincare",
+  "status": "published",
+  "authorId": "capilorix-editorial-team",
+  "reviewerId": "capilorix-editorial-team",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min read",
+  "coverImage": "https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=1200&q=85",
+  "excerpt": "Triple Lipid Restore vs Medicube PDRN Night Trio compared: rich single cream for dry mature skin or a lower-cost night set, honest limits.",
+  "metaTitle": "Triple Lipid vs Medicube PDRN Trio | Capilorix",
+  "metaDescription": "SkinCeuticals Triple Lipid Restore ($155) vs Medicube PDRN Night Trio ($66.99): rich cream or night set? Affiliate disclosed, not personally tested, prices checked 2026-12-28.",
+  "canonicalUrl": "https://www.capilorix.store/blog/skinceuticals-triple-lipid-restore-vs-medicube-pdrn-night-trio-rich-cream-or-night-set-guide",
+  "assignedProductIds": [
+    "ecosmetics-skinceuticals-triple-lipid-restore-16oz",
+    "stylevana-medicube-pdrn-night-care-trio-set"
+  ],
+  "featuredProductId": "ecosmetics-skinceuticals-triple-lipid-restore-16oz",
+  "pros": [
+    "Clear split: Triple Lipid is one rich 2:4:2 lipid cream for dry, mature-feeling skin; the PDRN trio is a multi-step evening set",
+    "The trio is the lower listed price ($66.99 vs $155 checked 2026-12-28) for a whole routine",
+    "Both from active Capilorix merchants (eCosmetics and Stylevana)"
+  ],
+  "cons": [
+    "A rich cream can feel heavy on oily or congestion-prone skin",
+    "A set means more steps and more chances one product does not suit you"
+  ],
+  "contentSections": [
+    {
+      "heading": "Quick answer: rich cream or night set?",
+      "body": "Ad: this guide contains affiliate links; Capilorix may earn a commission at no extra cost to you. We did not personally test either product. Dry, mature-feeling skin wants one rich barrier cream: SkinCeuticals Triple Lipid Restore 2:4:2 1.6oz, listed $155 at eCosmetics checked 2026-12-28. You want a complete evening routine for less: Medicube PDRN Night Care Trio Set, listed $66.99 at Stylevana. Reviews: /reviews/skinceuticals-triple-lipid-restore-review and /reviews/medicube-pdrn-night-care-trio-set-review."
+    },
+    {
+      "heading": "When Triple Lipid wins",
+      "body": "Choose Triple Lipid when dryness and a compromised-feeling barrier are the main complaint and one step is enough. It is compared with a rich luxury cream in /blog/skinceuticals-triple-lipid-restore-vs-augustinus-bader-rich-cream-guide and with Hyvia in /blog/skinceuticals-triple-lipid-restore-vs-epicutis-hyvia-rich-cream-guide."
+    },
+    {
+      "heading": "When the PDRN trio wins",
+      "body": "Choose the trio when you are building a night routine from scratch and value per step matters. The trio versus a calming set is compared in /blog/medicube-pdrn-night-trio-vs-anua-heartleaf-set-night-or-calming-guide, and versus snail essence in /blog/medicube-pdrn-night-trio-vs-cosrx-snail-96-night-routine-guide."
+    },
+    {
+      "heading": "Honest expectations",
+      "body": "Expect more comfortable, less tight-feeling skin over weeks, not overnight transformation. Richness helps dry skin; it does not replace sunscreen or prescription care where needed."
+    },
+    {
+      "heading": "Safety checks before ordering",
+      "body": "Confirm size, directions and return terms at the merchant before ordering. Patch test new products, introduce one change at a time, and see /skincare-guide for routine basics."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which should I buy first?",
+      "answer": "Dry mature-feeling skin, one rich cream: Triple Lipid ($155 listed). Full night routine for less: PDRN trio ($66.99 listed). Prices checked 2026-12-28; confirm at the merchant."
+    },
+    {
+      "question": "Can I layer them?",
+      "answer": "That is usually more than most routines need. Pick one route first, then add only if dryness remains."
+    },
+    {
+      "question": "Is this guide an ad?",
+      "answer": "Yes, in part: links to eCosmetics and Stylevana are affiliate links and Capilorix may earn a commission at no extra cost to you. Prices checked 2026-12-28."
+    }
+  ]
+},
+{
   "id": "art-lipid-body-vs-bader-cream-2027",
   "slug": "epicutis-lipid-body-treatment-vs-augustinus-bader-the-cream-body-or-face-guide",
   "title": "Epicutis Lipid Body Treatment vs Augustinus Bader The Cream Guide",
